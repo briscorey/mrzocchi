@@ -4,7 +4,7 @@
   {{/* ── HERO ── */}}
   <section class="home-hero">
     <div class="home-hero-copy fade-up">
-      <div class="home-hero-badge">📚 MYP Maths &amp; Science · Grades 6–8</div>
+      <div class="home-hero-badge">📚 BC Curriculum + IB MYP · Grades 6–8</div>
       <h1 class="home-hero-title">Welcome to <span class="hl hl-1">Mr Zocchi's</span> <span class="hl-scribble">Classroom</span></h1>
       <p class="home-hero-sub">Lessons, worksheets, revision games, interactive simulations and AI study tools — all in one bright place, built for curious minds and EAL learners.</p>
       <div class="home-hero-ctas">
@@ -20,7 +20,7 @@
   {{/* ── TOPIC TICKER ── */}}
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      {{ $topics := slice "🌋 Earth Science" "🧮 Algebra" "🔍 Forensic Science" "🧫 Cells" "⚖️ Ratio" "🚀 Forces" "⚗️ Chemistry" "⚡ Energy" "🌿 Ecology" "📐 Geometry" "🌕 Space" "🎲 Probability" "🧪 Separation" "📊 Statistics" }}
+      {{ $topics := slice "🫀 Body Systems" "🧪 Mixtures" "🚀 Newton's Laws" "🌌 Milky Way" "🦋 Evolution" "⚗️ Elements & Compounds" "⚡ Electromagnetism" "🌎 Climate Change" "🦠 Cells" "⚛️ Atoms & Quarks" "🌈 Light" "🌋 Plate Tectonics" "🧮 Algebra" "⚖️ Ratio" }}
       {{ range seq 2 }}{{ range $i, $t := $topics }}<span class="ticker-pill tp-{{ mod $i 6 }}">{{ $t }}</span>{{ end }}{{ end }}
     </div>
   </div>
@@ -36,11 +36,11 @@
         <div class="home-card-inner">
           <div class="home-card-top">
             <div class="home-card-number">6</div>
-            <div class="home-card-doodle" aria-hidden="true">🌋</div>
+            <div class="home-card-doodle" aria-hidden="true">🫀</div>
           </div>
           <div class="home-card-label" data-i18n="home.grade6">Grade Six</div>
           <div class="home-card-desc">
-            <span>Earth Science</span><span>Ecology</span><span>Geometry</span><span>Algebra</span>
+            <span>Body Systems</span><span>Mixtures</span><span>Forces</span><span>Space</span>
           </div>
         </div>
         <div class="home-card-subjects">
@@ -52,11 +52,11 @@
         <div class="home-card-inner">
           <div class="home-card-top">
             <div class="home-card-number">7</div>
-            <div class="home-card-doodle" aria-hidden="true">🧲</div>
+            <div class="home-card-doodle" aria-hidden="true">🦋</div>
           </div>
           <div class="home-card-label" data-i18n="home.grade7">Grade Seven</div>
           <div class="home-card-desc">
-            <span>Forces</span><span>Cells</span><span>Ratio</span><span>Algebra</span>
+            <span>Evolution</span><span>Elements</span><span>Electricity</span><span>Climate</span><span>Algebra</span>
           </div>
         </div>
         <div class="home-card-subjects">
@@ -72,7 +72,7 @@
           </div>
           <div class="home-card-label" data-i18n="home.grade8">Grade Eight</div>
           <div class="home-card-desc">
-            <span>Chemistry</span><span>Energy</span><span>Ecology</span>
+            <span>Cells</span><span>Atoms</span><span>Light</span><span>Plate Tectonics</span>
           </div>
         </div>
         <div class="home-card-subjects">

@@ -253,7 +253,7 @@ strong{font-weight:700}
 .dash-hero-icon{font-size:2.4rem;width:72px;height:72px;display:grid;place-items:center;background:var(--sun);border:var(--bw) solid var(--line);border-radius:50%;box-shadow:var(--shadow-sm);transform:rotate(5deg)}
 .dash-hero-title{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;letter-spacing:-.03em;text-shadow:3px 3px 0 rgba(255,255,255,.35)}
 .dash-page-g8 .dash-hero-title{text-shadow:3px 3px 0 var(--line)}
-.dash-hero-sub{font-weight:700;font-size:1.08rem;opacity:.9}
+.dash-hero-sub{font-weight:700;font-size:1.08rem;opacity:.9;max-width:44em}
 @media (max-width:640px){.dh-blob-2,.dh-blob-3{display:none}.dash-hero-grade{font-size:2rem}.dash-hero-icon{width:56px;height:56px;font-size:1.8rem}}
 
 /* term strip */

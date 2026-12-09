@@ -1,0 +1,31 @@
+/* Brings the standalone tool pages (Explain, Practice, Feedback) into the v3 "Sticker Lab" look */
+@font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root,[data-theme=light]{
+  --font-display:"Bricolage Grotesque",system-ui,sans-serif;--font-body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --teal:#14B89A;--teal-dark:#0E8F78;--teal-light:#3ED3B4;--teal-glow:rgba(20,184,154,.25);--gold:#FFC83D;--red:#FF4F6D;--green:#14B89A;
+  --navy:#1B1736;--cream:#FFF8EC;--white:#fff;
+  --gray-50:#FFF9F0;--gray-100:#FBF2E3;--gray-200:#EFE4D2;--gray-300:#DCCFB9;--gray-400:#9A93B2;--gray-600:#5A5475;--gray-800:#1B1736;
+  --ink-line:#1B1736;
+}
+[data-theme=dark]{--navy:#F5F1FF;--cream:#14112A;--white:#221D47;--gray-50:#1E1940;--gray-100:#262050;--gray-200:#332C63;--gray-300:#453D7A;--gray-400:#8C84B5;--gray-600:#B8B0DA;--gray-800:#F5F1FF;--ink-line:#5B4FB0}
+body{background-image:radial-gradient(rgba(27,23,54,.08) 1.6px,transparent 1.6px)!important;background-size:22px 22px!important}
+[data-theme=dark] body{background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.6px)!important}
+.header{background:#fff!important;border-bottom:3px solid #1B1736;box-shadow:none!important;position:relative;z-index:5}
+[data-theme=dark] .header{background:#221D47!important}
+.header a,.header .header-back{color:#1B1736!important;font-family:var(--font-display)!important;font-weight:800!important}
+[data-theme=dark] .header a,[data-theme=dark] .header .header-back{color:#F5F1FF!important}
+.header a span{color:#FF4F6D!important}
+.header-back,.header-nav a{border:2px solid var(--ink-line)!important;border-radius:999px!important;padding:.35rem .85rem!important;box-shadow:2px 2px 0 var(--ink-line);background:#fff}
+[data-theme=dark] .header-back,[data-theme=dark] .header-nav a{background:#14112A}
+.header-sub{color:#5A5475!important}
+.theme-toggle{width:38px;height:38px;border:2px solid var(--ink-line)!important;border-radius:50%!important;background:#FFC83D!important;box-shadow:2px 2px 0 var(--ink-line)}
+h1,h2,h3,.input-title{font-family:var(--font-display)!important;letter-spacing:-.01em}
+.input-title em{background:none!important;-webkit-text-fill-color:#7B5CFF!important;color:#7B5CFF!important}
+.send-btn,.gen-btn,.submit-btn,.btn-primary,.retry-btn{background:#FFC83D!important;color:#1B1736!important;border:3px solid #1B1736!important;border-radius:999px!important;box-shadow:3px 3px 0 #1B1736!important;font-family:var(--font-display)!important;font-weight:800!important;transition:transform .2s,box-shadow .2s!important}
+.send-btn:hover,.gen-btn:hover,.submit-btn:hover:not(:disabled),.btn-primary:hover,.retry-btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 #1B1736!important}
+.submit-btn:disabled{opacity:.45;box-shadow:none!important}
+.pill,.vt-btn,.chip,.btn-ghost{border:2px solid var(--ink-line)!important;border-radius:999px!important;font-weight:700!important}
+.pill.active,.vt-btn.active,.chip.active{background:#14B89A!important;color:#1B1736!important;box-shadow:2px 2px 0 var(--ink-line)}
+input[type=text],textarea,select{border:3px solid var(--ink-line)!important;border-radius:16px!important}

@@ -1,17 +1,17 @@
 {{ define "main" }}
 {{ $grade := .Params.grade }}
-{{ $gradeColor := "var(--teal)" }}
-{{ if eq $grade "7" }}{{ $gradeColor = "var(--red)" }}{{ end }}
-{{ if eq $grade "8" }}{{ $gradeColor = "var(--navy)" }}{{ end }}
+{{ $gradeColor := "var(--g6)" }}
+{{ if eq $grade "7" }}{{ $gradeColor = "var(--g7)" }}{{ end }}
+{{ if eq $grade "8" }}{{ $gradeColor = "var(--g8)" }}{{ end }}
 
-<div class="dash-page dash-page-g{{ $grade }}" style="{{ printf "--grade-color: %s;" $gradeColor | safeCSS }}">
+<div class="dash-page dash-page-g{{ $grade }} dash-science" style="{{ printf "--grade-color: %s;" $gradeColor | safeCSS }}">
 
   <div class="dash-hero">
-    <div class="dash-hero-bg"></div>
+    <div class="dash-hero-bg" aria-hidden="true"><span class="dh-blob dh-blob-1"></span><span class="dh-blob dh-blob-2"></span><span class="dh-blob dh-blob-3"></span></div>
     <div class="dash-hero-content">
       <a href="/" class="dash-hero-back" data-i18n="unit.back">← Back to Home</a>
       <div class="dash-hero-info">
-        <span class="dash-hero-icon">🔬</span>
+        <span class="dash-hero-grade">G{{ $grade }}</span><span class="dash-hero-icon">🔬</span>
         <div>
           <h1 class="dash-hero-title">{{ .Title }}</h1>
           <p class="dash-hero-sub">{{ .Params.subtitle | default "Your Science dashboard" }}</p>

@@ -1,55 +1,172 @@
 {{ define "main" }}
 <div class="home-fullpage">
 
-  <div class="home-bg-effects">
-    <div class="home-orb home-orb-1"></div>
-    <div class="home-orb home-orb-2"></div>
-    <div class="home-orb home-orb-3"></div>
+  {{/* ── HERO ── */}}
+  <section class="home-hero">
+    <div class="home-hero-copy fade-up">
+      <div class="home-hero-badge">📚 MYP Maths &amp; Science · Grades 6–8</div>
+      <h1 class="home-hero-title">Welcome to <span class="hl hl-1">Mr Zocchi's</span> <span class="hl-scribble">Classroom</span></h1>
+      <p class="home-hero-sub">Lessons, worksheets, revision games, interactive simulations and AI study tools — all in one bright place, built for curious minds and EAL learners.</p>
+      <div class="home-hero-ctas">
+        <a href="#grades" class="btn btn-ink">Choose your grade ↓</a>
+        <a href="/revise/" class="btn btn-sun">🧠 How to revise</a>
+      </div>
+    </div>
+    <div class="home-hero-visual fade-up">
+      {{ partial "hero-art.html" . }}
+    </div>
+  </section>
+
+  {{/* ── TOPIC TICKER ── */}}
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      {{ $topics := slice "🌋 Earth Science" "🧮 Algebra" "🔍 Forensic Science" "🧫 Cells" "⚖️ Ratio" "🚀 Forces" "⚗️ Chemistry" "⚡ Energy" "🌿 Ecology" "📐 Geometry" "🌕 Space" "🎲 Probability" "🧪 Separation" "📊 Statistics" }}
+      {{ range seq 2 }}{{ range $i, $t := $topics }}<span class="ticker-pill tp-{{ mod $i 6 }}">{{ $t }}</span>{{ end }}{{ end }}
+    </div>
   </div>
 
-  <div class="home-hero fade-up">
-    <div class="home-hero-badge">📚 2025–2026 · Nanjing International School</div>
-    <h2 class="home-hero-title">Welcome to <span>Mr Zocchi's</span> Classroom</h2>
-    <p class="home-hero-sub">MYP Mathematics & Science resources for Grades 6–8. Inquiry-based lessons, interactive simulations, AI-powered study tools, and revision materials — designed for EAL learners.</p>
-  </div>
+  {{/* ── GRADES ── */}}
+  <section id="grades" class="home-section">
+    <div class="section-head">
+      <span class="section-kicker">Step 1</span>
+      <h2 class="section-title">Pick your <span class="hl hl-2">grade</span></h2>
+    </div>
+    <div class="home-grid">
+      <div class="home-card home-card-6 fade-up">
+        <div class="home-card-inner">
+          <div class="home-card-top">
+            <div class="home-card-number">6</div>
+            <div class="home-card-doodle" aria-hidden="true">🌋</div>
+          </div>
+          <div class="home-card-label" data-i18n="home.grade6">Grade Six</div>
+          <div class="home-card-desc">
+            <span>Earth Science</span><span>Ecology</span><span>Geometry</span><span>Algebra</span>
+          </div>
+        </div>
+        <div class="home-card-subjects">
+          <a href="/grade-6/maths/" class="home-subject-btn" data-i18n="home.maths">📐 Maths</a>
+          <a href="/grade-6/science/" class="home-subject-btn" data-i18n="home.science">🔬 Science</a>
+        </div>
+      </div>
+      <div class="home-card home-card-7 fade-up">
+        <div class="home-card-inner">
+          <div class="home-card-top">
+            <div class="home-card-number">7</div>
+            <div class="home-card-doodle" aria-hidden="true">🧲</div>
+          </div>
+          <div class="home-card-label" data-i18n="home.grade7">Grade Seven</div>
+          <div class="home-card-desc">
+            <span>Forces</span><span>Cells</span><span>Ratio</span><span>Algebra</span>
+          </div>
+        </div>
+        <div class="home-card-subjects">
+          <a href="/grade-7/maths/" class="home-subject-btn" data-i18n="home.maths">📐 Maths</a>
+          <a href="/grade-7/science/" class="home-subject-btn" data-i18n="home.science">🔬 Science</a>
+        </div>
+      </div>
+      <div class="home-card home-card-8 fade-up">
+        <div class="home-card-inner">
+          <div class="home-card-top">
+            <div class="home-card-number">8</div>
+            <div class="home-card-doodle" aria-hidden="true">⚛️</div>
+          </div>
+          <div class="home-card-label" data-i18n="home.grade8">Grade Eight</div>
+          <div class="home-card-desc">
+            <span>Chemistry</span><span>Energy</span><span>Ecology</span>
+          </div>
+        </div>
+        <div class="home-card-subjects">
+          <a href="/grade-8/science/" class="home-subject-btn" data-i18n="home.science">🔬 Science</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <div class="home-grid">
-    <div class="home-card home-card-6 fade-up">
-      <div class="home-card-glow"></div>
-      <div class="home-card-inner">
-        <div class="home-card-number">6</div>
-        <div class="home-card-label" data-i18n="home.grade6">Grade Six</div>
-        <div class="home-card-desc">Earth Science · Ecology · Geometry · Algebra</div>
-      </div>
-      <div class="home-card-subjects">
-        <a href="/grade-6/maths/" class="home-subject-btn" data-i18n="home.maths">📐 Maths</a>
-        <a href="/grade-6/science/" class="home-subject-btn" data-i18n="home.science">🔬 Science</a>
-      </div>
+  {{/* ── STUDY TOOLS ── */}}
+  <section class="home-section">
+    <div class="section-head">
+      <span class="section-kicker">Step 2</span>
+      <h2 class="section-title">Power up your <span class="hl hl-3">learning</span></h2>
     </div>
-    <div class="home-card home-card-7 fade-up">
-      <div class="home-card-glow"></div>
-      <div class="home-card-inner">
-        <div class="home-card-number">7</div>
-        <div class="home-card-label" data-i18n="home.grade7">Grade Seven</div>
-        <div class="home-card-desc">Forces · Cells · Ratio · Algebra</div>
-      </div>
-      <div class="home-card-subjects">
-        <a href="/grade-7/maths/" class="home-subject-btn" data-i18n="home.maths">📐 Maths</a>
-        <a href="/grade-7/science/" class="home-subject-btn" data-i18n="home.science">🔬 Science</a>
-      </div>
+    <div class="tool-grid">
+      <a href="/explain/" class="tool-tile tt-sun">
+        <span class="tool-emoji">💡</span>
+        <span class="tool-name">Explain to Me</span>
+        <span class="tool-desc">Stuck on an idea? Get a clear, simple explanation.</span>
+        <span class="tool-go">Open →</span>
+      </a>
+      <a href="/practice/" class="tool-tile tt-coral">
+        <span class="tool-emoji">🎯</span>
+        <span class="tool-name">Practice Builder</span>
+        <span class="tool-desc">Make your own practice questions on any topic.</span>
+        <span class="tool-go">Open →</span>
+      </a>
+      <a href="/feedback/" class="tool-tile tt-grape">
+        <span class="tool-emoji">🤖</span>
+        <span class="tool-name">AI Feedback</span>
+        <span class="tool-desc">Upload a finished worksheet and get instant feedback.</span>
+        <span class="tool-go">Open →</span>
+      </a>
+      <a href="/revise/" class="tool-tile tt-mint">
+        <span class="tool-emoji">🧠</span>
+        <span class="tool-name">How to Revise</span>
+        <span class="tool-desc">The study methods that really work — and a plan.</span>
+        <span class="tool-go">Open →</span>
+      </a>
     </div>
-    <div class="home-card home-card-8 fade-up">
-      <div class="home-card-glow"></div>
-      <div class="home-card-inner">
-        <div class="home-card-number">8</div>
-        <div class="home-card-label" data-i18n="home.grade8">Grade Eight</div>
-        <div class="home-card-desc">Chemistry · Energy · Ecology</div>
-      </div>
-      <div class="home-card-subjects">
-        <a href="/grade-8/science/" class="home-subject-btn" data-i18n="home.science">🔬 Science</a>
-      </div>
+  </section>
+
+  {{/* ── INTERACTIVE LABS ── */}}
+  <section class="home-section home-labs">
+    <div class="section-head">
+      <span class="section-kicker">Play &amp; explore</span>
+      <h2 class="section-title">Interactive <span class="hl hl-4">labs &amp; tools</span></h2>
+      <p class="section-sub">Click, drag and experiment. Every one works in your browser.</p>
     </div>
-  </div>
+    <div class="lab-grid">
+      {{ $labs := slice
+        (dict "u" "/learn/particle-simulator.html" "e" "🧊" "n" "Particle Model" "t" "Science")
+        (dict "u" "/learn/cell-explorer.html" "e" "🧫" "n" "Cell Explorer" "t" "Science")
+        (dict "u" "/learn/forces-lab.html" "e" "🚀" "n" "Forces Lab" "t" "Science")
+        (dict "u" "/learn/energy-builder.html" "e" "⚡" "n" "Energy Builder" "t" "Science")
+        (dict "u" "/learn/food-web-simulator.html" "e" "🦊" "n" "Food Web" "t" "Science")
+        (dict "u" "/learn/moon-phases.html" "e" "🌙" "n" "Moon Phases" "t" "Science")
+        (dict "u" "/tools/periodic-table.html" "e" "⚗️" "n" "Periodic Table" "t" "Science")
+        (dict "u" "/tools/physics-calculator.html" "e" "🧲" "n" "Physics Calculator" "t" "Science")
+        (dict "u" "/learn/equation-balance.html" "e" "⚖️" "n" "Equation Balance" "t" "Maths")
+        (dict "u" "/learn/ratio-splitter.html" "e" "🍕" "n" "Ratio Splitter" "t" "Maths")
+        (dict "u" "/learn/probability-lab.html" "e" "🎲" "n" "Probability Lab" "t" "Maths")
+        (dict "u" "/tools/fraction-visualizer.html" "e" "🥧" "n" "Fraction Visualiser" "t" "Maths")
+        (dict "u" "/tools/graph-plotter.html" "e" "📈" "n" "Graph Plotter" "t" "Maths")
+        (dict "u" "/tools/equation-solver.html" "e" "🧮" "n" "Equation Solver" "t" "Maths")
+        (dict "u" "/tools/sequence-finder.html" "e" "🔢" "n" "Sequence Finder" "t" "Maths")
+        (dict "u" "/tools/energy-calculator.html" "e" "🔋" "n" "Energy Calculator" "t" "Science")
+      }}
+      {{ range $i, $l := $labs }}
+      <a href="{{ $l.u }}" class="lab-tile lc-{{ mod $i 6 }}" target="_blank" rel="noopener">
+        <span class="lab-emoji">{{ $l.e }}</span>
+        <span class="lab-name">{{ $l.n }}</span>
+        <span class="lab-tag lab-tag-{{ lower $l.t }}">{{ $l.t }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  {{/* ── REVISE BAND ── */}}
+  <section class="home-section">
+    <div class="revise-band">
+      <div class="revise-band-copy">
+        <span class="section-kicker kicker-light">Study smarter</span>
+        <h2>Three habits that beat cramming</h2>
+        <a href="/revise/" class="btn btn-sun">Read the guide →</a>
+      </div>
+      <ol class="revise-steps">
+        <li><span class="rs-num">1</span><div><strong>Test yourself</strong><p>Close your notes and try the Self-Quiz.</p></div></li>
+        <li><span class="rs-num">2</span><div><strong>Space it out</strong><p>10 minutes a day beats 2 hours the night before.</p></div></li>
+        <li><span class="rs-num">3</span><div><strong>Explain it</strong><p>Teach a friend. If you get stuck, you found a gap.</p></div></li>
+      </ol>
+    </div>
+  </section>
 
 </div>
 {{ end }}

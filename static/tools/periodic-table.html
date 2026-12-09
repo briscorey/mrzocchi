@@ -136,7 +136,8 @@ tableEl.appendChild(extraRow);
 
 function showInfo(e) {
   document.querySelectorAll('.el').forEach(el => el.classList.remove('selected'));
-  event.currentTarget.classList.add('selected');
+  const t = window.event && window.event.currentTarget;
+  if (t && t.classList) t.classList.add('selected');
   
   const catColors = {alkali:'#e53935',alkaline:'#ef6c00',transition:'#1565c0','post-trans':'#3949ab',metalloid:'#7b1fa2',nonmetal:'#2e7d32',halogen:'#f9a825',noble:'#c62828'};
   

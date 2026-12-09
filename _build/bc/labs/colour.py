@@ -38,10 +38,10 @@ function draw(){
       const gr = g.createRadialGradient(x, y, 10, x, y, 150); gr.addColorStop(0, css(c.map(v => v * k))); gr.addColorStop(0.85, css(c.map(v => v * k))); gr.addColorStop(1, 'rgba(0,0,0,0)');
       g.fillStyle = gr; g.beginPath(); g.arc(x, y, 150, 0, 7); g.fill(); });
     g.globalCompositeOperation = 'source-over';
-    g.fillStyle = '#fff'; g.font = 'bold 15px system-ui'; g.textAlign = 'left'; g.fillText('Additive mixing: overlapping light ADDS colours', 16, 28);
+    g.fillStyle = '#fff'; g.font = 'bold 15px system-ui'; g.textAlign = 'left'; g.fillText(T('Additive mixing: overlapping light ADDS colours'), 16, 28);
     const mix = [R, G, B];
     g.fillStyle = css(mix); g.strokeStyle = '#fff'; g.lineWidth = 3; g.beginPath(); g.roundRect(W - 170, H - 90, 150, 70, 14); g.fill(); g.stroke();
-    g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.fillText('All three together:', W - 170, H - 100);
+    g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.fillText(T('All three together:'), W - 170, H - 100);
     readouts([['Red', Math.round(R*100) + '%'], ['Green', Math.round(G*100) + '%'], ['Blue', Math.round(B*100) + '%'], ['Centre colour', name(mix)]]);
   } else {
     const l = LIGHT[light], c = seen();
@@ -55,7 +55,7 @@ function draw(){
     [['Light in', l], ['Object reflects', REF[obj]], ['Light reaching eye', c]].forEach((row, i) => {
       g.fillStyle = '#fff'; g.font = 'bold 12px system-ui'; g.textAlign = 'left'; g.fillText(row[0], 16, 80 + i * 70);
       row[1].forEach((v, k) => { g.fillStyle = '#333'; g.fillRect(16 + k * 46, 88 + i * 70, 36, 34); g.fillStyle = cols[k]; g.fillRect(16 + k * 46, 88 + i * 70 + 34 * (1 - v), 36, 34 * v); g.fillStyle = '#fff'; g.fillText(lab[k], 30 + k * 46, 136 + i * 70); }); });
-    g.fillStyle = '#fff'; g.font = 'bold 18px system-ui'; g.textAlign = 'center'; g.fillText(obj.slice(2) + ' under ' + light.toLowerCase() + ' light looks ' + name(c).toUpperCase(), W/2, H - 18);
+    g.fillStyle = '#fff'; g.font = 'bold 18px system-ui'; g.textAlign = 'center'; g.fillText(T(obj) + ' · ' + T(light) + ' → ' + T(name(c)).toUpperCase(), W/2, H - 18);
     readouts([['Object', obj], ['Light', light], ['Looks', name(c)], ['Brightness', Math.round((c[0] + c[1] + c[2]) / 3 * 100) + '%']]);
   }
   requestAnimationFrame(draw);

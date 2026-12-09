@@ -175,4 +175,5 @@ function reset(){data=getScene();removed=[];draw();updateInfo()}
 function removeRandom(){const alive=data.organisms.filter(o=>o.alive);if(alive.length>1){const r=alive[Math.floor(Math.random()*alive.length)];cascade(data.organisms.indexOf(r));draw();updateInfo()}}
 function setScene(s){scene=s;reset()}
 draw();updateInfo();
-</script></body></html>
+</script><script src="/js/i18n.js" defer></script>
+</body></html>

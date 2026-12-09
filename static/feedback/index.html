@@ -305,7 +305,7 @@ submitBtn.addEventListener("click", async () => {
     const response = await fetch(WORKER_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ worksheet: worksheetName, answers }),
+      body: JSON.stringify({ worksheet: worksheetName, answers, lang: (window.siteLang&&siteLang()!=='en'?siteLang():undefined) }),
       signal: controller.signal,
     });
     clearTimeout(timeout);
@@ -389,5 +389,6 @@ function escapeHtml(str) {
   return div.innerHTML;
 }
 </script>
+<script src="/js/i18n.js" defer></script>
 </body>
 </html>

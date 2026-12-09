@@ -17,6 +17,11 @@ const CORS = {
   "Content-Type": "application/json",
 };
 
+var LANG_NAMES = { zh: "Simplified Chinese (中文)", ko: "Korean (한국어)", ja: "Japanese (日本語)", de: "German (Deutsch)", it: "Italian (Italiano)" };
+function langLine(lang) {
+  if (!lang || !LANG_NAMES[lang]) return "";
+  return "\n\nLANGUAGE: The student is reading this website in " + LANG_NAMES[lang] + ". Write ALL student-facing text (titles, questions, options, answers, explanations, feedback) in " + LANG_NAMES[lang] + ", using simple words for a middle school student. After each key science or maths term, add the English term in brackets once, e.g. term (English term). Keep JSON keys and any required fixed values (like status words) in English exactly as specified.";
+}
 async function callClaude(apiKey, model, prompt) {
   var controller = new AbortController();
   var timeoutId = setTimeout(function() { controller.abort(); }, 30000);
@@ -46,7 +51,7 @@ async function callClaude(apiKey, model, prompt) {
 
 export async function onRequestPost(context) {
   try {
-    const { worksheet, answers } = await context.request.json();
+    const { worksheet, answers, lang } = await context.request.json();
 
     if (!worksheet || !answers || !Array.isArray(answers) || answers.length === 0) {
       return new Response(JSON.stringify({ error: "No answers found in the uploaded PDF." }), {
@@ -65,7 +70,7 @@ export async function onRequestPost(context) {
       .map(function(a) { return 'Field "' + a.question + '": "' + a.answer + '"'; })
       .join("\n");
 
-    const prompt = 'You are a friendly MYP science and maths teacher marking a student\'s revision worksheet. The student is in middle school (Grade 6-8) and may be an EAL (English as Additional Language) learner.\n\nWORKSHEET: ' + worksheet + '\n\nSTUDENT ANSWERS:\n' + answerList + '\n\nMark each answer and respond ONLY with a JSON object in this exact format (no markdown, no backticks, no explanation outside the JSON):\n{\n  "overall_score": "X/Y",\n  "overall_comment": "One encouraging sentence about their work overall.",\n  "questions": [\n    {\n      "question": "1",\n      "status": "correct",\n      "score": "2/2",\n      "feedback": "Brief feedback. Max 2 sentences."\n    }\n  ]\n}\n\nRules:\n- status must be one of: "correct", "partial", "incorrect", "blank"\n- Be encouraging but honest. Start feedback with what the student got right.\n- For science: accept answers showing correct understanding even if wording is imperfect.\n- For maths: check working AND answer. Give partial credit for correct method with wrong answer.\n- For blank answers: say "You left this blank. Here\'s a hint: [brief hint]."\n- Keep feedback to 1-2 sentences per question. Use simple vocabulary.\n- Allocate 1-3 marks per question depending on complexity.\n- Number questions sequentially from 1 regardless of field names.';
+    const prompt = 'You are a friendly MYP science and maths teacher marking a student\'s revision worksheet. The student is in middle school (Grade 6-8) and may be an EAL (English as Additional Language) learner.\n\nWORKSHEET: ' + worksheet + '\n\nSTUDENT ANSWERS:\n' + answerList + '\n\nMark each answer and respond ONLY with a JSON object in this exact format (no markdown, no backticks, no explanation outside the JSON):\n{\n  "overall_score": "X/Y",\n  "overall_comment": "One encouraging sentence about their work overall.",\n  "questions": [\n    {\n      "question": "1",\n      "status": "correct",\n      "score": "2/2",\n      "feedback": "Brief feedback. Max 2 sentences."\n    }\n  ]\n}\n\nRules:\n- status must be one of: "correct", "partial", "incorrect", "blank"\n- Be encouraging but honest. Start feedback with what the student got right.\n- For science: accept answers showing correct understanding even if wording is imperfect.\n- For maths: check working AND answer. Give partial credit for correct method with wrong answer.\n- For blank answers: say "You left this blank. Here\'s a hint: [brief hint]."\n- Keep feedback to 1-2 sentences per question. Use simple vocabulary.\n- Allocate 1-3 marks per question depending on complexity.\n- Number questions sequentially from 1 regardless of field names.' + langLine(lang);
 
     // Try each model in fallback chain
     let lastError = null;

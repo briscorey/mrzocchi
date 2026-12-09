@@ -101,9 +101,9 @@ strong{font-weight:700}
 .theme-toggle:hover{transform:rotate(25deg) scale(1.08)}
 [data-theme=dark] .theme-toggle{background:var(--grape)}
 .lang-toggle{display:flex!important;align-items:center;gap:2px;padding:3px;border:2px solid var(--line);border-radius:999px;background:var(--paper-2)}
-.lang-btn{display:flex;align-items:center;gap:4px;border:0;background:none;padding:.3rem .55rem;border-radius:999px;font-family:var(--font-body);font-weight:700;font-size:.72rem;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
-.lang-btn:hover{color:var(--text);background:var(--card)}
-.lang-btn-active{background:var(--sun);color:var(--on-bright)}
+.lang-pill{display:flex;align-items:center;gap:4px;border:0;background:none;padding:.3rem .55rem;border-radius:999px;font-family:var(--font-body);font-weight:700;font-size:.72rem;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
+.lang-pill:hover{color:var(--text);background:var(--card)}
+.lang-pill-active{background:var(--sun);color:var(--on-bright)}
 .lang-flag{font-size:.95rem;line-height:1}
 @media (max-width:1520px){.lang-label{display:none}}
 .lang-label{white-space:nowrap}
@@ -115,7 +115,7 @@ strong{font-weight:700}
   .lang-toggle{margin-left:auto}
   .theme-toggle{flex-shrink:0}
 }
-@media (max-width:560px){.header-subtitle{display:none}.lang-btn{padding:.3rem .4rem}}
+@media (max-width:560px){.header-subtitle{display:none}.lang-pill{padding:.3rem .4rem}}
 
 /* ---------- Home: hero ---------- */
 .home-fullpage{max-width:1280px;margin:0 auto;padding:0 clamp(1rem,3vw,2.5rem) 2rem}

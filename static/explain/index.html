@@ -155,7 +155,7 @@
       <div id="responseArea">
         <div class="empty-state" id="emptyState">
           <div class="big">💡</div>
-          <p>Ask any Maths or Science question above.<br>You'll get a clear explanation with a diagram. Use the 🇨🇳 and 🇰🇷 buttons for translations.</p>
+          <p>Ask any Maths or Science question above.<br>You'll get a clear explanation with a diagram, in the language you chose at the top.</p>
         </div>
       </div>
     </div>
@@ -358,7 +358,7 @@ async function askExplain(){
     var fetchTimeout=setTimeout(function(){controller.abort();},35000);
     var res=await fetch('/api/explain',{
       method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({concept:concept,grade:selectedGrade,subject:selectedSubject}),
+      body:JSON.stringify({concept:concept,grade:selectedGrade,subject:selectedSubject,lang:(window.siteLang&&siteLang()!=='en'?siteLang():undefined)}),
       signal:controller.signal,
     });
     clearTimeout(fetchTimeout);
@@ -442,5 +442,6 @@ if(lsGet('theme')==='dark'||(!lsGet('theme')&&window.matchMedia('(prefers-color-
 }
 })();
 </script>
+<script src="/js/i18n.js" defer></script>
 </body>
 </html>

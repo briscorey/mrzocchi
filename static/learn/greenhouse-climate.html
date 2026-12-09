@@ -17,7 +17,8 @@ button,select,input{font-family:inherit}
 .lab-emoji{font-size:1.7rem;width:50px;height:50px;display:grid;place-items:center;background:#fff;border:3px solid var(--ink);border-radius:50%;box-shadow:3px 3px 0 var(--ink)}
 .lab-title h1{font-size:1.55rem;line-height:1.05;color:var(--ink)}
 .lab-title p{font-weight:700;font-size:.8rem;opacity:.85}
-.head-right{margin-left:auto;display:flex;gap:.5rem}
+.head-right{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.lang-toggle{display:flex;align-items:center;gap:2px;padding:3px;border:2px solid var(--ink);border-radius:999px;background:#fff}.lang-btn{display:flex;align-items:center;border:0;background:none;padding:.3rem .45rem;border-radius:999px;font:700 .72rem var(--fb);color:var(--muted);cursor:pointer}.lang-btn-active{background:var(--sun);color:var(--ink)}.lang-flag{font-size:1rem;line-height:1}.lang-label{display:none}
 .pill{font-family:var(--fd);font-weight:800;font-size:.85rem;border:2px solid var(--ink);border-radius:999px;padding:.35rem .85rem;background:#fff;box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink);text-decoration:none}
 .pill:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
 .lab-main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:1rem;padding:1rem 1.2rem;max-width:1440px;margin:0 auto}
@@ -59,7 +60,7 @@ tr:nth-child(even) td{background:#FFF9F0}
 .tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:.1rem .5rem;background:#fff;margin-right:.3rem}
 .note{font-size:.78rem;color:var(--muted);margin-top:.4rem}
 @media (max-width:1000px){.lab-main{grid-template-columns:1fr}.task-grid{grid-template-columns:1fr}}
-</style></head>
+</style><script src="/js/i18n.js" defer></script></head>
 <body>
 <header class="lab-head">
   <a class="back" href="/">← mrzocchi.com</a>
@@ -92,29 +93,30 @@ tr:nth-child(even) td{background:#FFF9F0}
 const COLS = ["CO₂ (ppm)", "Ice cover (%)", "Feedbacks", "Temperature change (°C)", "Average temperature (°C)"]; const GX = 0, GY = 3;
 
 const $ = s => document.querySelector(s);
+if (!window.T) window.T = s => s;
 const PAL = ['#FFC83D','#FF4F6D','#14B89A','#2FA8FF','#7B5CFF','#FF8A3D'];
 const INK = '#1B1736';
 let ROWS = [];
 function fmt(v){ return (typeof v === 'number') ? Number.isInteger(v) ? String(v) : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toFixed(1) : v.toFixed(2)) : v; }
 function renderTable(){
   const tb = $('#tbl tbody');
-  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">No results yet — press ➕ Record.</td></tr>'; drawGraph(); return; }
-  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+fmt(v)+'</td>').join('') + '</tr>').join('');
+  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">'+T('No results yet — press ➕ Record.')+'</td></tr>'; drawGraph(); return; }
+  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+(typeof v === 'string' ? T(v) : fmt(v))+'</td>').join('') + '</tr>').join('');
   const w = $('.tblwrap'); w.scrollTop = w.scrollHeight;
   drawGraph();
 }
 function record(vals){ ROWS.push(vals); renderTable(); }
-function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+k+': '+v+'</span>').join(''); }
+function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+T(k)+': '+(typeof v === 'string' ? T(v) : v)+'</span>').join(''); }
 function drawGraph(){
-  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, T = 14, R = 10;
+  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, TP = 14, R = 10;
   g.clearRect(0,0,W,H); g.font = '11px system-ui'; g.fillStyle = INK; g.strokeStyle = INK;
-  g.lineWidth = 2; g.beginPath(); g.moveTo(L,T); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
-  g.textAlign = 'center'; g.fillText(COLS[GX], (L+W-R)/2, H-6);
-  g.save(); g.translate(12,(T+H-B)/2); g.rotate(-Math.PI/2); g.fillText(COLS[GY],0,0); g.restore();
-  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText('Your graph appears here', (L+W)/2, H/2); return; }
+  g.lineWidth = 2; g.beginPath(); g.moveTo(L,TP); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
+  g.textAlign = 'center'; g.fillText(T(COLS[GX]), (L+W-R)/2, H-6);
+  g.save(); g.translate(12,(TP+H-B)/2); g.rotate(-Math.PI/2); g.fillText(T(COLS[GY]),0,0); g.restore();
+  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText(T('Your graph appears here'), (L+W)/2, H/2); return; }
   const ys = ROWS.map(r => +r[GY]); const ymax = Math.max(...ys, 0) * 1.15 || 1; const ymin = Math.min(0, ...ys) * 1.15;
   const numeric = ROWS.every(r => typeof r[GX] === 'number');
-  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-T);
+  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-TP);
   g.textAlign = 'right'; g.fillStyle = INK;
   for (let i = 0; i <= 4; i++){ const v = ymin + (ymax-ymin)*i/4; g.fillText(fmt(+v.toFixed(2)), L-4, py(v)+4); g.strokeStyle='#eee'; g.lineWidth=1; g.beginPath(); g.moveTo(L,py(v)); g.lineTo(W-R,py(v)); g.stroke(); }
   if (numeric){
@@ -131,8 +133,8 @@ function drawGraph(){
     const bw = (W-R-L) / cats.length;
     cats.forEach((cn,i) => { const x = L + i*bw + bw*.15, y = py(avg[i]);
       g.fillStyle = PAL[i%6]; g.strokeStyle = INK; g.lineWidth = 2; g.fillRect(x, y, bw*.7, py(0)-y); g.strokeRect(x, y, bw*.7, py(0)-y);
-      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(String(cn).slice(0,14), x + bw*.35, H-B+14); });
-    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText('bars = averages', W-R, T+8);
+      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(T(String(cn)).slice(0,14), x + bw*.35, H-B+14); });
+    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText(T('bars = averages'), W-R, TP+8);
   }
 }
 function csv(){
@@ -142,7 +144,8 @@ function csv(){
 function seg(id, cb){ document.querySelectorAll('#'+id+' button').forEach(b => b.onclick = () => { document.querySelectorAll('#'+id+' button').forEach(x => x.classList.remove('on')); b.classList.add('on'); cb(b.dataset.v); }); }
 function rng(id, cb, f){ const el = $('#'+id), out = $('#'+id+'_v'); const up = () => { if (out) out.textContent = f ? f(+el.value) : el.value; cb(+el.value); }; el.oninput = up; up(); }
 window.addEventListener('DOMContentLoaded', () => {
-  $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+c+'</th>').join('') + '</tr>';
+  const head = () => $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+T(c)+'</th>').join('') + '</tr>'; head();
+  document.addEventListener('sitelangchange', () => { head(); renderTable(); });
   $('#clr').onclick = () => { ROWS = []; renderTable(); };
   $('#csv').onclick = csv;
   renderTable();
@@ -165,13 +168,13 @@ function draw(){
   // atmosphere layer thickness by co2
   const thick = 30 + (co2 - 180) / 820 * 70;
   g.fillStyle = 'rgba(255,138,61,' + (0.12 + (co2 - 180) / 820 * 0.35) + ')'; g.fillRect(0, 300 - thick - 60, W, thick);
-  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.textAlign = 'right'; g.fillText('Greenhouse gases (CO₂ ' + co2 + ' ppm)', W - 12, 300 - thick - 66);
+  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.textAlign = 'right'; g.fillText(T('Greenhouse gases (CO₂ ') + co2 + ' ppm)', W - 12, 300 - thick - 66);
   // ground
   const groundY = 300; const warm = Math.max(-1, Math.min(1, T / 5));
   g.fillStyle = warm > 0 ? 'rgb(' + (90 + warm * 120) + ',140,80)' : 'rgb(90,' + (140 - warm * 40) + ',120)'; g.fillRect(0, groundY, W, H - groundY);
   g.fillStyle = '#2FA8FF'; g.fillRect(W * 0.55, groundY, W * 0.45, H - groundY);
   const iw = ice / 20 * W * 0.45; g.fillStyle = '#f4fbff'; g.strokeStyle = INK; g.lineWidth = 2; g.fillRect(W - iw, groundY, iw, 26); g.strokeRect(W - iw, groundY, iw, 26);
-  g.fillStyle = INK; g.font = 'bold 12px system-ui'; g.textAlign = 'center'; if (iw > 40) g.fillText('ice', W - iw / 2, groundY + 18);
+  g.fillStyle = INK; g.font = 'bold 12px system-ui'; g.textAlign = 'center'; if (iw > 40) g.fillText(T('ice'), W - iw / 2, groundY + 18);
   // sunlight rays in
   for (let i = 0; i < 6; i++){ const x = 160 + i * 95, p = (t * 0.6 + i * 0.17) % 1; const y = 40 + p * (groundY - 40);
     g.strokeStyle = '#FFC83D'; g.lineWidth = 4; g.beginPath(); g.moveTo(x - 40 * p, y - 40); g.lineTo(x - 40 * p - 0, y); g.stroke();
@@ -187,7 +190,7 @@ function draw(){
   const lvl = Math.max(0, Math.min(1, (T + 6) / 16)); g.fillStyle = '#FF4F6D'; g.fillRect(tx - 6, ty - 14 - lvl * 190, 12, lvl * 190 + 4);
   g.beginPath(); g.arc(tx, ty + 6, 18, 0, 7); g.fill(); g.stroke();
   g.fillStyle = '#fff'; g.font = 'bold 15px system-ui'; g.textAlign = 'left'; g.fillText((T >= 0 ? '+' : '') + T.toFixed(1) + ' °C', 68, ty - 20 - lvl * 190);
-  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.fillText('☀️ sunlight in', 130, 120); g.fillStyle = '#FF8FCB'; g.fillText('〰 heat (infrared) escaping', 420, 40); g.fillStyle = '#FF4F6D'; g.fillText('〰 heat trapped', 420, 60);
+  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.fillText(T('☀️ sunlight in'), 130, 120); g.fillStyle = '#FF8FCB'; g.fillText(T('〰 heat (infrared) escaping'), 420, 40); g.fillStyle = '#FF4F6D'; g.fillText(T('〰 heat trapped'), 420, 60);
   readouts([['CO₂', co2 + ' ppm'], ['Change', (dT >= 0 ? '+' : '') + dT.toFixed(2) + ' °C'], ['Average', (14 + dT).toFixed(1) + ' °C'], ['Ice cover', ice + ' %']]);
   requestAnimationFrame(draw);
 }

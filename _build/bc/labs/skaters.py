@@ -20,7 +20,7 @@ rng('ma', v => { ma = v; reset(); }); rng('mb', v => { mb = v; reset(); }); rng(
 function reset(){ phase = 'ready'; t = 0; xa = 330; xb = 430; va = 0; vb = 0; done = null; }
 $('#reset').onclick = reset;
 $('#push').onclick = () => { reset(); phase = 'push'; };
-$('#rec').onclick = () => { if (!done) { alert('Press ▶ Push! first.'); return; } record([ma, mb, F, +done[0].toFixed(2), +done[1].toFixed(2)]); };
+$('#rec').onclick = () => { if (!done) { alert(T('Press ▶ Push! first.')); return; } record([ma, mb, F, +done[0].toFixed(2), +done[1].toFixed(2)]); };
 function skater(x, m, col, label, flip){
   const s = 0.6 + m / 120; const y = 300;
   g.save(); g.translate(x, y); g.scale(flip ? -s : s, s);
@@ -45,7 +45,7 @@ function step(now){
   for (let i = 0; i < 12; i++){ g.beginPath(); g.moveTo(i * 70 - 20, 330 + (i % 3) * 30); g.lineTo(i * 70 + 30, 330 + (i % 3) * 30); g.stroke(); }
   xa = Math.max(50, xa); xb = Math.min(cv.width - 50, xb);
   skater(xa, ma, '#FFC83D', 'A', true); skater(xb, mb, '#7B5CFF', 'B', false);
-  if (phase === 'glide' && (xa <= 50 || xb >= cv.width - 50)) { g.fillStyle = INK; g.font = 'bold 14px system-ui'; g.textAlign = 'center'; g.fillText('(skaters reached the edge of the rink)', cv.width / 2, 400); }
+  if (phase === 'glide' && (xa <= 50 || xb >= cv.width - 50)) { g.fillStyle = INK; g.font = 'bold 14px system-ui'; g.textAlign = 'center'; g.fillText(T('(skaters reached the edge of the rink)'), cv.width / 2, 400); }
   if (phase === 'push'){ const L = F / 5; arrow(xa + 10, 190, -L, '#FF4F6D'); arrow(xb - 10, 190, L, '#2FA8FF');
     g.fillStyle = INK; g.font = 'bold 15px system-ui'; g.fillText(F + ' N on A', xa - L / 2, 165); g.fillText(F + ' N on B', xb + L / 2, 165); }
   g.textAlign = 'left'; g.fillStyle = INK; g.font = 'bold 16px system-ui';

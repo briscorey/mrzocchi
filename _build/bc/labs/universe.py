@@ -21,7 +21,7 @@ const OBJ = [
 let z = 0, auto = false, last = 0, focus = null;
 const stars = Array.from({length: 160}, () => [Math.random(), Math.random(), Math.random()]);
 rng('z', v => z = v, v => v.toFixed(1));
-$('#auto').onclick = () => { auto = !auto; $('#auto').textContent = auto ? '⏸ Pause' : '▶ Auto-zoom'; };
+$('#auto').onclick = () => { auto = !auto; $('#auto').textContent = T(auto ? '⏸ Pause' : '▶ Auto-zoom'); };
 $('#home').onclick = () => { $('#z').value = 0; z = 0; $('#z_v').textContent = '0.0'; };
 function lt(m){ const s = m / 2.998e8; if (s < 1e-3) return (s * 1e6).toFixed(2) + ' µs'; if (s < 1) return (s * 1e3).toFixed(1) + ' ms'; if (s < 120) return s.toFixed(1) + ' s';
   if (s < 7200) return (s / 60).toFixed(1) + ' min'; if (s < 172800) return (s / 3600).toFixed(1) + ' h'; if (s < 3.156e7) return (s / 86400).toFixed(0) + ' days';
@@ -30,7 +30,7 @@ function sci(m){ const e = Math.floor(Math.log10(m)); return (m / 10 ** e).toFix
 $('#rec').onclick = () => { if (!focus) return; record([focus[0], sci(focus[1]), +Math.log10(focus[1]).toFixed(1), lt(focus[1])]); };
 function draw(now){
   const dt = last ? (now - last) / 1000 : 0; last = now;
-  if (auto){ z = Math.min(27, z + dt * 1.2); $('#z').value = z; $('#z_v').textContent = z.toFixed(1); if (z >= 27) { auto = false; $('#auto').textContent = '▶ Auto-zoom'; } }
+  if (auto){ z = Math.min(27, z + dt * 1.2); $('#z').value = z; $('#z_v').textContent = z.toFixed(1); if (z >= 27) { auto = false; $('#auto').textContent = T('▶ Auto-zoom'); } }
   const W = cv.width, H = cv.height, view = 10 ** z * 1.4, pxPerM = W / view;
   const bg = g.createRadialGradient(W/2, H/2, 20, W/2, H/2, W); bg.addColorStop(0, z > 6 ? '#2a1f5c' : '#DAF0FF'); bg.addColorStop(1, z > 6 ? '#0b0820' : '#FFF8EC');
   g.fillStyle = bg; g.fillRect(0, 0, W, H);
@@ -41,14 +41,14 @@ function draw(now){
     g.beginPath(); g.arc(W/2, H/2 + (o === focus ? 0 : 0), r, 0, 7); g.lineWidth = o === focus ? 4 : 2;
     g.strokeStyle = o === focus ? '#FFC83D' : 'rgba(255,255,255,.5)'; if (z <= 6) g.strokeStyle = o === focus ? INK : 'rgba(27,23,54,.35)';
     g.fillStyle = o[2] + (o === focus ? '66' : '22'); g.fill(); g.stroke();
-    if (r > 14 && r < 600){ g.fillStyle = z > 6 ? '#fff' : INK; g.font = 'bold 13px system-ui'; g.textAlign = 'center'; g.fillText(o[0], W/2, H/2 - r - 8); } });
+    if (r > 14 && r < 600){ g.fillStyle = z > 6 ? '#fff' : INK; g.font = 'bold 13px system-ui'; g.textAlign = 'center'; g.fillText(T(o[0]), W/2, H/2 - r - 8); } });
   // focus card
   g.fillStyle = '#fff'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.roundRect(14, 14, 330, 92, 14); g.fill(); g.stroke();
-  g.fillStyle = INK; g.textAlign = 'left'; g.font = 'bold 20px system-ui'; g.fillText(focus[0], 28, 44);
-  g.font = '14px system-ui'; g.fillText('Size ≈ ' + sci(focus[1]) + ' m', 28, 68); g.fillText('Light crosses it in ' + lt(focus[1]), 28, 90);
+  g.fillStyle = INK; g.textAlign = 'left'; g.font = 'bold 20px system-ui'; g.fillText(T(focus[0]), 28, 44);
+  g.font = '14px system-ui'; g.fillText(T('Size ≈ ') + sci(focus[1]) + ' m', 28, 68); g.fillText(T('Light crosses it in ') + lt(focus[1]), 28, 90);
   // scale bar
   g.fillStyle = z > 6 ? '#fff' : INK; g.fillRect(W - 200, H - 30, 150, 6); g.font = 'bold 13px system-ui'; g.textAlign = 'center';
-  g.fillText('≈ ' + sci(150 / pxPerM) + ' m', W - 125, H - 38);
+  g.fillText(T('≈ ') + sci(150 / pxPerM) + ' m', W - 125, H - 38);
   readouts([['View width', sci(view) + ' m'], ['Power of ten', z.toFixed(1)], ['Highlighted', focus[0]], ['Recorded', ROWS.length]]);
   requestAnimationFrame(draw);
 }

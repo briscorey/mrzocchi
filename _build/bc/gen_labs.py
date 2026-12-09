@@ -19,7 +19,8 @@ button,select,input{font-family:inherit}
 .lab-emoji{font-size:1.7rem;width:50px;height:50px;display:grid;place-items:center;background:#fff;border:3px solid var(--ink);border-radius:50%;box-shadow:3px 3px 0 var(--ink)}
 .lab-title h1{font-size:1.55rem;line-height:1.05;color:var(--ink)}
 .lab-title p{font-weight:700;font-size:.8rem;opacity:.85}
-.head-right{margin-left:auto;display:flex;gap:.5rem}
+.head-right{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.lang-toggle{display:flex;align-items:center;gap:2px;padding:3px;border:2px solid var(--ink);border-radius:999px;background:#fff}.lang-btn{display:flex;align-items:center;border:0;background:none;padding:.3rem .45rem;border-radius:999px;font:700 .72rem var(--fb);color:var(--muted);cursor:pointer}.lang-btn-active{background:var(--sun);color:var(--ink)}.lang-flag{font-size:1rem;line-height:1}.lang-label{display:none}
 .pill{font-family:var(--fd);font-weight:800;font-size:.85rem;border:2px solid var(--ink);border-radius:999px;padding:.35rem .85rem;background:#fff;box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink);text-decoration:none}
 .pill:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
 .lab-main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:1rem;padding:1rem 1.2rem;max-width:1440px;margin:0 auto}
@@ -65,29 +66,30 @@ tr:nth-child(even) td{background:#FFF9F0}
 
 SHARED_JS = r"""
 const $ = s => document.querySelector(s);
+if (!window.T) window.T = s => s;
 const PAL = ['#FFC83D','#FF4F6D','#14B89A','#2FA8FF','#7B5CFF','#FF8A3D'];
 const INK = '#1B1736';
 let ROWS = [];
 function fmt(v){ return (typeof v === 'number') ? Number.isInteger(v) ? String(v) : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toFixed(1) : v.toFixed(2)) : v; }
 function renderTable(){
   const tb = $('#tbl tbody');
-  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">No results yet — press ➕ Record.</td></tr>'; drawGraph(); return; }
-  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+fmt(v)+'</td>').join('') + '</tr>').join('');
+  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">'+T('No results yet — press ➕ Record.')+'</td></tr>'; drawGraph(); return; }
+  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+(typeof v === 'string' ? T(v) : fmt(v))+'</td>').join('') + '</tr>').join('');
   const w = $('.tblwrap'); w.scrollTop = w.scrollHeight;
   drawGraph();
 }
 function record(vals){ ROWS.push(vals); renderTable(); }
-function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+k+': '+v+'</span>').join(''); }
+function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+T(k)+': '+(typeof v === 'string' ? T(v) : v)+'</span>').join(''); }
 function drawGraph(){
-  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, T = 14, R = 10;
+  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, TP = 14, R = 10;
   g.clearRect(0,0,W,H); g.font = '11px system-ui'; g.fillStyle = INK; g.strokeStyle = INK;
-  g.lineWidth = 2; g.beginPath(); g.moveTo(L,T); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
-  g.textAlign = 'center'; g.fillText(COLS[GX], (L+W-R)/2, H-6);
-  g.save(); g.translate(12,(T+H-B)/2); g.rotate(-Math.PI/2); g.fillText(COLS[GY],0,0); g.restore();
-  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText('Your graph appears here', (L+W)/2, H/2); return; }
+  g.lineWidth = 2; g.beginPath(); g.moveTo(L,TP); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
+  g.textAlign = 'center'; g.fillText(T(COLS[GX]), (L+W-R)/2, H-6);
+  g.save(); g.translate(12,(TP+H-B)/2); g.rotate(-Math.PI/2); g.fillText(T(COLS[GY]),0,0); g.restore();
+  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText(T('Your graph appears here'), (L+W)/2, H/2); return; }
   const ys = ROWS.map(r => +r[GY]); const ymax = Math.max(...ys, 0) * 1.15 || 1; const ymin = Math.min(0, ...ys) * 1.15;
   const numeric = ROWS.every(r => typeof r[GX] === 'number');
-  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-T);
+  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-TP);
   g.textAlign = 'right'; g.fillStyle = INK;
   for (let i = 0; i <= 4; i++){ const v = ymin + (ymax-ymin)*i/4; g.fillText(fmt(+v.toFixed(2)), L-4, py(v)+4); g.strokeStyle='#eee'; g.lineWidth=1; g.beginPath(); g.moveTo(L,py(v)); g.lineTo(W-R,py(v)); g.stroke(); }
   if (numeric){
@@ -104,8 +106,8 @@ function drawGraph(){
     const bw = (W-R-L) / cats.length;
     cats.forEach((cn,i) => { const x = L + i*bw + bw*.15, y = py(avg[i]);
       g.fillStyle = PAL[i%6]; g.strokeStyle = INK; g.lineWidth = 2; g.fillRect(x, y, bw*.7, py(0)-y); g.strokeRect(x, y, bw*.7, py(0)-y);
-      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(String(cn).slice(0,14), x + bw*.35, H-B+14); });
-    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText('bars = averages', W-R, T+8);
+      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(T(String(cn)).slice(0,14), x + bw*.35, H-B+14); });
+    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText(T('bars = averages'), W-R, TP+8);
   }
 }
 function csv(){
@@ -115,7 +117,8 @@ function csv(){
 function seg(id, cb){ document.querySelectorAll('#'+id+' button').forEach(b => b.onclick = () => { document.querySelectorAll('#'+id+' button').forEach(x => x.classList.remove('on')); b.classList.add('on'); cb(b.dataset.v); }); }
 function rng(id, cb, f){ const el = $('#'+id), out = $('#'+id+'_v'); const up = () => { if (out) out.textContent = f ? f(+el.value) : el.value; cb(+el.value); }; el.oninput = up; up(); }
 window.addEventListener('DOMContentLoaded', () => {
-  $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+c+'</th>').join('') + '</tr>';
+  const head = () => $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+T(c)+'</th>').join('') + '</tr>'; head();
+  document.addEventListener('sitelangchange', () => { head(); renderTable(); });
   $('#clr').onclick = () => { ROWS = []; renderTable(); };
   $('#csv').onclick = csv;
   renderTable();
@@ -125,7 +128,7 @@ window.addEventListener('DOMContentLoaded', () => {
 SHELL = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | Mr Zocchi Virtual Lab</title><meta name="description" content="{desc}">
-<link rel="icon" href="/images/logo.svg"><style>{css}</style></head>
+<link rel="icon" href="/images/logo.svg"><style>{css}</style><script src="/js/i18n.js" defer></script></head>
 <body>
 <header class="lab-head">
   <a class="back" href="{back}">← {backlabel}</a>
@@ -161,7 +164,7 @@ const COLS = {cols}; const GX = {gx}, GY = {gy};
 
 def build_all():
     out = []
-    for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "labs", "*.py"))):
+    for f in sorted(glob.glob("/home/claude/bcbuild/labs/*.py")):
         spec = importlib.util.spec_from_file_location(os.path.basename(f)[:-3], f)
         m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
         L = m.LAB

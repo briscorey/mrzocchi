@@ -29,13 +29,13 @@ function draw(){
   // atmosphere layer thickness by co2
   const thick = 30 + (co2 - 180) / 820 * 70;
   g.fillStyle = 'rgba(255,138,61,' + (0.12 + (co2 - 180) / 820 * 0.35) + ')'; g.fillRect(0, 300 - thick - 60, W, thick);
-  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.textAlign = 'right'; g.fillText('Greenhouse gases (CO₂ ' + co2 + ' ppm)', W - 12, 300 - thick - 66);
+  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.textAlign = 'right'; g.fillText(T('Greenhouse gases (CO₂ ') + co2 + ' ppm)', W - 12, 300 - thick - 66);
   // ground
   const groundY = 300; const warm = Math.max(-1, Math.min(1, T / 5));
   g.fillStyle = warm > 0 ? 'rgb(' + (90 + warm * 120) + ',140,80)' : 'rgb(90,' + (140 - warm * 40) + ',120)'; g.fillRect(0, groundY, W, H - groundY);
   g.fillStyle = '#2FA8FF'; g.fillRect(W * 0.55, groundY, W * 0.45, H - groundY);
   const iw = ice / 20 * W * 0.45; g.fillStyle = '#f4fbff'; g.strokeStyle = INK; g.lineWidth = 2; g.fillRect(W - iw, groundY, iw, 26); g.strokeRect(W - iw, groundY, iw, 26);
-  g.fillStyle = INK; g.font = 'bold 12px system-ui'; g.textAlign = 'center'; if (iw > 40) g.fillText('ice', W - iw / 2, groundY + 18);
+  g.fillStyle = INK; g.font = 'bold 12px system-ui'; g.textAlign = 'center'; if (iw > 40) g.fillText(T('ice'), W - iw / 2, groundY + 18);
   // sunlight rays in
   for (let i = 0; i < 6; i++){ const x = 160 + i * 95, p = (t * 0.6 + i * 0.17) % 1; const y = 40 + p * (groundY - 40);
     g.strokeStyle = '#FFC83D'; g.lineWidth = 4; g.beginPath(); g.moveTo(x - 40 * p, y - 40); g.lineTo(x - 40 * p - 0, y); g.stroke();
@@ -51,7 +51,7 @@ function draw(){
   const lvl = Math.max(0, Math.min(1, (T + 6) / 16)); g.fillStyle = '#FF4F6D'; g.fillRect(tx - 6, ty - 14 - lvl * 190, 12, lvl * 190 + 4);
   g.beginPath(); g.arc(tx, ty + 6, 18, 0, 7); g.fill(); g.stroke();
   g.fillStyle = '#fff'; g.font = 'bold 15px system-ui'; g.textAlign = 'left'; g.fillText((T >= 0 ? '+' : '') + T.toFixed(1) + ' °C', 68, ty - 20 - lvl * 190);
-  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.fillText('☀️ sunlight in', 130, 120); g.fillStyle = '#FF8FCB'; g.fillText('〰 heat (infrared) escaping', 420, 40); g.fillStyle = '#FF4F6D'; g.fillText('〰 heat trapped', 420, 60);
+  g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.fillText(T('☀️ sunlight in'), 130, 120); g.fillStyle = '#FF8FCB'; g.fillText(T('〰 heat (infrared) escaping'), 420, 40); g.fillStyle = '#FF4F6D'; g.fillText(T('〰 heat trapped'), 420, 60);
   readouts([['CO₂', co2 + ' ppm'], ['Change', (dT >= 0 ? '+' : '') + dT.toFixed(2) + ' °C'], ['Average', (14 + dT).toFixed(1) + ' °C'], ['Ice cover', ice + ' %']]);
   requestAnimationFrame(draw);
 }

@@ -1,1 +1,147 @@
-!function(){var e={"nav.parents":{zh:"家长信息",ko:"학부모 안내",ja:"保護者向け",de:"Für Eltern",it:"Per i genitori"},"nav.explain":{zh:"💡 解释",ko:"💡 설명",ja:"💡 説明",de:"💡 Erklärung",it:"💡 Spiega"},"nav.revise":{zh:"复习方法",ko:"복습 방법",ja:"復習方法",de:"Lerntipps",it:"Come ripassare"},"nav.about":{zh:"关于老师",ko:"소개",ja:"先生について",de:"Über mich",it:"Chi sono"},"nav.subtitle":{zh:"MYP 数学与科学 · 南京国际学校",ko:"MYP 수학 & 과학 · NIS",ja:"MYP 数学・理科 · NIS",de:"MYP Mathematik & Naturwissenschaften · NIS",it:"MYP Matematica & Scienze · NIS"},"home.grade6":{zh:"六年级",ko:"6학년",ja:"6年生",de:"Klasse 6",it:"Classe 6"},"home.grade7":{zh:"七年级",ko:"7학년",ja:"7年生",de:"Klasse 7",it:"Classe 7"},"home.grade8":{zh:"八年级",ko:"8학년",ja:"8年生",de:"Klasse 8",it:"Classe 8"},"home.maths":{zh:"📐 数学",ko:"📐 수학",ja:"📐 数学",de:"📐 Mathe",it:"📐 Mate"},"home.science":{zh:"🔬 科学",ko:"🔬 과학",ja:"🔬 理科",de:"🔬 NaWi",it:"🔬 Scienze"},"sidebar.nav":{zh:"导航",ko:"탐색",ja:"ナビ",de:"Navigation",it:"Navigazione"},"sidebar.outline":{zh:"单元概要",ko:"단원 개요",ja:"単元の概要",de:"Überblick",it:"Panoramica"},"sidebar.criteria":{zh:"评估标准",ko:"평가 기준",ja:"評価基準",de:"Bewertung",it:"Criteri"},"sidebar.ppts":{zh:"课件",ko:"프레젠테이션",ja:"スライド",de:"Folien",it:"Diapositive"},"sidebar.worksheets":{zh:"练习册",ko:"워크시트",ja:"ワークシート",de:"Arbeitsblätter",it:"Schede"},"sidebar.games":{zh:"游戏",ko:"게임",ja:"ゲーム",de:"Spiele",it:"Giochi"},"sidebar.videos":{zh:"视频",ko:"영상",ja:"動画",de:"Videos",it:"Video"},"sidebar.glossary":{zh:"词汇表",ko:"용어집",ja:"用語集",de:"Glossar",it:"Glossario"},"sidebar.explore":{zh:"探索工具",ko:"탐구 도구",ja:"探究ツール",de:"Erkunden",it:"Esplora"},"sidebar.quiz":{zh:"自测",ko:"자기 테스트",ja:"セルフテスト",de:"Selbsttest",it:"Quiz"},"sidebar.toolkit":{zh:"数学工具",ko:"수학 도구",ja:"数学ツール",de:"Werkzeuge",it:"Strumenti"},"sidebar.labs":{zh:"实验",ko:"실험",ja:"実験",de:"Experimente",it:"Esperimenti"},"heading.outline":{zh:"单元概要",ko:"단원 개요",ja:"単元の概要",de:"Überblick",it:"Panoramica"},"heading.criteria":{zh:"评估标准",ko:"평가 기준",ja:"評価基準",de:"Bewertungskriterien",it:"Criteri di valutazione"},"heading.ppts":{zh:"课件",ko:"프레젠테이션",ja:"スライド",de:"Präsentationen",it:"Presentazioni"},"heading.worksheets":{zh:"练习册",ko:"워크시트",ja:"ワークシート",de:"Arbeitsblätter",it:"Schede di lavoro"},"heading.games":{zh:"复习游戏",ko:"복습 게임",ja:"復習ゲーム",de:"Lernspiele",it:"Giochi di ripasso"},"heading.videos":{zh:"视频",ko:"영상",ja:"動画",de:"Videos",it:"Video"},"heading.glossary":{zh:"核心词汇",ko:"핵심 용어",ja:"重要用語",de:"Schlüsselbegriffe",it:"Vocabolario chiave"},"heading.explore":{zh:"探索与互动",ko:"탐구 & 체험",ja:"探究＆体験",de:"Erkunden & Ausprobieren",it:"Esplora & Interagisci"},"heading.quiz":{zh:"自我测试",ko:"자기 테스트",ja:"セルフテスト",de:"Selbsttest",it:"Autovalutazione"},"heading.toolkit":{zh:"数学工具箱",ko:"수학 도구",ja:"数学ツールキット",de:"Mathe-Werkzeuge",it:"Strumenti matematici"},"unit.back":{zh:"← 返回首页",ko:"← 홈으로",ja:"← ホームへ",de:"← Startseite",it:"← Home"},"journey.title":{zh:"🗺️ 你的学习旅程",ko:"🗺️ 학습 여정",ja:"🗺️ 学習の旅",de:"🗺️ Dein Lernweg",it:"🗺️ Il tuo percorso"},"quiz.browse_intro":{zh:"点击问题，查看答案。",ko:"질문을 클릭하면 답이 보입니다.",ja:"質問をクリックして答えを確認しよう。",de:"Klicke auf eine Frage, um die Antwort zu sehen.",it:"Clicca su una domanda per vedere la risposta."},"quiz.mode_browse":{zh:"📖 浏览全部",ko:"📖 전체 보기",ja:"📖 一覧",de:"📖 Alle ansehen",it:"📖 Sfoglia tutto"},"quiz.mode_test":{zh:"🧠 测试一下",ko:"🧠 테스트",ja:"🧠 テストする",de:"🧠 Teste dich",it:"🧠 Mettiti alla prova"},"quiz.show_answer":{zh:"显示答案",ko:"정답 보기",ja:"答えを見る",de:"Antwort zeigen",it:"Mostra risposta"},"quiz.how_did":{zh:"你做得怎样？",ko:"어떻게 했나요?",ja:"どうだった？",de:"Wie hast du abgeschnitten?",it:"Com'è andata?"},"quiz.got":{zh:"✅ 掌握了",ko:"✅ 맞았어요",ja:"✅ できた",de:"✅ Gewusst",it:"✅ Sapevo"},"quiz.almost":{zh:"🟡 差不多",ko:"🟡 거의 맞았어요",ja:"🟡 おしい",de:"🟡 Fast",it:"🟡 Quasi"},"quiz.missed":{zh:"❌ 不会",ko:"❌ 몰랐어요",ja:"❌ わからない",de:"❌ Nicht gewusst",it:"❌ Non sapevo"},"quiz.try_again":{zh:"再试一次",ko:"다시 하기",ja:"もう一度",de:"Nochmal",it:"Riprova"},"quiz.browse_qs":{zh:"浏览题目",ko:"문제 보기",ja:"問題を見る",de:"Fragen ansehen",it:"Vedi domande"},"quiz.excellent":{zh:"太棒了！",ko:"훌륭해요!",ja:"すばらしい！",de:"Ausgezeichnet!",it:"Eccellente!"},"quiz.good":{zh:"不错！",ko:"잘했어요!",ja:"よくできた！",de:"Gut gemacht!",it:"Buon lavoro!"},"quiz.keep":{zh:"继续努力！",ko:"계속 연습하세요!",ja:"がんばろう！",de:"Weiter üben!",it:"Continua a esercitarti!"},"quiz.review":{zh:"需要复习！",ko:"복습이 필요해요!",ja:"復習しよう！",de:"Wiederholung nötig!",it:"Da ripassare!"},"explore.intro":{zh:"本单元的互动模拟和工具。",ko:"이 단원의 실습 시뮬레이션과 도구입니다.",ja:"この単元のシミュレーションとツール。",de:"Simulationen und Werkzeuge für diese Einheit.",it:"Simulazioni e strumenti per questa unità."},"explore.launch":{zh:"▶ 启动模拟",ko:"▶ 시뮬레이션 열기",ja:"▶ シミュレーション開始",de:"▶ Simulation starten",it:"▶ Avvia simulazione"},"explore.open":{zh:"↗ 打开链接",ko:"↗ 링크 열기",ja:"↗ リンクを開く",de:"↗ Link öffnen",it:"↗ Apri link"},"game.play":{zh:"▶ 在此游玩",ko:"▶ 여기서 플레이",ja:"▶ ここでプレイ",de:"▶ Hier spielen",it:"▶ Gioca qui"},"game.newtab":{zh:"↗ 新标签",ko:"↗ 새 탭",ja:"↗ 新しいタブ",de:"↗ Neuer Tab",it:"↗ Nuova scheda"},"glossary.intro.sci":{zh:"本单元的核心词汇。用这些来积累科学词汇。",ko:"이 단원의 핵심 용어입니다.",ja:"この単元の重要な用語です。",de:"Wichtige Begriffe für diese Einheit.",it:"Termini chiave per questa unità."},"glossary.intro.math":{zh:"本单元的核心词汇。用这些来积累数学词汇。",ko:"이 단원의 핵심 용어입니다.",ja:"この単元の重要な用語です。",de:"Wichtige Begriffe für diese Einheit.",it:"Termini chiave per questa unità."},"footer.grades":{zh:"年级",ko:"학년",ja:"学年",de:"Klassen",it:"Classi"},"footer.resources":{zh:"资源",ko:"자료",ja:"リソース",de:"Ressourcen",it:"Risorse"},"footer.info":{zh:"信息",ko:"정보",ja:"情報",de:"Info",it:"Info"},"footer.built":{zh:"为学生而建",ko:"학생을 위해",ja:"生徒のために",de:"Für Schüler gemacht",it:"Fatto per gli studenti"}},a=localStorage.getItem("mrzocchi-lang")||"en";function i(i){a=i,localStorage.setItem("mrzocchi-lang",i),document.querySelectorAll(".lang-btn").forEach(function(e){e.classList.toggle("lang-btn-active",e.dataset.lang===i)}),document.querySelectorAll("[data-i18n]").forEach(function(a){var t=a.dataset.i18n,o=e[t];"en"===i?a.dataset.en&&(a.textContent=a.dataset.en):o&&o[i]&&(a.dataset.en||(a.dataset.en=a.textContent),a.textContent=o[i])}),document.querySelectorAll(".glossary-zh").forEach(function(e){e.style.display=""})}function t(){var e=document.querySelector(".site-header");if(e){var t=document.createElement("div");t.className="lang-toggle",t.style.display="flex",t.style.flexDirection="row",t.style.flexWrap="nowrap",t.style.alignItems="center";t.innerHTML=[{code:"en",flag:"🇬🇧",label:"EN"},{code:"zh",flag:"🇨🇳",label:"中文"},{code:"ko",flag:"🇰🇷",label:"한국어"},{code:"ja",flag:"🇯🇵",label:"日本語"},{code:"de",flag:"🇩🇪",label:"DE"},{code:"it",flag:"🇮🇹",label:"IT"}].map(function(e){return'<button class="lang-btn" data-lang="'+e.code+'" onclick="window.__setLang(\''+e.code+'\')"><span class="lang-flag">'+e.flag+'</span><span class="lang-label">'+e.label+"</span></button>"}).join("");var o=e.querySelector(".header-nav");o?e.insertBefore(t,o):e.appendChild(t),window.__setLang=i,i(a)}}"loading"===document.readyState?document.addEventListener("DOMContentLoaded",t):t()}();
+/* mrzocchi.com — whole-page translation.
+   Every visible English string on the site is in /i18n/<lang>.json (English text → translation).
+   Choosing a language swaps all text nodes and key attributes; English restores the originals.
+   Content added later by scripts (quizzes, games, labs) is translated as it appears. */
+(function () {
+  var LANGS = [["en", "🇬🇧", "English"], ["zh", "🇨🇳", "中文"], ["ko", "🇰🇷", "한국어"], ["ja", "🇯🇵", "日本語"], ["de", "🇩🇪", "Deutsch"], ["it", "🇮🇹", "Italiano"]];
+  var ATTRS = ["placeholder", "title", "aria-label", "alt"];
+  var SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, CODE: 1, PRE: 1, NOSCRIPT: 1 };
+  var cur = "en", dict = null, cache = {}, busy = false;
+  var orig = new WeakMap(), shown = new WeakMap(), origAttr = new WeakMap();
+
+  function norm(s) { return s.replace(/\s+/g, " ").trim(); }
+  function has(k) { return Object.prototype.hasOwnProperty.call(dict, k); }
+  function look(s, deep) {
+    if (cur === "en" || !dict) return null;
+    var k = norm(s); if (!k) return null;
+    if (has(k)) return dict[k];
+    /* numbers inside text: "Day 14.8 of 29.5-day cycle" -> "Day {0} of {1}-day cycle" */
+    var nums = [], tk = k.replace(/\d+(?:[.,]\d+)*/g, function (m) { nums.push(m); return "{" + (nums.length - 1) + "}"; });
+    if (nums.length && has(tk)) return dict[tk].replace(/\{(\d+)\}/g, function (_, i) { return nums[+i]; });
+    /* leading emoji or symbol: "💡 Fact" -> "💡 " + Fact */
+    var e = k.match(/^([\p{Extended_Pictographic}\p{S}\p{P}\uFE0F\u200D]+\s*)([\p{L}\p{N}].*)$/u);
+    if (e) { var r = look(e[2], deep); if (r != null) return e[1] + r; }
+    if (deep) return null;
+    /* parts joined by " · " */
+    if (k.indexOf(" · ") > 0) { var ps = k.split(" · "), any = false; ps = ps.map(function (x) { var y = look(x, true); if (y != null) any = true; return y == null ? x : y; }); if (any) return ps.join(" · "); }
+    /* "Label: value" and "Title | Site" -> translate each part */
+    var m = k.match(/^([^:|]{1,48}?)(\s*[:：]\s+|\s+\|\s+|\s+[—–-]\s+)(.+)$/);
+    if (m) { var a = look(m[1], true); if (a != null) { var b = look(m[3], false); return a + m[2] + (b != null ? b : m[3]); } }
+    return null;
+  }
+  window.T = function (s) { s = String(s); var t = look(s); if (t == null) return s; return s.match(/^\s*/)[0] + t + s.match(/\s*$/)[0]; };
+  window.siteLang = function () { return cur; };
+
+  function skipEl(el) {
+    for (var e = el; e && e.nodeType === 1; e = e.parentNode) {
+      if (SKIP[e.tagName] || e.getAttribute("translate") === "no" || (e.classList && e.classList.contains("notranslate"))) return true;
+      if (e.isContentEditable) return true;
+    }
+    return false;
+  }
+  function doText(n) {
+    var v = n.nodeValue;
+    if (!orig.has(n) || shown.get(n) !== v) orig.set(n, v); // page script changed it → new original
+    var o = orig.get(n), t = look(o), out = o;
+    if (t != null) { var lead = o.match(/^\s*/)[0], trail = o.match(/\s*$/)[0]; out = lead + t + trail; }
+    if (n.nodeValue !== out) n.nodeValue = out;
+    shown.set(n, out);
+  }
+  function doAttrs(el) {
+    var store = origAttr.get(el) || {};
+    ATTRS.forEach(function (a) {
+      if (!el.hasAttribute(a)) return;
+      var v = el.getAttribute(a);
+      if (!(a in store) || (store[a + "#shown"] !== v)) store[a] = v;
+      var t = look(store[a]), out = t == null ? store[a] : t;
+      if (v !== out) el.setAttribute(a, out);
+      store[a + "#shown"] = out;
+    });
+    origAttr.set(el, store);
+  }
+  function walk(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { if (!skipEl(root.parentNode)) doText(root); return; }
+    if (root.nodeType === 1 && root.tagName === "TEXTAREA") { if (!skipEl(root.parentNode)) doAttrs(root); return; }
+    if (root.nodeType !== 1 || skipEl(root)) return;
+    doAttrs(root);
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, {
+      acceptNode: function (n) { if (n.nodeType === 1) return SKIP[n.tagName] || n.getAttribute("translate") === "no" || (n.classList && n.classList.contains("notranslate")) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; return n.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP; }
+    });
+    var n; while ((n = w.nextNode())) { if (n.nodeType === 3) doText(n); else doAttrs(n); }
+    /* text boxes skip their contents but their placeholder still needs translating */
+    if (root.querySelectorAll) root.querySelectorAll("textarea[placeholder]").forEach(function (e) { if (!skipEl(e.parentNode)) doAttrs(e); });
+    if (root.tagName === "TEXTAREA" && !skipEl(root.parentNode)) doAttrs(root);
+  }
+  function translateAll() {
+    busy = true;
+    walk(document.body);
+    if (!orig.has(document)) orig.set(document, document.title);
+    var tt = look(orig.get(document));
+    if (tt == null && orig.get(document)) tt = orig.get(document).split(" | ").map(function (x) { var y = look(x); return y == null ? x : y; }).join(" | "); document.title = tt == null ? orig.get(document) : tt;
+    document.documentElement.lang = cur === "zh" ? "zh-Hans" : cur;
+    busy = false;
+  }
+  function load(l) {
+    if (l === "en") return Promise.resolve(null);
+    if (cache[l]) return Promise.resolve(cache[l]);
+    return fetch("/i18n/" + l + ".json", { cache: "force-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (d) { cache[l] = d; return d; });
+  }
+  function setLang(l, save) {
+    return load(l).then(function (d) {
+      cur = l; dict = d; translateAll(); paint();
+      if (save) try { localStorage.setItem("mz-lang", l); } catch (e) {}
+      document.dispatchEvent(new CustomEvent("sitelangchange", { detail: l }));
+    }).catch(function () { cur = "en"; dict = null; translateAll(); paint(); });
+  }
+  function paint() {
+    document.querySelectorAll(".lang-pill").forEach(function (b) { b.classList.toggle("lang-pill-active", b.dataset.lang === cur); b.setAttribute("aria-pressed", b.dataset.lang === cur); });
+  }
+  function buildToggle() {
+    if (document.querySelector(".lang-toggle")) return;
+    var box = document.createElement("div");
+    box.className = "lang-toggle"; box.setAttribute("translate", "no"); box.setAttribute("role", "group"); box.setAttribute("aria-label", "Language");
+    LANGS.forEach(function (L) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "lang-pill"; b.dataset.lang = L[0]; b.title = L[2];
+      b.innerHTML = '<span class="lang-flag">' + L[1] + '</span><span class="lang-label">' + L[2] + "</span>";
+      b.onclick = function () { setLang(L[0], true); };
+      box.appendChild(b);
+    });
+    var site = document.querySelector(".site-header"), nav = site && site.querySelector(".header-nav");
+    if (site && nav) { site.insertBefore(box, nav); return; }
+    var lab = document.querySelector(".lab-head .head-right");
+    if (lab) { lab.insertBefore(box, lab.firstChild); return; }
+    var hdr = document.querySelector(".header");
+    if (hdr) { box.style.marginLeft = "auto"; box.style.marginRight = ".6rem"; var tgl = hdr.querySelector(".theme-toggle"); tgl ? tgl.parentNode.insertBefore(box, tgl) : hdr.appendChild(box); return; }
+    box.style.cssText = "position:fixed;right:12px;bottom:12px;z-index:999;background:#fff"; document.body.appendChild(box);
+  }
+  function standaloneCss() {
+    if (document.querySelector('link[href*="main.css"]')) return;
+    var s = document.createElement("style");
+    s.textContent = ".lang-toggle{display:flex;align-items:center;gap:2px;padding:3px;border:2px solid #1B1736;border-radius:999px;background:#FFF1D9}.lang-pill{display:flex;align-items:center;gap:4px;border:0;background:none;padding:.3rem .45rem;border-radius:999px;font:700 .72rem system-ui;color:#5A5475;cursor:pointer}.lang-pill:hover{background:#fff;color:#1B1736}.lang-pill-active{background:#FFC83D;color:#1B1736}.lang-flag{font-size:.95rem;line-height:1}.lang-label{display:none}";
+    document.head.appendChild(s);
+  }
+  function observe() {
+    new MutationObserver(function (muts) {
+      if (busy || cur === "en") return;
+      busy = true;
+      muts.forEach(function (m) {
+        if (m.type === "characterData") { if (!skipEl(m.target.parentNode)) doText(m.target); }
+        else if (m.type === "attributes") { if (ATTRS.indexOf(m.attributeName) > -1 && !skipEl(m.target.tagName === "TEXTAREA" ? m.target.parentNode : m.target)) doAttrs(m.target); }
+        else m.addedNodes.forEach(function (n) { walk(n); });
+      });
+      busy = false;
+    }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+  }
+  function init() {
+    standaloneCss(); buildToggle(); observe();
+    var saved = "en";
+    try { saved = localStorage.getItem("mz-lang") || "en"; } catch (e) {}
+    var q = new URLSearchParams(location.search).get("lang"); if (q) saved = q;
+    if (!LANGS.some(function (L) { return L[0] === saved; })) saved = "en";
+    paint(); if (saved !== "en") setLang(saved, false);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();

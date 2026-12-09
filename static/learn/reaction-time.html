@@ -17,7 +17,8 @@ button,select,input{font-family:inherit}
 .lab-emoji{font-size:1.7rem;width:50px;height:50px;display:grid;place-items:center;background:#fff;border:3px solid var(--ink);border-radius:50%;box-shadow:3px 3px 0 var(--ink)}
 .lab-title h1{font-size:1.55rem;line-height:1.05;color:var(--ink)}
 .lab-title p{font-weight:700;font-size:.8rem;opacity:.85}
-.head-right{margin-left:auto;display:flex;gap:.5rem}
+.head-right{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.lang-toggle{display:flex;align-items:center;gap:2px;padding:3px;border:2px solid var(--ink);border-radius:999px;background:#fff}.lang-btn{display:flex;align-items:center;border:0;background:none;padding:.3rem .45rem;border-radius:999px;font:700 .72rem var(--fb);color:var(--muted);cursor:pointer}.lang-btn-active{background:var(--sun);color:var(--ink)}.lang-flag{font-size:1rem;line-height:1}.lang-label{display:none}
 .pill{font-family:var(--fd);font-weight:800;font-size:.85rem;border:2px solid var(--ink);border-radius:999px;padding:.35rem .85rem;background:#fff;box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink);text-decoration:none}
 .pill:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
 .lab-main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:1rem;padding:1rem 1.2rem;max-width:1440px;margin:0 auto}
@@ -59,7 +60,7 @@ tr:nth-child(even) td{background:#FFF9F0}
 .tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:.1rem .5rem;background:#fff;margin-right:.3rem}
 .note{font-size:.78rem;color:var(--muted);margin-top:.4rem}
 @media (max-width:1000px){.lab-main{grid-template-columns:1fr}.task-grid{grid-template-columns:1fr}}
-</style></head>
+</style><script src="/js/i18n.js" defer></script></head>
 <body>
 <header class="lab-head">
   <a class="back" href="/">← mrzocchi.com</a>
@@ -91,29 +92,30 @@ tr:nth-child(even) td{background:#FFF9F0}
 const COLS = ["Trial", "Condition", "Reaction time (ms)"]; const GX = 1, GY = 2;
 
 const $ = s => document.querySelector(s);
+if (!window.T) window.T = s => s;
 const PAL = ['#FFC83D','#FF4F6D','#14B89A','#2FA8FF','#7B5CFF','#FF8A3D'];
 const INK = '#1B1736';
 let ROWS = [];
 function fmt(v){ return (typeof v === 'number') ? Number.isInteger(v) ? String(v) : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toFixed(1) : v.toFixed(2)) : v; }
 function renderTable(){
   const tb = $('#tbl tbody');
-  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">No results yet — press ➕ Record.</td></tr>'; drawGraph(); return; }
-  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+fmt(v)+'</td>').join('') + '</tr>').join('');
+  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">'+T('No results yet — press ➕ Record.')+'</td></tr>'; drawGraph(); return; }
+  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+(typeof v === 'string' ? T(v) : fmt(v))+'</td>').join('') + '</tr>').join('');
   const w = $('.tblwrap'); w.scrollTop = w.scrollHeight;
   drawGraph();
 }
 function record(vals){ ROWS.push(vals); renderTable(); }
-function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+k+': '+v+'</span>').join(''); }
+function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+T(k)+': '+(typeof v === 'string' ? T(v) : v)+'</span>').join(''); }
 function drawGraph(){
-  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, T = 14, R = 10;
+  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, TP = 14, R = 10;
   g.clearRect(0,0,W,H); g.font = '11px system-ui'; g.fillStyle = INK; g.strokeStyle = INK;
-  g.lineWidth = 2; g.beginPath(); g.moveTo(L,T); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
-  g.textAlign = 'center'; g.fillText(COLS[GX], (L+W-R)/2, H-6);
-  g.save(); g.translate(12,(T+H-B)/2); g.rotate(-Math.PI/2); g.fillText(COLS[GY],0,0); g.restore();
-  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText('Your graph appears here', (L+W)/2, H/2); return; }
+  g.lineWidth = 2; g.beginPath(); g.moveTo(L,TP); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
+  g.textAlign = 'center'; g.fillText(T(COLS[GX]), (L+W-R)/2, H-6);
+  g.save(); g.translate(12,(TP+H-B)/2); g.rotate(-Math.PI/2); g.fillText(T(COLS[GY]),0,0); g.restore();
+  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText(T('Your graph appears here'), (L+W)/2, H/2); return; }
   const ys = ROWS.map(r => +r[GY]); const ymax = Math.max(...ys, 0) * 1.15 || 1; const ymin = Math.min(0, ...ys) * 1.15;
   const numeric = ROWS.every(r => typeof r[GX] === 'number');
-  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-T);
+  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-TP);
   g.textAlign = 'right'; g.fillStyle = INK;
   for (let i = 0; i <= 4; i++){ const v = ymin + (ymax-ymin)*i/4; g.fillText(fmt(+v.toFixed(2)), L-4, py(v)+4); g.strokeStyle='#eee'; g.lineWidth=1; g.beginPath(); g.moveTo(L,py(v)); g.lineTo(W-R,py(v)); g.stroke(); }
   if (numeric){
@@ -130,8 +132,8 @@ function drawGraph(){
     const bw = (W-R-L) / cats.length;
     cats.forEach((cn,i) => { const x = L + i*bw + bw*.15, y = py(avg[i]);
       g.fillStyle = PAL[i%6]; g.strokeStyle = INK; g.lineWidth = 2; g.fillRect(x, y, bw*.7, py(0)-y); g.strokeRect(x, y, bw*.7, py(0)-y);
-      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(String(cn).slice(0,14), x + bw*.35, H-B+14); });
-    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText('bars = averages', W-R, T+8);
+      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(T(String(cn)).slice(0,14), x + bw*.35, H-B+14); });
+    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText(T('bars = averages'), W-R, TP+8);
   }
 }
 function csv(){
@@ -141,7 +143,8 @@ function csv(){
 function seg(id, cb){ document.querySelectorAll('#'+id+' button').forEach(b => b.onclick = () => { document.querySelectorAll('#'+id+' button').forEach(x => x.classList.remove('on')); b.classList.add('on'); cb(b.dataset.v); }); }
 function rng(id, cb, f){ const el = $('#'+id), out = $('#'+id+'_v'); const up = () => { if (out) out.textContent = f ? f(+el.value) : el.value; cb(+el.value); }; el.oninput = up; up(); }
 window.addEventListener('DOMContentLoaded', () => {
-  $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+c+'</th>').join('') + '</tr>';
+  const head = () => $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+T(c)+'</th>').join('') + '</tr>'; head();
+  document.addEventListener('sitelangchange', () => { head(); renderTable(); });
   $('#clr').onclick = () => { ROWS = []; renderTable(); };
   $('#csv').onclick = csv;
   renderTable();
@@ -149,14 +152,14 @@ window.addEventListener('DOMContentLoaded', () => {
 
 
 const cv = $('#cv'), g = cv.getContext('2d');
-let hand = 'Writing hand', dis = 'None', state = 'idle', t0 = 0, timer = null, last = null, trial = 0, pathT = 0, msg = 'Press ▶ Start trial', sum = '';
+let hand = 'Writing hand', dis = 'None', state = 'idle', t0 = 0, timer = null, last = null, trial = 0, pathT = 0, msg = T('Press ▶ Start trial'), sum = '';
 seg('hand', v => hand = v); seg('dis', v => dis = v);
-$('#rec').textContent = '▶ Start trial';
-function start(){ if (state === 'wait' || state === 'go') return; state = 'wait'; msg = 'Wait for GREEN…';
+$('#rec').textContent = T('▶ Start trial');
+function start(){ if (state === 'wait' || state === 'go') return; state = 'wait'; msg = T('Wait for GREEN…');
   sum = Math.floor(Math.random()*9+2) + ' + ' + Math.floor(Math.random()*9+2);
-  timer = setTimeout(() => { state = 'go'; t0 = performance.now(); msg = 'CLICK!'; }, 1500 + Math.random()*2500); }
+  timer = setTimeout(() => { state = 'go'; t0 = performance.now(); msg = T('CLICK!'); }, 1500 + Math.random()*2500); }
 function hit(){
-  if (state === 'wait'){ clearTimeout(timer); state = 'idle'; msg = 'Too soon! Press ▶ Start trial'; return; }
+  if (state === 'wait'){ clearTimeout(timer); state = 'idle'; msg = T('Too soon! Press ▶ Start trial'); return; }
   if (state === 'go'){ last = Math.round(performance.now() - t0); state = 'idle'; trial++; pathT = performance.now();
     msg = last + ' ms — press ▶ for the next trial'; record([trial, (hand === 'Writing hand' ? '✍️' : '🖐️') + ' ' + dis, last]); }
   else start();
@@ -172,14 +175,14 @@ function draw(now){
   if (dis === 'Flashing' && state === 'wait'){ for (let i = 0; i < 6; i++){ g.fillStyle = PAL[(i + Math.floor(now/180))%6]; g.beginPath(); g.arc(60 + Math.random()*340, 60 + Math.random()*320, 10 + Math.random()*16, 0, 7); g.fill(); } }
   g.fillStyle = INK; g.textAlign = 'center'; g.font = 'bold 34px system-ui'; g.fillText(msg.split(' — ')[0], 230, 215);
   g.font = 'bold 16px system-ui'; if (msg.includes(' — ')) g.fillText(msg.split(' — ')[1], 230, 250);
-  if (dis === 'Maths' && state === 'wait'){ g.font = 'bold 26px system-ui'; g.fillText('Work out: ' + sum, 230, 300); }
+  if (dis === 'Maths' && state === 'wait'){ g.font = 'bold 26px system-ui'; g.fillText(T('Work out: ') + sum, 230, 300); }
   // body diagram
   const nodes = [['👁️ Eye',530,70],['🧠 Brain',680,70],['🦴 Spinal cord',680,200],['💪 Arm muscles',560,300],['🖱️ Click!',680,380]];
   const prog = last && now - pathT < 2500 ? (now - pathT) / 2000 : 0;
   g.lineWidth = 6; g.lineCap = 'round';
   for (let i = 0; i < nodes.length - 1; i++){ const a = nodes[i], b = nodes[i+1]; g.strokeStyle = prog * 4 > i ? '#FF4F6D' : '#ddd'; g.beginPath(); g.moveTo(a[1], a[2]); g.lineTo(b[1], b[2]); g.stroke(); }
-  nodes.forEach((n,i) => { const lit = prog * 4 >= i && prog > 0; rr(n[1]-62, n[2]-20, 124, 40, 14, lit ? PAL[i%6] : '#fff'); g.fillStyle = INK; g.font = 'bold 13px system-ui'; g.fillText(n[0], n[1], n[2]+5); });
-  g.font = 'bold 13px system-ui'; g.fillStyle = INK; g.fillText('Sensory neurons → brain → motor neurons', 600, 430);
+  nodes.forEach((n,i) => { const lit = prog * 4 >= i && prog > 0; rr(n[1]-62, n[2]-20, 124, 40, 14, lit ? PAL[i%6] : '#fff'); g.fillStyle = INK; g.font = 'bold 13px system-ui'; g.fillText(T(n[0]), n[1], n[2]+5); });
+  g.font = 'bold 13px system-ui'; g.fillStyle = INK; g.fillText(T('Sensory neurons → brain → motor neurons'), 600, 430);
   const avg = ROWS.length ? Math.round(ROWS.reduce((a,r) => a + r[2], 0) / ROWS.length) : '—';
   readouts([['Last', last ? last + ' ms' : '—'], ['Trials', ROWS.length], ['Average', avg + (ROWS.length ? ' ms' : '')], ['Condition', dis]]);
   requestAnimationFrame(draw);

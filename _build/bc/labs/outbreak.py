@@ -17,12 +17,12 @@ const cv = $('#cv'), g = cv.getContext('2d');
 const N = 200, AW = 760, AH = 300, R = 7;
 let vx = 0, hw = 'Off', mv = 'Normal', P = [], day = 0, hist = [], running = false, peak = 0, result = null, fast = false;
 rng('vx', v => vx = v); seg('hw', v => hw = v); seg('mv', v => mv = v);
-$('#speed').onclick = () => { fast = !fast; $('#speed').textContent = fast ? '⏵ Normal speed' : '⏩ Fast'; };
+$('#speed').onclick = () => { fast = !fast; $('#speed').textContent = T(fast ? '⏵ Normal speed' : '⏩ Fast'); };
 function init(){ P = []; for (let i = 0; i < N; i++){ const a = Math.random() * 6.28; P.push({x: R + Math.random() * (AW - 2*R), y: R + Math.random() * (AH - 2*R), a, s: 'S', v: i < N * vx / 100, t: 0}); }
   const pool = P.filter(p => !p.v); for (let k = 0; k < 3 && pool.length; k++){ pool[k].s = 'I'; } day = 0; hist = []; peak = 0; result = null; }
 init();
 $('#run').onclick = () => { init(); running = true; };
-$('#rec').onclick = () => { if (!result){ alert('Run an outbreak until it ends first.'); return; } record(result); };
+$('#rec').onclick = () => { if (!result){ alert(T('Run an outbreak until it ends first.')); return; } record(result); };
 function tick(){
   const spd = mv === 'Normal' ? 1.6 : 0.6, p = hw === 'On' ? 0.06 : 0.12;
   P.forEach(q => { q.a += (Math.random() - .5) * .4; q.x += Math.cos(q.a) * spd; q.y += Math.sin(q.a) * spd;
@@ -44,9 +44,9 @@ function draw(){
   const cy = AH + 12, ch = 120; g.fillStyle = '#fff'; g.fillRect(0, cy, AW, ch); g.strokeStyle = INK; g.lineWidth = 2; g.strokeRect(1, cy, AW - 2, ch);
   const maxD = Math.max(60, day); hist.forEach(h => { const x = h[0] / maxD * (AW - 4) + 2, w = Math.max(2, 0.5 / maxD * AW * 10);
     const iH = h[2] / N * ch, rH = h[3] / N * ch; g.fillStyle = '#9aa3b5'; g.fillRect(x, cy + ch - rH - iH, w, rH); g.fillStyle = '#FF4F6D'; g.fillRect(x, cy + ch - iH, w, iH); });
-  g.fillStyle = INK; g.font = 'bold 12px system-ui'; g.textAlign = 'left'; g.fillText('🔵 healthy  🔴 sick  ⚪ recovered  🟢 ring = vaccinated', 8, cy - 2 + ch + 0 - ch + 14);
+  g.fillStyle = INK; g.font = 'bold 12px system-ui'; g.textAlign = 'left'; g.fillText(T('🔵 healthy  🔴 sick  ⚪ recovered  🟢 ring = vaccinated'), 8, cy - 2 + ch + 0 - ch + 14);
   const I = P.filter(q => q.s === 'I').length, Rc = P.filter(q => q.s === 'R').length;
-  if (!running && result){ g.fillStyle = INK; g.font = 'bold 20px system-ui'; g.textAlign = 'center'; g.fillText('Outbreak over! Press ➕ Record', AW / 2, AH / 2); }
+  if (!running && result){ g.fillStyle = INK; g.font = 'bold 20px system-ui'; g.textAlign = 'center'; g.fillText(T('Outbreak over! Press ➕ Record'), AW / 2, AH / 2); }
   readouts([['Day', Math.floor(day)], ['Sick now', I], ['Peak sick', peak], ['Ever infected', Math.round(Rc / N * 100 + (running ? I / N * 100 : 0)) + '%'], ['Vaccinated', vx + '%']]);
   requestAnimationFrame(draw);
 }

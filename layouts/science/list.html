@@ -44,6 +44,11 @@
           <span class="sidebar-icon">📝</span><span data-i18n="sidebar.worksheets">Worksheets</span>
         </button>
         {{ end }}
+        {{ if .labs }}
+        <button class="sidebar-item sidebar-item-labs" onclick="showSection(this, 'labs-t{{ .num }}')">
+          <span class="sidebar-icon">🧪</span><span>Virtual Labs</span>
+        </button>
+        {{ end }}
         {{ if .games }}
         <button class="sidebar-item" onclick="showSection(this, 'games-t{{ .num }}')">
           <span class="sidebar-icon">🎮</span><span data-i18n="sidebar.games">Games</span>
@@ -72,11 +77,6 @@
         {{ if .quiz }}
         <button class="sidebar-item" onclick="showSection(this, 'quiz-t{{ .num }}')">
           <span class="sidebar-icon">🧠</span><span data-i18n="sidebar.quiz">Self-Quiz</span>
-        </button>
-        {{ end }}
-        {{ if .labs }}
-        <button class="sidebar-item" onclick="showSection(this, 'labs-t{{ .num }}')">
-          <span class="sidebar-icon">🧪</span><span data-i18n="sidebar.labs">Labs</span>
         </button>
         {{ end }}
       </nav>
@@ -224,12 +224,18 @@
         </div>
         {{ end }}
 
-        {{/* Labs */}}
+        {{/* Virtual labs */}}
         {{ if .labs }}
         <div class="dash-content-section" id="labs-t{{ .num }}">
-          <h2 class="content-heading">Labs</h2>
-          <div class="resource-list">{{ range .labs }}
-            <a href="{{ .url }}" class="resource-row rr-lab" target="_blank"><span class="resource-row-icon">🧪</span><span class="resource-row-name">{{ .name }}</span><span class="resource-row-arrow">↗</span></a>
+          <h2 class="content-heading">Virtual Labs</h2>
+          <p class="explore-intro">Run the experiment on screen: change one variable, collect results and make a graph. Great for revision, catch-up and Criterion B &amp; C practice.</p>
+          <div class="vlab-grid">{{ range $i, $l := .labs }}
+            <a href="{{ $l.url }}" class="vlab-card vlab-c{{ mod $i 6 }}" target="_blank" rel="noopener">
+              <span class="vlab-top"><span class="vlab-emoji">{{ $l.emoji }}</span><span class="vlab-src">{{ $l.source }}</span></span>
+              <span class="vlab-name">{{ $l.name }}</span>
+              {{ with $l.question }}<span class="vlab-q">❓ {{ . }}</span>{{ end }}
+              <span class="vlab-foot"><span class="vlab-grades">{{ $l.grades }}</span><span class="vlab-go">Open lab ↗</span></span>
+            </a>
           {{ end }}</div>
         </div>
         {{ end }}

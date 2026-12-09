@@ -325,6 +325,43 @@ terms:
     a: The process where plants use light to make glucose from CO₂ and water.
   - q: What does 'Pathogen' mean?
     a: A micro-organism that causes disease.
+  labs:
+  - name: Cells Under the Microscope
+    url: https://learnlattice.org/labs/microscope/
+    emoji: 🧬
+    question: How do plant and animal cells compare in size and structure under the microscope?
+    source: LearnLattice
+    grades: Grade 6 · Grade 8
+  - name: Photosynthesis and Light
+    url: https://learnlattice.org/labs/photosynthesis/
+    emoji: 🧬
+    question: How does the distance from a lamp affect the rate of photosynthesis in pondweed?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
+  - name: Yeast Respiration
+    url: https://learnlattice.org/labs/yeast/
+    emoji: 🧬
+    question: How does temperature affect the rate of respiration in yeast?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
+  - name: Osmosis in Potato
+    url: https://learnlattice.org/labs/osmosis/
+    emoji: 🧬
+    question: How does the concentration of sucrose solution affect the change in mass of potato cylinders?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
+  - name: Diffusion in Hot and Cold Water
+    url: https://learnlattice.org/labs/diffusion/
+    emoji: ⚗️
+    question: How does the temperature of water affect how quickly food colouring spreads through it?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
+  - name: Enzymes and Temperature
+    url: https://learnlattice.org/labs/enzymes/
+    emoji: 🧬
+    question: How does temperature affect the rate at which catalase breaks down hydrogen peroxide?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
 - name: Matter & Atoms
   emoji: ⚛️
   num: 2
@@ -599,6 +636,31 @@ terms:
     a: A positive particle in the nucleus.
   - q: What does 'Quark' mean?
     a: A fundamental particle that makes up protons and neutrons.
+  labs:
+  - name: Heating Curve of Water
+    url: https://learnlattice.org/labs/heating-curve/
+    emoji: 🧲
+    question: How does the temperature of ice change as it is heated until it boils?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Diffusion in Hot and Cold Water
+    url: https://learnlattice.org/labs/diffusion/
+    emoji: ⚗️
+    question: How does the temperature of water affect how quickly food colouring spreads through it?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
+  - name: Gas Pressure and Volume
+    url: https://learnlattice.org/labs/gas-pressure/
+    emoji: 🧲
+    question: How does the volume of a fixed mass of air affect its pressure?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
+  - name: Dissolving Sugar
+    url: https://learnlattice.org/labs/dissolving/
+    emoji: ⚗️
+    question: How does the temperature of water affect how quickly sugar dissolves?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
 - name: Light & Waves
   emoji: 🌈
   num: 3
@@ -868,6 +930,19 @@ terms:
     a: When a material takes in light energy instead of reflecting it.
   - q: What does 'Retina' mean?
     a: The light-sensitive layer at the back of the eye.
+  labs:
+  - name: Refraction Through a Block
+    url: https://learnlattice.org/labs/refraction/
+    emoji: 🧲
+    question: How does the angle of incidence affect the angle of refraction when light enters a glass block?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
+  - name: Sound Waves on an Oscilloscope
+    url: https://learnlattice.org/labs/sound-waves/
+    emoji: 🧲
+    question: How does the frequency of a tuning fork affect the period of its sound wave on an oscilloscope?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
 - name: Plate Tectonics
   emoji: 🌋
   num: 4
@@ -1132,4 +1207,5 @@ terms:
     a: A crack in Earth's crust where rocks move.
   - q: What does 'Terrane' mean?
     a: A piece of crust with its own geological history that joined a continent.
+  labs: []
 ---

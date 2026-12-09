@@ -299,6 +299,19 @@ terms:
     a: Removing waste made by the body's cells.
   - q: What does 'Body system' mean?
     a: A group of organs that work together to do a job.
+  labs:
+  - name: Exercise and Heart Rate
+    url: https://learnlattice.org/labs/heart-rate/
+    emoji: 🧬
+    question: How does the intensity of exercise affect heart rate, and how quickly does it return to resting?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Cells Under the Microscope
+    url: https://learnlattice.org/labs/microscope/
+    emoji: 🧬
+    question: How do plant and animal cells compare in size and structure under the microscope?
+    source: LearnLattice
+    grades: Grade 6 · Grade 8
 - name: Mixtures
   emoji: 🧪
   num: 2
@@ -548,6 +561,37 @@ terms:
     a: How much mass is packed into a certain volume.
   - q: What does 'Chromatography' mean?
     a: Separating dyes by how far they travel up paper.
+  labs:
+  - name: Separating Iron, Sand and Salt
+    url: https://learnlattice.org/labs/separating-mixtures/
+    emoji: ⚗️
+    question: How can a mixture of iron filings, sand and salt be separated, and which method recovers the most of each substance?
+    source: LearnLattice
+    grades: Grade 6
+  - name: 'Chromatography: Who Wrote the Note?'
+    url: https://learnlattice.org/labs/chromatography/
+    emoji: ⚗️
+    question: Which pen wrote the mystery note, and how can Rf values show it?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Measuring Density
+    url: https://learnlattice.org/labs/density/
+    emoji: 🧲
+    question: How can density predict whether an object floats or sinks?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Dissolving Sugar
+    url: https://learnlattice.org/labs/dissolving/
+    emoji: ⚗️
+    question: How does the temperature of water affect how quickly sugar dissolves?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Design a Water Filter
+    url: https://learnlattice.org/labs/water-filter/
+    emoji: ⚗️
+    question: How do the materials and order of filter layers affect how clear the filtered water is and how fast it flows?
+    source: LearnLattice
+    grades: Grade 7
 - name: Forces & Motion
   emoji: 🚀
   num: 3
@@ -797,6 +841,37 @@ terms:
     a: The first force in a force pair.
   - q: What does 'Gravity' mean?
     a: A pulling force between objects with mass.
+  labs:
+  - name: Friction on Different Surfaces
+    url: https://learnlattice.org/labs/friction/
+    emoji: 🧲
+    question: How does the type of surface affect the force needed to start a block moving?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Speed Down a Ramp
+    url: https://learnlattice.org/labs/ramp/
+    emoji: 🧲
+    question: How does the height of a ramp affect the average speed of a ball rolling down it?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Force, Mass and Acceleration
+    url: https://learnlattice.org/labs/newtons-second-law/
+    emoji: 🧲
+    question: How does the resultant force on a trolley affect its acceleration?
+    source: LearnLattice
+    grades: Grade 9
+  - name: Mass and Weight on Different Worlds
+    url: https://learnlattice.org/labs/planet-weight/
+    emoji: 🌍
+    question: How does the mass of an object affect its weight on different worlds?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Stretching a Spring
+    url: https://learnlattice.org/labs/spring/
+    emoji: 🧲
+    question: How does the force on a spring affect its extension?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
 - name: Space
   emoji: 🌌
   num: 4
@@ -1041,4 +1116,17 @@ terms:
     a: A place with conditions very hard for most life to survive.
   - q: What does 'Satellite' mean?
     a: An object that orbits a planet; can be natural or built by people.
+  labs:
+  - name: Phases of the Moon
+    url: https://learnlattice.org/labs/moon-phases/
+    emoji: 🌍
+    question: How does the position of the Moon in its orbit change the phase we see from Earth?
+    source: LearnLattice
+    grades: Grade 6
+  - name: Mass and Weight on Different Worlds
+    url: https://learnlattice.org/labs/planet-weight/
+    emoji: 🌍
+    question: How does the mass of an object affect its weight on different worlds?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
 ---

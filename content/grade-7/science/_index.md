@@ -299,6 +299,19 @@ terms:
     a: Preserved remains or traces of an organism from long ago.
   - q: What does 'Selective breeding' mean?
     a: Humans choosing which organisms reproduce to get wanted traits.
+  labs:
+  - name: Natural Selection in Peppered Moths
+    url: https://learnlattice.org/labs/natural-selection/
+    emoji: 🧬
+    question: How does the colour of tree bark affect the proportion of dark moths over many generations?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
+  - name: Estimating a Population with Quadrats
+    url: https://learnlattice.org/labs/quadrats/
+    emoji: 🧬
+    question: How does the number of quadrats, and the way they are placed, affect an estimate of a daisy population?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
 - name: Elements & Compounds
   emoji: ⚗️
   num: 2
@@ -548,6 +561,37 @@ terms:
     a: An element or compound with a fixed composition.
   - q: What does 'Physical change' mean?
     a: A change where no new substance is made.
+  labs:
+  - name: Conservation of Mass
+    url: https://learnlattice.org/labs/conservation-of-mass/
+    emoji: ⚗️
+    question: Does the total mass change during a chemical reaction, and how does an open or sealed container affect the measured mass?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
+  - name: Cooling Rate and Crystal Size
+    url: https://learnlattice.org/labs/crystals/
+    emoji: 🌍
+    question: How does the cooling rate of a melt affect the size of the crystals that form?
+    source: LearnLattice
+    grades: Grade 6 · Grade 7
+  - name: Exothermic and Endothermic Reactions
+    url: https://learnlattice.org/labs/exo-endo/
+    emoji: ⚗️
+    question: Which reactions give out heat and which take it in, and how big is each temperature change?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
+  - name: What Makes Iron Rust?
+    url: https://learnlattice.org/labs/rusting/
+    emoji: ⚗️
+    question: Which conditions are needed for iron to rust, and what speeds rusting up?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
+  - name: Flame Tests for Metal Ions
+    url: https://learnlattice.org/labs/flame-tests/
+    emoji: ⚗️
+    question: Which metal ions are present in the unknown samples X and Y?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
 - name: Electricity & Magnetism
   emoji: ⚡
   num: 3
@@ -802,6 +846,25 @@ terms:
     a: A device that turns motion into electricity using magnets and coils.
   - q: What does 'Greenhouse gas' mean?
     a: A gas that traps heat in the atmosphere, e.g. carbon dioxide.
+  labs:
+  - name: Series and Parallel Circuits
+    url: https://learnlattice.org/labs/circuits/
+    emoji: 🧲
+    question: How does adding bulbs in series or in parallel affect the current from the cells?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
+  - name: How Strong Is an Electromagnet?
+    url: https://learnlattice.org/labs/electromagnet/
+    emoji: 🧲
+    question: How does the number of turns of wire affect the strength of an electromagnet?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
+  - name: Resistance of a Wire
+    url: https://learnlattice.org/labs/resistance/
+    emoji: 🧲
+    question: How does the length of a constantan wire affect its resistance?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
 - name: Earth & Climate
   emoji: 🌎
   num: 4
@@ -1046,4 +1109,17 @@ terms:
     a: The average weather of a place over a long time (30+ years).
   - q: What does 'Atmosphere' mean?
     a: The layer of gases around Earth.
+  labs:
+  - name: Energy from Fuels
+    url: https://learnlattice.org/labs/fuels/
+    emoji: ⚗️
+    question: How does the number of carbon atoms in an alcohol affect the energy it releases per gram?
+    source: LearnLattice
+    grades: Grade 8 · Grade 9
+  - name: Insulation and Cooling
+    url: https://learnlattice.org/labs/insulation/
+    emoji: 🧲
+    question: Which material is the best insulator for a beaker of hot water?
+    source: LearnLattice
+    grades: Grade 7 · Grade 8
 ---

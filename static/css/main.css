@@ -641,3 +641,19 @@ strong{font-weight:700}
 .unit-bigidea-label{display:block;font-family:var(--font-body);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.15rem}
 .glossary-langs{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.55rem}
 .glossary-langs .glossary-zh{margin-left:0}
+
+/* virtual lab cards */
+.vlab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
+.vlab-card{--c:var(--sun);--s:var(--sun-soft);position:relative;display:flex;flex-direction:column;gap:.6rem;padding:1.2rem;text-decoration:none;color:var(--text);background:var(--s);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .2s var(--ease),box-shadow .2s}
+.vlab-card:hover{transform:translate(-3px,-3px) rotate(-1deg);box-shadow:var(--shadow-lg)}
+.vlab-c1{--c:var(--coral);--s:var(--coral-soft)}.vlab-c2{--c:var(--mint);--s:var(--mint-soft)}.vlab-c3{--c:var(--sky);--s:var(--sky-soft)}.vlab-c4{--c:var(--grape);--s:var(--grape-soft)}.vlab-c5{--c:var(--tangerine);--s:var(--tangerine-soft)}
+.vlab-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.vlab-emoji{font-size:1.9rem;width:58px;height:58px;display:grid;place-items:center;background:var(--c);border:var(--bw) solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm)}
+.vlab-src{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:.2rem .55rem;border:2px solid var(--line);border-radius:999px;background:var(--card)}
+.vlab-name{font-family:var(--font-display);font-weight:800;font-size:1.25rem;line-height:1.15}
+.vlab-q{font-size:.92rem;flex:1}
+.vlab-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.vlab-grades{font-size:.78rem;font-weight:700;color:var(--muted)}
+.vlab-go{font-family:var(--font-display);font-weight:800;padding:.35rem .85rem;border:2px solid var(--line);border-radius:999px;background:var(--c);color:var(--on-bright);box-shadow:2px 2px 0 var(--line)}
+.vlab-c4 .vlab-go{color:#fff}
+.sidebar-item-labs .sidebar-icon{background:var(--lime)!important}

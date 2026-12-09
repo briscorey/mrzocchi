@@ -1,0 +1,391 @@
+{
+ "photosynthesis": {
+  "title": "Photosynthesis and Light",
+  "question": "How does the distance from a lamp affect the rate of photosynthesis in pondweed?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Biology · plants"
+ },
+ "moon-phases": {
+  "title": "Phases of the Moon",
+  "question": "How does the position of the Moon in its orbit change the phase we see from Earth?",
+  "grades": [
+   "Grade 6"
+  ],
+  "topic": "Earth and space · the Moon"
+ },
+ "enzymes": {
+  "title": "Enzymes and Temperature",
+  "question": "How does temperature affect the rate at which catalase breaks down hydrogen peroxide?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Biology · enzymes"
+ },
+ "pendulum": {
+  "title": "The Pendulum",
+  "question": "How does the length of a pendulum affect its period?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Physics · motion"
+ },
+ "food-tests": {
+  "title": "Food Tests",
+  "question": "Which nutrients do common foods contain?",
+  "grades": [
+   "Grade 7"
+  ],
+  "topic": "Biology · nutrition"
+ },
+ "inheritance": {
+  "title": "Inheritance in Pea Plants",
+  "question": "How do the genotypes of two parent pea plants affect the proportion of tall and short offspring?",
+  "grades": [
+   "Grade 9"
+  ],
+  "topic": "Biology · genetics"
+ },
+ "refraction": {
+  "title": "Refraction Through a Block",
+  "question": "How does the angle of incidence affect the angle of refraction when light enters a glass block?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Physics · light"
+ },
+ "crystals": {
+  "title": "Cooling Rate and Crystal Size",
+  "question": "How does the cooling rate of a melt affect the size of the crystals that form?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Earth and space · rocks"
+ },
+ "separating-mixtures": {
+  "title": "Separating Iron, Sand and Salt",
+  "question": "How can a mixture of iron filings, sand and salt be separated, and which method recovers the most of each substance?",
+  "grades": [
+   "Grade 6"
+  ],
+  "topic": "Chemistry · separating mixtures"
+ },
+ "antacid": {
+  "title": "Comparing Indigestion Remedies",
+  "question": "Which indigestion remedy neutralises the most stomach acid per tablet?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Chemistry · acids and alkalis"
+ },
+ "spring": {
+  "title": "Stretching a Spring",
+  "question": "How does the force on a spring affect its extension?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Physics · forces"
+ },
+ "ramp": {
+  "title": "Speed Down a Ramp",
+  "question": "How does the height of a ramp affect the average speed of a ball rolling down it?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Physics · motion"
+ },
+ "dissolving": {
+  "title": "Dissolving Sugar",
+  "question": "How does the temperature of water affect how quickly sugar dissolves?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Chemistry · solutions"
+ },
+ "resistance": {
+  "title": "Resistance of a Wire",
+  "question": "How does the length of a constantan wire affect its resistance?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Physics · electricity"
+ },
+ "electromagnet": {
+  "title": "How Strong Is an Electromagnet?",
+  "question": "How does the number of turns of wire affect the strength of an electromagnet?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Physics · magnetism"
+ },
+ "newtons-second-law": {
+  "title": "Force, Mass and Acceleration",
+  "question": "How does the resultant force on a trolley affect its acceleration?",
+  "grades": [
+   "Grade 9"
+  ],
+  "topic": "Physics · forces and motion"
+ },
+ "diffusion": {
+  "title": "Diffusion in Hot and Cold Water",
+  "question": "How does the temperature of water affect how quickly food colouring spreads through it?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Chemistry · particles"
+ },
+ "fuels": {
+  "title": "Energy from Fuels",
+  "question": "How does the number of carbon atoms in an alcohol affect the energy it releases per gram?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Chemistry · energy changes"
+ },
+ "exo-endo": {
+  "title": "Exothermic and Endothermic Reactions",
+  "question": "Which reactions give out heat and which take it in, and how big is each temperature change?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Chemistry · energy changes"
+ },
+ "conservation-of-mass": {
+  "title": "Conservation of Mass",
+  "question": "Does the total mass change during a chemical reaction, and how does an open or sealed container affect the measured mass?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Chemistry · chemical reactions"
+ },
+ "chromatography": {
+  "title": "Chromatography: Who Wrote the Note?",
+  "question": "Which pen wrote the mystery note, and how can Rf values show it?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Chemistry · separating mixtures"
+ },
+ "density": {
+  "title": "Measuring Density",
+  "question": "How can density predict whether an object floats or sinks?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Physics · density"
+ },
+ "friction": {
+  "title": "Friction on Different Surfaces",
+  "question": "How does the type of surface affect the force needed to start a block moving?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Physics · forces"
+ },
+ "flame-tests": {
+  "title": "Flame Tests for Metal Ions",
+  "question": "Which metal ions are present in the unknown samples X and Y?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Chemistry · identifying substances"
+ },
+ "gas-pressure": {
+  "title": "Gas Pressure and Volume",
+  "question": "How does the volume of a fixed mass of air affect its pressure?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Physics · gases and pressure"
+ },
+ "heating-curve": {
+  "title": "Heating Curve of Water",
+  "question": "How does the temperature of ice change as it is heated until it boils?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Physics · states of matter"
+ },
+ "reactivity": {
+  "title": "Displacement Reactions",
+  "question": "Which metals displace others from their salt solutions, and what does this show about their reactivity?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Chemistry · reactivity series"
+ },
+ "circuits": {
+  "title": "Series and Parallel Circuits",
+  "question": "How does adding bulbs in series or in parallel affect the current from the cells?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Physics · electricity"
+ },
+ "microscope": {
+  "title": "Cells Under the Microscope",
+  "question": "How do plant and animal cells compare in size and structure under the microscope?",
+  "grades": [
+   "Grade 6",
+   "Grade 8"
+  ],
+  "topic": "Biology · cells"
+ },
+ "osmosis": {
+  "title": "Osmosis in Potato",
+  "question": "How does the concentration of sucrose solution affect the change in mass of potato cylinders?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Biology · cells"
+ },
+ "neutralisation": {
+  "title": "Neutralisation and Indicators",
+  "question": "How does the pH of hydrochloric acid change as sodium hydroxide is added, and which indicator best shows the point of neutralisation?",
+  "grades": [
+   "Grade 7",
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Chemistry · acids and alkalis"
+ },
+ "bouncing-ball": {
+  "title": "Energy and the Bouncing Ball",
+  "question": "How does the drop height of a ball affect the height of its first bounce?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Physics · energy transfer"
+ },
+ "electrolysis": {
+  "title": "Electrolysis of Copper Sulfate",
+  "question": "How does the charge passed through copper sulfate solution affect the mass of copper deposited on the cathode?",
+  "grades": [
+   "Grade 9"
+  ],
+  "topic": "Chemistry · electrolysis"
+ },
+ "germination": {
+  "title": "Seed Germination",
+  "question": "What conditions do cress seeds need to germinate?",
+  "grades": [
+   "Grade 6"
+  ],
+  "topic": "Biology · plants"
+ },
+ "water-filter": {
+  "title": "Design a Water Filter",
+  "question": "How do the materials and order of filter layers affect how clear the filtered water is and how fast it flows?",
+  "grades": [
+   "Grade 7"
+  ],
+  "topic": "Chemistry · water and filtration"
+ },
+ "insulation": {
+  "title": "Insulation and Cooling",
+  "question": "Which material is the best insulator for a beaker of hot water?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Physics · energy transfer"
+ },
+ "rusting": {
+  "title": "What Makes Iron Rust?",
+  "question": "Which conditions are needed for iron to rust, and what speeds rusting up?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Chemistry · reactions of metals"
+ },
+ "natural-selection": {
+  "title": "Natural Selection in Peppered Moths",
+  "question": "How does the colour of tree bark affect the proportion of dark moths over many generations?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Biology · evolution"
+ },
+ "heart-rate": {
+  "title": "Exercise and Heart Rate",
+  "question": "How does the intensity of exercise affect heart rate, and how quickly does it return to resting?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Biology · body systems"
+ },
+ "sound-waves": {
+  "title": "Sound Waves on an Oscilloscope",
+  "question": "How does the frequency of a tuning fork affect the period of its sound wave on an oscilloscope?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Physics · sound and waves"
+ },
+ "quadrats": {
+  "title": "Estimating a Population with Quadrats",
+  "question": "How does the number of quadrats, and the way they are placed, affect an estimate of a daisy population?",
+  "grades": [
+   "Grade 7",
+   "Grade 8"
+  ],
+  "topic": "Biology · ecology"
+ },
+ "planet-weight": {
+  "title": "Mass and Weight on Different Worlds",
+  "question": "How does the mass of an object affect its weight on different worlds?",
+  "grades": [
+   "Grade 6",
+   "Grade 7"
+  ],
+  "topic": "Earth and space · gravity"
+ },
+ "yeast": {
+  "title": "Yeast Respiration",
+  "question": "How does temperature affect the rate of respiration in yeast?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Biology · respiration"
+ },
+ "reaction-rates": {
+  "title": "Rates of Reaction: Magnesium and Acid",
+  "question": "How does the temperature of hydrochloric acid affect the rate of its reaction with magnesium?",
+  "grades": [
+   "Grade 8",
+   "Grade 9"
+  ],
+  "topic": "Chemistry · rates of reaction"
+ }
+}

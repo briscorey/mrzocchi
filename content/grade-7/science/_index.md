@@ -110,6 +110,8 @@ terms:
     url: /worksheets/bc/G7_U1_L4_Evidence_for_Evolution_WS.pdf
   - name: 📝 L5 Populations Changing Over Time
     url: /worksheets/bc/G7_U1_L5_Populations_Changing_Over_Time_WS.pdf
+  - name: '🔬 Practical: Camouflage and Natural Selection (Criteria B & C)'
+    url: /worksheets/bc/G7_U1_Practical_Camouflage_and_Natural_Selection.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G7_U1_Evolution_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -367,6 +369,8 @@ terms:
     url: /worksheets/bc/G7_U2_L4_Pure_Substances_Crystals_WS.pdf
   - name: 📝 L5 Chemical Changes
     url: /worksheets/bc/G7_U2_L5_Chemical_Changes_WS.pdf
+  - name: '🔬 Practical: Signs of Chemical Change (Criteria B & C)'
+    url: /worksheets/bc/G7_U2_Practical_Signs_of_Chemical_Change.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G7_U2_Elements_Compounds_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -647,6 +651,8 @@ terms:
     url: /worksheets/bc/G7_U3_L4_Generating_Electricity_WS.pdf
   - name: 📝 L5 Energy Choices & Impacts
     url: /worksheets/bc/G7_U3_L5_Energy_Choices_Impacts_WS.pdf
+  - name: '🔬 Practical: How Strong Is an Electromagnet? (Criteria B & C)'
+    url: /worksheets/bc/G7_U3_Practical_How_Strong_Is_an_Electromagnet.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G7_U3_Electricity_Magnetism_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -920,6 +926,8 @@ terms:
     url: /worksheets/bc/G7_U4_L4_Evidence_of_Climate_Change_WS.pdf
   - name: 📝 L5 Humans & Earth's Systems
     url: /worksheets/bc/G7_U4_L5_Humans_Earth_s_Systems_WS.pdf
+  - name: '🔬 Practical: Surface Colour and Warming (Criteria B & C)'
+    url: /worksheets/bc/G7_U4_Practical_Surface_Colour_and_Warming.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G7_U4_Earth_Climate_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback

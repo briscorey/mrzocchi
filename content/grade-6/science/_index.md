@@ -110,6 +110,8 @@ terms:
     url: /worksheets/bc/G6_U1_L4_Excretory_Reproductive_Systems_WS.pdf
   - name: 📝 L5 Systems Working Together
     url: /worksheets/bc/G6_U1_L5_Systems_Working_Together_WS.pdf
+  - name: '🔬 Practical: Exercise and Heart Rate (Criteria B & C)'
+    url: /worksheets/bc/G6_U1_Practical_Exercise_and_Heart_Rate.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G6_U1_Body_Systems_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -367,6 +369,8 @@ terms:
     url: /worksheets/bc/G6_U2_L4_Separating_by_Density_More_WS.pdf
   - name: 📝 L5 Separation in the Real World
     url: /worksheets/bc/G6_U2_L5_Separation_in_the_Real_World_WS.pdf
+  - name: '🔬 Practical: One Beaker, Three Solids (Criteria B & C)'
+    url: /worksheets/bc/G6_U2_Practical_One_Beaker_Three_Solids.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G6_U2_Mixtures_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -647,6 +651,8 @@ terms:
     url: /worksheets/bc/G6_U3_L4_Newton_s_Third_Law_WS.pdf
   - name: 📝 L5 Gravity & Forces in Sport
     url: /worksheets/bc/G6_U3_L5_Gravity_Forces_in_Sport_WS.pdf
+  - name: '🔬 Practical: Mass and Motion Down a Ramp (Criteria B & C)'
+    url: /worksheets/bc/G6_U3_Practical_Mass_and_Motion_Down_a_Ramp.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G6_U3_Forces_Motion_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -927,6 +933,8 @@ terms:
     url: /worksheets/bc/G6_U4_L4_Extreme_Environments_WS.pdf
   - name: 📝 L5 Canadian Exploration Technology
     url: /worksheets/bc/G6_U4_L5_Canadian_Exploration_Technology_WS.pdf
+  - name: '🔬 Practical: Crater Impacts (Criteria B & C)'
+    url: /worksheets/bc/G6_U4_Practical_Crater_Impacts.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G6_U4_Space_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback

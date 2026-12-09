@@ -110,6 +110,8 @@ terms:
     url: /worksheets/bc/G8_U1_L4_Photosynthesis_Respiration_WS.pdf
   - name: 📝 L5 Micro-organisms & Immunity
     url: /worksheets/bc/G8_U1_L5_Micro_organisms_Immunity_WS.pdf
+  - name: '🔬 Practical: Light and Photosynthesis (Criteria B & C)'
+    url: /worksheets/bc/G8_U1_Practical_Light_and_Photosynthesis.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G8_U1_Cells_Life_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -417,6 +419,8 @@ terms:
     url: /worksheets/bc/G8_U2_L4_Inside_the_Atom_WS.pdf
   - name: 📝 L5 Quarks & Leptons
     url: /worksheets/bc/G8_U2_L5_Quarks_Leptons_WS.pdf
+  - name: '🔬 Practical: Diffusion and Temperature (Criteria B & C)'
+    url: /worksheets/bc/G8_U2_Practical_Diffusion_and_Temperature.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G8_U2_Matter_Atoms_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -716,6 +720,8 @@ terms:
     url: /worksheets/bc/G8_U3_L4_Colour_WS.pdf
   - name: 📝 L5 Sensing Light
     url: /worksheets/bc/G8_U3_L5_Sensing_Light_WS.pdf
+  - name: '🔬 Practical: Refraction Through a Glass Block (Criteria B & C)'
+    url: /worksheets/bc/G8_U3_Practical_Refraction_Through_a_Glass_Block.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G8_U3_Light_Waves_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback
@@ -998,6 +1004,8 @@ terms:
     url: /worksheets/bc/G8_U4_L4_Earthquakes_Volcanoes_WS.pdf
   - name: 📝 L5 Local Geology & Knowledge
     url: /worksheets/bc/G8_U4_L5_Local_Geology_Knowledge_WS.pdf
+  - name: '🔬 Practical: Earthquake-Proof Towers (Criteria B & C)'
+    url: /worksheets/bc/G8_U4_Practical_Earthquake_Proof_Towers.pdf
   - name: 💻 Full Revision (Fillable, Criteria A–D)
     url: /worksheets/bc/G8_U4_Plate_Tectonics_Full_Revision_FILLABLE.pdf
   - name: 🤖 Upload → Get Instant Feedback

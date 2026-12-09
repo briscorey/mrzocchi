@@ -1,6 +1,8 @@
 import os, re, json, shutil, sys, yaml
 from common import *
-import gen_pdf, gen_pptx
+import gen_pdf, gen_pptx, labs_map, gen_practical
+LLDATA = json.load(open(f'{ROOT}/data/learnlattice_labs.json'))
+SUBJ_EMO = {'Chemistry':'⚗️','Biology':'🧬','Physics':'🧲','Earth':'🌍'}
 
 OLD = f"{ROOT}/old"
 
@@ -74,6 +76,8 @@ def build_unit_files(u):
     gen_pdf.full_revision(u, st + u["full_ws"])
     gen_pdf.booklet(u, st + u["booklet"])
     gen_pptx.revision_deck(u, st + u["rev_ppt"])
+    crit = old_fm(u["grade"])["criteria"]
+    gen_practical.practical_sheet(u, [c for c in crit if c["letter"] == "C"][0]["levels"], st + gen_practical.practical_path(u))
     qs = game_questions(u)
     make_game(st + "/archive/games/review/g6-chemistry.html" if os.path.exists(st + "/archive/games/review/g6-chemistry.html") else st + "/games/review/g6-chemistry.html",
               st + u["game_review"], f"{u['emoji']} Grade {u['grade']} {u['short']} Review", "", qs)
@@ -105,6 +109,15 @@ def term_block(u):
         e = dict(name=name, emoji=emo, source=src, task=task)
         e["embed_url" if embed else "link_url"] = url
         tools.append(e)
+    labs = []
+    for (code, path, emo, title, q) in labs_map.OWN:
+        if code == u["code"]:
+            labs.append(dict(name=title, url=path, emoji=emo, question=q, source="Mr Zocchi Lab", grades=f"Grade {u['grade']}"))
+    for slug in labs_map.LL.get(u["code"], []):
+        d = LLDATA[slug]
+        emo = next((v for k, v in SUBJ_EMO.items() if d["topic"].startswith(k)), "🧪")
+        labs.append(dict(name=d["title"], url=f"https://learnlattice.org/labs/{slug}/", emoji=emo, question=d["question"],
+                         source="LearnLattice", grades=" · ".join(d["grades"])))
     return dict(
         name=u["short"], emoji=u["emoji"], num=u["num"], active=bool(u.get("active")),
         unit_name=u["name"], unit_tag=u["tag"], unit_dates=u["dates"], big_idea=u["big_idea"],
@@ -113,12 +126,13 @@ def term_block(u):
         powerpoints=[dict(name=t["title"], url=t["ppt_file"]) for t in u["topics"]] + [dict(name="📚 Full Revision (all lessons)", url=u["rev_ppt"])],
         worksheets=[dict(name="📖 Revision Booklet (print, with answers)", url=u["booklet"])] +
                    [dict(name=f"📝 L{t['i']} {t['title']}", url=t["ws_file"]) for t in u["topics"]] +
-                   [dict(name="💻 Full Revision (Fillable, Criteria A–D)", url=u["full_ws"]), dict(name="🤖 Upload → Get Instant Feedback", url="/feedback/")],
+                   [dict(name=f"🔬 Practical: {gen_practical.P[u['code']]['title']} (Criteria B & C)", url=gen_practical.practical_path(u)),
+                    dict(name="💻 Full Revision (Fillable, Criteria A–D)", url=u["full_ws"]), dict(name="🤖 Upload → Get Instant Feedback", url="/feedback/")],
         games=[dict(name=f"{u['emoji']} {u['short']} Review", url=u["game_review"], embed=True, questions=len(game_questions(u))),
                dict(name=f"Join Dots — {u['short']}", url=u["game_c4"], embed=True, questions=len(game_questions(u)))],
         glossary=gloss,
         extensions=[dict(emoji=e, title=ti, type=ty, description=de) for e, ti, ty, de in u["extensions"]],
-        tools=tools, quiz=quiz,
+        tools=tools, quiz=quiz, labs=labs,
     )
 
 

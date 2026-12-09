@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colour &amp; Light Lab | Mr Zocchi Virtual Lab</title><meta name="description" content="Mix red, green and blue light, and predict what colour objects look under coloured lights.">
+<link rel="icon" href="/images/logo.svg"><style>
+@font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--ink:#1B1736;--paper:#FFF8EC;--card:#fff;--sun:#FFC83D;--coral:#FF4F6D;--grape:#7B5CFF;--sky:#2FA8FF;--mint:#14B89A;--tang:#FF8A3D;--muted:#5A5475;--c:#FFC83D;
+--fd:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;--fb:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--fb);color:var(--ink);background:var(--paper) radial-gradient(rgba(27,23,54,.09) 1.5px,transparent 1.5px);background-size:22px 22px;min-height:100vh}
+h1,h2,h3{font-family:var(--fd);font-weight:800;letter-spacing:-.01em}
+button,select,input{font-family:inherit}
+.lab-head{display:flex;align-items:center;gap:1rem;padding:.6rem 1.2rem;background:var(--c);border-bottom:3px solid var(--ink)}
+.back{font-weight:700;font-size:.85rem;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:.3rem .8rem;box-shadow:2px 2px 0 var(--ink)}
+.lab-title{display:flex;align-items:center;gap:.7rem}
+.lab-emoji{font-size:1.7rem;width:50px;height:50px;display:grid;place-items:center;background:#fff;border:3px solid var(--ink);border-radius:50%;box-shadow:3px 3px 0 var(--ink)}
+.lab-title h1{font-size:1.55rem;line-height:1.05;color:var(--ink)}
+.lab-title p{font-weight:700;font-size:.8rem;opacity:.85}
+.head-right{margin-left:auto;display:flex;gap:.5rem}
+.pill{font-family:var(--fd);font-weight:800;font-size:.85rem;border:2px solid var(--ink);border-radius:999px;padding:.35rem .85rem;background:#fff;box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink);text-decoration:none}
+.pill:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.lab-main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:1rem;padding:1rem 1.2rem;max-width:1440px;margin:0 auto}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);padding:.9rem}
+.card h2{font-size:1.05rem;margin-bottom:.55rem}
+.stage{position:relative;padding:.6rem}
+.stage canvas{display:block;width:100%;height:auto;border-radius:12px;background:#fdfbff}
+.readouts{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.ro{font-family:var(--fd);font-weight:800;font-size:.95rem;padding:.3rem .75rem;border:2px solid var(--ink);border-radius:12px;background:#FFF0C2}
+.ro:nth-child(2){background:#D3F6EC}.ro:nth-child(3){background:#DAF0FF}.ro:nth-child(4){background:#FFDDE3}.ro:nth-child(5){background:#E9E3FF}
+.side{display:flex;flex-direction:column;gap:1rem}
+.ctl{margin-bottom:.65rem}
+.ctl label{display:flex;justify-content:space-between;font-weight:700;font-size:.88rem;margin-bottom:.2rem}
+.ctl label b{font-family:var(--fd)}
+.ctl input[type=range]{width:100%;accent-color:var(--c)}
+.ctl select{width:100%;padding:.35rem .5rem;border:2px solid var(--ink);border-radius:10px;background:#fff;font-weight:700}
+.seg{display:flex;flex-wrap:wrap;gap:.3rem}
+.seg button{flex:1;padding:.35rem .4rem;border:2px solid var(--ink);border-radius:10px;background:#fff;font-weight:700;font-size:.8rem;cursor:pointer}
+.seg button.on{background:var(--c);color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.btn{flex:1;font-family:var(--fd);font-weight:800;font-size:.92rem;padding:.5rem .6rem;border:2px solid var(--ink);border-radius:999px;background:var(--sun);box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(1px,1px);box-shadow:0 0 0 var(--ink)}
+.btn.go{background:var(--mint)}.btn.rec{background:var(--sky)}.btn.stop{background:var(--coral)}.btn.ghost{background:#fff}
+.tblwrap{max-height:170px;overflow:auto;border:2px solid var(--ink);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th{position:sticky;top:0;background:var(--c);font-family:var(--fd);text-align:left;padding:.3rem .4rem;border-bottom:2px solid var(--ink)}
+td{padding:.25rem .4rem;border-bottom:1px dashed #ccc}
+tr:nth-child(even) td{background:#FFF9F0}
+.empty td{color:var(--muted);font-style:italic}
+#gr{width:100%;height:auto;border:2px solid var(--ink);border-radius:10px;background:#fff}
+.task{max-width:1440px;margin:0 auto 1.5rem;width:calc(100% - 2.4rem)}
+.task-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:1rem}
+.task .q{font-family:var(--fd);font-weight:800;font-size:1.1rem;background:#FFF0C2;border:2px solid var(--ink);border-radius:12px;padding:.5rem .75rem;margin-bottom:.6rem}
+.task ol,.task ul{margin-left:1.3rem;line-height:1.55}
+.task li{margin:.15rem 0}
+.task .think{background:#E9E3FF;border:2px dashed var(--ink);border-radius:12px;padding:.6rem .8rem}
+.task .think h3{font-size:.95rem;margin-bottom:.3rem}
+.tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:.1rem .5rem;background:#fff;margin-right:.3rem}
+.note{font-size:.78rem;color:var(--muted);margin-top:.4rem}
+@media (max-width:1000px){.lab-main{grid-template-columns:1fr}.task-grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="lab-head">
+  <a class="back" href="/">← mrzocchi.com</a>
+  <div class="lab-title"><span class="lab-emoji">🎨</span><div><h1>Colour &amp; Light Lab</h1><p>Grade 8 Science · Light &amp; Waves · Colour</p></div></div>
+  <div class="head-right"><a class="pill" href="#task">🎯 Task</a></div>
+</header>
+<main class="lab-main">
+  <section class="card stage"><canvas id="cv" width="760" height="440"></canvas><div class="readouts" id="readouts"></div></section>
+  <aside class="side">
+    <div class="card"><h2>🎛️ Controls</h2>
+<div class="ctl"><label>Mode</label><div class="seg" id="mode"><button class="on" data-v="mix">💡 Mix light</button><button data-v="obj">🍎 Coloured objects</button></div></div>
+<div id="mixc">
+<div class="ctl"><label>🔴 Red light <b><span id="r_v"></span>%</b></label><input type="range" id="r" min="0" max="100" value="100"></div>
+<div class="ctl"><label>🟢 Green light <b><span id="gg_v"></span>%</b></label><input type="range" id="gg" min="0" max="100" value="100"></div>
+<div class="ctl"><label>🔵 Blue light <b><span id="b_v"></span>%</b></label><input type="range" id="b" min="0" max="100" value="0"></div></div>
+<div id="objc" style="display:none">
+<div class="ctl"><label>Object</label><select id="ob"><option>🍎 Red apple</option><option>🍃 Green leaf</option><option>🍌 Yellow banana</option><option>👕 White T-shirt</option><option>👖 Blue jeans</option><option>🧢 Black cap</option></select></div>
+<div class="ctl"><label>Light colour</label><select id="lt"><option>White</option><option>Red</option><option>Green</option><option>Blue</option><option>Yellow</option><option>Cyan</option><option>Magenta</option></select></div></div></div>
+    <div class="card"><h2>📋 Results</h2><div class="tblwrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+      <div class="btns"><button class="btn rec" id="rec">➕ Record</button><button class="btn ghost" id="clr">🗑️ Clear</button><button class="btn ghost" id="csv">⬇ CSV</button></div></div>
+    <div class="card"><h2>📈 Graph</h2><canvas id="gr" width="360" height="190"></canvas></div>
+  </aside>
+</main>
+<section class="card task" id="task">
+  <h2>🎯 Your task</h2>
+  <div class="task-grid">
+    <div><p class="q">❓ What colour does an object appear under different coloured lights, and why?</p>
+      <p><span class="tag">Change</span>Colour of the light shining on the object &nbsp; <span class="tag">Measure</span>Colour the object appears and its brightness &nbsp; <span class="tag">Keep the same</span>Same object, same light brightness</p>
+      <ol style="margin-top:.5rem"><li>In &#x27;Mix light&#x27; mode, find the settings that make yellow, cyan, magenta and white.</li><li>Switch to &#x27;Coloured objects&#x27;. Choose the red apple.</li><li>PREDICT the colour under each light, then select the light to test. Press ➕ Record each time.</li><li>Repeat for at least two more objects.</li></ol></div>
+    <div class="think"><h3>🤔 Think about it</h3><ul><li>Why does the red apple look black under blue light?</li><li>Why does a white shirt look the colour of whatever light shines on it?</li><li>How do phone screens make millions of colours from only red, green and blue pixels?</li><li>Why do stage designers think carefully about coloured lights and costumes?</li></ul><p class="note">Objects reflect some colours of light and absorb the rest. We see the reflected light.</p></div>
+  </div>
+</section>
+<script>
+const COLS = ["Object", "Light", "Colour seen", "Brightness (%)"]; const GX = 1, GY = 3;
+
+const $ = s => document.querySelector(s);
+const PAL = ['#FFC83D','#FF4F6D','#14B89A','#2FA8FF','#7B5CFF','#FF8A3D'];
+const INK = '#1B1736';
+let ROWS = [];
+function fmt(v){ return (typeof v === 'number') ? Number.isInteger(v) ? String(v) : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toFixed(1) : v.toFixed(2)) : v; }
+function renderTable(){
+  const tb = $('#tbl tbody');
+  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">No results yet — press ➕ Record.</td></tr>'; drawGraph(); return; }
+  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+fmt(v)+'</td>').join('') + '</tr>').join('');
+  const w = $('.tblwrap'); w.scrollTop = w.scrollHeight;
+  drawGraph();
+}
+function record(vals){ ROWS.push(vals); renderTable(); }
+function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+k+': '+v+'</span>').join(''); }
+function drawGraph(){
+  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, T = 14, R = 10;
+  g.clearRect(0,0,W,H); g.font = '11px system-ui'; g.fillStyle = INK; g.strokeStyle = INK;
+  g.lineWidth = 2; g.beginPath(); g.moveTo(L,T); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
+  g.textAlign = 'center'; g.fillText(COLS[GX], (L+W-R)/2, H-6);
+  g.save(); g.translate(12,(T+H-B)/2); g.rotate(-Math.PI/2); g.fillText(COLS[GY],0,0); g.restore();
+  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText('Your graph appears here', (L+W)/2, H/2); return; }
+  const ys = ROWS.map(r => +r[GY]); const ymax = Math.max(...ys, 0) * 1.15 || 1; const ymin = Math.min(0, ...ys) * 1.15;
+  const numeric = ROWS.every(r => typeof r[GX] === 'number');
+  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-T);
+  g.textAlign = 'right'; g.fillStyle = INK;
+  for (let i = 0; i <= 4; i++){ const v = ymin + (ymax-ymin)*i/4; g.fillText(fmt(+v.toFixed(2)), L-4, py(v)+4); g.strokeStyle='#eee'; g.lineWidth=1; g.beginPath(); g.moveTo(L,py(v)); g.lineTo(W-R,py(v)); g.stroke(); }
+  if (numeric){
+    const xs = ROWS.map(r => r[GX]); let xmin = Math.min(...xs), xmax = Math.max(...xs); if (xmin === xmax){ xmin -= 1; xmax += 1; }
+    const px = v => L + 10 + (v - xmin) / (xmax - xmin) * (W-R-L-20);
+    g.textAlign = 'center'; g.fillStyle = INK;
+    [xmin, (xmin+xmax)/2, xmax].forEach(v => g.fillText(fmt(+v.toFixed(2)), px(v), H-B+14));
+    const pts = ROWS.map(r => [px(r[GX]), py(+r[GY])]).sort((a,b) => a[0]-b[0]);
+    g.strokeStyle = PAL[4]; g.lineWidth = 2; g.beginPath(); pts.forEach((p,i) => i ? g.lineTo(p[0],p[1]) : g.moveTo(p[0],p[1])); g.stroke();
+    pts.forEach((p,i) => { g.fillStyle = PAL[i%6]; g.strokeStyle = INK; g.lineWidth = 1.5; g.beginPath(); g.arc(p[0],p[1],5,0,7); g.fill(); g.stroke(); });
+  } else {
+    const cats = [...new Set(ROWS.map(r => r[GX]))];
+    const avg = cats.map(cn => { const v = ROWS.filter(r => r[GX] === cn).map(r => +r[GY]); return v.reduce((a,b)=>a+b,0)/v.length; });
+    const bw = (W-R-L) / cats.length;
+    cats.forEach((cn,i) => { const x = L + i*bw + bw*.15, y = py(avg[i]);
+      g.fillStyle = PAL[i%6]; g.strokeStyle = INK; g.lineWidth = 2; g.fillRect(x, y, bw*.7, py(0)-y); g.strokeRect(x, y, bw*.7, py(0)-y);
+      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(String(cn).slice(0,14), x + bw*.35, H-B+14); });
+    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText('bars = averages', W-R, T+8);
+  }
+}
+function csv(){
+  const txt = [COLS.join(',')].concat(ROWS.map(r => r.join(','))).join('\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], {type:'text/csv'})); a.download = document.title.split('|')[0].trim().replace(/\s+/g,'_') + '_results.csv'; a.click();
+}
+function seg(id, cb){ document.querySelectorAll('#'+id+' button').forEach(b => b.onclick = () => { document.querySelectorAll('#'+id+' button').forEach(x => x.classList.remove('on')); b.classList.add('on'); cb(b.dataset.v); }); }
+function rng(id, cb, f){ const el = $('#'+id), out = $('#'+id+'_v'); const up = () => { if (out) out.textContent = f ? f(+el.value) : el.value; cb(+el.value); }; el.oninput = up; up(); }
+window.addEventListener('DOMContentLoaded', () => {
+  $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+c+'</th>').join('') + '</tr>';
+  $('#clr').onclick = () => { ROWS = []; renderTable(); };
+  $('#csv').onclick = csv;
+  renderTable();
+});
+
+
+const cv = $('#cv'), g = cv.getContext('2d');
+let mode = 'mix', R = 1, G = 1, B = 0, obj = '🍎 Red apple', light = 'White';
+const REF = {'🍎 Red apple':[0.9,0.08,0.08], '🍃 Green leaf':[0.1,0.75,0.12], '🍌 Yellow banana':[0.95,0.85,0.1], '👕 White T-shirt':[0.95,0.95,0.95], '👖 Blue jeans':[0.1,0.2,0.8], '🧢 Black cap':[0.04,0.04,0.04]};
+const LIGHT = {White:[1,1,1], Red:[1,0,0], Green:[0,1,0], Blue:[0,0,1], Yellow:[1,1,0], Cyan:[0,1,1], Magenta:[1,0,1]};
+const NAMES = [['black',[0,0,0]],['white',[1,1,1]],['red',[1,0,0]],['green',[0,1,0]],['blue',[0,0,1]],['yellow',[1,1,0]],['cyan',[0,1,1]],['magenta',[1,0,1]],['dark red',[.45,0,0]],['dark green',[0,.4,0]],['dark blue',[0,0,.45]],['orange',[1,.55,0]],['olive',[.5,.5,0]],['grey',[.5,.5,.5]]];
+function name(c){ const m = Math.max(...c); if (m < 0.12) return 'black'; let best = '', bd = 9; NAMES.forEach(([n, v]) => { const d = (c[0]-v[0])**2 + (c[1]-v[1])**2 + (c[2]-v[2])**2; if (d < bd){ bd = d; best = n; } }); return best; }
+function css(c){ return 'rgb(' + c.map(v => Math.round(Math.min(1, v) * 255)).join(',') + ')'; }
+seg('mode', v => { mode = v; $('#mixc').style.display = v === 'mix' ? '' : 'none'; $('#objc').style.display = v === 'obj' ? '' : 'none'; });
+rng('r', v => R = v / 100); rng('gg', v => G = v / 100); rng('b', v => B = v / 100);
+$('#ob').onchange = e => obj = e.target.value; $('#lt').onchange = e => light = e.target.value;
+function seen(){ const r = REF[obj], l = LIGHT[light]; return [r[0]*l[0], r[1]*l[1], r[2]*l[2]]; }
+$('#rec').onclick = () => { if (mode === 'mix'){ const c = [R, G, B]; record(['Light mix', 'R' + Math.round(R*100) + ' G' + Math.round(G*100) + ' B' + Math.round(B*100), name(c), Math.round((R + G + B) / 3 * 100)]); }
+  else { const c = seen(); record([obj, light, name(c), Math.round((c[0] + c[1] + c[2]) / 3 * 100)]); } };
+function draw(){
+  const W = cv.width, H = cv.height; g.fillStyle = '#0b0820'; g.fillRect(0, 0, W, H);
+  if (mode === 'mix'){
+    g.globalCompositeOperation = 'lighter';
+    [[R,[1,0,0],W/2-80,H/2-50],[G,[0,1,0],W/2+80,H/2-50],[B,[0,0,1],W/2,H/2+80]].forEach(([k, c, x, y]) => {
+      const gr = g.createRadialGradient(x, y, 10, x, y, 150); gr.addColorStop(0, css(c.map(v => v * k))); gr.addColorStop(0.85, css(c.map(v => v * k))); gr.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = gr; g.beginPath(); g.arc(x, y, 150, 0, 7); g.fill(); });
+    g.globalCompositeOperation = 'source-over';
+    g.fillStyle = '#fff'; g.font = 'bold 15px system-ui'; g.textAlign = 'left'; g.fillText('Additive mixing: overlapping light ADDS colours', 16, 28);
+    const mix = [R, G, B];
+    g.fillStyle = css(mix); g.strokeStyle = '#fff'; g.lineWidth = 3; g.beginPath(); g.roundRect(W - 170, H - 90, 150, 70, 14); g.fill(); g.stroke();
+    g.fillStyle = '#fff'; g.font = 'bold 13px system-ui'; g.fillText('All three together:', W - 170, H - 100);
+    readouts([['Red', Math.round(R*100) + '%'], ['Green', Math.round(G*100) + '%'], ['Blue', Math.round(B*100) + '%'], ['Centre colour', name(mix)]]);
+  } else {
+    const l = LIGHT[light], c = seen();
+    const beam = g.createLinearGradient(W/2, 40, W/2, 380); beam.addColorStop(0, css(l)); beam.addColorStop(1, 'rgba(0,0,0,0)');
+    g.globalAlpha = 0.45; g.fillStyle = beam; g.beginPath(); g.moveTo(W/2 - 30, 40); g.lineTo(W/2 + 30, 40); g.lineTo(W/2 + 190, 400); g.lineTo(W/2 - 190, 400); g.fill(); g.globalAlpha = 1;
+    g.fillStyle = '#555'; g.strokeStyle = '#fff'; g.lineWidth = 2; g.beginPath(); g.roundRect(W/2 - 40, 14, 80, 34, 8); g.fill(); g.stroke();
+    g.fillStyle = css(c); g.strokeStyle = '#ffffff55'; g.lineWidth = 3; g.beginPath(); g.arc(W/2, 290, 95, 0, 7); g.fill(); g.stroke();
+    g.font = '60px system-ui'; g.textAlign = 'center'; g.globalAlpha = 0.25; g.fillText(obj.split(' ')[0], W/2, 312); g.globalAlpha = 1;
+    // spectrum bars: light, reflectance, seen
+    const lab = ['R', 'G', 'B'], cols = ['#ff3b3b', '#2bd46b', '#3b8bff'];
+    [['Light in', l], ['Object reflects', REF[obj]], ['Light reaching eye', c]].forEach((row, i) => {
+      g.fillStyle = '#fff'; g.font = 'bold 12px system-ui'; g.textAlign = 'left'; g.fillText(row[0], 16, 80 + i * 70);
+      row[1].forEach((v, k) => { g.fillStyle = '#333'; g.fillRect(16 + k * 46, 88 + i * 70, 36, 34); g.fillStyle = cols[k]; g.fillRect(16 + k * 46, 88 + i * 70 + 34 * (1 - v), 36, 34 * v); g.fillStyle = '#fff'; g.fillText(lab[k], 30 + k * 46, 136 + i * 70); }); });
+    g.fillStyle = '#fff'; g.font = 'bold 18px system-ui'; g.textAlign = 'center'; g.fillText(obj.slice(2) + ' under ' + light.toLowerCase() + ' light looks ' + name(c).toUpperCase(), W/2, H - 18);
+    readouts([['Object', obj], ['Light', light], ['Looks', name(c)], ['Brightness', Math.round((c[0] + c[1] + c[2]) / 3 * 100) + '%']]);
+  }
+  requestAnimationFrame(draw);
+}
+draw();
+
+</script>
+</body></html>

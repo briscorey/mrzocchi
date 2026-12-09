@@ -1121,6 +1121,12 @@ terms:
   - q: What does 'Atmosphere' mean?
     a: The layer of gases around Earth.
   labs:
+  - name: Greenhouse Effect & Climate Lab
+    url: /learn/greenhouse-climate.html
+    emoji: 🌡️
+    question: How does the amount of carbon dioxide in the air affect Earth's average temperature?
+    source: Mr Zocchi Lab
+    grades: Grade 7
   - name: Energy from Fuels
     url: https://learnlattice.org/labs/fuels/
     emoji: ⚗️

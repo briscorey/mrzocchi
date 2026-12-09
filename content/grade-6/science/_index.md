@@ -302,6 +302,12 @@ terms:
   - q: What does 'Body system' mean?
     a: A group of organs that work together to do a job.
   labs:
+  - name: Reaction Time Lab
+    url: /learn/reaction-time.html
+    emoji: ⚡
+    question: How does distraction affect your reaction time?
+    source: Mr Zocchi Lab
+    grades: Grade 6
   - name: Exercise and Heart Rate
     url: https://learnlattice.org/labs/heart-rate/
     emoji: 🧬
@@ -850,6 +856,12 @@ terms:
   - q: What does 'Gravity' mean?
     a: A pulling force between objects with mass.
   labs:
+  - name: 'Newton''s Third Law: Skater Push'
+    url: /learn/newtons-third-law.html
+    emoji: ⛸️
+    question: When two skaters push off each other, how does the mass of skater B affect how fast each skater moves?
+    source: Mr Zocchi Lab
+    grades: Grade 6
   - name: Friction on Different Surfaces
     url: https://learnlattice.org/labs/friction/
     emoji: 🧲
@@ -1128,6 +1140,12 @@ terms:
   - q: What does 'Satellite' mean?
     a: An object that orbits a planet; can be natural or built by people.
   labs:
+  - name: Scale of the Universe Zoom
+    url: /learn/scale-of-the-universe.html
+    emoji: 🌌
+    question: How many times bigger is each step in our 'space address', from Earth to the observable universe?
+    source: Mr Zocchi Lab
+    grades: Grade 6
   - name: Phases of the Moon
     url: https://learnlattice.org/labs/moon-phases/
     emoji: 🌍

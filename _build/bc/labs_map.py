@@ -14,4 +14,7 @@ LL = {
  "G8_U4": [],
 }
 # own labs: (unit, path, emoji, title, question) — filled in as they are built
-OWN = []
+import sys
+sys.path.insert(0, __import__('os').path.dirname(__file__))
+from gen_labs import build_all
+OWN = build_all()

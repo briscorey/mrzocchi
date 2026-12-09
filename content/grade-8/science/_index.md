@@ -328,6 +328,12 @@ terms:
   - q: What does 'Pathogen' mean?
     a: A micro-organism that causes disease.
   labs:
+  - name: Outbreak! Vaccination Simulator
+    url: /learn/outbreak-simulator.html
+    emoji: 🦠
+    question: How does the percentage of people vaccinated affect the size of an outbreak?
+    source: Mr Zocchi Lab
+    grades: Grade 8
   - name: Cells Under the Microscope
     url: https://learnlattice.org/labs/microscope/
     emoji: 🧬
@@ -939,6 +945,12 @@ terms:
   - q: What does 'Retina' mean?
     a: The light-sensitive layer at the back of the eye.
   labs:
+  - name: Colour & Light Lab
+    url: /learn/colour-light-lab.html
+    emoji: 🎨
+    question: What colour does an object appear under different coloured lights, and why?
+    source: Mr Zocchi Lab
+    grades: Grade 8
   - name: Refraction Through a Block
     url: https://learnlattice.org/labs/refraction/
     emoji: 🧲
@@ -1218,6 +1230,12 @@ terms:
     a: A crack in Earth's crust where rocks move.
   - q: What does 'Terrane' mean?
     a: A piece of crust with its own geological history that joined a continent.
-  labs: []
+  labs:
+  - name: Plate Boundaries Lab
+    url: /learn/plate-boundaries.html
+    emoji: 🌋
+    question: How does the speed of plate movement affect how far plates move over geological time?
+    source: Mr Zocchi Lab
+    grades: Grade 8
   toolkit: []
 ---

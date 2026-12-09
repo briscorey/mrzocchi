@@ -121,10 +121,18 @@
     <div class="section-head">
       <span class="section-kicker">Play &amp; explore</span>
       <h2 class="section-title">Interactive <span class="hl hl-4">labs &amp; tools</span></h2>
-      <p class="section-sub">Click, drag and experiment. Every one works in your browser.</p>
+      <p class="section-sub">Click, drag and experiment. Every one works in your browser — and every unit page links the labs that match it.</p>
     </div>
     <div class="lab-grid">
       {{ $labs := slice
+        (dict "u" "/learn/reaction-time.html" "e" "⚡" "n" "Reaction Time Lab" "t" "Science")
+        (dict "u" "/learn/newtons-third-law.html" "e" "⛸️" "n" "Skater Push (Newton's 3rd)" "t" "Science")
+        (dict "u" "/learn/scale-of-the-universe.html" "e" "🌌" "n" "Scale of the Universe" "t" "Science")
+        (dict "u" "/learn/greenhouse-climate.html" "e" "🌡️" "n" "Greenhouse & Climate" "t" "Science")
+        (dict "u" "/learn/outbreak-simulator.html" "e" "🦠" "n" "Outbreak! Vaccines" "t" "Science")
+        (dict "u" "/learn/colour-light-lab.html" "e" "🎨" "n" "Colour & Light" "t" "Science")
+        (dict "u" "/learn/plate-boundaries.html" "e" "🌋" "n" "Plate Boundaries" "t" "Science")
+        (dict "u" "https://learnlattice.org/labs/" "e" "🧪" "n" "44 more labs on LearnLattice" "t" "Science")
         (dict "u" "/learn/particle-simulator.html" "e" "🧊" "n" "Particle Model" "t" "Science")
         (dict "u" "/learn/cell-explorer.html" "e" "🧫" "n" "Cell Explorer" "t" "Science")
         (dict "u" "/learn/forces-lab.html" "e" "🚀" "n" "Forces Lab" "t" "Science")

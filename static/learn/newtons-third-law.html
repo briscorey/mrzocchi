@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newton&#x27;s Third Law: Skater Push | Mr Zocchi Virtual Lab</title><meta name="description" content="Two skaters push off each other on ice. Explore equal and opposite forces and how mass changes speed.">
+<link rel="icon" href="/images/logo.svg"><style>
+@font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--ink:#1B1736;--paper:#FFF8EC;--card:#fff;--sun:#FFC83D;--coral:#FF4F6D;--grape:#7B5CFF;--sky:#2FA8FF;--mint:#14B89A;--tang:#FF8A3D;--muted:#5A5475;--c:#FF4F6D;
+--fd:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;--fb:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--fb);color:var(--ink);background:var(--paper) radial-gradient(rgba(27,23,54,.09) 1.5px,transparent 1.5px);background-size:22px 22px;min-height:100vh}
+h1,h2,h3{font-family:var(--fd);font-weight:800;letter-spacing:-.01em}
+button,select,input{font-family:inherit}
+.lab-head{display:flex;align-items:center;gap:1rem;padding:.6rem 1.2rem;background:var(--c);border-bottom:3px solid var(--ink)}
+.back{font-weight:700;font-size:.85rem;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:.3rem .8rem;box-shadow:2px 2px 0 var(--ink)}
+.lab-title{display:flex;align-items:center;gap:.7rem}
+.lab-emoji{font-size:1.7rem;width:50px;height:50px;display:grid;place-items:center;background:#fff;border:3px solid var(--ink);border-radius:50%;box-shadow:3px 3px 0 var(--ink)}
+.lab-title h1{font-size:1.55rem;line-height:1.05;color:var(--ink)}
+.lab-title p{font-weight:700;font-size:.8rem;opacity:.85}
+.head-right{margin-left:auto;display:flex;gap:.5rem}
+.pill{font-family:var(--fd);font-weight:800;font-size:.85rem;border:2px solid var(--ink);border-radius:999px;padding:.35rem .85rem;background:#fff;box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink);text-decoration:none}
+.pill:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.lab-main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:1rem;padding:1rem 1.2rem;max-width:1440px;margin:0 auto}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);padding:.9rem}
+.card h2{font-size:1.05rem;margin-bottom:.55rem}
+.stage{position:relative;padding:.6rem}
+.stage canvas{display:block;width:100%;height:auto;border-radius:12px;background:#fdfbff}
+.readouts{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.ro{font-family:var(--fd);font-weight:800;font-size:.95rem;padding:.3rem .75rem;border:2px solid var(--ink);border-radius:12px;background:#FFF0C2}
+.ro:nth-child(2){background:#D3F6EC}.ro:nth-child(3){background:#DAF0FF}.ro:nth-child(4){background:#FFDDE3}.ro:nth-child(5){background:#E9E3FF}
+.side{display:flex;flex-direction:column;gap:1rem}
+.ctl{margin-bottom:.65rem}
+.ctl label{display:flex;justify-content:space-between;font-weight:700;font-size:.88rem;margin-bottom:.2rem}
+.ctl label b{font-family:var(--fd)}
+.ctl input[type=range]{width:100%;accent-color:var(--c)}
+.ctl select{width:100%;padding:.35rem .5rem;border:2px solid var(--ink);border-radius:10px;background:#fff;font-weight:700}
+.seg{display:flex;flex-wrap:wrap;gap:.3rem}
+.seg button{flex:1;padding:.35rem .4rem;border:2px solid var(--ink);border-radius:10px;background:#fff;font-weight:700;font-size:.8rem;cursor:pointer}
+.seg button.on{background:var(--c);color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.btn{flex:1;font-family:var(--fd);font-weight:800;font-size:.92rem;padding:.5rem .6rem;border:2px solid var(--ink);border-radius:999px;background:var(--sun);box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(1px,1px);box-shadow:0 0 0 var(--ink)}
+.btn.go{background:var(--mint)}.btn.rec{background:var(--sky)}.btn.stop{background:var(--coral)}.btn.ghost{background:#fff}
+.tblwrap{max-height:170px;overflow:auto;border:2px solid var(--ink);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th{position:sticky;top:0;background:var(--c);font-family:var(--fd);text-align:left;padding:.3rem .4rem;border-bottom:2px solid var(--ink)}
+td{padding:.25rem .4rem;border-bottom:1px dashed #ccc}
+tr:nth-child(even) td{background:#FFF9F0}
+.empty td{color:var(--muted);font-style:italic}
+#gr{width:100%;height:auto;border:2px solid var(--ink);border-radius:10px;background:#fff}
+.task{max-width:1440px;margin:0 auto 1.5rem;width:calc(100% - 2.4rem)}
+.task-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:1rem}
+.task .q{font-family:var(--fd);font-weight:800;font-size:1.1rem;background:#FFF0C2;border:2px solid var(--ink);border-radius:12px;padding:.5rem .75rem;margin-bottom:.6rem}
+.task ol,.task ul{margin-left:1.3rem;line-height:1.55}
+.task li{margin:.15rem 0}
+.task .think{background:#E9E3FF;border:2px dashed var(--ink);border-radius:12px;padding:.6rem .8rem}
+.task .think h3{font-size:.95rem;margin-bottom:.3rem}
+.tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:.1rem .5rem;background:#fff;margin-right:.3rem}
+.note{font-size:.78rem;color:var(--muted);margin-top:.4rem}
+@media (max-width:1000px){.lab-main{grid-template-columns:1fr}.task-grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="lab-head">
+  <a class="back" href="/">← mrzocchi.com</a>
+  <div class="lab-title"><span class="lab-emoji">⛸️</span><div><h1>Newton&#x27;s Third Law: Skater Push</h1><p>Grade 6 Science · Forces &amp; Motion · Action and reaction</p></div></div>
+  <div class="head-right"><a class="pill" href="#task">🎯 Task</a></div>
+</header>
+<main class="lab-main">
+  <section class="card stage"><canvas id="cv" width="760" height="440"></canvas><div class="readouts" id="readouts"></div></section>
+  <aside class="side">
+    <div class="card"><h2>🎛️ Controls</h2>
+<div class="ctl"><label>Mass of skater A <b><span id="ma_v"></span> kg</b></label><input type="range" id="ma" min="30" max="90" step="10" value="50"></div>
+<div class="ctl"><label>Mass of skater B <b><span id="mb_v"></span> kg</b></label><input type="range" id="mb" min="30" max="90" step="10" value="30"></div>
+<div class="ctl"><label>Push force <b><span id="f_v"></span> N</b></label><input type="range" id="f" min="100" max="600" step="50" value="300"></div>
+<div class="btns"><button class="btn go" id="push">▶ Push!</button><button class="btn ghost" id="reset">↺ Reset</button></div></div>
+    <div class="card"><h2>📋 Results</h2><div class="tblwrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+      <div class="btns"><button class="btn rec" id="rec">➕ Record</button><button class="btn ghost" id="clr">🗑️ Clear</button><button class="btn ghost" id="csv">⬇ CSV</button></div></div>
+    <div class="card"><h2>📈 Graph</h2><canvas id="gr" width="360" height="190"></canvas></div>
+  </aside>
+</main>
+<section class="card task" id="task">
+  <h2>🎯 Your task</h2>
+  <div class="task-grid">
+    <div><p class="q">❓ When two skaters push off each other, how does the mass of skater B affect how fast each skater moves?</p>
+      <p><span class="tag">Change</span>Mass of skater B (kg) &nbsp; <span class="tag">Measure</span>Speed of each skater after the push (m/s) &nbsp; <span class="tag">Keep the same</span>Mass of skater A, push force, push time, smooth ice</p>
+      <ol style="margin-top:.5rem"><li>Set skater A to 50 kg and the push force to 300 N.</li><li>Set skater B to 30 kg and press ▶ Push!</li><li>Press ➕ Record, then repeat for B = 40, 50, 60, 70, 80 and 90 kg.</li><li>Look at the force arrows during the push: are they ever different sizes?</li></ol></div>
+    <div class="think"><h3>🤔 Think about it</h3><ul><li>Were the forces on A and B ever different? What does Newton&#x27;s third law say?</li><li>Why does the lighter skater move faster? Use Newton&#x27;s second law (F = m × a).</li><li>What happens to the speeds when both skaters have the same mass?</li><li>Where else do you see action–reaction pairs (swimming, rockets, walking)?</li></ul><p class="note">Simple model: the push lasts 0.3 s and the ice has very little friction.</p></div>
+  </div>
+</section>
+<script>
+const COLS = ["Mass A (kg)", "Mass B (kg)", "Force (N)", "Speed A (m/s)", "Speed B (m/s)"]; const GX = 1, GY = 4;
+
+const $ = s => document.querySelector(s);
+const PAL = ['#FFC83D','#FF4F6D','#14B89A','#2FA8FF','#7B5CFF','#FF8A3D'];
+const INK = '#1B1736';
+let ROWS = [];
+function fmt(v){ return (typeof v === 'number') ? Number.isInteger(v) ? String(v) : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toFixed(1) : v.toFixed(2)) : v; }
+function renderTable(){
+  const tb = $('#tbl tbody');
+  if (!ROWS.length){ tb.innerHTML = '<tr class="empty"><td colspan="'+COLS.length+'">No results yet — press ➕ Record.</td></tr>'; drawGraph(); return; }
+  tb.innerHTML = ROWS.map(r => '<tr>' + r.map(v => '<td>'+fmt(v)+'</td>').join('') + '</tr>').join('');
+  const w = $('.tblwrap'); w.scrollTop = w.scrollHeight;
+  drawGraph();
+}
+function record(vals){ ROWS.push(vals); renderTable(); }
+function readouts(items){ $('#readouts').innerHTML = items.map(([k,v]) => '<span class="ro">'+k+': '+v+'</span>').join(''); }
+function drawGraph(){
+  const c = $('#gr'), g = c.getContext('2d'), W = c.width, H = c.height, L = 46, B = 34, T = 14, R = 10;
+  g.clearRect(0,0,W,H); g.font = '11px system-ui'; g.fillStyle = INK; g.strokeStyle = INK;
+  g.lineWidth = 2; g.beginPath(); g.moveTo(L,T); g.lineTo(L,H-B); g.lineTo(W-R,H-B); g.stroke();
+  g.textAlign = 'center'; g.fillText(COLS[GX], (L+W-R)/2, H-6);
+  g.save(); g.translate(12,(T+H-B)/2); g.rotate(-Math.PI/2); g.fillText(COLS[GY],0,0); g.restore();
+  if (!ROWS.length) { g.fillStyle = '#999'; g.fillText('Your graph appears here', (L+W)/2, H/2); return; }
+  const ys = ROWS.map(r => +r[GY]); const ymax = Math.max(...ys, 0) * 1.15 || 1; const ymin = Math.min(0, ...ys) * 1.15;
+  const numeric = ROWS.every(r => typeof r[GX] === 'number');
+  const py = v => H-B - (v - ymin) / (ymax - ymin) * (H-B-T);
+  g.textAlign = 'right'; g.fillStyle = INK;
+  for (let i = 0; i <= 4; i++){ const v = ymin + (ymax-ymin)*i/4; g.fillText(fmt(+v.toFixed(2)), L-4, py(v)+4); g.strokeStyle='#eee'; g.lineWidth=1; g.beginPath(); g.moveTo(L,py(v)); g.lineTo(W-R,py(v)); g.stroke(); }
+  if (numeric){
+    const xs = ROWS.map(r => r[GX]); let xmin = Math.min(...xs), xmax = Math.max(...xs); if (xmin === xmax){ xmin -= 1; xmax += 1; }
+    const px = v => L + 10 + (v - xmin) / (xmax - xmin) * (W-R-L-20);
+    g.textAlign = 'center'; g.fillStyle = INK;
+    [xmin, (xmin+xmax)/2, xmax].forEach(v => g.fillText(fmt(+v.toFixed(2)), px(v), H-B+14));
+    const pts = ROWS.map(r => [px(r[GX]), py(+r[GY])]).sort((a,b) => a[0]-b[0]);
+    g.strokeStyle = PAL[4]; g.lineWidth = 2; g.beginPath(); pts.forEach((p,i) => i ? g.lineTo(p[0],p[1]) : g.moveTo(p[0],p[1])); g.stroke();
+    pts.forEach((p,i) => { g.fillStyle = PAL[i%6]; g.strokeStyle = INK; g.lineWidth = 1.5; g.beginPath(); g.arc(p[0],p[1],5,0,7); g.fill(); g.stroke(); });
+  } else {
+    const cats = [...new Set(ROWS.map(r => r[GX]))];
+    const avg = cats.map(cn => { const v = ROWS.filter(r => r[GX] === cn).map(r => +r[GY]); return v.reduce((a,b)=>a+b,0)/v.length; });
+    const bw = (W-R-L) / cats.length;
+    cats.forEach((cn,i) => { const x = L + i*bw + bw*.15, y = py(avg[i]);
+      g.fillStyle = PAL[i%6]; g.strokeStyle = INK; g.lineWidth = 2; g.fillRect(x, y, bw*.7, py(0)-y); g.strokeRect(x, y, bw*.7, py(0)-y);
+      g.fillStyle = INK; g.textAlign = 'center'; g.fillText(String(cn).slice(0,14), x + bw*.35, H-B+14); });
+    g.fillStyle = '#777'; g.textAlign = 'right'; g.fillText('bars = averages', W-R, T+8);
+  }
+}
+function csv(){
+  const txt = [COLS.join(',')].concat(ROWS.map(r => r.join(','))).join('\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], {type:'text/csv'})); a.download = document.title.split('|')[0].trim().replace(/\s+/g,'_') + '_results.csv'; a.click();
+}
+function seg(id, cb){ document.querySelectorAll('#'+id+' button').forEach(b => b.onclick = () => { document.querySelectorAll('#'+id+' button').forEach(x => x.classList.remove('on')); b.classList.add('on'); cb(b.dataset.v); }); }
+function rng(id, cb, f){ const el = $('#'+id), out = $('#'+id+'_v'); const up = () => { if (out) out.textContent = f ? f(+el.value) : el.value; cb(+el.value); }; el.oninput = up; up(); }
+window.addEventListener('DOMContentLoaded', () => {
+  $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => '<th>'+c+'</th>').join('') + '</tr>';
+  $('#clr').onclick = () => { ROWS = []; renderTable(); };
+  $('#csv').onclick = csv;
+  renderTable();
+});
+
+
+const cv = $('#cv'), g = cv.getContext('2d');
+let ma = 50, mb = 30, F = 300, phase = 'ready', t = 0, xa = 330, xb = 430, va = 0, vb = 0, last = 0, done = null;
+const PT = 0.3, SCALE = 40;
+rng('ma', v => { ma = v; reset(); }); rng('mb', v => { mb = v; reset(); }); rng('f', v => { F = v; reset(); });
+function reset(){ phase = 'ready'; t = 0; xa = 330; xb = 430; va = 0; vb = 0; done = null; }
+$('#reset').onclick = reset;
+$('#push').onclick = () => { reset(); phase = 'push'; };
+$('#rec').onclick = () => { if (!done) { alert('Press ▶ Push! first.'); return; } record([ma, mb, F, +done[0].toFixed(2), +done[1].toFixed(2)]); };
+function skater(x, m, col, label, flip){
+  const s = 0.6 + m / 120; const y = 300;
+  g.save(); g.translate(x, y); g.scale(flip ? -s : s, s);
+  g.fillStyle = col; g.strokeStyle = INK; g.lineWidth = 3;
+  g.beginPath(); g.arc(0, -120, 18, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.roundRect(-20, -100, 40, 60, 10); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(-10, -40); g.lineTo(-14, 0); g.moveTo(10, -40); g.lineTo(14, 0); g.stroke();
+  g.beginPath(); g.moveTo(18, -88); g.lineTo(46, -80); g.stroke();
+  g.fillStyle = '#ccc'; g.fillRect(-26, 2, 26, 5); g.fillRect(4, 2, 26, 5);
+  g.restore();
+  g.fillStyle = INK; g.font = 'bold 15px system-ui'; g.textAlign = 'center'; g.fillText(label + ' · ' + m + ' kg', x, 345);
+}
+function arrow(x, y, len, col){ g.strokeStyle = INK; g.fillStyle = col; g.lineWidth = 3; const d = Math.sign(len);
+  g.beginPath(); g.moveTo(x, y-9); g.lineTo(x+len-d*16, y-9); g.lineTo(x+len-d*16, y-18); g.lineTo(x+len, y); g.lineTo(x+len-d*16, y+18); g.lineTo(x+len-d*16, y+9); g.lineTo(x, y+9); g.closePath(); g.fill(); g.stroke(); }
+function step(now){
+  const dt = last ? Math.min((now - last) / 1000, 0.05) : 0; last = now;
+  if (phase === 'push'){ t += dt; va = -F * Math.min(t, PT) / ma; vb = F * Math.min(t, PT) / mb; if (t >= PT){ phase = 'glide'; done = [Math.abs(va), vb]; } }
+  if (phase === 'push' || phase === 'glide'){ xa += va * SCALE * dt; xb += vb * SCALE * dt; va *= 0.999; vb *= 0.999; if (phase === 'glide') t += dt; }
+  g.clearRect(0, 0, cv.width, cv.height);
+  const sky = g.createLinearGradient(0, 0, 0, 280); sky.addColorStop(0, '#DAF0FF'); sky.addColorStop(1, '#fff'); g.fillStyle = sky; g.fillRect(0, 0, cv.width, 300);
+  g.fillStyle = '#CFEFFF'; g.fillRect(0, 305, cv.width, 135); g.strokeStyle = '#9fd6f5'; g.lineWidth = 2;
+  for (let i = 0; i < 12; i++){ g.beginPath(); g.moveTo(i * 70 - 20, 330 + (i % 3) * 30); g.lineTo(i * 70 + 30, 330 + (i % 3) * 30); g.stroke(); }
+  xa = Math.max(50, xa); xb = Math.min(cv.width - 50, xb);
+  skater(xa, ma, '#FFC83D', 'A', true); skater(xb, mb, '#7B5CFF', 'B', false);
+  if (phase === 'glide' && (xa <= 50 || xb >= cv.width - 50)) { g.fillStyle = INK; g.font = 'bold 14px system-ui'; g.textAlign = 'center'; g.fillText('(skaters reached the edge of the rink)', cv.width / 2, 400); }
+  if (phase === 'push'){ const L = F / 5; arrow(xa + 10, 190, -L, '#FF4F6D'); arrow(xb - 10, 190, L, '#2FA8FF');
+    g.fillStyle = INK; g.font = 'bold 15px system-ui'; g.fillText(F + ' N on A', xa - L / 2, 165); g.fillText(F + ' N on B', xb + L / 2, 165); }
+  g.textAlign = 'left'; g.fillStyle = INK; g.font = 'bold 16px system-ui';
+  g.fillText(phase === 'ready' ? 'Press ▶ Push! to start' : phase === 'push' ? 'Pushing… equal and opposite forces!' : 'Gliding apart', 16, 28);
+  readouts([['Force on A', F + ' N ←'], ['Force on B', F + ' N →'], ['Speed A', (done ? done[0] : Math.abs(va)).toFixed(2) + ' m/s'], ['Speed B', (done ? done[1] : vb).toFixed(2) + ' m/s']]);
+  requestAnimationFrame(step);
+}
+requestAnimationFrame(step);
+
+</script>
+</body></html>

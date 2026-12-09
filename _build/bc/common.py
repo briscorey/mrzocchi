@@ -41,19 +41,24 @@ def term_tuple(t, grade):
 
 def enrich(u):
     g, n = u["grade"], u["num"]
-    u["code"] = f"G{g}_U{n}"
+    u.setdefault("subject", "Science")
+    math = u["subject"] == "Math"
+    u["subj"] = "Mathematics" if math else "Science"
+    u["code"] = f"G{g}M_U{n}" if math else f"G{g}_U{n}"
+    pre = f"G{g}_Math_U{n}" if math else f"G{g}_U{n}"
     u["color"] = GRADE_COL[g]
     for i, t in enumerate(u["topics"], 1):
         t["i"] = i
         t["terms_d"] = [term_tuple(x, g) for x in t["terms"]]
-        base = f"G{g}_U{n}_L{i}_{slugify(t['title'])}"
+        base = f"{pre}_L{i}_{slugify(t['title'])}"
         t["ws_file"] = f"/worksheets/bc/{base}_WS.pdf"
         t["ppt_file"] = f"/ppts/bc/{base}.pptx"
         t["blanks"] = re.findall(r"\[([^\]]+)\]", t["fill"])
-    u["full_ws"] = f"/worksheets/bc/G{g}_U{n}_{slugify(u['short'])}_Full_Revision_FILLABLE.pdf"
-    u["booklet"] = f"/worksheets/bc/G{g}_U{n}_{slugify(u['short'])}_Revision_Booklet.pdf"
-    u["rev_ppt"] = f"/ppts/bc/G{g}_U{n}_{slugify(u['short'])}_Full_Revision.pptx"
-    gs = u["short"].lower().replace(" & ", "-").replace(" ", "-").replace("'", "")
+    u["full_ws"] = f"/worksheets/bc/{pre}_{slugify(u['short'])}_Full_Revision_FILLABLE.pdf"
+    u["booklet"] = f"/worksheets/bc/{pre}_{slugify(u['short'])}_Revision_Booklet.pdf"
+    u["rev_ppt"] = f"/ppts/bc/{pre}_{slugify(u['short'])}_Full_Revision.pptx"
+    gs = u["short"].lower().replace(" & ", "-").replace(", ", "-").replace(" ", "-").replace("'", "")
+    gs = ("math-" + gs) if math else gs
     u["game_review"] = f"/games/review/bc-g{g}-{gs}.html"
     u["game_c4"] = f"/games/connect4/bc-g{g}-{gs}-c4.html"
     u["all_terms"] = [d for t in u["topics"] for d in t["terms_d"]]

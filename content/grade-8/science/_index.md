@@ -364,6 +364,7 @@ terms:
     question: How does temperature affect the rate at which catalase breaks down hydrogen peroxide?
     source: LearnLattice
     grades: Grade 8 · Grade 9
+  toolkit: []
 - name: Matter & Atoms
   emoji: ⚛️
   num: 2
@@ -665,6 +666,7 @@ terms:
     question: How does the temperature of water affect how quickly sugar dissolves?
     source: LearnLattice
     grades: Grade 6 · Grade 7
+  toolkit: []
 - name: Light & Waves
   emoji: 🌈
   num: 3
@@ -949,6 +951,7 @@ terms:
     question: How does the frequency of a tuning fork affect the period of its sound wave on an oscilloscope?
     source: LearnLattice
     grades: Grade 7 · Grade 8
+  toolkit: []
 - name: Plate Tectonics
   emoji: 🌋
   num: 4
@@ -1216,4 +1219,5 @@ terms:
   - q: What does 'Terrane' mean?
     a: A piece of crust with its own geological history that joined a continent.
   labs: []
+  toolkit: []
 ---

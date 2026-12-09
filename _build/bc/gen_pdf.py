@@ -100,7 +100,7 @@ class Doc:
     def footer(self):
         c = self.c
         c.setFont("Helvetica", 8); c.setFillColor(HexColor("#5A5475"))
-        c.drawString(M, 22, "mrzocchi.com  |  BC Science + IB MYP")
+        c.drawString(M, 22, "mrzocchi.com  |  BC curriculum + IB MYP")
         c.drawRightString(W - M, 22, f"Page {self.page}")
 
     def need(self, h):
@@ -267,7 +267,7 @@ def ws_short(d, shorts, letter="D", start=1, lines=3, starters=True):
 
 def topic_worksheet(u, t, path):
     title = f"Lesson {t['i']}: {t['title']}"
-    sub = f"Grade {u['grade']} Science  |  Unit {u['num']}: {u['short']}  |  Worksheet"
+    sub = f"Grade {u['grade']} {u['subj']}  |  Unit {u['num']}: {u['short']}  |  Worksheet"
     d = Doc(path, title, sub, u["color"])
     gh = 26 + 13 * len(t["goals"])
     d.box(gh, fill=SOFT[3])
@@ -292,7 +292,7 @@ def topic_worksheet(u, t, path):
 
 def full_revision(u, path):
     title = f"Unit {u['num']}: {u['name']} - Full Revision"
-    sub = f"Grade {u['grade']} Science  |  BC Big Idea + MYP Criteria A-D  |  Fillable"
+    sub = f"Grade {u['grade']} {u['subj']}  |  BC Big Idea + MYP Criteria A-D  |  Fillable"
     d = Doc(path, title, sub, u["color"])
     d.box(46, fill=SOFT[2])
     d.c.setFont("Helvetica-Bold", 10); d.c.setFillColor(INKC)
@@ -310,27 +310,38 @@ def full_revision(u, path):
     # C: short answers (Criterion A)
     sh = [t["short"][0] for t in u["topics"]]
     ws_short(d, sh, letter="C")
-    # D: Criterion B planning
-    inq = u["inquiry"]
-    d.section("D", "Plan an investigation (Criterion B)", "Use the scaffold to plan a fair test.")
-    d.para("Research question: " + inq["question"], font="Helvetica-Bold", size=10.5)
-    for lab, hint in [("Independent variable (what I change)", inq["iv"]), ("Dependent variable (what I measure)", inq["dv"]),
-                      ("Control variables (what I keep the same) - list three", inq["cv"]),
-                      ("Hypothesis: If ... then ... because ...", ""), ("Method: numbered steps, including safety", "")]:
-        d.para(lab + ":", font="Helvetica-Bold", size=10)
-        hh = 60 if lab.startswith("Method") else (36 if lab.startswith("Hyp") or lab.startswith("Control") else 18)
-        d.text_field(f"D {lab}", h=hh, multiline=hh > 18)
-    # E: Criterion D
-    d.section("E", "Science and society (Criterion D)", "Explain, give an example, and consider more than one point of view.")
-    d.para(u["impact"], font="Helvetica-Bold", size=10.5)
-    d.text_field("E Science and society answer", h=140, multiline=True)
+    if u["subject"] == "Math":
+        pt = u["pattern"]
+        d.section("D", "Investigate a pattern (Criterion B)", "Test cases, describe the pattern, write a general rule, then verify it.")
+        d.para(pt["task"], font="Helvetica-Bold", size=10.5)
+        for k, pr in enumerate(pt["prompts"], 1):
+            d.para(f"{k}. {pr}", size=10)
+            d.text_field(f"D{k} {pr}", h=48, multiline=True)
+        d.section("E", "Maths in real life (Criterion D)", "Identify the maths, solve it, then check if your answer makes sense in the real situation.")
+        d.para(u["impact"], font="Helvetica-Bold", size=10.5)
+        d.text_field("E Real-life maths answer", h=150, multiline=True)
+    else:
+        # D: Criterion B planning
+        inq = u["inquiry"]
+        d.section("D", "Plan an investigation (Criterion B)", "Use the scaffold to plan a fair test.")
+        d.para("Research question: " + inq["question"], font="Helvetica-Bold", size=10.5)
+        for lab, hint in [("Independent variable (what I change)", inq["iv"]), ("Dependent variable (what I measure)", inq["dv"]),
+                          ("Control variables (what I keep the same) - list three", inq["cv"]),
+                          ("Hypothesis: If ... then ... because ...", ""), ("Method: numbered steps, including safety", "")]:
+            d.para(lab + ":", font="Helvetica-Bold", size=10)
+            hh = 60 if lab.startswith("Method") else (36 if lab.startswith("Hyp") or lab.startswith("Control") else 18)
+            d.text_field(f"D {lab}", h=hh, multiline=hh > 18)
+        # E: Criterion D
+        d.section("E", "Science and society (Criterion D)", "Explain, give an example, and consider more than one point of view.")
+        d.para(u["impact"], font="Helvetica-Bold", size=10.5)
+        d.text_field("E Science and society answer", h=140, multiline=True)
     d.save()
 
 
 # ---------------- B/W printable booklet with answer key ----------------
 def booklet(u, path):
     title = f"{u['name']}"
-    sub = f"Grade {u['grade']} Science  |  Unit {u['num']} Revision Booklet"
+    sub = f"Grade {u['grade']} {u['subj']}  |  Unit {u['num']} Revision Booklet"
     d = Doc(path, title, sub, u["color"], bw=True, fillable=False)
     c = d.c
     d.para("BC Big Idea", font="Helvetica-Bold", size=12)
@@ -344,7 +355,8 @@ def booklet(u, path):
     d.para("Contents", font="Helvetica-Bold", size=13)
     for t in u["topics"]:
         d.para(f"Lesson {t['i']}:  {t['title']}  -  {t['desc']}", size=11, indent=12)
-    for lab in ["Key word glossary (with translations)", "Investigation planner (Criterion B)", "Science and society (Criterion D)", "Answer key"]:
+    labs_ = ["Key word glossary (with translations)", "Pattern investigation (Criterion B)", "Maths in real life (Criterion D)", "Answer key"] if u["subject"] == "Math" else ["Key word glossary (with translations)", "Investigation planner (Criterion B)", "Science and society (Criterion D)", "Answer key"]
+    for lab in labs_:
         d.para(lab, size=11, indent=12)
     d.y -= 6
     d.para("How to use this booklet: read the key ideas, cover them, then answer the questions from memory. Check your answers with the key at the back. Mark anything you got wrong and test yourself again in two days.", font="Helvetica-Oblique", size=10)
@@ -403,18 +415,30 @@ def booklet(u, path):
             c.drawString(x, yy, ln); yy -= 12
         d.y -= h
     # planner
-    d.new_page()
-    inq = u["inquiry"]
-    d.para("Investigation planner (Criterion B)", font="Helvetica-Bold", size=17, lead=22)
-    d.para("Research question: " + inq["question"], font="Helvetica-Bold", size=11)
-    for lab in ["Independent variable", "Dependent variable", "Control variables (three)", "Hypothesis: If ... then ... because ...", "Equipment", "Method (numbered steps)", "Safety"]:
-        d.para(lab + ":", font="Helvetica-Bold", size=10.5)
-        d.text_field("x", h=60 if lab.startswith("Method") else 40)
-    d.new_page()
-    d.para("Science and society (Criterion D)", font="Helvetica-Bold", size=17, lead=22)
-    d.para(u["impact"], size=11)
-    d.para("Plan: What is the science? | Who is affected and how? | One advantage | One disadvantage | My conclusion", font="Helvetica-Oblique", size=10)
-    d.text_field("x", h=420)
+    if u["subject"] == "Math":
+        d.new_page(); pt = u["pattern"]
+        d.para("Pattern investigation (Criterion B)", font="Helvetica-Bold", size=17, lead=22)
+        d.para(pt["task"], font="Helvetica-Bold", size=11)
+        for k, pr in enumerate(pt["prompts"], 1):
+            d.para(f"{k}. {pr}", size=10.5); d.text_field("x", h=70)
+        d.new_page()
+        d.para("Maths in real life (Criterion D)", font="Helvetica-Bold", size=17, lead=22)
+        d.para(u["impact"], size=11)
+        d.para("Plan: What maths do I need? | Solve it step by step | Does my answer make sense? | What would change if...?", font="Helvetica-Oblique", size=10)
+        d.text_field("x", h=420)
+    else:
+        d.new_page()
+        inq = u["inquiry"]
+        d.para("Investigation planner (Criterion B)", font="Helvetica-Bold", size=17, lead=22)
+        d.para("Research question: " + inq["question"], font="Helvetica-Bold", size=11)
+        for lab in ["Independent variable", "Dependent variable", "Control variables (three)", "Hypothesis: If ... then ... because ...", "Equipment", "Method (numbered steps)", "Safety"]:
+            d.para(lab + ":", font="Helvetica-Bold", size=10.5)
+            d.text_field("x", h=60 if lab.startswith("Method") else 40)
+        d.new_page()
+        d.para("Science and society (Criterion D)", font="Helvetica-Bold", size=17, lead=22)
+        d.para(u["impact"], size=11)
+        d.para("Plan: What is the science? | Who is affected and how? | One advantage | One disadvantage | My conclusion", font="Helvetica-Oblique", size=10)
+        d.text_field("x", h=420)
     # answer key
     d.new_page()
     d.para("Answer key", font="Helvetica-Bold", size=17, lead=22)
@@ -425,7 +449,11 @@ def booklet(u, path):
         for k, (q, a) in enumerate(t["short"]):
             d.para(f"3.{k+1} {a}", size=10, indent=8)
         d.y -= 6
-    inq = u["inquiry"]
-    d.para("Investigation planner (example)", font="Helvetica-Bold", size=11.5)
-    d.para(f"IV: {inq['iv']}. DV: {inq['dv']}. CVs: {inq['cv']}.", size=10, indent=8)
+    if u["subject"] != "Math":
+        inq = u["inquiry"]
+        d.para("Investigation planner (example)", font="Helvetica-Bold", size=11.5)
+        d.para(f"IV: {inq['iv']}. DV: {inq['dv']}. CVs: {inq['cv']}.", size=10, indent=8)
+    else:
+        d.para("Pattern investigation: hints", font="Helvetica-Bold", size=11.5)
+        d.para(u["pattern"].get("hint", ""), size=10, indent=8)
     d.save()

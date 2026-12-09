@@ -314,6 +314,7 @@ terms:
     question: How do plant and animal cells compare in size and structure under the microscope?
     source: LearnLattice
     grades: Grade 6 · Grade 8
+  toolkit: []
 - name: Mixtures
   emoji: 🧪
   num: 2
@@ -596,6 +597,7 @@ terms:
     question: How do the materials and order of filter layers affect how clear the filtered water is and how fast it flows?
     source: LearnLattice
     grades: Grade 7
+  toolkit: []
 - name: Forces & Motion
   emoji: 🚀
   num: 3
@@ -878,6 +880,7 @@ terms:
     question: How does the force on a spring affect its extension?
     source: LearnLattice
     grades: Grade 7 · Grade 8
+  toolkit: []
 - name: Space
   emoji: 🌌
   num: 4
@@ -1137,4 +1140,5 @@ terms:
     question: How does the mass of an object affect its weight on different worlds?
     source: LearnLattice
     grades: Grade 6 · Grade 7
+  toolkit: []
 ---

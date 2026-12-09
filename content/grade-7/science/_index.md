@@ -314,6 +314,7 @@ terms:
     question: How does the number of quadrats, and the way they are placed, affect an estimate of a daisy population?
     source: LearnLattice
     grades: Grade 7 · Grade 8
+  toolkit: []
 - name: Elements & Compounds
   emoji: ⚗️
   num: 2
@@ -596,6 +597,7 @@ terms:
     question: Which metal ions are present in the unknown samples X and Y?
     source: LearnLattice
     grades: Grade 8 · Grade 9
+  toolkit: []
 - name: Electricity & Magnetism
   emoji: ⚡
   num: 3
@@ -871,6 +873,7 @@ terms:
     question: How does the length of a constantan wire affect its resistance?
     source: LearnLattice
     grades: Grade 8 · Grade 9
+  toolkit: []
 - name: Earth & Climate
   emoji: 🌎
   num: 4
@@ -1130,4 +1133,5 @@ terms:
     question: Which material is the best insulator for a beaker of hot water?
     source: LearnLattice
     grades: Grade 7 · Grade 8
+  toolkit: []
 ---

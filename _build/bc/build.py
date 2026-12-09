@@ -9,33 +9,31 @@ OLD = f"{ROOT}/old"
 
 def save_old_and_criteria():
     os.makedirs(OLD, exist_ok=True)
-    for g in (6, 7, 8):
-        src = f"{SITE}/content/grade-{g}/science/_index.md"
-        dst = f"{OLD}/grade-{g}-science.md"
+    for g, sub in ((6, "science"), (7, "science"), (8, "science"), (6, "maths"), (7, "maths")):
+        src = f"{SITE}/content/grade-{g}/{sub}/_index.md"
+        dst = f"{OLD}/grade-{g}-{sub}.md"
         if not os.path.exists(dst):
             shutil.copy(src, dst)
 
 
-def old_fm(g):
-    txt = open(f"{OLD}/grade-{g}-science.md").read()
+def old_fm(g, sub="science"):
+    txt = open(f"{OLD}/grade-{g}-{sub}.md").read()
     return yaml.safe_load(txt.split("---")[1])
 
 
 def archive_old():
-    """Move resources used only by the old science pages into /archive and write an archive page."""
-    maths_refs = set()
-    for f in [f"{SITE}/content/grade-6/maths/_index.md", f"{SITE}/content/grade-7/maths/_index.md"]:
-        maths_refs |= set(re.findall(r"(/(?:ppts|worksheets|games)/[^\s'\"]+)", open(f).read()))
+    """Move resources used only by the old 2025-26 pages into /archive and write an archive page."""
     sections = []
-    for g in (6, 7, 8):
-        fm = old_fm(g)
-        sec = [f"## Grade {g} Science (2025–26 units)\n"]
+    for g, sub in ((6, "science"), (7, "science"), (8, "science"), (6, "maths"), (7, "maths")):
+        fm = old_fm(g, sub)
+        label = "Science" if sub == "science" else "Maths"
+        sec = [f"## Grade {g} {label} (2025–26 units)\n"]
         for t in fm.get("terms", []):
             items = []
             for key, lab in (("powerpoints", "Slides"), ("worksheets", "Worksheet"), ("games", "Game")):
                 for r in t.get(key, []) or []:
                     url = r["url"]
-                    if not url.startswith(("/ppts/", "/worksheets/", "/games/")) or url in maths_refs:
+                    if not url.startswith(("/ppts/", "/worksheets/", "/games/")) or "/bc/" in url or "/bc-" in url:
                         continue
                     src = SITE + "/static" + url
                     new = "/archive" + url
@@ -50,8 +48,8 @@ def archive_old():
         sections.append("\n".join(sec))
     os.makedirs(f"{SITE}/content/archive", exist_ok=True)
     open(f"{SITE}/content/archive/_index.md", "w").write(
-        "---\ntitle: Archive — 2025–26 Science Units\ndescription: Older Grade 6–8 Science resources from before the BC curriculum rebuild.\n---\n\n"
-        "These are the Science resources from the 2025–26 units. The current units follow the BC Science curriculum and are on each grade page.\n\n"
+        "---\ntitle: Archive — 2025–26 Units\ndescription: Older Grade 6–8 Science and Grade 6–7 Maths resources from before the BC curriculum rebuild.\n---\n\n"
+        "These are the resources from the 2025–26 units. The current units follow the BC curriculum and are on each grade page.\n\n"
         + "\n".join(sections))
 
 
@@ -76,8 +74,9 @@ def build_unit_files(u):
     gen_pdf.full_revision(u, st + u["full_ws"])
     gen_pdf.booklet(u, st + u["booklet"])
     gen_pptx.revision_deck(u, st + u["rev_ppt"])
-    crit = old_fm(u["grade"])["criteria"]
-    gen_practical.practical_sheet(u, [c for c in crit if c["letter"] == "C"][0]["levels"], st + gen_practical.practical_path(u))
+    if u["subject"] != "Math":
+        crit = old_fm(u["grade"])["criteria"]
+        gen_practical.practical_sheet(u, [c for c in crit if c["letter"] == "C"][0]["levels"], st + gen_practical.practical_path(u))
     qs = game_questions(u)
     make_game(st + "/archive/games/review/g6-chemistry.html" if os.path.exists(st + "/archive/games/review/g6-chemistry.html") else st + "/games/review/g6-chemistry.html",
               st + u["game_review"], f"{u['emoji']} Grade {u['grade']} {u['short']} Review", "", qs)
@@ -126,13 +125,14 @@ def term_block(u):
         powerpoints=[dict(name=t["title"], url=t["ppt_file"]) for t in u["topics"]] + [dict(name="📚 Full Revision (all lessons)", url=u["rev_ppt"])],
         worksheets=[dict(name="📖 Revision Booklet (print, with answers)", url=u["booklet"])] +
                    [dict(name=f"📝 L{t['i']} {t['title']}", url=t["ws_file"]) for t in u["topics"]] +
-                   [dict(name=f"🔬 Practical: {gen_practical.P[u['code']]['title']} (Criteria B & C)", url=gen_practical.practical_path(u)),
-                    dict(name="💻 Full Revision (Fillable, Criteria A–D)", url=u["full_ws"]), dict(name="🤖 Upload → Get Instant Feedback", url="/feedback/")],
+                   ([dict(name=f"🔬 Practical: {gen_practical.P[u['code']]['title']} (Criteria B & C)", url=gen_practical.practical_path(u))] if u["code"] in gen_practical.P else []) +
+                   [dict(name="💻 Full Revision (Fillable, Criteria A–D)", url=u["full_ws"]), dict(name="🤖 Upload → Get Instant Feedback", url="/feedback/")],
         games=[dict(name=f"{u['emoji']} {u['short']} Review", url=u["game_review"], embed=True, questions=len(game_questions(u))),
                dict(name=f"Join Dots — {u['short']}", url=u["game_c4"], embed=True, questions=len(game_questions(u)))],
         glossary=gloss,
         extensions=[dict(emoji=e, title=ti, type=ty, description=de) for e, ti, ty, de in u["extensions"]],
         tools=tools, quiz=quiz, labs=labs,
+        toolkit=[dict(name=n_, url=l_, icon=i_) for n_, l_, i_ in u.get('toolkit', [])],
     )
 
 
@@ -144,13 +144,23 @@ DESCS = {6: "Grade 6 Science (BC curriculum + IB MYP): body systems, everyday mi
          8: "Grade 8 Science (BC curriculum + IB MYP): cells and micro-organisms, kinetic molecular and atomic theory, light and electromagnetic radiation, and plate tectonics."}
 
 
-def write_page(g, units):
-    old = old_fm(g)
-    fm = dict(title=f"Grade {g} Science", description=DESCS[g], type="science", grade=str(g), subtitle=SUBTITLES[g],
+MDESCS = {6: "Grade 6 Mathematics (BC curriculum + IB MYP): number sense, fractions, decimals, ratios and percents, patterns and equations, geometry and measurement, transformations, data and probability.",
+          7: "Grade 7 Mathematics (BC curriculum + IB MYP): integers and decimals, fractions, ratios and percents, linear relations and equations, circles and volume, data and probability."}
+MSUBS = {6: "Number, fractions, patterns, measurement and probability — BC Mathematics 6.",
+         7: "Integers, percents, equations, circles and probability — BC Mathematics 7."}
+
+
+def write_page(g, units, sub="science"):
+    old = old_fm(g, sub)
+    if sub == "maths":
+        fm = dict(title=f"Grade {g} Mathematics", description=MDESCS[g], type="maths", grade=str(g), subtitle=MSUBS[g],
+                  curriculum="BC Mathematics " + str(g), criteria=old["criteria"], terms=[term_block(u) for u in units])
+    else:
+        fm = dict(title=f"Grade {g} Science", description=DESCS[g], type="science", grade=str(g), subtitle=SUBTITLES[g],
               curriculum="BC Science " + str(g), criteria=old["criteria"], terms=[term_block(u) for u in units])
     if not any(t["active"] for t in fm["terms"]): fm["terms"][0]["active"] = True
     out = "---\n" + yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=1000) + "---\n"
-    open(f"{SITE}/content/grade-{g}/science/_index.md", "w").write(out)
+    open(f"{SITE}/content/grade-{g}/{sub}/_index.md", "w").write(out)
 
 
 if __name__ == "__main__":
@@ -163,5 +173,7 @@ if __name__ == "__main__":
         if not only or u["code"] in only:
             build_unit_files(u); print("built", u["code"], flush=True)
     for g in (6, 7, 8):
-        us = [u for u in units if u["grade"] == g]
+        us = [u for u in units if u["grade"] == g and u["subject"] == "Science"]
         if us: write_page(g, us); print("page", g)
+        ms = [u for u in units if u["grade"] == g and u["subject"] == "Math"]
+        if ms: write_page(g, ms, "maths"); print("maths page", g)

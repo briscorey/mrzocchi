@@ -29,7 +29,7 @@ class Deck:
             w = SW / 6
             for i, c in enumerate(["#FF4F6D", "#FF8A3D", "#FFC83D", "#14B89A", "#2FA8FF", "#7B5CFF"]):
                 self.rect(s, i * w, SH - 0.14, w + 0.01, 0.14, c, line=False, shadow=False, shape=MSO_SHAPE.RECTANGLE)
-            self.text(s, 0.4, SH - 0.5, 8, 0.3, f"Grade {self.u['grade']} Science · Unit {self.u['num']}: {self.u['short']}", 11, color=rgb("#5A5475"))
+            self.text(s, 0.4, SH - 0.5, 8, 0.3, f"Grade {self.u['grade']} {self.u['subj']} · Unit {self.u['num']}: {self.u['short']}", 11, color=rgb("#5A5475"))
             self.text(s, SW - 2.4, SH - 0.5, 2, 0.3, "mrzocchi.com", 11, color=rgb("#5A5475"), align=PP_ALIGN.RIGHT)
         return s
 
@@ -118,7 +118,7 @@ def mcq_slides(d, q, opts, ai, ex, n):
 
 def lesson_deck(u, t, path):
     d = Deck(u)
-    title_slide(d, f"Unit {u['num']} · Lesson {t['i']}", t["title"], f"Grade {u['grade']} Science  ·  BC Big Idea: {u['big_idea']}", t["emoji"])
+    title_slide(d, f"Unit {u['num']} · Lesson {t['i']}", t["title"], f"Grade {u['grade']} {u['subj']}  ·  BC Big Idea: {u['big_idea']}", t["emoji"])
     # goals
     s = d.slide(); d.header(s, "Learning goals", "Today I can…", "🎯")
     for k, g in enumerate(t["goals"]):

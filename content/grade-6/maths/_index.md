@@ -1,9 +1,10 @@
 ---
 title: Grade 6 Mathematics
-description: Grade 6 MYP Mathematics — complete resources for all five terms including PowerPoints, worksheets, review games, vocabulary, interactive tools, and self-quizzes.
+description: 'Grade 6 Mathematics (BC curriculum + IB MYP): number sense, fractions, decimals, ratios and percents, patterns and equations, geometry and measurement, transformations, data and probability.'
 type: maths
 grade: '6'
-subtitle: Build your mathematical reasoning and problem-solving skills.
+subtitle: Number, fractions, patterns, measurement and probability — BC Mathematics 6.
+curriculum: BC Mathematics 6
 criteria:
 - letter: A
   name: Knowing and Understanding
@@ -57,1047 +58,1292 @@ terms:
 - name: Number Sense
   emoji: 🔢
   num: 1
-  unit_name: Number Sense — Place Value, Operations & Integers
+  active: false
+  unit_name: Number Sense — From Thousandths to Billions
   unit_tag: Number
-  unit_dates: August – October 2025
-  unit_description: We are building fluency with whole numbers, negative numbers, and the order of operations — the foundation for all future mathematics.
+  unit_dates: August – September 2026
+  big_idea: Number represents and describes quantity.
+  unit_description: We are learning place value from thousandths to billions, mental strategies for multiplication and division, the order of operations, and factors, multiples, primes, GCF and LCM.
   key_concept: Form
-  related_concepts: Representation, Simplification
-  global_context: Identities and Relationships
-  soi: The form in which we represent numbers determines how we understand and work with them.
+  related_concepts: Quantity, Representation
+  global_context: Scientific and technical innovation
+  soi: Understanding the size and structure of numbers helps us describe quantities in science, technology and everyday life.
+  journey:
+  - topic: 'Place Value: Thousandths to Billions'
+    desc: Read, write, compare and round
+    status: done
+  - topic: Mental Multiplication & Division
+    desc: Facts to 100 and smart strategies
+    status: done
+  - topic: Order of Operations
+    desc: Brackets, × ÷, + −
+    status: done
+  - topic: Factors, Multiples & Primes
+    desc: Divisibility and factor trees
+    status: done
+  - topic: GCF & LCM
+    desc: Greatest common factor and least common multiple
+    status: done
   powerpoints:
-  - name: Place Value & Number Systems
-    url: /ppts/G6_Math_T1_Place_Value.pptx
-  - name: Rounding & Estimation
-    url: /ppts/G6_Math_T1_Rounding.pptx
-  - name: Order of Operations (BIDMAS)
-    url: /ppts/G6_Math_T1_Order_Operations.pptx
-  - name: Negative Numbers
-    url: /ppts/G6_Math_T1_Negative_Numbers.pptx
+  - name: 'Place Value: Thousandths to Billions'
+    url: /ppts/bc/G6_Math_U1_L1_Place_Value_Thousandths_to_Billions.pptx
+  - name: Mental Multiplication & Division
+    url: /ppts/bc/G6_Math_U1_L2_Mental_Multiplication_Division.pptx
+  - name: Order of Operations
+    url: /ppts/bc/G6_Math_U1_L3_Order_of_Operations.pptx
   - name: Factors, Multiples & Primes
-    url: /ppts/G6_Math_T1_Factors_Multiples.pptx
-  - name: 📚 Full Revision (all topics)
-    url: /ppts/G6_Math_T1_Full_Revision.pptx
+    url: /ppts/bc/G6_Math_U1_L4_Factors_Multiples_Primes.pptx
+  - name: GCF & LCM
+    url: /ppts/bc/G6_Math_U1_L5_GCF_LCM.pptx
+  - name: 📚 Full Revision (all lessons)
+    url: /ppts/bc/G6_Math_U1_Number_Sense_Full_Revision.pptx
   worksheets:
-  - name: 📖 Revision Booklet
-    url: /worksheets/G6_T1_Number_Revision_Booklet.pdf
-  - name: 📝 Place Value
-    url: /worksheets/G6_T1_Number_Place_Value_WS.pdf
-  - name: 📝 Rounding & Estimation
-    url: /worksheets/G6_T1_Number_Rounding_WS.pdf
-  - name: 📝 BIDMAS
-    url: /worksheets/G6_T1_Number_BIDMAS_WS.pdf
-  - name: 📝 Negative Numbers
-    url: /worksheets/G6_T1_Number_Negative_Numbers_WS.pdf
-  - name: 📝 Factors & Multiples
-    url: /worksheets/G6_T1_Number_Factors_Multiples_WS.pdf
-  - name: 💻 Full Revision Worksheet (Fillable)
-    url: /worksheets/G6_T1_Number_Full_WS_FILLABLE.pdf
-  - name: 🤖 Upload Completed Worksheet → Get Instant Feedback
+  - name: 📖 Revision Booklet (print, with answers)
+    url: /worksheets/bc/G6_Math_U1_Number_Sense_Revision_Booklet.pdf
+  - name: '📝 L1 Place Value: Thousandths to Billions'
+    url: /worksheets/bc/G6_Math_U1_L1_Place_Value_Thousandths_to_Billions_WS.pdf
+  - name: 📝 L2 Mental Multiplication & Division
+    url: /worksheets/bc/G6_Math_U1_L2_Mental_Multiplication_Division_WS.pdf
+  - name: 📝 L3 Order of Operations
+    url: /worksheets/bc/G6_Math_U1_L3_Order_of_Operations_WS.pdf
+  - name: 📝 L4 Factors, Multiples & Primes
+    url: /worksheets/bc/G6_Math_U1_L4_Factors_Multiples_Primes_WS.pdf
+  - name: 📝 L5 GCF & LCM
+    url: /worksheets/bc/G6_Math_U1_L5_GCF_LCM_WS.pdf
+  - name: 💻 Full Revision (Fillable, Criteria A–D)
+    url: /worksheets/bc/G6_Math_U1_Number_Sense_Full_Revision_FILLABLE.pdf
+  - name: 🤖 Upload → Get Instant Feedback
     url: /feedback/
   games:
   - name: 🔢 Number Sense Review
-    url: /games/review/g6-number-sense.html
+    url: /games/review/bc-g6-math-number-sense.html
     embed: true
-    questions: 15
+    questions: 20
   - name: Join Dots — Number Sense
-    url: /games/connect4/g6-number-sense-c4.html
+    url: /games/connect4/bc-g6-math-number-sense-c4.html
     embed: true
-    questions: 15
-  videos:
-  - name: 🎬 How Big Is a Googol? (TED-Ed)
-    url: https://ed.ted.com/lessons/how-to-organize-sort-and-count-the-universe
-  - name: 🎬 Why Do We Use BIDMAS? (Numberphile)
-    url: https://www.youtube.com/watch?v=y9h1oqv21Vs
-  - name: 🎬 A Brief History of Negative Numbers (TED-Ed)
-    url: https://ed.ted.com/lessons/a-brief-history-of-numerical-systems-alessandra-king
-  - name: 🎬 The Sieve of Eratosthenes (TED-Ed)
-    url: https://ed.ted.com/lessons/the-sieve-of-eratosthenes
+    questions: 20
   glossary:
-  - topic: Place Value & Operations
+  - topic: '🏛️ Place Value: Thousandths to Billions'
     terms:
-    - term: Place Value
+    - term: Place value
+      emoji: 🏛️
       zh: 位值
-      emoji: 🔢
-      definition: The value of a digit based on its position in a number. e.g. the 5 in 3,500 represents 500.
-    - term: Integer
-      zh: 整数
-      emoji: 🔵
-      definition: Any whole number — positive, negative, or zero. e.g. −3, 0, 7.
-    - term: BIDMAS
-      zh: 运算顺序
-      emoji: 📋
-      definition: Brackets, Indices, Division, Multiplication, Addition, Subtraction — the order of operations.
-    - term: Index / Power
-      zh: 指数/幂
-      emoji: 📈
-      definition: A small number written above and to the right showing how many times to multiply. e.g. 2³ = 2×2×2 = 8.
-    - term: Estimate
-      zh: 估算
+      ko: 자릿값
+      definition: The value of a digit because of its position.
+    - term: Billion
+      emoji: 🌍
+      zh: 十亿
+      ko: 십억
+      definition: 'One thousand million: 1 000 000 000.'
+    - term: Thousandth
+      emoji: 🔬
+      zh: 千分之一
+      ko: 천분의 일
+      definition: 'One part of 1000 equal parts: 0.001.'
+    - term: Round
       emoji: 🎯
-      definition: An approximate answer found by rounding numbers before calculating.
-    - term: Factor
-      zh: 因数
-      emoji: 🔗
-      definition: A number that divides exactly into another number. e.g. factors of 12 are 1, 2, 3, 4, 6, 12.
-    - term: Multiple
-      zh: 倍数
+      zh: 四舍五入
+      ko: 반올림
+      definition: To change a number to a nearby, simpler value.
+  - topic: 🧠 Mental Multiplication & Division
+    terms:
+    - term: Product
       emoji: ✖️
-      definition: The result of multiplying a number by an integer. e.g. multiples of 3 are 3, 6, 9, 12...
-    - term: Prime Number
+      zh: 积
+      ko: 곱
+      definition: The answer to a multiplication.
+    - term: Quotient
+      emoji: ➗
+      zh: 商
+      ko: 몫
+      definition: The answer to a division.
+    - term: Fact family
+      emoji: 👪
+      zh: 运算家族
+      ko: 곱셈 나눗셈 가족
+      definition: Related multiplication and division facts.
+    - term: Strategy
+      emoji: 🧠
+      zh: 策略
+      ko: 전략
+      definition: A clever way to solve a problem.
+  - topic: 🧩 Order of Operations
+    terms:
+    - term: Order of operations
+      emoji: 🧩
+      zh: 运算顺序
+      ko: 연산 순서
+      definition: The agreed order for doing calculations.
+    - term: Brackets
+      emoji: ( )
+      zh: 括号
+      ko: 괄호
+      definition: Symbols that show what to calculate first.
+    - term: Expression
+      emoji: 🔣
+      zh: 算式
+      ko: 식
+      definition: Numbers and operations together, e.g. 4 + 6 × 2.
+    - term: Evaluate
+      emoji: ✅
+      zh: 计算
+      ko: 계산하다
+      definition: Work out the value.
+  - topic: 🌳 Factors, Multiples & Primes
+    terms:
+    - term: Factor
+      emoji: 🌳
+      zh: 因数
+      ko: 약수
+      definition: A number that divides another exactly.
+    - term: Multiple
+      emoji: 🔁
+      zh: 倍数
+      ko: 배수
+      definition: The result of multiplying a number by a whole number.
+    - term: Prime number
+      emoji: 💎
       zh: 质数
-      emoji: ⭐
-      definition: 'A number with exactly 2 factors: 1 and itself. e.g. 2, 3, 5, 7, 11, 13.'
-    - term: HCF
+      ko: 소수
+      definition: A number with exactly two factors, 1 and itself.
+    - term: Prime factorisation
+      emoji: 🌲
+      zh: 质因数分解
+      ko: 소인수분해
+      definition: Writing a number as a product of primes.
+  - topic: 🔗 GCF & LCM
+    terms:
+    - term: Greatest common factor
+      emoji: 🔗
       zh: 最大公因数
-      emoji: 🔝
-      definition: Highest Common Factor — the largest number that divides exactly into two or more numbers.
-    - term: LCM
+      ko: 최대공약수
+      definition: The largest factor shared by two or more numbers.
+    - term: Least common multiple
+      emoji: 🔁
       zh: 最小公倍数
-      emoji: 🔄
-      definition: Lowest Common Multiple — the smallest number that is a multiple of two or more numbers.
-    - term: Negative Number
-      zh: 负数
-      emoji: ➖
-      definition: A number less than zero, written with a minus sign. e.g. −5, −12.
-    - term: Absolute Value
-      zh: 绝对值
-      emoji: 📏
-      definition: The distance a number is from zero on the number line, ignoring the sign. |−7| = 7.
+      ko: 최소공배수
+      definition: The smallest multiple shared by two or more numbers.
+    - term: Common
+      emoji: 🤝
+      zh: 公共的
+      ko: 공통의
+      definition: Shared by two or more numbers.
+    - term: Venn diagram
+      emoji: ⭕
+      zh: 韦恩图
+      ko: 벤 다이어그램
+      definition: Overlapping circles that show what is shared.
+  extensions:
+  - emoji: 🔭
+    title: Big & Small Numbers
+    type: Research
+    description: Find 5 very large and 5 very small numbers in science (distance to stars, size of cells). Put them on a place-value chart.
+  - emoji: 💎
+    title: Prime Hunt
+    type: Challenge
+    description: Find all the prime numbers between 100 and 150 using divisibility rules.
+  - emoji: 🔁
+    title: Cicada Cycles
+    type: Investigation
+    description: Some cicadas appear every 13 or 17 years. Use LCM to explain why prime cycles may help them avoid predators.
   tools:
-  - emoji: 🧮
-    name: BIDMAS Step Calculator
-    source: Mr Zocchi
-    task: Enter any expression and see BIDMAS applied step by step.
-    embed_url: /tools/equation-solver.html
-  - name: Number Line Explorer
-    emoji: 📏
-    source: MathsBot
-    link_url: https://mathsbot.com/tools/numberLine
-    task: Explore positive and negative integers. Practise adding and subtracting by moving along the number line.
-  - name: Factor Game
-    emoji: 🎮
-    source: NCTM Illuminations
-    link_url: https://www.nctm.org/Classroom-Resources/Illuminations/Interactives/Factor-Game/
-    task: Play the Factor Game against the computer. Choose numbers strategically based on their factors.
-  - name: Desmos Scientific Calculator
-    emoji: 🔢
-    source: Desmos
-    link_url: https://www.desmos.com/scientific
-    task: Use this calculator for order of operations practice. Check your BIDMAS working.
+  - name: Arithmetic
+    emoji: 🧮
+    source: PhET Simulation
+    task: Practise multiplication and factoring with the game levels.
+    embed_url: https://phet.colorado.edu/sims/html/arithmetic/latest/arithmetic_all.html
+  - name: 'Number Line: Operations'
+    emoji: ↔️
+    source: PhET Simulation
+    task: Model operations on a number line.
+    embed_url: https://phet.colorado.edu/sims/html/number-line-operations/latest/number-line-operations_all.html
+  quiz:
+  - q: Write 6 030 400 015 in words.
+    a: Six billion thirty million four hundred thousand fifteen.
+  - q: 'Order from least to greatest: 0.36, 0.306, 0.4, 0.063.'
+    a: 0.063, 0.306, 0.36, 0.4.
+  - q: Canada's population is about 41 465 000. Round it to the nearest million and nearest hundred thousand.
+    a: 41 000 000; 41 500 000.
+  - q: Explain how to calculate 34 × 4 mentally.
+    a: Double 34 = 68, double again = 136.
+  - q: Use splitting to calculate 7 × 58.
+    a: 7 × 50 = 350, 7 × 8 = 56, total 406.
+  - q: Write the fact family for 6, 8 and 48.
+    a: 6 × 8 = 48, 8 × 6 = 48, 48 ÷ 6 = 8, 48 ÷ 8 = 6.
+  - q: Evaluate 50 − 4 × (3 + 7). Show each step.
+    a: 3 + 7 = 10; 4 × 10 = 40; 50 − 40 = 10.
+  - q: Add brackets to make 6 + 4 × 3 − 1 = 29 true.
+    a: (6 + 4) × 3 − 1 = 29.
+  - q: A student says 18 − 6 + 2 = 10. Explain the error.
+    a: 'Work left to right: 18 − 6 = 12, 12 + 2 = 14.'
+  - q: List all the factors of 48.
+    a: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.
+  - q: Draw a factor tree for 90 and write its prime factorisation.
+    a: 90 = 2 × 3 × 3 × 5.
+  - q: Explain why 1 is not a prime number.
+    a: A prime has exactly two different factors; 1 has only one factor.
+  - q: Find the GCF and LCM of 12 and 15. Show your method.
+    a: Factors → GCF 3; multiples → LCM 60.
+  - q: Two lights flash every 8 and 12 seconds. When do they flash together again?
+    a: LCM(8, 12) = 24 seconds.
+  - q: Explain how a Venn diagram of prime factors helps find the GCF.
+    a: The shared primes in the middle multiply to give the GCF.
+  - q: What does 'Place value' mean?
+    a: The value of a digit because of its position.
+  - q: What does 'Product' mean?
+    a: The answer to a multiplication.
+  - q: What does 'Order of operations' mean?
+    a: The agreed order for doing calculations.
+  - q: What does 'Factor' mean?
+    a: A number that divides another exactly.
+  - q: What does 'Greatest common factor' mean?
+    a: The largest factor shared by two or more numbers.
+  labs: []
   toolkit:
   - name: Desmos Scientific Calculator
     url: https://www.desmos.com/scientific
     icon: 🔢
-  - name: Multiplication Table
-    url: https://mathsbot.com/tools/timesTable
-    icon: ✖️
-  quiz:
-  - q: What is the value of the 4 in 45,209?
-    a: 40,000 — the 4 is in the ten-thousands place.
-  - q: Round 3,847 to the nearest hundred.
-    a: 3,800 — the tens digit is 4 (less than 5), so round down.
-  - q: 'Calculate: 6 + 2 × 5'
-    a: '16 — multiplication before addition: 2 × 5 = 10, then 6 + 10 = 16.'
-  - q: 'Calculate: (8 − 3)² + 1'
-    a: '26 — brackets first: 5, then index: 25, then add 1 = 26.'
-  - q: What is −4 + 9?
-    a: 5 — start at −4, move 9 to the right = 5.
-  - q: What is −6 − (−2)?
-    a: '−4 — subtracting a negative is adding: −6 + 2 = −4.'
-  - q: List all factors of 24.
-    a: 1, 2, 3, 4, 6, 8, 12, 24.
-  - q: Is 51 prime? Explain.
-    a: No — 51 = 3 × 17, so it has more than 2 factors.
-  - q: Find the HCF of 18 and 24.
-    a: '6 — factors of 18: 1,2,3,6,9,18. Factors of 24: 1,2,3,4,6,8,12,24. Largest common: 6.'
-  - q: Find the LCM of 6 and 8.
-    a: '24 — multiples of 6: 6,12,18,24. Multiples of 8: 8,16,24. Smallest common: 24.'
-  - q: What is 5³?
-    a: 125 — that's 5 × 5 × 5.
-  - q: Estimate 48 × 21 by rounding both numbers.
-    a: ≈ 50 × 20 = 1,000.
-  - q: 'Order from smallest: 3, −1, 0, −5, 2'
-    a: −5, −1, 0, 2, 3.
-  - q: A lift starts at floor 3, goes down 7 floors. What floor?
-    a: Floor −4 (3 − 7 = −4, four floors below ground).
-  - q: 'Common mistake: ''6 + 2 × 3 = 24.'' Explain the error.'
-    a: 'The student added first (6+2=8) then multiplied (8×3=24). BIDMAS says multiply first: 2×3=6, then 6+6=12.'
-  - q: Why is zero neither positive nor negative?
-    a: Zero is the boundary between positive and negative numbers. It has no direction — it's not above or below zero, it IS zero.
-  - q: Give a real-life example where negative numbers are useful.
-    a: Temperature (−5°C), bank overdraft (−$50), below sea level (−200m), lifts going underground (floor −2).
-  journey:
-  - topic: Place Value
-    desc: Read, write, and compare numbers up to millions
-    status: done
-  - topic: Rounding & Estimation
-    desc: Round numbers and estimate calculations
-    status: done
-  - topic: BIDMAS
-    desc: Apply the correct order of operations
-    status: current
-  - topic: Negative Numbers
-    desc: Add, subtract, and compare integers on a number line
-    status: upcoming
-  - topic: Factors, Multiples & Primes
-    desc: Find HCF, LCM, and identify prime numbers
-    status: upcoming
-  extensions:
-  - emoji: 🎯
-    title: Number Systems Around the World
-    type: Research Project
-    description: Research how ancient Chinese (rod numerals), Korean (Hangul numerals), and Roman number systems worked. Can you do basic addition in each system? Create a poster comparing them to our modern
-      system.
-  - emoji: 🛒
-    title: Nanjing Market Challenge
-    type: Real-World Maths
-    description: You have ¥200 to buy ingredients for dinner for 4 people at a Nanjing market. Plan a meal, estimate costs, and calculate change. Include multiplication and division in your working. Present
-      your menu and budget.
-  - emoji: 🧮
-    title: The 24 Game
-    type: Number Puzzle
-    description: Using exactly 4 numbers and any operations (+, −, ×, ÷), make the answer 24. Start with easy sets (1, 2, 3, 4) then try harder ones (3, 3, 8, 8). Create 5 of your own puzzles for classmates
-      to solve.
-- name: Fractions & Decimals
+  - name: Factor Tree Tool (MathsBot)
+    url: https://mathsbot.com/tools/factorTree
+    icon: 🌳
+- name: Fractions, Decimals & Percents
   emoji: 🍕
   num: 2
-  unit_name: Fractions, Decimals & Percentages
+  active: false
+  unit_name: Fractions, Decimals, Ratios & Percents — Parts of a Whole
   unit_tag: Number
-  unit_dates: October – December 2025
-  unit_description: We are learning to work fluently with fractions, decimals, and percentages — converting between forms and applying the four operations.
+  unit_dates: October – November 2026
+  big_idea: Mixed numbers and decimal numbers represent quantities that can be decomposed into parts and wholes.
+  unit_description: We are learning to work with improper fractions and mixed numbers, multiply and divide decimals, understand ratios, and use whole-number percents for discounts and budgeting.
   key_concept: Relationships
-  related_concepts: Equivalence, Representation
-  global_context: Identities and Relationships
-  soi: Understanding the relationships between fractions, decimals, and percentages allows us to represent and compare quantities in different ways.
+  related_concepts: Equivalence, Quantity
+  global_context: Fairness and development
+  soi: Representing parts and wholes in different forms helps people share fairly and make smart money decisions.
+  journey:
+  - topic: Improper Fractions & Mixed Numbers
+    desc: Convert, compare and order
+    status: done
+  - topic: Multiplying & Dividing Decimals
+    desc: Using place value and estimation
+    status: done
+  - topic: Introduction to Ratios
+    desc: Part-to-part and part-to-whole
+    status: done
+  - topic: Percents
+    desc: Percents as parts of 100
+    status: done
+  - topic: Discounts & Budgeting
+    desc: Financial literacy
+    status: done
   powerpoints:
-  - name: Understanding Fractions
-    url: /ppts/G6_Math_T2_Fraction_Basics.pptx
-  - name: Equivalent Fractions & Simplifying
-    url: /ppts/G6_Math_T2_Equivalent_Fractions.pptx
-  - name: Adding & Subtracting Fractions
-    url: /ppts/G6_Math_T2_Add_Sub_Fractions.pptx
-  - name: Multiplying & Dividing Fractions
-    url: /ppts/G6_Math_T2_Multiply_Divide_Fractions.pptx
-  - name: Decimals & Percentages
-    url: /ppts/G6_Math_T2_Decimals_Percentages.pptx
-  - name: 📚 Full Revision (all topics)
-    url: /ppts/G6_Math_T2_Full_Revision.pptx
+  - name: Improper Fractions & Mixed Numbers
+    url: /ppts/bc/G6_Math_U2_L1_Improper_Fractions_Mixed_Numbers.pptx
+  - name: Multiplying & Dividing Decimals
+    url: /ppts/bc/G6_Math_U2_L2_Multiplying_Dividing_Decimals.pptx
+  - name: Introduction to Ratios
+    url: /ppts/bc/G6_Math_U2_L3_Introduction_to_Ratios.pptx
+  - name: Percents
+    url: /ppts/bc/G6_Math_U2_L4_Percents.pptx
+  - name: Discounts & Budgeting
+    url: /ppts/bc/G6_Math_U2_L5_Discounts_Budgeting.pptx
+  - name: 📚 Full Revision (all lessons)
+    url: /ppts/bc/G6_Math_U2_Fractions_Decimals_Percents_Full_Revision.pptx
   worksheets:
-  - name: 📖 Revision Booklet
-    url: /worksheets/G6_T2_Fractions_Revision_Booklet.pdf
-  - name: 📝 Understanding Fractions
-    url: /worksheets/G6_T2_Fractions_Basics_WS.pdf
-  - name: 📝 Equivalent Fractions
-    url: /worksheets/G6_T2_Fractions_Equivalent_WS.pdf
-  - name: 📝 Adding & Subtracting Fractions
-    url: /worksheets/G6_T2_Fractions_Add_Sub_WS.pdf
-  - name: 📝 Multiplying & Dividing Fractions
-    url: /worksheets/G6_T2_Fractions_Multiply_Divide_WS.pdf
-  - name: 📝 Decimals & Percentages
-    url: /worksheets/G6_T2_Fractions_Decimals_Percent_WS.pdf
-  - name: 💻 Full Revision Worksheet (Fillable)
-    url: /worksheets/G6_T2_Fractions_Full_WS_FILLABLE.pdf
-  - name: 🤖 Upload Completed Worksheet → Get Instant Feedback
+  - name: 📖 Revision Booklet (print, with answers)
+    url: /worksheets/bc/G6_Math_U2_Fractions_Decimals_Percents_Revision_Booklet.pdf
+  - name: 📝 L1 Improper Fractions & Mixed Numbers
+    url: /worksheets/bc/G6_Math_U2_L1_Improper_Fractions_Mixed_Numbers_WS.pdf
+  - name: 📝 L2 Multiplying & Dividing Decimals
+    url: /worksheets/bc/G6_Math_U2_L2_Multiplying_Dividing_Decimals_WS.pdf
+  - name: 📝 L3 Introduction to Ratios
+    url: /worksheets/bc/G6_Math_U2_L3_Introduction_to_Ratios_WS.pdf
+  - name: 📝 L4 Percents
+    url: /worksheets/bc/G6_Math_U2_L4_Percents_WS.pdf
+  - name: 📝 L5 Discounts & Budgeting
+    url: /worksheets/bc/G6_Math_U2_L5_Discounts_Budgeting_WS.pdf
+  - name: 💻 Full Revision (Fillable, Criteria A–D)
+    url: /worksheets/bc/G6_Math_U2_Fractions_Decimals_Percents_Full_Revision_FILLABLE.pdf
+  - name: 🤖 Upload → Get Instant Feedback
     url: /feedback/
   games:
-  - name: 🍕 Fractions & Decimals Review
-    url: /games/review/g6-fractions.html
+  - name: 🍕 Fractions, Decimals & Percents Review
+    url: /games/review/bc-g6-math-fractions-decimals-percents.html
     embed: true
-    questions: 15
-  - name: Join Dots — Fractions & Decimals
-    url: /games/connect4/g6-fractions-and-decimals-c4.html
+    questions: 20
+  - name: Join Dots — Fractions, Decimals & Percents
+    url: /games/connect4/bc-g6-math-fractions-decimals-percents-c4.html
     embed: true
-    questions: 15
-  videos:
-  - name: 🎬 How to Order Fractions (TED-Ed)
-    url: https://ed.ted.com/lessons/how-to-order-fractions
-  - name: 🎬 Percentages Explained (TED-Ed)
-    url: https://ed.ted.com/lessons/how-to-think-about-percentages
-  - name: 🎬 The Magic of Decimals (Numberphile)
-    url: https://www.youtube.com/watch?v=XFDM1ip5HdU
-  - name: 🎬 Fractions Are About Comparing (TED-Ed)
-    url: https://ed.ted.com/lessons/a-different-way-to-visualize-rhythm-john-varney
-  - name: 🎬 Fractions, Decimals and Percentages (Math Antics)
-    url: https://www.youtube.com/watch?v=MrRe2AmN89I
+    questions: 20
   glossary:
-  - topic: Fractions
+  - topic: 🍕 Improper Fractions & Mixed Numbers
     terms:
-    - term: Fraction
-      zh: 分数
+    - term: Improper fraction
       emoji: 🍕
-      definition: A number representing part of a whole, written as numerator/denominator. e.g. 3/4.
-    - term: Numerator
-      zh: 分子
-      emoji: ⬆️
-      definition: The top number in a fraction — how many parts you have.
-    - term: Denominator
-      zh: 分母
-      emoji: ⬇️
-      definition: The bottom number in a fraction — how many equal parts the whole is divided into.
-    - term: Equivalent Fractions
-      zh: 等值分数
-      emoji: 🟰
-      definition: Fractions that look different but have the same value. e.g. 1/2 = 2/4 = 3/6.
-    - term: Simplify
-      zh: 化简
-      emoji: ✂️
-      definition: Divide numerator and denominator by their HCF to make the fraction as simple as possible.
-    - term: Improper Fraction
       zh: 假分数
-      emoji: 📈
-      definition: A fraction where the numerator is larger than the denominator. e.g. 7/4.
-    - term: Mixed Number
+      ko: 가분수
+      definition: A fraction with the numerator greater than or equal to the denominator.
+    - term: Mixed number
+      emoji: ➕
       zh: 带分数
-      emoji: 🔀
-      definition: A whole number and a fraction combined. e.g. 1¾.
-    - term: LCD
-      zh: 最小公分母
-      emoji: 🔗
-      definition: Lowest Common Denominator — the smallest denominator shared by two fractions. Needed for adding/subtracting.
-    - term: Reciprocal
-      zh: 倒数
-      emoji: 🔄
-      definition: A fraction flipped upside down. The reciprocal of 3/4 is 4/3. Used in division (Keep-Change-Flip).
-  - topic: Decimals & Percentages
+      ko: 대분수
+      definition: A whole number and a fraction, like 2 1/3.
+    - term: Numerator
+      emoji: ⬆️
+      zh: 分子
+      ko: 분자
+      definition: The top number of a fraction.
+    - term: Denominator
+      emoji: ⬇️
+      zh: 分母
+      ko: 분모
+      definition: 'The bottom number: how many equal parts in a whole.'
+  - topic: 🔟 Multiplying & Dividing Decimals
     terms:
     - term: Decimal
+      emoji: 🔟
       zh: 小数
-      emoji: 🔹
-      definition: A number using a decimal point to show values less than one. e.g. 0.75 = three quarters.
-    - term: Percentage
-      zh: 百分比
+      ko: 소수
+      definition: A number with a decimal point showing parts of a whole.
+    - term: Tenth
+      emoji: 1️⃣
+      zh: 十分位
+      ko: 소수 첫째 자리
+      definition: 'One part of 10 equal parts: 0.1.'
+    - term: Estimate
+      emoji: 🎯
+      zh: 估算
+      ko: 어림하다
+      definition: Find an approximate answer.
+    - term: Dividend
+      emoji: 📦
+      zh: 被除数
+      ko: 피제수
+      definition: The number being divided.
+  - topic: ⚖️ Introduction to Ratios
+    terms:
+    - term: Ratio
+      emoji: ⚖️
+      zh: 比
+      ko: 비
+      definition: A comparison of two quantities.
+    - term: Part-to-part
+      emoji: 🧩
+      zh: 部分与部分
+      ko: 부분 대 부분
+      definition: A ratio comparing one part with another part.
+    - term: Part-to-whole
+      emoji: 🍰
+      zh: 部分与整体
+      ko: 부분 대 전체
+      definition: A ratio comparing one part with the whole.
+    - term: Equivalent ratio
+      emoji: 🔁
+      zh: 等比
+      ko: 같은 비
+      definition: Ratios that show the same comparison, like 2:3 and 4:6.
+  - topic: 💯 Percents
+    terms:
+    - term: Percent
       emoji: 💯
-      definition: A number out of 100. 'Per cent' means 'out of 100'. e.g. 75% = 75/100 = 0.75.
-    - term: Convert
-      zh: 转换
-      emoji: 🔄
-      definition: 'Change from one form to another: fraction ↔ decimal ↔ percentage.'
+      zh: 百分比
+      ko: 퍼센트
+      definition: A number out of 100, shown with %.
+    - term: Benchmark
+      emoji: 🎯
+      zh: 基准
+      ko: 기준값
+      definition: A friendly number like 10%, 25% or 50%.
+    - term: Whole
+      emoji: 🔵
+      zh: 整体
+      ko: 전체
+      definition: The total amount, 100%.
+    - term: 10 × 10 grid
+      emoji: 🟩
+      zh: 百格图
+      ko: 백 칸 격자
+      definition: A grid of 100 squares used to show percents.
+  - topic: 🏷️ Discounts & Budgeting
+    terms:
+    - term: Discount
+      emoji: 🏷️
+      zh: 折扣
+      ko: 할인
+      definition: An amount taken off the original price.
+    - term: Budget
+      emoji: 📒
+      zh: 预算
+      ko: 예산
+      definition: A plan for how to earn, spend and save money.
+    - term: Income
+      emoji: 💵
+      zh: 收入
+      ko: 수입
+      definition: Money that comes in.
+    - term: Expense
+      emoji: 🧾
+      zh: 支出
+      ko: 지출
+      definition: Money that is spent.
+  extensions:
+  - emoji: 🍪
+    title: Recipe Scaler
+    type: Real life
+    description: Take a family recipe and scale it for 3 people and for 30 people using ratios.
+  - emoji: 🛍️
+    title: Flyer Detective
+    type: Investigation
+    description: Collect sale flyers. Which shop has the biggest real saving on the same product?
+  - emoji: 🐷
+    title: Savings Plan
+    type: Project
+    description: Plan how to save for something you want in 3 months. Track your progress weekly.
   tools:
-  - emoji: 🍕
-    name: Fraction Visualizer
-    source: Mr Zocchi
-    task: See fractions on a fraction wall. Add, subtract, multiply, divide with visual feedback.
-    embed_url: /tools/fraction-visualizer.html
-  - name: Fraction Wall
-    emoji: 🧱
-    source: MathsBot
-    link_url: https://mathsbot.com/tools/fractionWall
-    task: Explore equivalent fractions visually. See how 1/2 = 2/4 = 3/6 by comparing the bars.
-  - name: Fractions Intro
+  - name: 'Fractions: Mixed Numbers'
     emoji: 🍕
     source: PhET Simulation
-    embed_url: https://phet.colorado.edu/sims/html/fractions-intro/latest/fractions-intro_all.html
-    task: Build fractions using shapes and number lines. See how fractions relate to division.
-  - name: Desmos Scientific Calculator
-    emoji: 🔢
-    source: Desmos
-    link_url: https://www.desmos.com/scientific
-    task: Use for converting between fractions, decimals, and percentages.
-  toolkit:
-  - name: Desmos Scientific Calculator
-    url: https://www.desmos.com/scientific
-    icon: 🔢
-  - name: Fraction Wall
-    url: https://mathsbot.com/tools/fractionWall
-    icon: 🧱
+    task: Build mixed numbers and improper fractions with shapes.
+    embed_url: https://phet.colorado.edu/sims/html/fractions-mixed-numbers/latest/fractions-mixed-numbers_all.html
+  - name: Ratio and Proportion
+    emoji: ⚖️
+    source: PhET Simulation
+    task: Move your hands to show a ratio. When is it 'in proportion'?
+    embed_url: https://phet.colorado.edu/sims/html/ratio-and-proportion/latest/ratio-and-proportion_all.html
+  - name: Fraction Visualiser
+    emoji: 🥧
+    source: Mr Zocchi Tool
+    task: See fractions as shapes and on a number line.
+    link_url: /tools/fraction-visualizer.html
+  - name: Ratio Splitter
+    emoji: 🍕
+    source: Mr Zocchi Lab
+    task: Share amounts in a ratio.
+    link_url: /learn/ratio-splitter.html
   quiz:
-  - q: Simplify 12/18.
-    a: '2/3 — divide both by HCF (6): 12÷6=2, 18÷6=3.'
-  - q: Convert 3/4 to a decimal.
-    a: 0.75 — divide 3 by 4.
-  - q: Convert 0.4 to a fraction in simplest form.
-    a: 2/5 — 0.4 = 4/10 = 2/5.
-  - q: Convert 60% to a fraction.
-    a: 3/5 — 60/100 = 3/5.
-  - q: 'Calculate: 2/5 + 1/3'
-    a: '11/15 — LCD is 15: 6/15 + 5/15 = 11/15.'
-  - q: 'Calculate: 7/8 − 1/4'
-    a: '5/8 — convert 1/4 to 2/8: 7/8 − 2/8 = 5/8.'
-  - q: 'Calculate: 3/4 × 2/5'
-    a: 6/20 = 3/10 — multiply across then simplify.
-  - q: 'Calculate: 2/3 ÷ 4/5'
-    a: '10/12 = 5/6 — Keep-Change-Flip: 2/3 × 5/4 = 10/12 = 5/6.'
-  - q: What is 1/3 of 45?
-    a: '15 — ''of'' means multiply: 45 ÷ 3 = 15.'
-  - q: Convert 2¾ to an improper fraction.
-    a: 11/4 — 2 × 4 = 8, then 8 + 3 = 11. So 11/4.
-  - q: 'Which is larger: 3/7 or 5/12?'
-    a: '3/7 — convert to same denominator (84): 36/84 vs 35/84.'
-  - q: What is 15% of 80?
-    a: 12 — 10% is 8, 5% is 4, so 15% = 8 + 4 = 12.
-  - q: A shirt costs $40. It's 25% off. What is the sale price?
-    a: $30 — discount = 25% of 40 = $10. Sale price = 40 − 10 = $30.
-  - q: Explain the 'Keep-Change-Flip' rule.
-    a: 'To divide fractions: Keep the first fraction, Change ÷ to ×, Flip the second fraction. Then multiply across.'
-  - q: 'Common mistake: ''1/3 + 1/4 = 2/7.'' Explain the error.'
-    a: 'You CANNOT add numerators and denominators separately. You need a common denominator first: 4/12 + 3/12 = 7/12.'
-  - q: Explain why dividing by a fraction makes a number bigger.
-    a: '''How many halves fit in 3?'' → 6. Dividing by 1/2 is the same as multiplying by 2. The smaller the fraction you divide by, the bigger the answer.'
-  - q: A pizza has 8 slices. You eat 3/8. Your friend eats 25% of the pizza. Who ate more?
-    a: 'You: 3/8 = 0.375 = 37.5%. Friend: 25%. You ate more.'
-  journey:
-  - topic: Understanding Fractions
-    desc: Identify, compare, and simplify fractions
-    status: done
-  - topic: Adding & Subtracting
-    desc: Add and subtract fractions with different denominators
-    status: done
-  - topic: Multiplying & Dividing
-    desc: Multiply and divide fractions using Keep-Change-Flip
-    status: current
-  - topic: Decimals
-    desc: Convert between fractions, decimals, and percentages
-    status: upcoming
-  - topic: Percentage Problems
-    desc: Find percentages of amounts and apply to real-world contexts
-    status: upcoming
-  extensions:
-  - emoji: 🍕
-    title: Fraction Feast
-    type: Real-World Investigation
-    description: Visit a restaurant menu (real or online) from Nanjing, Seoul, or Berlin. If you split dishes equally between different group sizes, what fraction does each person get? Calculate for groups
-      of 2, 3, 4, and 6.
-  - emoji: 📊
-    title: Percentage Detective
-    type: Data Collection
-    description: Walk around NIS or a shopping area. Find 10 real-world uses of percentages (discounts, battery levels, test scores, weather forecasts). Photograph each one and explain what the percentage
-      means in context.
-  - emoji: 🎲
-    title: FDP Card Game
-    type: Game Design
-    description: Design a card matching game where players match equivalent fractions, decimals, and percentages (e.g. 1/4 = 0.25 = 25%). Make at least 20 sets. Test it with a partner.
-- name: Geometry
-  emoji: 📐
+  - q: Convert 17/5 to a mixed number and 4 3/8 to an improper fraction.
+    a: 3 2/5; 35/8.
+  - q: 'Order from least to greatest: 5/3, 1 1/2, 7/6, 2.'
+    a: 7/6, 1 1/2, 5/3, 2.
+  - q: Explain why 6/6 equals 1.
+    a: 6 out of 6 equal parts is the whole thing.
+  - q: Calculate 3.25 × 4 and explain how you placed the decimal point.
+    a: 13.00 = 13; 325 hundredths × 4 = 1300 hundredths.
+  - q: Share $22.80 equally among 4 friends. How much each?
+    a: $5.70.
+  - q: Explain why 6 ÷ 10 = 0.6.
+    a: Each digit moves one place to the right; 6 ones become 6 tenths.
+  - q: A bag has 4 green and 6 yellow sweets. Write two part-to-part and one part-to-whole ratio.
+    a: 4:6 (green:yellow), 6:4 (yellow:green), 4:10 (green:all).
+  - q: 'Lemonade uses 1 cup juice : 4 cups water. How much water for 3 cups juice?'
+    a: 12 cups.
+  - q: Explain why 2:3 and 3:2 are different.
+    a: Order matters; the first number is the first quantity named.
+  - q: Shade 45% of a 10 × 10 grid and write it as a fraction and a decimal.
+    a: 45 squares; 45/100 = 9/20; 0.45.
+  - q: Explain how to find 15% of 60 mentally.
+    a: 10% = 6, 5% = 3, total 9.
+  - q: 'A class of 30 students: 60% walk to school. How many walk?'
+    a: 18 students.
+  - q: A $120 scooter is on sale for 25% off. Find the discount and the sale price.
+    a: $30 off; $90.
+  - q: Make a budget for $20 of weekly allowance with at least one saving goal.
+    a: Answers vary; must total $20 with needs, wants and savings.
+  - q: Explain why comparing unit price or final price is smarter than comparing percent alone.
+    a: A higher percent off a more expensive item may still cost more.
+  - q: What does 'Improper fraction' mean?
+    a: A fraction with the numerator greater than or equal to the denominator.
+  - q: What does 'Decimal' mean?
+    a: A number with a decimal point showing parts of a whole.
+  - q: What does 'Ratio' mean?
+    a: A comparison of two quantities.
+  - q: What does 'Percent' mean?
+    a: A number out of 100, shown with %.
+  - q: What does 'Discount' mean?
+    a: An amount taken off the original price.
+  labs: []
+  toolkit:
+  - name: Fractions Worksheet Generator (LearnLattice)
+    url: https://learnlattice.org/worksheets/number/fractions/
+    icon: 🍕
+  - name: Percentages Worksheet Generator (LearnLattice)
+    url: https://learnlattice.org/worksheets/number/percentages/
+    icon: 💯
+  - name: Ratio Worksheet Generator (LearnLattice)
+    url: https://learnlattice.org/worksheets/number/ratio/
+    icon: ⚖️
+- name: Patterns & Equations
+  emoji: 📈
   num: 3
   active: true
-  unit_name: Geometry — Volume & Capacity
-  unit_tag: Measurement & Geometry
-  unit_dates: March – April 2026
-  unit_description: We are learning to calculate perimeter, area, surface area, and volume, and to convert between volume and capacity.
+  unit_name: Patterns & Equations — Finding Rules and Balancing
+  unit_tag: Patterns & Algebra
+  unit_dates: December 2026 – January 2027
+  big_idea: We use patterns to represent identified regularities and to make generalizations.
+  unit_description: We are learning to describe increasing and decreasing patterns, write pattern rules with variables, show relationships in tables and line graphs, and solve one-step equations using a balance.
   key_concept: Relationships
-  related_concepts: Equivalence, Measurement
-  global_context: Scientific and Technical Innovation
-  soi: Understanding the relationships between dimensions helps us measure and compare the space around us.
-  powerpoints:
-  - name: Perimeter
-    url: /ppts/G6_Math_Perimeter.pptx
-  - name: Area
-    url: /ppts/G6_Math_Area.pptx
-  - name: Surface Area
-    url: /ppts/G6_Math_Surface_Area.pptx
-  - name: Volume
-    url: /ppts/G6_Math_Volume.pptx
-  - name: Capacity
-    url: /ppts/G6_Math_Capacity.pptx
-  - name: 📚 Full Revision (all topics)
-    url: /ppts/G6_Math_Full_Revision.pptx
-  worksheets:
-  - name: 📖 Revision Booklet
-    url: /worksheets/G6_Maths_Revision_Booklet.pdf
-  - name: 📝 Perimeter
-    url: /worksheets/G6_Math_Perimeter_WS.pdf
-  - name: 📝 Area
-    url: /worksheets/G6_Math_Area_WS.pdf
-  - name: 📝 Surface Area
-    url: /worksheets/G6_Math_Surface_Area_WS.pdf
-  - name: 📝 Volume
-    url: /worksheets/G6_Math_Volume_WS.pdf
-  - name: 📝 Capacity
-    url: /worksheets/G6_Math_Capacity_WS.pdf
-  - name: 💻 Full Revision Worksheet (Fillable)
-    url: /worksheets/G6_Maths_Worksheet_FILLABLE.pdf
-  - name: 🤖 Upload Completed Worksheet → Get Instant Feedback
-    url: /feedback/
-  games:
-  - name: 📐 Geometry Review
-    url: /games/review/g6-geometry.html
-    embed: true
-    questions: 14
-  - name: Join Dots — Geometry
-    url: /games/connect4/g6-geometry-c4.html
-    embed: true
-    questions: 14
-  videos:
-  - name: 🎬 How to Find the Area of a Circle (TED-Ed)
-    url: https://www.youtube.com/watch?v=YokKp3pwVFc
-  - name: 🎬 How One Equation Changed the World — Pi (TED-Ed)
-    url: https://ed.ted.com/lessons/the-infinite-life-of-pi-reynaldo-lopes
-  - name: 🎬 Area and Perimeter (Math Antics)
-    url: https://www.youtube.com/watch?v=AAY1bBaMLcI
-  - name: 🎬 Volume of Prisms (Math Antics)
-    url: https://www.youtube.com/watch?v=qJwecTgce6c
-  glossary:
-  - topic: Perimeter & Area
-    terms:
-    - term: Perimeter
-      zh: 周长
-      emoji: 🔲
-      definition: The total distance around the outside of a 2D shape. Measured in cm, m.
-    - term: Area
-      zh: 面积
-      emoji: ⬛
-      definition: The amount of space inside a 2D shape. Measured in squared units (cm², m²).
-    - term: Circumference
-      zh: 圆的周长
-      emoji: ⭕
-      definition: The perimeter of a circle. C = 2πr or C = πd.
-    - term: Pi (π)
-      zh: 圆周率
-      emoji: 🥧
-      definition: The ratio of a circle's circumference to its diameter. Approximately 3.14159.
-    - term: Perpendicular Height
-      zh: 垂直高度
-      emoji: 📐
-      definition: The vertical distance at 90° from the base. Must use this (not the slant) in area formulas.
-  - topic: 3D Shapes & Volume
-    terms:
-    - term: Surface Area
-      zh: 表面积
-      emoji: 📦
-      definition: The total area of all faces of a 3D shape. Imagine unfolding it into a flat net.
-    - term: Volume
-      zh: 体积
-      emoji: 🧊
-      definition: The amount of space inside a 3D shape. Measured in cubed units (cm³, m³).
-    - term: Capacity
-      zh: 容量
-      emoji: 💧
-      definition: How much liquid a container can hold. 1 cm³ = 1 mL (the golden rule).
-    - term: Prism
-      zh: 棱柱体
-      emoji: 🔷
-      definition: A 3D shape with the same cross-section along its entire length. Volume = area of cross-section × length.
-    - term: Net
-      zh: 展开图
-      emoji: 📋
-      definition: A flat pattern that folds up to make a 3D shape. Used to calculate surface area.
-  tools:
-  - name: Area Builder
-    emoji: ⬜
-    source: PhET Simulation
-    embed_url: https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_all.html
-    task: Build shapes on a grid and discover the relationship between dimensions and area.
-  - name: GeoGebra 3D Calculator
-    emoji: 📦
-    source: GeoGebra
-    link_url: https://www.geogebra.org/3d
-    task: Build 3D shapes and rotate them. Visualise how surface area wraps around a shape and how volume fills the inside.
-  - name: Unit Rates
-    emoji: 🔄
-    source: PhET Simulation
-    embed_url: https://phet.colorado.edu/sims/html/unit-rates/latest/unit-rates_all.html
-    task: Practice converting between units — a key skill when converting between volume (cm³) and capacity (mL, L).
-  - name: Desmos Scientific Calculator
-    emoji: 🔢
-    source: Desmos
-    link_url: https://www.desmos.com/scientific
-    task: Use this calculator for area and volume calculations involving π.
-  toolkit:
-  - name: Desmos Scientific Calculator
-    url: https://www.desmos.com/scientific
-    icon: 🔢
-  - name: GeoGebra 3D
-    url: https://www.geogebra.org/3d
-    icon: 📐
-  quiz:
-  - q: What is perimeter?
-    a: The total distance around the outside of a 2D shape.
-  - q: What is the formula for the circumference of a circle?
-    a: C = 2πr or C = πd.
-  - q: What is the formula for the area of a triangle?
-    a: A = ½ × base × perpendicular height.
-  - q: Why must you use the PERPENDICULAR height, not the slant side?
-    a: The perpendicular height is the true vertical distance from base to top (at 90°). The slant side is longer and gives the wrong answer.
-  - q: What is surface area?
-    a: The total area of ALL the faces of a 3D shape. Imagine unfolding it into a flat net.
-  - q: What is the formula for the surface area of a rectangular prism?
-    a: SA = 2(lw + lh + wh).
-  - q: What is volume?
-    a: The amount of space inside a 3D shape. Measured in cubed units (cm³, m³).
-  - q: What is the formula for the volume of a triangular prism?
-    a: V = area of triangle × length = (½ × b × h) × l.
-  - q: What is the golden rule for capacity?
-    a: 1 cm³ = 1 mL (exactly).
-  - q: Convert 1 m³ to litres.
-    a: 1 m³ = 1,000 L.
-  - q: A fish tank is 50cm × 30cm × 40cm. How many litres does it hold?
-    a: V = 60,000 cm³ = 60,000 mL = 60 L.
-  - q: A cube has side length 6 cm. Find its volume and surface area.
-    a: Volume = 6³ = 216 cm³. Surface area = 6 × 6² = 216 cm².
-  - q: What is the area of a circle with radius 5 cm?
-    a: A = πr² = π × 25 ≈ 78.5 cm².
-  - q: What is a prism?
-    a: A 3D shape with the same cross-section along its entire length — like slicing bread, every slice is the same.
-  - q: 'Common mistake: using the slant height instead of perpendicular height. Why does this give the wrong answer?'
-    a: The slant height is longer than the perpendicular height. Using it overestimates the area because the formula assumes a 90° angle at the base.
-  - q: A swimming pool is 25m × 10m × 2m. How many litres of water does it hold?
-    a: V = 25 × 10 × 2 = 500 m³. 1 m³ = 1000 L. So 500 × 1000 = 500,000 L.
-  - q: Two shapes have the same area. Must they have the same perimeter? Explain.
-    a: No. A 4×4 square (area 16, perimeter 16) and a 2×8 rectangle (area 16, perimeter 20) have the same area but different perimeters.
+  related_concepts: Pattern, Representation
+  global_context: Identities and relationships
+  soi: Patterns can be described in words, tables, graphs and expressions to make predictions.
   journey:
-  - topic: Perimeter
-    desc: Calculate the perimeter of 2D shapes including circles
+  - topic: Increasing & Decreasing Patterns
+    desc: Describe and extend patterns
     status: done
-  - topic: Area
-    desc: Find the area of triangles, rectangles, and circles
-    status: done
-  - topic: Surface Area
-    desc: Calculate the surface area of prisms by unfolding nets
-    status: done
-  - topic: Volume
-    desc: Calculate the volume of prisms and cylinders
+  - topic: Pattern Rules with Variables
+    desc: Expressions like 2n + 1
     status: current
-  - topic: Capacity
-    desc: Convert between cm³, mL, and litres using the golden rule
+  - topic: Tables & Line Graphs
+    desc: Functional relationships
     status: upcoming
-  extensions:
-  - emoji: 🏠
-    title: Dream Bedroom Designer
-    type: Design Challenge
-    description: Design your dream bedroom on graph paper. It must fit inside a 5m × 4m room. Calculate the perimeter, area of the floor, and volume of the room. Include furniture with real measurements.
-      Calculate how much paint you need for the walls.
-  - emoji: 🏛️
-    title: Famous Buildings Measurement Challenge
-    type: Research & Calculation
-    description: 'Research the dimensions of 3 famous buildings: Nanjing''s Zifeng Tower, Seoul''s Lotte World Tower, and Berlin''s TV Tower. Calculate the volume of each (approximate as rectangular prisms).
-      Which has the greatest volume? Create a comparison infographic.'
-  - emoji: 🎁
-    title: Gift Wrapping Olympics
-    type: Practical Challenge
-    description: Bring 3 different-shaped boxes to class. Measure each one, calculate the exact surface area, then cut wrapping paper to those exact dimensions. Who can wrap their boxes with the least wasted
-      paper?
-  - emoji: 🏊
-    title: Pool Capacity Investigation
-    type: Real-World Maths
-    description: 'The NIS pool is 25m × 16m × 1.6m deep. Calculate: How long would it take to fill using a garden hose (15 L/min)? How many students could swim at once if each needs 5m² of space? How much
-      would it cost to heat at ¥0.05 per litre per degree?'
-- name: Algebra
-  emoji: 🔤
-  num: 4
-  unit_name: Algebra — Expressions, Equations & Sequences
-  unit_tag: Algebra
-  unit_dates: April – June 2026
-  unit_description: We are learning to write algebraic expressions, substitute values, solve one-step and two-step equations, and explore number patterns.
-  key_concept: Logic
-  related_concepts: Equivalence, Generalisation
-  global_context: Identities and Relationships
-  soi: Logic helps us generalise relationships and solve problems using algebraic representations.
+  - topic: 'One-Step Equations: Adding & Subtracting'
+    desc: x + 5 = 11
+    status: upcoming
+  - topic: 'One-Step Equations: Multiplying & Dividing'
+    desc: 3x = 12
+    status: upcoming
   powerpoints:
-  - name: Writing Algebraic Expressions
-    url: /ppts/G6_Math_T4_Expressions.pptx
-  - name: Substitution
-    url: /ppts/G6_Math_T4_Substitution.pptx
-  - name: Solving One-Step Equations
-    url: /ppts/G6_Math_T4_One_Step_Equations.pptx
-  - name: Solving Two-Step Equations
-    url: /ppts/G6_Math_T4_Two_Step_Equations.pptx
-  - name: Number Sequences & Patterns
-    url: /ppts/G6_Math_T4_Sequences.pptx
-  - name: 📚 Full Revision (all topics)
-    url: /ppts/G6_Math_T4_Full_Revision.pptx
+  - name: Increasing & Decreasing Patterns
+    url: /ppts/bc/G6_Math_U3_L1_Increasing_Decreasing_Patterns.pptx
+  - name: Pattern Rules with Variables
+    url: /ppts/bc/G6_Math_U3_L2_Pattern_Rules_with_Variables.pptx
+  - name: Tables & Line Graphs
+    url: /ppts/bc/G6_Math_U3_L3_Tables_Line_Graphs.pptx
+  - name: 'One-Step Equations: Adding & Subtracting'
+    url: /ppts/bc/G6_Math_U3_L4_One_Step_Equations_Adding_Subtracting.pptx
+  - name: 'One-Step Equations: Multiplying & Dividing'
+    url: /ppts/bc/G6_Math_U3_L5_One_Step_Equations_Multiplying_Dividing.pptx
+  - name: 📚 Full Revision (all lessons)
+    url: /ppts/bc/G6_Math_U3_Patterns_Equations_Full_Revision.pptx
   worksheets:
-  - name: 📖 Revision Booklet
-    url: /worksheets/G6_T4_Algebra_Revision_Booklet.pdf
-  - name: 📝 Algebraic Expressions
-    url: /worksheets/G6_T4_Algebra_Expressions_WS.pdf
-  - name: 📝 Substitution
-    url: /worksheets/G6_T4_Algebra_Substitution_WS.pdf
-  - name: 📝 One-Step Equations
-    url: /worksheets/G6_T4_Algebra_One_Step_WS.pdf
-  - name: 📝 Two-Step Equations
-    url: /worksheets/G6_T4_Algebra_Two_Step_WS.pdf
-  - name: 📝 Sequences & Patterns
-    url: /worksheets/G6_T4_Algebra_Sequences_WS.pdf
-  - name: 💻 Full Revision Worksheet (Fillable)
-    url: /worksheets/G6_T4_Algebra_Full_WS_FILLABLE.pdf
-  - name: 🤖 Upload Completed Worksheet → Get Instant Feedback
+  - name: 📖 Revision Booklet (print, with answers)
+    url: /worksheets/bc/G6_Math_U3_Patterns_Equations_Revision_Booklet.pdf
+  - name: 📝 L1 Increasing & Decreasing Patterns
+    url: /worksheets/bc/G6_Math_U3_L1_Increasing_Decreasing_Patterns_WS.pdf
+  - name: 📝 L2 Pattern Rules with Variables
+    url: /worksheets/bc/G6_Math_U3_L2_Pattern_Rules_with_Variables_WS.pdf
+  - name: 📝 L3 Tables & Line Graphs
+    url: /worksheets/bc/G6_Math_U3_L3_Tables_Line_Graphs_WS.pdf
+  - name: '📝 L4 One-Step Equations: Adding & Subtracting'
+    url: /worksheets/bc/G6_Math_U3_L4_One_Step_Equations_Adding_Subtracting_WS.pdf
+  - name: '📝 L5 One-Step Equations: Multiplying & Dividing'
+    url: /worksheets/bc/G6_Math_U3_L5_One_Step_Equations_Multiplying_Dividing_WS.pdf
+  - name: 💻 Full Revision (Fillable, Criteria A–D)
+    url: /worksheets/bc/G6_Math_U3_Patterns_Equations_Full_Revision_FILLABLE.pdf
+  - name: 🤖 Upload → Get Instant Feedback
     url: /feedback/
   games:
-  - name: 🔤 Algebra Review
-    url: /games/review/g6-algebra.html
+  - name: 📈 Patterns & Equations Review
+    url: /games/review/bc-g6-math-patterns-equations.html
     embed: true
-    questions: 14
-  - name: Join Dots — Algebra
-    url: /games/connect4/g6-algebra-c4.html
+    questions: 20
+  - name: Join Dots — Patterns & Equations
+    url: /games/connect4/bc-g6-math-patterns-equations-c4.html
     embed: true
-    questions: 14
-  videos:
-  - name: 🎬 Why Do We Use Variables? (TED-Ed)
-    url: https://ed.ted.com/lessons/why-is-x-the-unknown-terry-moore
-  - name: 🎬 Patterns in Nature — Fibonacci (TED-Ed)
-    url: https://ed.ted.com/lessons/the-fibonacci-sequence-animated
-  - name: 🎬 How to Solve an Equation (Math Antics)
-    url: https://www.youtube.com/watch?v=l3XzepN03KQ
-  - name: 🎬 What Is Algebra? (Math Antics)
-    url: https://www.youtube.com/watch?v=NybHckSEQBI
+    questions: 20
   glossary:
-  - topic: Expressions & Equations
+  - topic: 📈 Increasing & Decreasing Patterns
+    terms:
+    - term: Pattern
+      emoji: 🔁
+      zh: 规律
+      ko: 규칙
+      definition: Something that repeats or changes in a predictable way.
+    - term: Increasing pattern
+      emoji: 📈
+      zh: 递增规律
+      ko: 증가하는 규칙
+      definition: A pattern where the values get bigger.
+    - term: Decreasing pattern
+      emoji: 📉
+      zh: 递减规律
+      ko: 감소하는 규칙
+      definition: A pattern where the values get smaller.
+    - term: Term
+      emoji: 🔢
+      zh: 项
+      ko: 항
+      definition: One number in a pattern.
+  - topic: 🔣 Pattern Rules with Variables
     terms:
     - term: Variable
+      emoji: 🔣
       zh: 变量
-      emoji: ❓
-      definition: A letter that represents an unknown number. e.g. x, n, y.
+      ko: 변수
+      definition: A letter that stands for a number.
     - term: Expression
-      zh: 代数式
-      emoji: 📝
-      definition: A combination of numbers, variables, and operations. e.g. 3x + 5. No equals sign.
-    - term: Equation
-      zh: 方程
-      emoji: ⚖️
-      definition: A mathematical statement with an equals sign. e.g. 2x + 3 = 11.
-    - term: Coefficient
-      zh: 系数
+      emoji: 🧩
+      zh: 表达式
+      ko: 식
+      definition: Numbers, variables and operations, like 2n + 1.
+    - term: Pattern rule
+      emoji: 📏
+      zh: 规则
+      ko: 규칙식
+      definition: A rule that tells how to find any term.
+    - term: Term number
       emoji: 🔢
-      definition: The number in front of a variable. In 5x, the coefficient is 5.
-    - term: Constant
-      zh: 常数
-      emoji: 🔒
-      definition: A number on its own (not multiplied by a variable). In 3x + 7, the constant is 7.
-    - term: Substitute
-      zh: 代入
-      emoji: 🔄
-      definition: Replace a variable with a number to evaluate an expression. If x=3, then 2x+1 = 7.
-    - term: Inverse Operation
-      zh: 逆运算
-      emoji: ↩️
-      definition: The opposite operation used to solve equations. + ↔ −, × ↔ ÷.
-    - term: Like Terms
-      zh: 同类项
-      emoji: 🤝
-      definition: Terms with the same variable raised to the same power. 3x and 5x are like terms. 3x and 3y are not.
-  - topic: Sequences
+      zh: 项数
+      ko: 항 번호
+      definition: The position of a term in a pattern.
+  - topic: 📊 Tables & Line Graphs
     terms:
-    - term: Sequence
-      zh: 数列
-      emoji: 📊
-      definition: An ordered list of numbers that follow a pattern or rule.
-    - term: Term
-      zh: 项
-      emoji: 1️⃣
-      definition: Each number in a sequence. The 1st term, 2nd term, etc.
-    - term: Common Difference
-      zh: 公差
+    - term: Table of values
+      emoji: 📋
+      zh: 值表
+      ko: 값의 표
+      definition: A table showing inputs and outputs.
+    - term: Coordinate
+      emoji: 📍
+      zh: 坐标
+      ko: 좌표
+      definition: An ordered pair (x, y) that locates a point.
+    - term: Line graph
+      emoji: 📈
+      zh: 折线图
+      ko: 꺾은선그래프
+      definition: A graph that shows change by joining points.
+    - term: Axis
       emoji: ➕
-      definition: The fixed amount added or subtracted each time in a linear sequence.
-    - term: nth Term
-      zh: 第n项
-      emoji: 🔮
-      definition: A formula to find any term in a sequence without listing them all. e.g. T(n) = 3n + 1.
-  tools:
-  - emoji: ⚖️
-    name: Equation Solver
-    source: Mr Zocchi
-    task: Enter any equation and see it solved step by step with checking.
-    embed_url: /tools/equation-solver.html
-  - emoji: 🔢
-    name: Sequence Finder
-    source: Mr Zocchi
-    task: Enter a sequence and discover the nth term rule instantly.
-    embed_url: /tools/sequence-finder.html
-  - name: Algebra Tiles
-    emoji: 🟦
-    source: MathsBot
-    link_url: https://mathsbot.com/tools/algebraTiles
-    task: Use virtual algebra tiles to model and solve equations visually.
-  - name: Function Machine
-    emoji: ⚙️
-    source: MathsBot
-    link_url: https://mathsbot.com/tools/functionMachine
-    task: Explore input-output relationships. What rule turns the input into the output?
-  - name: Desmos Graphing Calculator
-    emoji: 📈
-    source: Desmos
-    link_url: https://www.desmos.com/calculator
-    task: Type in equations and see them as graphs. Try y = 2x + 1 and watch the line appear.
-  - emoji: ⚖️
-    name: Equation Balance Scale
-    source: Mr Zocchi
-    task: Solve equations step by step with a visual balance. See how each operation keeps both sides equal.
-    embed_url: /learn/equation-balance.html
-  toolkit:
-  - name: Desmos Graphing Calculator
-    url: https://www.desmos.com/calculator
-    icon: 📈
-  - name: Algebra Tiles
-    url: https://mathsbot.com/tools/algebraTiles
-    icon: 🟦
-  quiz:
-  - q: What does 4n mean?
-    a: 4 × n — a number next to a letter means multiply.
-  - q: 'Write an expression for: five more than a number x.'
-    a: x + 5.
-  - q: If x = 6, what is 3x − 4?
-    a: '14 — substitute: 3(6) − 4 = 18 − 4 = 14.'
-  - q: 'Simplify: 7a + 2a'
-    a: 9a — add the coefficients of like terms.
-  - q: 'Simplify: 3x + 5 + 2x − 1'
-    a: '5x + 4 — combine like terms: 3x+2x = 5x, 5−1 = 4.'
-  - q: 'Solve: x + 12 = 20'
-    a: x = 8 — subtract 12 from both sides.
-  - q: 'Solve: 5x = 35'
-    a: x = 7 — divide both sides by 5.
-  - q: 'Solve: x/4 = 9'
-    a: x = 36 — multiply both sides by 4.
-  - q: 'Solve: 3x + 2 = 17'
-    a: 'x = 5 — step 1: 3x = 15, step 2: x = 5.'
-  - q: 'Solve: 2x − 7 = 11'
-    a: 'x = 9 — step 1: 2x = 18, step 2: x = 9.'
-  - q: 'What is the next term: 5, 9, 13, 17, ___?'
-    a: '21 — the common difference is +4: 17 + 4 = 21.'
-  - q: 'Find the rule for: 4, 7, 10, 13, 16...'
-    a: T(n) = 3n + 1 — starts at 4, goes up by 3 each time.
-  - q: What is the difference between an expression and an equation?
-    a: An expression has no equals sign (e.g. 3x + 2). An equation has one (e.g. 3x + 2 = 11).
-  - q: What is an inverse operation? Give an example.
-    a: The opposite operation. Addition ↔ Subtraction, Multiplication ↔ Division. Used to isolate the variable.
-  - q: 'Common mistake: ''2x + 3x = 5x².'' Explain the error.'
-    a: 'Adding like terms keeps the same power: 2x + 3x = 5x (not 5x²). You only get x² when you MULTIPLY: x × x = x².'
-  - q: Explain in words what the equation 3x + 5 = 20 means.
-    a: '''I think of a number, multiply it by 3, add 5, and get 20. What was my number?'' Answer: x = 5.'
-  - q: Why do we use inverse operations to solve equations?
-    a: We need to 'undo' what's been done to x. If x was multiplied by 3, we divide by 3. If 5 was added, we subtract 5. Always doing the same to both sides keeps the equation balanced.
-  journey:
-  - topic: Expressions
-    desc: Write and simplify algebraic expressions
-    status: done
-  - topic: Substitution
-    desc: Replace variables with numbers to evaluate expressions
-    status: done
-  - topic: One-Step Equations
-    desc: Solve equations using inverse operations
-    status: current
-  - topic: Two-Step Equations
-    desc: Solve equations that need two steps to isolate x
-    status: upcoming
-  - topic: Sequences
-    desc: Find patterns and write rules for number sequences
-    status: upcoming
+      zh: 坐标轴
+      ko: 축
+      definition: One of the two number lines on a graph.
+  - topic: '⚖️ One-Step Equations: Adding & Subtracting'
+    terms:
+    - term: Equation
+      emoji: ⚖️
+      zh: 方程
+      ko: 방정식
+      definition: A number sentence with an equals sign.
+    - term: Balance
+      emoji: ⚖️
+      zh: 平衡
+      ko: 균형
+      definition: Both sides are equal.
+    - term: Inverse operation
+      emoji: ↩️
+      zh: 逆运算
+      ko: 역연산
+      definition: The operation that undoes another.
+    - term: Solution
+      emoji: ✅
+      zh: 解
+      ko: 해
+      definition: The value that makes the equation true.
+  - topic: '✖️ One-Step Equations: Multiplying & Dividing'
+    terms:
+    - term: Coefficient
+      emoji: 🔢
+      zh: 系数
+      ko: 계수
+      definition: The number multiplied by a variable, like 3 in 3x.
+    - term: Algebra tiles
+      emoji: 🟩
+      zh: 代数瓦片
+      ko: 대수 타일
+      definition: Tiles used to model expressions and equations.
+    - term: Check
+      emoji: ✅
+      zh: 检验
+      ko: 검산
+      definition: Substitute the answer to see if it works.
+    - term: Groups
+      emoji: 👥
+      zh: 组
+      ko: 묶음
+      definition: Equal sets of items.
   extensions:
-  - emoji: 🔮
-    title: Pattern Hunters
-    type: Investigation
-    description: Find 3 number patterns in the real world around Nanjing (floor tiles, building windows, stair steps). Photograph each one, write the sequence, find the nth term rule, and predict the 100th
-      term.
-  - emoji: 🎮
-    title: Code Your Own Function Machine
-    type: Coding Challenge
-    description: Use Scratch (scratch.mit.edu) to build an interactive function machine. The user enters a number, the machine applies a rule, and shows the output. Can you make it show the rule as an equation?
-    url: https://scratch.mit.edu
-  - emoji: 💰
-    title: Taxi Fare Comparison
-    type: Real-World Algebra
-    description: Research taxi fare formulas for Nanjing, Seoul, and Berlin. Write each as an algebraic expression. Create a graph comparing the cost for journeys from 1 km to 20 km. Which city is cheapest
-      for a 5 km ride? A 15 km ride?
-- name: Probability & Statistics
-  emoji: 📊
-  num: 5
-  unit_name: Probability & Statistics — Data, Averages & Chance
-  unit_tag: Statistics & Probability
-  unit_dates: June – July 2026
-  unit_description: We are learning to collect, organise, and interpret data using averages and graphs, and to calculate and compare probabilities.
-  key_concept: Relationships
-  related_concepts: Representation, Justification
-  global_context: Globalisation and Sustainability
-  soi: Understanding relationships in data helps us make informed decisions about the world around us.
+  - emoji: 🗣️
+    title: Language Revival Graph
+    type: Real life
+    description: Use data about speakers of a BC First Nations language over time. Make a line graph and describe what changed after a language program started.
+  - emoji: 🧩
+    title: Pattern Inventor
+    type: Creative
+    description: Create a growing pattern from blocks or drawings. Write its rule in words, as an expression and as a table.
+  - emoji: 🔐
+    title: Code Breaker
+    type: Challenge
+    description: Write a secret message where each letter is coded with a one-step equation. Swap with a partner.
+  tools:
+  - name: 'Equality Explorer: Basics'
+    emoji: ⚖️
+    source: PhET Simulation
+    task: Balance the scale with shapes and numbers. How do you find the mystery value?
+    embed_url: https://phet.colorado.edu/sims/html/equality-explorer-basics/latest/equality-explorer-basics_all.html
+  - name: Equation Balance
+    emoji: ⚖️
+    source: Mr Zocchi Lab
+    task: Solve equations by keeping the balance level.
+    link_url: /learn/equation-balance.html
+  - name: Sequence Finder
+    emoji: 🔢
+    source: Mr Zocchi Tool
+    task: Find the rule for a pattern.
+    link_url: /tools/sequence-finder.html
+  - name: Graph Plotter
+    emoji: 📈
+    source: Mr Zocchi Tool
+    task: Plot your table of values.
+    link_url: /tools/graph-plotter.html
+  quiz:
+  - q: Describe the pattern 100, 92, 84, 76 in words and give the next two terms.
+    a: Start at 100, subtract 8 each time; 68, 60.
+  - q: A pattern uses 4 tiles in step 1 and adds 3 tiles each step. How many tiles in step 5?
+    a: 4, 7, 10, 13, 16 → 16 tiles.
+  - q: Make your own increasing pattern and describe its rule.
+    a: 'Answers vary, e.g. 6, 10, 14, 18: start at 6, add 4.'
+  - q: Find the rule for 6, 11, 16, 21 and use it to find the 15th term.
+    a: 5n + 1; 76.
+  - q: Explain how the change in a pattern helps you write its rule.
+    a: The change tells you the number multiplied by n; then adjust with + or − to match the first term.
+  - q: Show the rule 4n − 3 as a table for n = 1 to 4.
+    a: 1, 5, 9, 13.
+  - q: Make a table for 'output = 4 × input − 2' for inputs 1 to 4.
+    a: 2, 6, 10, 14.
+  - q: A plant grows 3 cm a week from 5 cm. Make a table for 4 weeks and describe the graph.
+    a: 5, 8, 11, 14, 17 cm — a straight line going up.
+  - q: Describe what a flat (horizontal) line on a line graph means.
+    a: No change during that time.
+  - q: Solve y + 12 = 30 and check.
+    a: y = 18; 18 + 12 = 30 ✓.
+  - q: 'Write and solve an equation: ''A number minus 15 is 27.'''
+    a: n − 15 = 27; n = 42.
+  - q: Explain why we do the same thing to both sides of an equation.
+    a: To keep it balanced, so both sides stay equal.
+  - q: Solve 9k = 81 and check.
+    a: k = 9; 9 × 9 = 81 ✓.
+  - q: A total bill was shared by 6 people, each paying $12. Write and solve an equation for the total.
+    a: t ÷ 6 = 12; t = $72.
+  - q: Draw or describe algebra tiles for 2x = 10 and solve.
+    a: Two x-tiles balance 10 unit squares; each x = 5.
+  - q: What does 'Pattern' mean?
+    a: Something that repeats or changes in a predictable way.
+  - q: What does 'Variable' mean?
+    a: A letter that stands for a number.
+  - q: What does 'Table of values' mean?
+    a: A table showing inputs and outputs.
+  - q: What does 'Equation' mean?
+    a: A number sentence with an equals sign.
+  - q: What does 'Coefficient' mean?
+    a: The number multiplied by a variable, like 3 in 3x.
+  labs: []
+  toolkit:
+  - name: Solving Equations Generator (LearnLattice)
+    url: https://learnlattice.org/worksheets/algebra/solving-equations/
+    icon: ⚖️
+  - name: nth Term Generator (LearnLattice)
+    url: https://learnlattice.org/worksheets/algebra/nth-term/
+    icon: 🔢
+  - name: Substitution Generator (LearnLattice)
+    url: https://learnlattice.org/worksheets/algebra/substitution/
+    icon: 🔁
+- name: Geometry & Measurement
+  emoji: 📐
+  num: 4
+  active: false
+  unit_name: Geometry & Measurement — Perimeter, Area, Volume, Angles and Triangles
+  unit_tag: Geometry & Measurement
+  unit_dates: February – March 2027
+  big_idea: Properties of objects and shapes can be described, measured, and compared using volume, area, perimeter, and angles.
+  unit_description: We are learning to find the perimeter of complex shapes, the area of triangles, parallelograms and trapezoids, volume and capacity, and to classify angles and triangles.
+  key_concept: Logic
+  related_concepts: Measurement, Space
+  global_context: Personal and cultural expression
+  soi: Measuring and comparing shapes helps people design spaces and objects that are useful and beautiful.
+  journey:
+  - topic: Perimeter of Complex Shapes
+    desc: Add up all the sides
+    status: upcoming
+  - topic: Area of Triangles & Parallelograms
+    desc: Derive and use formulas
+    status: upcoming
+  - topic: Area of Trapezoids & Composite Shapes
+    desc: Trapezoid formula and combining shapes
+    status: upcoming
+  - topic: Volume & Capacity
+    desc: Cubes, cm³, mL and L
+    status: upcoming
+  - topic: Angles & Triangles
+    desc: Classify and construct
+    status: upcoming
   powerpoints:
-  - name: Collecting & Organising Data
-    url: /ppts/G6_Math_T5_Collecting_Data.pptx
-  - name: Mean, Median, Mode, Range
-    url: /ppts/G6_Math_T5_Averages.pptx
-  - name: Charts & Graphs
-    url: /ppts/G6_Math_T5_Charts_Graphs.pptx
-  - name: Introduction to Probability
-    url: /ppts/G6_Math_T5_Probability_Basics.pptx
-  - name: Experimental vs Theoretical Probability
-    url: /ppts/G6_Math_T5_Experimental_Prob.pptx
-  - name: 📚 Full Revision (all topics)
-    url: /ppts/G6_Math_T5_Full_Revision.pptx
+  - name: Perimeter of Complex Shapes
+    url: /ppts/bc/G6_Math_U4_L1_Perimeter_of_Complex_Shapes.pptx
+  - name: Area of Triangles & Parallelograms
+    url: /ppts/bc/G6_Math_U4_L2_Area_of_Triangles_Parallelograms.pptx
+  - name: Area of Trapezoids & Composite Shapes
+    url: /ppts/bc/G6_Math_U4_L3_Area_of_Trapezoids_Composite_Shapes.pptx
+  - name: Volume & Capacity
+    url: /ppts/bc/G6_Math_U4_L4_Volume_Capacity.pptx
+  - name: Angles & Triangles
+    url: /ppts/bc/G6_Math_U4_L5_Angles_Triangles.pptx
+  - name: 📚 Full Revision (all lessons)
+    url: /ppts/bc/G6_Math_U4_Geometry_Measurement_Full_Revision.pptx
   worksheets:
-  - name: 📖 Revision Booklet
-    url: /worksheets/G6_T5_Stats_Revision_Booklet.pdf
-  - name: 📝 Collecting & Organising Data
-    url: /worksheets/G6_T5_Stats_Collecting_Data_WS.pdf
-  - name: 📝 Mean, Median, Mode, Range
-    url: /worksheets/G6_T5_Stats_Averages_WS.pdf
-  - name: 📝 Charts & Graphs
-    url: /worksheets/G6_T5_Stats_Charts_Graphs_WS.pdf
-  - name: 📝 Introduction to Probability
-    url: /worksheets/G6_T5_Stats_Probability_Basics_WS.pdf
-  - name: 📝 Experimental Probability
-    url: /worksheets/G6_T5_Stats_Experimental_Prob_WS.pdf
-  - name: 💻 Full Revision Worksheet (Fillable)
-    url: /worksheets/G6_T5_Stats_Full_WS_FILLABLE.pdf
-  - name: 🤖 Upload Completed Worksheet → Get Instant Feedback
+  - name: 📖 Revision Booklet (print, with answers)
+    url: /worksheets/bc/G6_Math_U4_Geometry_Measurement_Revision_Booklet.pdf
+  - name: 📝 L1 Perimeter of Complex Shapes
+    url: /worksheets/bc/G6_Math_U4_L1_Perimeter_of_Complex_Shapes_WS.pdf
+  - name: 📝 L2 Area of Triangles & Parallelograms
+    url: /worksheets/bc/G6_Math_U4_L2_Area_of_Triangles_Parallelograms_WS.pdf
+  - name: 📝 L3 Area of Trapezoids & Composite Shapes
+    url: /worksheets/bc/G6_Math_U4_L3_Area_of_Trapezoids_Composite_Shapes_WS.pdf
+  - name: 📝 L4 Volume & Capacity
+    url: /worksheets/bc/G6_Math_U4_L4_Volume_Capacity_WS.pdf
+  - name: 📝 L5 Angles & Triangles
+    url: /worksheets/bc/G6_Math_U4_L5_Angles_Triangles_WS.pdf
+  - name: 💻 Full Revision (Fillable, Criteria A–D)
+    url: /worksheets/bc/G6_Math_U4_Geometry_Measurement_Full_Revision_FILLABLE.pdf
+  - name: 🤖 Upload → Get Instant Feedback
     url: /feedback/
   games:
-  - name: 📊 Probability & Statistics Review
-    url: /games/review/g6-probability-stats.html
+  - name: 📐 Geometry & Measurement Review
+    url: /games/review/bc-g6-math-geometry-measurement.html
     embed: true
-    questions: 14
-  - name: Join Dots — Probability & Statistics
-    url: /games/connect4/g6-probability-and-statistics-c4.html
+    questions: 20
+  - name: Join Dots — Geometry & Measurement
+    url: /games/connect4/bc-g6-math-geometry-measurement-c4.html
     embed: true
-    questions: 14
-  videos:
-  - name: 🎬 What Is Probability? (TED-Ed)
-    url: https://ed.ted.com/lessons/the-last-banana-a-thought-experiment-in-probability-leonardo-barichello
-  - name: 🎬 How Statistics Can Be Misleading (TED-Ed)
-    url: https://ed.ted.com/lessons/how-statistics-can-be-misleading-mark-liddell
-  - name: 🎬 The Best Way to Win a Game of Chance (TED-Ed)
-    url: https://ed.ted.com/lessons/would-you-opt-for-a-100-or-50-50-chance-of-10-000
-  - name: 🎬 Averages Explained (Math Antics)
-    url: https://www.youtube.com/watch?v=B1HEzNTGeZ4
+    questions: 20
   glossary:
-  - topic: Data & Averages
+  - topic: 🧱 Perimeter of Complex Shapes
     terms:
-    - term: Data
-      zh: 数据
-      emoji: 📋
-      definition: Information collected through observation, measurement, or survey.
-    - term: Qualitative Data
-      zh: 定性数据
-      emoji: 🏷️
-      definition: Non-numerical data describing qualities or categories. e.g. favourite colour, type of pet.
-    - term: Quantitative Data
-      zh: 定量数据
-      emoji: 🔢
-      definition: Numerical data that can be measured or counted. e.g. height, test score.
-    - term: Mean
-      zh: 平均数
-      emoji: ➗
-      definition: Add all values and divide by the count. The 'average' most people think of.
-    - term: Median
-      zh: 中位数
-      emoji: 🎯
-      definition: The middle value when data is arranged in order. Not affected by outliers.
-    - term: Mode
-      zh: 众数
-      emoji: 🏆
-      definition: The most frequently occurring value. A dataset can have no mode, one mode, or multiple modes.
-    - term: Range
-      zh: 范围/极差
-      emoji: ↔️
-      definition: The difference between the highest and lowest values. Shows how spread out the data is.
-    - term: Outlier
-      zh: 离群值
-      emoji: ⚠️
-      definition: A value that is much higher or lower than the rest of the data. Affects the mean but not the median.
-  - topic: Probability
-    terms:
-    - term: Probability
-      zh: 概率
-      emoji: 🎲
-      definition: How likely an event is to happen. Written as a fraction, decimal, or percentage between 0 and 1.
-    - term: Outcome
-      zh: 结果
-      emoji: 🎯
-      definition: A possible result of an experiment. e.g. rolling a 4 on a die.
-    - term: Sample Space
-      zh: 样本空间
-      emoji: 📊
-      definition: 'The set of all possible outcomes. For a coin: {Heads, Tails}.'
-    - term: Theoretical Probability
-      zh: 理论概率
+    - term: Perimeter
+      emoji: 🧱
+      zh: 周长
+      ko: 둘레
+      definition: The distance around the outside of a shape.
+    - term: Composite shape
+      emoji: 🧩
+      zh: 组合图形
+      ko: 복합 도형
+      definition: A shape made of two or more simple shapes.
+    - term: Side length
+      emoji: 📏
+      zh: 边长
+      ko: 변의 길이
+      definition: The length of one side of a shape.
+    - term: Unit
       emoji: 📐
-      definition: 'Probability calculated using logic: P = favourable outcomes ÷ total outcomes.'
-    - term: Experimental Probability
-      zh: 实验概率
-      emoji: 🧪
-      definition: 'Probability found by actually doing an experiment: P = successes ÷ total trials.'
-  tools:
-  - name: Probability Simulator
-    emoji: 🎲
-    source: MathsBot
-    link_url: https://mathsbot.com/tools/diceSimulator
-    task: Roll dice hundreds of times and see how experimental probability approaches theoretical probability.
-  - name: Create a Graph
-    emoji: 📊
-    source: NCES
-    link_url: https://nces.ed.gov/nceskids/createagraph/
-    task: Build bar charts, pie charts, and line graphs from your own data.
-  - name: Desmos Scientific Calculator
-    emoji: 🔢
-    source: Desmos
-    link_url: https://www.desmos.com/scientific
-    task: Use for calculating averages and probabilities.
-  - emoji: 🎲
-    name: Probability Lab
-    source: Mr Zocchi
-    task: Roll dice and flip coins. Compare experimental vs theoretical probability. Watch the Law of Large Numbers in action.
-    embed_url: /learn/probability-lab.html
-  toolkit:
-  - name: Desmos Scientific Calculator
-    url: https://www.desmos.com/scientific
-    icon: 🔢
-  - name: Create a Graph
-    url: https://nces.ed.gov/nceskids/createagraph/
-    icon: 📊
-  quiz:
-  - q: 'What is the mean of: 3, 5, 7, 9, 11?'
-    a: 7 — sum is 35, divide by 5 = 7.
-  - q: 'What is the median of: 12, 3, 8, 15, 6?'
-    a: '8 — ordered: 3, 6, 8, 12, 15. Middle value is 8.'
-  - q: 'What is the mode of: 4, 7, 2, 7, 9, 3, 7?'
-    a: 7 — it appears most often (3 times).
-  - q: 'What is the range of: 20, 5, 14, 8, 31?'
-    a: 26 — highest (31) minus lowest (5) = 26.
-  - q: Why is the median sometimes better than the mean?
-    a: The median isn't affected by outliers. A very high or low value pulls the mean but not the median.
-  - q: What type of graph shows change over time?
-    a: A line graph — the x-axis is time, points are connected to show the trend.
-  - q: A fair die is rolled. What is P(3)?
-    a: 1/6 — one favourable outcome out of 6 equally likely outcomes.
-  - q: A spinner has 3 red, 2 blue, 5 green sections. What is P(blue)?
-    a: 2/10 = 1/5 — there are 2 blue out of 10 total sections.
-  - q: What does P = 1 mean?
-    a: The event is certain to happen. Probability ranges from 0 (impossible) to 1 (certain).
-  - q: You flip a coin 100 times and get 47 tails. What is the experimental P(tails)?
-    a: 47/100 = 0.47 — experimental probability = successes ÷ total trials.
-  - q: Is rolling a 7 on a standard die possible?
-    a: No — a standard die has faces 1–6. P(7) = 0 (impossible).
-  - q: What is the difference between discrete and continuous data?
-    a: Discrete = counted in whole numbers (e.g. number of siblings). Continuous = measured on a scale (e.g. height, time).
-  - q: A class survey shows 12 out of 30 students prefer football. What percentage?
-    a: 40% — 12/30 = 0.4 = 40%.
-  - q: What does a tally chart help you do?
-    a: Organise raw data by counting frequencies. Each group of 5 uses a gate (||||̸) for easy counting.
-  - q: A student says 'the average test score was 72%.' Which average might be misleading here?
-    a: If they used the MEAN, a few very low or very high scores could pull it up or down. The MEDIAN would give a better picture of a 'typical' student's score.
-  - q: You flip a coin 10 times and get 7 heads. Does this mean the coin is unfair?
-    a: Not necessarily. With only 10 flips, variation is normal. With more flips (100, 1000), the experimental probability should get closer to 0.5 if the coin is fair.
-  - q: Explain why P(event) + P(not event) = 1.
-    a: Something either happens or it doesn't — those are the only two possibilities, and they cover everything. So their probabilities must add to 1 (certainty).
-  journey:
-  - topic: Collecting Data
-    desc: Design surveys and organise data in frequency tables
-    status: done
-  - topic: Averages
-    desc: Calculate mean, median, mode, and range
-    status: done
-  - topic: Charts & Graphs
-    desc: Choose and draw appropriate graphs for different data types
-    status: current
-  - topic: Introduction to Probability
-    desc: Calculate theoretical probability as a fraction
-    status: upcoming
-  - topic: Experimental Probability
-    desc: Compare experimental results to theoretical predictions
-    status: upcoming
+      zh: 单位
+      ko: 단위
+      definition: A standard amount used to measure, like m or cm.
+  - topic: 🔺 Area of Triangles & Parallelograms
+    terms:
+    - term: Area
+      emoji: 🟦
+      zh: 面积
+      ko: 넓이
+      definition: The amount of surface a shape covers, in square units.
+    - term: Base
+      emoji: ➖
+      zh: 底
+      ko: 밑변
+      definition: The side a shape sits on, used in area formulas.
+    - term: Height
+      emoji: 📐
+      zh: 高
+      ko: 높이
+      definition: The perpendicular distance from the base to the top.
+    - term: Perpendicular
+      emoji: ⟂
+      zh: 垂直
+      ko: 수직
+      definition: At a right angle (90°).
+  - topic: ⏢ Area of Trapezoids & Composite Shapes
+    terms:
+    - term: Trapezoid
+      emoji: ⏢
+      zh: 梯形
+      ko: 사다리꼴
+      definition: A four-sided shape with one pair of parallel sides.
+    - term: Parallel
+      emoji: ∥
+      zh: 平行
+      ko: 평행
+      definition: Lines that never meet and are always the same distance apart.
+    - term: Composite area
+      emoji: 🧩
+      zh: 组合面积
+      ko: 복합 넓이
+      definition: The total area of a shape made from simpler shapes.
+    - term: Formula
+      emoji: 🧮
+      zh: 公式
+      ko: 공식
+      definition: A rule written with symbols.
+  - topic: 📦 Volume & Capacity
+    terms:
+    - term: Volume
+      emoji: 📦
+      zh: 体积
+      ko: 부피
+      definition: The amount of space a 3D object takes up.
+    - term: Capacity
+      emoji: 🥛
+      zh: 容量
+      ko: 들이
+      definition: How much a container can hold.
+    - term: Cubic centimetre
+      emoji: 🧊
+      zh: 立方厘米
+      ko: 세제곱센티미터
+      definition: A cube 1 cm on each side; 1 cm³ = 1 mL.
+    - term: Litre
+      emoji: 🥤
+      zh: 升
+      ko: 리터
+      definition: A unit of capacity; 1 L = 1000 mL.
+  - topic: 📐 Angles & Triangles
+    terms:
+    - term: Acute angle
+      emoji: 📐
+      zh: 锐角
+      ko: 예각
+      definition: An angle less than 90°.
+    - term: Obtuse angle
+      emoji: ↗️
+      zh: 钝角
+      ko: 둔각
+      definition: An angle between 90° and 180°.
+    - term: Reflex angle
+      emoji: 🔄
+      zh: 优角
+      ko: 우각
+      definition: An angle between 180° and 360°.
+    - term: Isosceles triangle
+      emoji: 🔺
+      zh: 等腰三角形
+      ko: 이등변삼각형
+      definition: A triangle with two equal sides.
   extensions:
-  - emoji: 📈
-    title: NIS Data Journalist
-    type: Data Collection & Analysis
-    description: Conduct a survey of at least 30 NIS students on a topic you choose (favourite food, hours of sleep, screen time). Collect data, calculate mean/median/mode, create appropriate charts, and
-      write a short 'news article' presenting your findings.
-  - emoji: 🎲
-    title: Is This Game Fair?
-    type: Probability Investigation
-    description: Design a simple game using dice or coins. Play it 50 times and record results. Calculate the theoretical probability vs. experimental probability. Is the game fair? If not, how would you
-      change it?
-  - emoji: 🏅
-    title: Olympic Medal Predictor
-    type: Data Analysis
-    description: Research medal counts from the last 3 Olympics for China, South Korea, and Germany. Identify trends. Use your data to predict how many medals each country will win at the next Olympics.
-      Explain your reasoning with graphs.
+  - emoji: 🏕️
+    title: Tent Designer
+    type: Design
+    description: Design a tent with triangular ends. Calculate the area of fabric needed.
+  - emoji: 🧺
+    title: Basket Volumes
+    type: Cultural maths
+    description: Research a cedar or birch-bark basket. Estimate its volume and capacity using a rectangular prism model.
+  - emoji: 📐
+    title: Angle Art
+    type: Art & maths
+    description: Create a picture using all five types of angle. Label and measure each one.
+  tools:
+  - name: Area Builder
+    emoji: 🟦
+    source: PhET Simulation
+    task: Build shapes with the same perimeter. Which has the biggest area?
+    embed_url: https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_all.html
+  - name: Graph Plotter
+    emoji: 📈
+    source: Mr Zocchi Tool
+    task: Plot shapes on a grid.
+    link_url: /tools/graph-plotter.html
+  quiz:
+  - q: An L-shaped garden has sides 12 m, 5 m, 7 m, 4 m, 5 m and 9 m. Find the perimeter and the cost of fencing at $20 per metre.
+    a: 42 m; $840.
+  - q: Explain how to find a missing side in a composite shape.
+    a: Use the fact that opposite total lengths must match (e.g. two short sides add to the long side).
+  - q: Draw two different shapes that both have a perimeter of 20 cm.
+    a: E.g. 5 × 5 square, 7 × 3 rectangle.
+  - q: Find the area of a triangle with base 7.5 cm and height 4 cm.
+    a: 15 cm².
+  - q: Explain why a parallelogram has the same area as a rectangle with the same base and height.
+    a: You can cut and move a triangle to turn it into that rectangle, so no area is lost.
+  - q: A triangular sail has base 3 m and height 5 m. Fabric costs $8 per m². Find the cost.
+    a: Area 7.5 m²; $60.
+  - q: Find the area of a trapezoid with parallel sides 12 cm and 8 cm and height 5 cm.
+    a: 50 cm².
+  - q: Describe two ways to find the area of an L-shaped room.
+    a: Split into two rectangles and add, or make a big rectangle and subtract the missing corner.
+  - q: Explain where the trapezoid formula comes from.
+    a: Two copies make a parallelogram with base (a + b) and height h; one trapezoid is half of that.
+  - q: A fish tank is 50 cm × 30 cm × 40 cm. Find its volume and capacity in litres.
+    a: 60 000 cm³ = 60 L.
+  - q: Explain the link between cm³ and mL.
+    a: A 1 cm cube holds exactly 1 mL of liquid.
+  - q: Design a box with a volume of 36 cm³. Give two different sets of dimensions.
+    a: E.g. 3 × 3 × 4; 6 × 2 × 3.
+  - q: Classify a triangle with sides 5 cm, 5 cm, 7 cm and angles 45°, 45°, 90° in two ways.
+    a: Isosceles right triangle.
+  - q: Explain how to use a protractor to measure an angle.
+    a: Centre on the vertex, line 0° up with one arm, read the scale where the other arm crosses.
+  - q: Find three angles in your classroom and estimate if each is acute, right, obtuse or reflex.
+    a: Answers vary, e.g. door corner = right; open laptop ≈ obtuse.
+  - q: What does 'Perimeter' mean?
+    a: The distance around the outside of a shape.
+  - q: What does 'Area' mean?
+    a: The amount of surface a shape covers, in square units.
+  - q: What does 'Trapezoid' mean?
+    a: A four-sided shape with one pair of parallel sides.
+  - q: What does 'Volume' mean?
+    a: The amount of space a 3D object takes up.
+  - q: What does 'Acute angle' mean?
+    a: An angle less than 90°.
+  labs: []
+  toolkit:
+  - name: Desmos Geometry
+    url: https://www.desmos.com/geometry
+    icon: 📐
+  - name: Online Protractor (Desmos)
+    url: https://www.desmos.com/geometry
+    icon: 🔺
+- name: Transformations & Probability
+  emoji: 🎲
+  num: 5
+  active: false
+  unit_name: Transformations, Data & Probability — Moving Shapes and Predicting Chance
+  unit_tag: Space, Data & Chance
+  unit_dates: April – June 2027
+  big_idea: Data from the results of an experiment can be used to predict the theoretical probability of an event and to compare and interpret.
+  unit_description: We are learning to plot points in the first quadrant, apply combinations of translations, rotations and reflections, make and interpret line graphs, and compare experimental and theoretical probability.
+  key_concept: Relationships
+  related_concepts: Change, Representation
+  global_context: Personal and cultural expression
+  soi: Patterns in movement and chance help us create art, make predictions and interpret the world.
+  journey:
+  - topic: Coordinates & Translations
+    desc: First quadrant and slides
+    status: upcoming
+  - topic: Rotations, Reflections & Combinations
+    desc: Turns, flips and combined transformations
+    status: upcoming
+  - topic: Line Graphs
+    desc: Make and interpret line graphs
+    status: upcoming
+  - topic: Theoretical Probability
+    desc: List outcomes and calculate
+    status: upcoming
+  - topic: Experimental vs Theoretical
+    desc: Compare results with predictions
+    status: upcoming
+  powerpoints:
+  - name: Coordinates & Translations
+    url: /ppts/bc/G6_Math_U5_L1_Coordinates_Translations.pptx
+  - name: Rotations, Reflections & Combinations
+    url: /ppts/bc/G6_Math_U5_L2_Rotations_Reflections_Combinations.pptx
+  - name: Line Graphs
+    url: /ppts/bc/G6_Math_U5_L3_Line_Graphs.pptx
+  - name: Theoretical Probability
+    url: /ppts/bc/G6_Math_U5_L4_Theoretical_Probability.pptx
+  - name: Experimental vs Theoretical
+    url: /ppts/bc/G6_Math_U5_L5_Experimental_vs_Theoretical.pptx
+  - name: 📚 Full Revision (all lessons)
+    url: /ppts/bc/G6_Math_U5_Transformations_Probability_Full_Revision.pptx
+  worksheets:
+  - name: 📖 Revision Booklet (print, with answers)
+    url: /worksheets/bc/G6_Math_U5_Transformations_Probability_Revision_Booklet.pdf
+  - name: 📝 L1 Coordinates & Translations
+    url: /worksheets/bc/G6_Math_U5_L1_Coordinates_Translations_WS.pdf
+  - name: 📝 L2 Rotations, Reflections & Combinations
+    url: /worksheets/bc/G6_Math_U5_L2_Rotations_Reflections_Combinations_WS.pdf
+  - name: 📝 L3 Line Graphs
+    url: /worksheets/bc/G6_Math_U5_L3_Line_Graphs_WS.pdf
+  - name: 📝 L4 Theoretical Probability
+    url: /worksheets/bc/G6_Math_U5_L4_Theoretical_Probability_WS.pdf
+  - name: 📝 L5 Experimental vs Theoretical
+    url: /worksheets/bc/G6_Math_U5_L5_Experimental_vs_Theoretical_WS.pdf
+  - name: 💻 Full Revision (Fillable, Criteria A–D)
+    url: /worksheets/bc/G6_Math_U5_Transformations_Probability_Full_Revision_FILLABLE.pdf
+  - name: 🤖 Upload → Get Instant Feedback
+    url: /feedback/
+  games:
+  - name: 🎲 Transformations & Probability Review
+    url: /games/review/bc-g6-math-transformations-probability.html
+    embed: true
+    questions: 20
+  - name: Join Dots — Transformations & Probability
+    url: /games/connect4/bc-g6-math-transformations-probability-c4.html
+    embed: true
+    questions: 20
+  glossary:
+  - topic: 📍 Coordinates & Translations
+    terms:
+    - term: Coordinates
+      emoji: 📍
+      zh: 坐标
+      ko: 좌표
+      definition: A pair of numbers (x, y) that locates a point.
+    - term: Translation
+      emoji: ➡️
+      zh: 平移
+      ko: 평행이동
+      definition: A slide in a straight line.
+    - term: Image
+      emoji: 🖼️
+      zh: 像
+      ko: 상
+      definition: The shape after a transformation.
+    - term: Congruent
+      emoji: 🟰
+      zh: 全等
+      ko: 합동
+      definition: Exactly the same size and shape.
+  - topic: 🔄 Rotations, Reflections & Combinations
+    terms:
+    - term: Reflection
+      emoji: 🪞
+      zh: 轴对称
+      ko: 대칭이동
+      definition: A flip over a mirror line.
+    - term: Rotation
+      emoji: 🔄
+      zh: 旋转
+      ko: 회전이동
+      definition: A turn around a point.
+    - term: Line of reflection
+      emoji: ➖
+      zh: 对称轴
+      ko: 대칭축
+      definition: The mirror line in a reflection.
+    - term: Clockwise
+      emoji: 🕐
+      zh: 顺时针
+      ko: 시계 방향
+      definition: Turning the same way as clock hands.
+  - topic: 📈 Line Graphs
+    terms:
+    - term: Trend
+      emoji: 📈
+      zh: 趋势
+      ko: 추세
+      definition: The general direction of data over time.
+    - term: Scale
+      emoji: 📏
+      zh: 刻度
+      ko: 눈금
+      definition: The numbers along an axis, with equal spacing.
+    - term: Interpret
+      emoji: 🔍
+      zh: 解读
+      ko: 해석하다
+      definition: Explain what data or a graph shows.
+    - term: Prediction
+      emoji: 🔮
+      zh: 预测
+      ko: 예측
+      definition: A reasonable guess about what will happen.
+  - topic: 🎲 Theoretical Probability
+    terms:
+    - term: Outcome
+      emoji: 🎯
+      zh: 结果
+      ko: 결과
+      definition: One possible result of an experiment.
+    - term: Theoretical probability
+      emoji: 📐
+      zh: 理论概率
+      ko: 수학적 확률
+      definition: Favourable outcomes ÷ total possible outcomes.
+    - term: Equally likely
+      emoji: ⚖️
+      zh: 可能性相等
+      ko: 같은 정도로 일어날 것 같은
+      definition: Having the same chance of happening.
+    - term: Certain
+      emoji: ✅
+      zh: 必然的
+      ko: 확실한
+      definition: Sure to happen; probability 1.
+  - topic: 🔁 Experimental vs Theoretical
+    terms:
+    - term: Experimental probability
+      emoji: 🔁
+      zh: 实验概率
+      ko: 실험적 확률
+      definition: Probability based on what happened in trials.
+    - term: Trial
+      emoji: 🔂
+      zh: 试验
+      ko: 시행
+      definition: One time you do an experiment.
+    - term: Fair
+      emoji: ⚖️
+      zh: 公平的
+      ko: 공정한
+      definition: Giving each outcome or player an equal chance.
+    - term: Variation
+      emoji: 〰️
+      zh: 变化
+      ko: 변동
+      definition: Natural differences in results caused by chance.
+  extensions:
+  - emoji: 🎨
+    title: Formline Patterns
+    type: Cultural maths
+    description: Look at examples of Northwest Coast formline art shared by First Nations artists. Identify reflections and rotations, and create your own respectful, original design.
+  - emoji: 🌡️
+    title: Weather Watch
+    type: Data
+    description: Compare a week of forecast probability of rain with what actually happened. How accurate were the forecasts?
+  - emoji: 🎡
+    title: Spinner Science
+    type: Investigation
+    description: Make a spinner that is unfair on purpose. Can classmates figure out which colour is favoured from their results?
+  tools:
+  - name: Plinko Probability
+    emoji: 🎯
+    source: PhET Simulation
+    task: Drop balls through the pegs. Where do most balls land, and why?
+    embed_url: https://phet.colorado.edu/sims/html/plinko-probability/latest/plinko-probability_all.html
+  - name: Probability Lab
+    emoji: 🎲
+    source: Mr Zocchi Lab
+    task: Run hundreds of coin, dice and spinner trials instantly.
+    link_url: /learn/probability-lab.html
+  - name: Graph Plotter
+    emoji: 📈
+    source: Mr Zocchi Tool
+    task: Plot coordinates and practise transformations.
+    link_url: /tools/graph-plotter.html
+  quiz:
+  - q: Triangle A(1, 1), B(3, 1), C(2, 4) is translated 4 right and 2 up. Give the image coordinates.
+    a: A′(5, 3), B′(7, 3), C′(6, 6).
+  - q: A′(7, 2) is the image of A(3, 5). Describe the translation.
+    a: 4 right and 3 down.
+  - q: Explain why a translated shape is congruent to the original.
+    a: Every point moves the same distance and direction, so size and shape stay the same.
+  - q: Describe a combination of two transformations that moves a flag from pointing right at (1, 1) to pointing left at (6, 1).
+    a: E.g. reflect in a vertical line, then translate right.
+  - q: Explain how a 180° rotation is different from a reflection.
+    a: A rotation turns the shape around a point (it is upside down); a reflection flips it over a line (mirror image).
+  - q: Find an example of a transformation in art or a logo and describe it.
+    a: Answers vary, e.g. a logo with rotational symmetry.
+  - q: Temperatures at 8, 10, 12, 2 and 4 o'clock were 12, 16, 21, 23, 19 °C. Describe the trend.
+    a: It rises to a peak at 2 p.m. (23 °C) and then falls.
+  - q: Explain two features every line graph must have.
+    a: A title and labelled axes with units (and an even scale).
+  - q: Use the trend 5, 8, 11, 14 cm (weeks 1–4) to predict week 6.
+    a: 20 cm (+3 per week).
+  - q: A bag has 4 red, 5 blue and 1 yellow cube. Find P(blue) and P(not red).
+    a: P(blue) = 5/10 = 1/2; P(not red) = 6/10 = 3/5.
+  - q: Design a spinner where P(red) = 1/2 and P(blue) = 1/4.
+    a: 'E.g. 4 equal sections: 2 red, 1 blue, 1 other colour.'
+  - q: Explain the difference between 'unlikely' and 'impossible'.
+    a: Unlikely can still happen (probability above 0); impossible cannot (probability 0).
+  - q: 'Toss a coin 30 times (or use data: 18 heads). Compare the experimental and theoretical probability of heads.'
+    a: 18/30 = 60% vs 50%; difference due to chance in a small sample.
+  - q: Explain why combining the whole class's results gives a better estimate.
+    a: More trials reduce the effect of chance, so results get closer to the theoretical probability.
+  - q: Change the unfair game 'A wins on 1–2, B on 3–6' to make it fair.
+    a: A wins on 1–3, B wins on 4–6.
+  - q: What does 'Coordinates' mean?
+    a: A pair of numbers (x, y) that locates a point.
+  - q: What does 'Reflection' mean?
+    a: A flip over a mirror line.
+  - q: What does 'Trend' mean?
+    a: The general direction of data over time.
+  - q: What does 'Outcome' mean?
+    a: One possible result of an experiment.
+  - q: What does 'Experimental probability' mean?
+    a: Probability based on what happened in trials.
+  labs: []
+  toolkit:
+  - name: Desmos Geometry (transformations)
+    url: https://www.desmos.com/geometry
+    icon: 🔄
+  - name: Google Sheets (line graphs)
+    url: https://sheets.google.com
+    icon: 📈
 ---

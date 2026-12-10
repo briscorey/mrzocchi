@@ -112,5 +112,88 @@
  "next": {
   "title": "Unit 3: Measuring Circles",
   "url": "/courses/math-7/u3-circles/"
- }
+ },
+ "rid": "math-7/u2",
+ "review": [
+  {
+   "id": "math-7/u2/l1",
+   "num": "2.1",
+   "title": "What makes a relationship proportional?",
+   "url": "/courses/math-7/u2-proportional/l01-what-makes-a-relationship-proportional/",
+   "gens": [
+    "isProportional"
+   ],
+   "vocab": [
+    [
+     "proportional relationship",
+     "A relationship where y ÷ x is always the same number."
+    ],
+    [
+     "constant of proportionality",
+     "The number k in y = kx."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u2/l2",
+   "num": "2.2",
+   "title": "The constant of proportionality",
+   "url": "/courses/math-7/u2-proportional/l02-the-constant-of-proportionality/",
+   "gens": [
+    "constantK"
+   ],
+   "vocab": [
+    [
+     "unit rate",
+     "The amount of y for 1 of x — the same as k."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u2/l3",
+   "num": "2.3",
+   "title": "Equations y = kx",
+   "url": "/courses/math-7/u2-proportional/l03-equations-y-kx/",
+   "gens": [
+    "propEquation"
+   ],
+   "vocab": [
+    [
+     "equation",
+     "A statement that two expressions are equal."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u2/l4",
+   "num": "2.4",
+   "title": "Graphs of proportional relationships",
+   "url": "/courses/math-7/u2-proportional/l04-graphs-of-proportional-relationships/",
+   "gens": [
+    "graphPoint",
+    "constantK"
+   ],
+   "vocab": [
+    [
+     "origin",
+     "The point (0, 0)."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u2/l5",
+   "num": "2.5",
+   "title": "Unit rates with fractions",
+   "url": "/courses/math-7/u2-proportional/l05-unit-rates-with-fractions/",
+   "gens": [
+    "unitRateFrac"
+   ],
+   "vocab": [
+    [
+     "complex fraction",
+     "A fraction with a fraction in its numerator or denominator."
+    ]
+   ]
+  }
+ ]
 }

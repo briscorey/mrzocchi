@@ -150,5 +150,129 @@
  "next": {
   "title": "Unit 7: Angles, Triangles and Prisms",
   "url": "/courses/math-7/u7-geometry/"
- }
+ },
+ "rid": "math-7/u6",
+ "review": [
+  {
+   "id": "math-7/u6/l1",
+   "num": "6.1",
+   "title": "Expanding and the distributive property",
+   "url": "/courses/math-7/u6-equations/l01-expanding-and-the-distributive-property/",
+   "gens": [
+    "expandNeg"
+   ],
+   "vocab": [
+    [
+     "distributive property",
+     "a(b + c) = ab + ac"
+    ],
+    [
+     "term",
+     "Part of an expression separated by + or −."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u6/l2",
+   "num": "6.2",
+   "title": "Factoring expressions",
+   "url": "/courses/math-7/u6-equations/l02-factoring-expressions/",
+   "gens": [
+    "factorLinear"
+   ],
+   "vocab": [
+    [
+     "factor",
+     "Write as a product."
+    ],
+    [
+     "GCF",
+     "Greatest common factor."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u6/l3",
+   "num": "6.3",
+   "title": "Combining like terms",
+   "url": "/courses/math-7/u6-equations/l03-combining-like-terms/",
+   "gens": [
+    "combineLike"
+   ],
+   "vocab": [
+    [
+     "like terms",
+     "Terms with exactly the same variable part."
+    ],
+    [
+     "coefficient",
+     "The number in front of a variable."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u6/l4",
+   "num": "6.4",
+   "title": "Two-step equations",
+   "url": "/courses/math-7/u6-equations/l04-two-step-equations/",
+   "gens": [
+    "twoStep"
+   ],
+   "vocab": [
+    [
+     "inverse operations",
+     "Operations that undo each other."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u6/l5",
+   "num": "6.5",
+   "title": "Equations with brackets",
+   "url": "/courses/math-7/u6-equations/l05-equations-with-brackets/",
+   "gens": [
+    "bracketEq"
+   ],
+   "vocab": [
+    [
+     "bracket",
+     "Grouping symbols ( )."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u6/l6",
+   "num": "6.6",
+   "title": "Writing equations from stories",
+   "url": "/courses/math-7/u6-equations/l06-writing-equations-from-stories/",
+   "gens": [
+    "wordEq"
+   ],
+   "vocab": [
+    [
+     "variable",
+     "A letter representing an unknown number."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u6/l7",
+   "num": "6.7",
+   "title": "Inequalities",
+   "url": "/courses/math-7/u6-equations/l07-inequalities/",
+   "gens": [
+    "ineqSolve"
+   ],
+   "vocab": [
+    [
+     "inequality",
+     "A statement using <, >, ≤ or ≥."
+    ],
+    [
+     "solution set",
+     "All values that make an inequality true."
+    ]
+   ]
+  }
+ ]
 }

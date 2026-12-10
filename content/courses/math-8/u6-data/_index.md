@@ -91,5 +91,69 @@
  "next": {
   "title": "Unit 7: Exponents and Scientific Notation",
   "url": "/courses/math-8/u7-exponents/"
- }
+ },
+ "rid": "math-8/u6",
+ "review": [
+  {
+   "id": "math-8/u6/l1",
+   "num": "6.1",
+   "title": "Scatter plots and association",
+   "url": "/courses/math-8/u6-data/l01-scatter-plots-and-association/",
+   "gens": [
+    "scatterAssoc"
+   ],
+   "vocab": [
+    [
+     "scatter plot",
+     "A graph of paired data as points."
+    ],
+    [
+     "positive association",
+     "As one variable increases, the other tends to increase."
+    ],
+    [
+     "negative association",
+     "As one increases, the other tends to decrease."
+    ],
+    [
+     "outlier",
+     "A point far from the others."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u6/l2",
+   "num": "6.2",
+   "title": "Lines of best fit",
+   "url": "/courses/math-8/u6-data/l02-lines-of-best-fit/",
+   "gens": [
+    "lineFitPredict"
+   ],
+   "vocab": [
+    [
+     "line of best fit",
+     "A straight line that follows the trend of the data."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u6/l3",
+   "num": "6.3",
+   "title": "Two-way tables",
+   "url": "/courses/math-8/u6-data/l03-two-way-tables/",
+   "gens": [
+    "twoWay"
+   ],
+   "vocab": [
+    [
+     "two-way table",
+     "A table showing two categorical variables."
+    ],
+    [
+     "relative frequency",
+     "A count divided by a total."
+    ]
+   ]
+  }
+ ]
 }

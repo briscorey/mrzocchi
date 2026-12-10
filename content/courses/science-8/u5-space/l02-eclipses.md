@@ -46,6 +46,10 @@
   "name": "Moon Phases lab",
   "url": "/learn/moon-phases.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u5-l2-eclipses.svg",
+  "alt": "A solar eclipse happens when the Moon passes between the Sun and Earth and its shadow falls on Earth (only at new moon). A lunar eclipse happens when Earth is between the Sun and Moon and Earth’s shadow covers the Moon (only at full moon)."
+ },
  "prev": {
   "title": "Moon phases",
   "url": "/courses/science-8/u5-space/l01-moon-phases/"

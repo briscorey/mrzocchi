@@ -44,6 +44,10 @@
   ],
   "a": "A warm ocean current plus prevailing winds."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u3-l4-global-wind-cells.svg",
+  "alt": "The three-cell model: warm air rises at the equator and sinks near 30° (Hadley cells), Ferrel cells sit between 30° and 60°, and polar cells sit near the poles, giving trade winds, westerlies and polar easterlies at the surface."
+ },
  "prev": {
   "title": "Fronts and storms",
   "url": "/courses/science-6/u3-weather/l03-fronts-and-storms/"

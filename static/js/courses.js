@@ -29,7 +29,7 @@ var U=window.MZU={
 
 /* ---------- answer parsing ---------- */
 function parseNum(s){
-  s=(''+s).trim().replace(/[−–—]/g,'-').replace(/,/g,'').replace(/\s+/g,' ').replace(/[^0-9.\/\- ]/g,'').trim();
+  s=(''+s).trim().replace(/[−–—]/g,'-').replace(/^[a-z]\s*=\s*/i,'').replace(/\s*[a-zµ°%²³].*$/i,'').replace(/,/g,'').replace(/\s+/g,' ').replace(/[^0-9.\/\- ]/g,'').trim();
   if(!s)return NaN;
   var m=s.match(/^(-?)(\d+) (\d+)\/(\d+)$/);
   if(m){var v=+m[2]+ (+m[3])/(+m[4]);return m[1]?-v:v}

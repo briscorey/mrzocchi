@@ -43,6 +43,10 @@
   ],
   "a": "The person's gravitational pull is far too small to notice."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u3-l3-mass-and-weight.svg",
+  "alt": "An astronaut has the same mass (60 kg) on Earth and the Moon, but weighs about 600 N on Earth and only about 100 N on the Moon, where gravity is about one sixth as strong."
+ },
  "prev": {
   "title": "Magnetism and electromagnets",
   "url": "/courses/science-8/u3-fields/l02-magnetism-and-electromagnets/"

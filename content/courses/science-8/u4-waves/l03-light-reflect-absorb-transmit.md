@@ -51,6 +51,10 @@
   "name": "Colour and Light lab",
   "url": "/learn/colour-light-lab.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u4-l3-light-reflect-refract-absorb.svg",
+  "alt": "Light reflects off a mirror at the same angle it hits; bends towards the normal when it enters glass (refraction); and a red apple reflects red light while absorbing the other colours."
+ },
  "prev": {
   "title": "Sound waves",
   "url": "/courses/science-8/u4-waves/l02-sound-waves/"

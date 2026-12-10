@@ -47,6 +47,10 @@
   "name": "Energy Builder",
   "url": "/learn/energy-builder.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u2-l2-gravitational-potential-energy.svg",
+  "alt": "GPE = m × g × h. The same 2 kg ball stores 20 J at 1 m, 40 J at 2 m and 60 J at 3 m: lifting it higher stores more gravitational potential energy."
+ },
  "prev": {
   "title": "Kinetic energy",
   "url": "/courses/science-8/u2-energy/l01-kinetic-energy/"

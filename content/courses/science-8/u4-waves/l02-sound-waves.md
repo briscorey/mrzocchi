@@ -48,6 +48,10 @@
   ],
   "a": "There is no medium for the sound to travel through."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u4-l2-sound-waves.svg",
+  "alt": "Sound is a longitudinal wave of compressions and rarefactions travelling through a medium. It travels fastest in solids: about 343 m/s in air, 1480 m/s in water and 5960 m/s in steel."
+ },
  "prev": {
   "title": "Wave properties",
   "url": "/courses/science-8/u4-waves/l01-wave-properties/"

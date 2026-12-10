@@ -45,6 +45,10 @@
   "name": "Forces Lab",
   "url": "/learn/forces-lab.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u1-l1-distance-time-graph.svg",
+  "alt": "A distance–time graph of a journey: a straight sloping line means steady speed, a flat line means stopped, and a steeper line means faster. Speed = distance ÷ time."
+ },
  "next": {
   "title": "Balanced and unbalanced forces",
   "url": "/courses/science-8/u1-forces/l02-balanced-and-unbalanced-forces/"

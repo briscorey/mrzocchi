@@ -120,5 +120,103 @@
  "next": {
   "title": "Unit 6: Expressions, Equations and Inequalities",
   "url": "/courses/math-7/u6-equations/"
- }
+ },
+ "rid": "math-7/u5",
+ "review": [
+  {
+   "id": "math-7/u5/l1",
+   "num": "5.1",
+   "title": "Adding positive and negative numbers",
+   "url": "/courses/math-7/u5-rational/l01-adding-positive-and-negative-numbers/",
+   "gens": [
+    "intAdd"
+   ],
+   "vocab": [
+    [
+     "additive inverse",
+     "A number's opposite; together they add to 0."
+    ],
+    [
+     "zero pair",
+     "A positive and negative of the same size that cancel."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u5/l2",
+   "num": "5.2",
+   "title": "Subtracting rational numbers",
+   "url": "/courses/math-7/u5-rational/l02-subtracting-rational-numbers/",
+   "gens": [
+    "intSub",
+    "negContext"
+   ],
+   "vocab": [
+    [
+     "opposite",
+     "The same distance from 0 on the other side."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u5/l3",
+   "num": "5.3",
+   "title": "Multiplying and dividing",
+   "url": "/courses/math-7/u5-rational/l03-multiplying-and-dividing/",
+   "gens": [
+    "intMul",
+    "intDiv"
+   ],
+   "vocab": [
+    [
+     "product",
+     "The result of multiplying."
+    ],
+    [
+     "quotient",
+     "The result of dividing."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u5/l4",
+   "num": "5.4",
+   "title": "Fractions and decimals with negatives",
+   "url": "/courses/math-7/u5-rational/l04-fractions-and-decimals-with-negatives/",
+   "gens": [
+    "rationalOps"
+   ],
+   "vocab": [
+    [
+     "rational number",
+     "Any number that can be written as a fraction of integers."
+    ],
+    [
+     "terminating decimal",
+     "A decimal that ends, like 0.375."
+    ],
+    [
+     "repeating decimal",
+     "A decimal with a repeating pattern, like 0.333…"
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u5/l5",
+   "num": "5.5",
+   "title": "Solving problems with rational numbers",
+   "url": "/courses/math-7/u5-rational/l05-solving-problems-with-rational-numbers/",
+   "gens": [
+    "negContext",
+    "intAdd",
+    "intSub"
+   ],
+   "vocab": [
+    [
+     "elevation",
+     "Height above or below sea level."
+    ]
+   ]
+  }
+ ]
 }

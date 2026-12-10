@@ -47,6 +47,10 @@
   ],
   "a": "Yes, it is probably pure gold."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u1-l4-density-float-sink.svg",
+  "alt": "Objects less dense than water (1 g/cm³), such as cork and ice, float; objects denser than water, such as rock and iron, sink. Density = mass ÷ volume."
+ },
  "prev": {
   "title": "Extended structures",
   "url": "/courses/science-7/u1-matter/l03-extended-structures/"

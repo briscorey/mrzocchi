@@ -48,6 +48,10 @@
  },
  "ext": "You have cardboard, foil, cotton balls, tape and a plastic cup. Sketch an ice-cube keeper and explain how each material helps.",
  "extans": "Cotton balls trap air (slow conduction and convection), foil reflects radiation, cardboard adds an outer insulating layer, and a lid stops warm air getting in.",
+ "diagram": {
+  "src": "/img/courses/science-6-u2-l6-vacuum-flask.svg",
+  "alt": "Cross-section of a vacuum flask: the stopper stops convection, the vacuum between two walls stops conduction and convection, and shiny walls reflect radiation."
+ },
  "prev": {
   "title": "Conduction, convection and radiation",
   "url": "/courses/science-6/u2-thermal/l05-conduction-convection-and-radiation/"

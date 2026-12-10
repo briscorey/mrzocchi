@@ -162,3 +162,5 @@
 .pg-next{background:var(--uc);color:#1B1736!important;margin-left:auto}.pg-up{background:var(--sun);color:#1B1736!important}
 [data-theme=dark] .cx-back,[data-theme=dark] .cx-crumbs{background:rgba(255,255,255,.75)}
 [data-theme=dark] .cx-goal{background:rgba(255,255,255,.75);color:#1B1736}
+
+.cx-diagram{margin:0 0 1.1rem;background:#FFF8EC;border:var(--bw) solid var(--line);border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);padding:.6rem;text-align:center}.cx-diagram img{width:100%;max-width:680px;height:auto}.cx-diagram figcaption{font-size:.9rem;color:#1B1736;font-weight:600;margin-top:.3rem}

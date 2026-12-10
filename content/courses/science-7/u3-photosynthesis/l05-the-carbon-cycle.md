@@ -45,6 +45,10 @@
   "name": "Greenhouse Climate lab",
   "url": "/learn/greenhouse-climate.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u3-l5-carbon-cycle.svg",
+  "alt": "The carbon cycle: photosynthesis takes CO₂ from the air; respiration, decomposition and burning fossil fuels put CO₂ back. Dead organisms can become fossil fuels over millions of years."
+ },
  "prev": {
   "title": "Matter and energy in ecosystems",
   "url": "/courses/science-7/u3-photosynthesis/l04-matter-and-energy-in-ecosystems/"

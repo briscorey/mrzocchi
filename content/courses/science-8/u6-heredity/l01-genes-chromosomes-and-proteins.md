@@ -47,6 +47,10 @@
   ],
   "a": "Gene → protein → amount of pigment → eye colour."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u6-l1-dna-gene-protein.svg",
+  "alt": "Inside the nucleus, chromosomes are coiled DNA. A gene is a section of DNA that codes for a protein, and proteins build structures and do jobs that produce traits such as eye colour."
+ },
  "prev": {
   "title": "The scale of the solar system",
   "url": "/courses/science-8/u5-space/l05-the-scale-of-the-solar-system/"

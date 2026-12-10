@@ -19,7 +19,7 @@
   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>",
   "It happens in the <b>mitochondria</b> of plant AND animal cells.",
   "The energy powers movement, growth, repair and keeping warm.",
-  "It is the reverse of photosynthesis."
+  "Its overall equation is the reverse of photosynthesis."
  ],
  "vocab": [
   [
@@ -42,6 +42,10 @@
    "More respiration needs more oxygen and produces more CO₂."
   ],
   "a": "To supply extra oxygen and remove extra carbon dioxide."
+ },
+ "diagram": {
+  "src": "/img/courses/science-7-u3-l2-cellular-respiration.svg",
+  "alt": "Cellular respiration in a mitochondrion: glucose and oxygen react to release energy, producing carbon dioxide and water. It happens in both plant and animal cells."
  },
  "prev": {
   "title": "Photosynthesis",

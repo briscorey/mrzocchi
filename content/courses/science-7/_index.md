@@ -37,6 +37,7 @@
  ],
  "units": [
   {
+   "rid": "science-7/u1",
    "num": 1,
    "title": "Atoms, Molecules and Materials",
    "emoji": "⚛️",
@@ -89,6 +90,7 @@
    ]
   },
   {
+   "rid": "science-7/u2",
    "num": 2,
    "title": "Chemical Reactions",
    "emoji": "🧪",
@@ -150,6 +152,7 @@
    ]
   },
   {
+   "rid": "science-7/u3",
    "num": 3,
    "title": "Photosynthesis and Respiration",
    "emoji": "🌿",
@@ -202,6 +205,7 @@
    ]
   },
   {
+   "rid": "science-7/u4",
    "num": 4,
    "title": "Ecosystems: Interactions and Biodiversity",
    "emoji": "🦊",
@@ -256,6 +260,7 @@
    ]
   },
   {
+   "rid": "science-7/u5",
    "num": 5,
    "title": "Earth's Materials and Human Impact",
    "emoji": "⛰️",

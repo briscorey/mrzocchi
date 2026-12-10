@@ -47,6 +47,10 @@
   ],
   "a": "Mostly from carbon dioxide in the air (and water)."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u3-l1-photosynthesis.svg",
+  "alt": "Photosynthesis in a leaf: using light energy absorbed by chlorophyll in chloroplasts, carbon dioxide and water are turned into glucose and oxygen."
+ },
  "prev": {
   "title": "Engineering a hot or cold pack",
   "url": "/courses/science-7/u2-reactions/l06-engineering-a-hot-or-cold-pack/"

@@ -47,6 +47,10 @@
   "q": "Should schools ban single-use plastic? Give one argument for and one against.",
   "a": "For: reduces litter and ocean pollution and saves oil. Against: some plastics keep food safe and hygienic, and alternatives can cost more or use more energy to make."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u1-l5-synthetic-materials.svg",
+  "alt": "Synthetic materials are made by chemically changing natural resources: crude oil becomes plastics and nylon, and chemicals from plants become medicines."
+ },
  "prev": {
   "title": "Properties of pure substances",
   "url": "/courses/science-7/u1-matter/l04-properties-of-pure-substances/"

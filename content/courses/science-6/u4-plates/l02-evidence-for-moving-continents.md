@@ -46,6 +46,10 @@
   "name": "Plate Boundaries lab",
   "url": "/learn/plate-boundaries.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u4-l2-continental-drift.svg",
+  "alt": "South America and Africa fit together like jigsaw pieces, and the same Mesosaurus fossils and matching rock layers are found on both coasts: evidence that the continents were once joined."
+ },
  "prev": {
   "title": "Earth's layers",
   "url": "/courses/science-6/u4-plates/l01-earth-s-layers/"

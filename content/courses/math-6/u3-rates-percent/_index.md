@@ -143,5 +143,122 @@
  "next": {
   "title": "Unit 4: Dividing Fractions",
   "url": "/courses/math-6/u4-fractions/"
- }
+ },
+ "rid": "math-6/u3",
+ "review": [
+  {
+   "id": "math-6/u3/l1",
+   "num": "3.1",
+   "title": "Unit rates",
+   "url": "/courses/math-6/u3-rates-percent/l01-unit-rates/",
+   "gens": [
+    "unitRate"
+   ],
+   "vocab": [
+    [
+     "rate",
+     "A ratio comparing two quantities with different units."
+    ],
+    [
+     "unit rate",
+     "How much of one quantity for 1 of the other."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u3/l2",
+   "num": "3.2",
+   "title": "Best buy",
+   "url": "/courses/math-6/u3-rates-percent/l02-best-buy/",
+   "gens": [
+    "bestBuy"
+   ],
+   "vocab": [
+    [
+     "unit price",
+     "The cost for one item or one unit of measure."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u3/l3",
+   "num": "3.3",
+   "title": "Constant speed",
+   "url": "/courses/math-6/u3-rates-percent/l03-constant-speed/",
+   "gens": [
+    "speed"
+   ],
+   "vocab": [
+    [
+     "speed",
+     "How far something travels per unit of time."
+    ],
+    [
+     "constant speed",
+     "Speed that does not change."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u3/l4",
+   "num": "3.4",
+   "title": "Converting units",
+   "url": "/courses/math-6/u3-rates-percent/l04-converting-units/",
+   "gens": [
+    "unitConvert"
+   ],
+   "vocab": [
+    [
+     "conversion factor",
+     "A rate like 100 cm per 1 m used to change units."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u3/l5",
+   "num": "3.5",
+   "title": "What is a percent?",
+   "url": "/courses/math-6/u3-rates-percent/l05-what-is-a-percent/",
+   "gens": [
+    "percentToFrac"
+   ],
+   "vocab": [
+    [
+     "percent",
+     "A rate per 100. 35% means 35 out of 100."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u3/l6",
+   "num": "3.6",
+   "title": "Percent of a quantity",
+   "url": "/courses/math-6/u3-rates-percent/l06-percent-of-a-quantity/",
+   "gens": [
+    "percentOf"
+   ],
+   "vocab": [
+    [
+     "percent of",
+     "A part of a quantity: 20% of 80 is 16."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u3/l7",
+   "num": "3.7",
+   "title": "Finding the whole",
+   "url": "/courses/math-6/u3-rates-percent/l07-finding-the-whole/",
+   "gens": [
+    "percentWhole",
+    "percentOf"
+   ],
+   "vocab": [
+    [
+     "whole",
+     "The full amount — 100%."
+    ]
+   ]
+  }
+ ]
 }

@@ -40,6 +40,10 @@
   ],
   "a": "Longer stopping time → smaller force on the body."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u1-l5-collision-time-force.svg",
+  "alt": "Force–time graph for a collision: stopping suddenly gives a tall, short spike of force; an airbag or crumple zone makes the stop last longer, so the peak force is much smaller."
+ },
  "prev": {
   "title": "Newton's third law and collisions",
   "url": "/courses/science-8/u1-forces/l04-newton-s-third-law-and-collisions/"

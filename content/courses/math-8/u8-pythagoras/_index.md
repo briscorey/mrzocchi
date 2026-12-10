@@ -122,6 +122,7 @@
    "url": "/courses/math-8/u8-pythagoras/l05-finding-a-missing-leg/",
    "id": "math-8/u8/l5",
    "std": [
+    "8.G.6",
     "8.G.7"
    ]
   },
@@ -141,5 +142,121 @@
   "title": "Unit 7: Exponents and Scientific Notation",
   "url": "/courses/math-8/u7-exponents/"
  },
- "next": null
+ "next": null,
+ "rid": "math-8/u8",
+ "review": [
+  {
+   "id": "math-8/u8/l1",
+   "num": "8.1",
+   "title": "Square roots and cube roots",
+   "url": "/courses/math-8/u8-pythagoras/l01-square-roots-and-cube-roots/",
+   "gens": [
+    "sqrtPerfect"
+   ],
+   "vocab": [
+    [
+     "square root",
+     "A number that multiplies by itself to give the original: √49 = 7."
+    ],
+    [
+     "cube root",
+     "A number used three times as a factor: ∛27 = 3."
+    ],
+    [
+     "perfect square",
+     "A number like 1, 4, 9, 16, 25…"
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u8/l2",
+   "num": "8.2",
+   "title": "Irrational numbers",
+   "url": "/courses/math-8/u8-pythagoras/l02-irrational-numbers/",
+   "gens": [
+    "isRational",
+    "estimateSqrt"
+   ],
+   "vocab": [
+    [
+     "irrational number",
+     "A number that cannot be written as a fraction; its decimal never ends or repeats."
+    ],
+    [
+     "real numbers",
+     "All rational and irrational numbers together."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u8/l3",
+   "num": "8.3",
+   "title": "Repeating decimals as fractions",
+   "url": "/courses/math-8/u8-pythagoras/l03-repeating-decimals-as-fractions/",
+   "gens": [
+    "repeatingToFrac"
+   ],
+   "vocab": [
+    [
+     "repeating decimal",
+     "A decimal with digits that repeat forever, like 0.272727…"
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u8/l4",
+   "num": "8.4",
+   "title": "The Pythagorean Theorem",
+   "url": "/courses/math-8/u8-pythagoras/l04-the-pythagorean-theorem/",
+   "gens": [
+    "pythHyp"
+   ],
+   "vocab": [
+    [
+     "hypotenuse",
+     "The longest side of a right triangle, opposite the right angle."
+    ],
+    [
+     "legs",
+     "The two shorter sides of a right triangle."
+    ],
+    [
+     "Pythagorean Theorem",
+     "a² + b² = c² in a right triangle."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u8/l5",
+   "num": "8.5",
+   "title": "Finding a missing leg",
+   "url": "/courses/math-8/u8-pythagoras/l05-finding-a-missing-leg/",
+   "gens": [
+    "pythLeg",
+    "isRightTri"
+   ],
+   "vocab": [
+    [
+     "converse",
+     "If a² + b² = c², the triangle is right-angled."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u8/l6",
+   "num": "8.6",
+   "title": "Distance and 3-D problems",
+   "url": "/courses/math-8/u8-pythagoras/l06-distance-and-3-d-problems/",
+   "gens": [
+    "pythDistance",
+    "pyth3D"
+   ],
+   "vocab": [
+    [
+     "distance formula",
+     "Pythagoras applied to coordinates."
+    ]
+   ]
+  }
+ ]
 }

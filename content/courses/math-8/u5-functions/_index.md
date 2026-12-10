@@ -130,5 +130,109 @@
  "next": {
   "title": "Unit 6: Associations in Data",
   "url": "/courses/math-8/u6-data/"
- }
+ },
+ "rid": "math-8/u5",
+ "review": [
+  {
+   "id": "math-8/u5/l1",
+   "num": "5.1",
+   "title": "What is a function?",
+   "url": "/courses/math-8/u5-functions/l01-what-is-a-function/",
+   "gens": [
+    "isFunction"
+   ],
+   "vocab": [
+    [
+     "function",
+     "A rule that gives exactly one output for each input."
+    ],
+    [
+     "input",
+     "The x-value."
+    ],
+    [
+     "output",
+     "The y-value."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u5/l2",
+   "num": "5.2",
+   "title": "Comparing functions",
+   "url": "/courses/math-8/u5-functions/l02-comparing-functions/",
+   "gens": [
+    "functionCompare",
+    "evalLinear"
+   ],
+   "vocab": [
+    [
+     "linear function",
+     "A function whose graph is a straight line: y = mx + b."
+    ],
+    [
+     "non-linear function",
+     "A function whose graph is not a straight line."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u5/l3",
+   "num": "5.3",
+   "title": "Describing graphs",
+   "url": "/courses/math-8/u5-functions/l03-describing-graphs/",
+   "gens": [
+    "graphStory"
+   ],
+   "vocab": [
+    [
+     "increasing",
+     "Going up from left to right."
+    ],
+    [
+     "decreasing",
+     "Going down from left to right."
+    ],
+    [
+     "constant",
+     "Flat — not changing."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u5/l4",
+   "num": "5.4",
+   "title": "Volume of cylinders",
+   "url": "/courses/math-8/u5-functions/l04-volume-of-cylinders/",
+   "gens": [
+    "cylVolume"
+   ],
+   "vocab": [
+    [
+     "cylinder",
+     "A solid with two parallel circular bases."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u5/l5",
+   "num": "5.5",
+   "title": "Volume of cones and spheres",
+   "url": "/courses/math-8/u5-functions/l05-volume-of-cones-and-spheres/",
+   "gens": [
+    "coneVolume",
+    "sphereVolume"
+   ],
+   "vocab": [
+    [
+     "cone",
+     "A solid with a circular base and a point."
+    ],
+    [
+     "sphere",
+     "A perfectly round ball."
+    ]
+   ]
+  }
+ ]
 }

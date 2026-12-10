@@ -45,6 +45,10 @@
   ],
   "a": "This is evidence for sea-floor spreading."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u4-l3-sea-floor-spreading.svg",
+  "alt": "At a mid-ocean ridge magma rises and forms new crust, so rock is youngest at the ridge and older further away. Magnetic stripes in the rock are mirror images on each side. Mantle convection moves the plates apart."
+ },
  "prev": {
   "title": "Evidence for moving continents",
   "url": "/courses/science-6/u4-plates/l02-evidence-for-moving-continents/"

@@ -19,7 +19,7 @@
   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid).",
   "Temperature and pressure increase with depth.",
   "We learn about the inside of Earth from <b>seismic waves</b> — earthquake waves change speed and direction in different layers.",
-  "The <b>lithosphere</b> is broken into tectonic plates that float on the softer mantle beneath."
+  "The <b>lithosphere</b> is broken into tectonic plates that move over the weak, slowly flowing upper mantle beneath."
  ],
  "vocab": [
   [
@@ -47,6 +47,10 @@
    "S waves do not pass through the outer core."
   ],
   "a": "The outer core blocks S waves, so it must be liquid."
+ },
+ "diagram": {
+  "src": "/img/courses/science-6-u4-l1-earths-layers.svg",
+  "alt": "Cross-section of Earth's layers: thin solid crust, hot flowing mantle, liquid outer core and solid inner core, both made mostly of iron and nickel. Temperature and pressure increase with depth."
  },
  "prev": {
   "title": "Rising global temperatures",

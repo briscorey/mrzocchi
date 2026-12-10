@@ -52,6 +52,10 @@
   "name": "Plate Boundaries lab",
   "url": "/learn/plate-boundaries.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u5-l1-rock-cycle.svg",
+  "alt": "The rock cycle: magma cools to form igneous rock; weathering, erosion, deposition and compaction make sedimentary rock; heat and pressure make metamorphic rock; melting turns rock back into magma."
+ },
  "prev": {
   "title": "Biodiversity and ecosystem services",
   "url": "/courses/science-7/u4-ecosystems/l05-biodiversity-and-ecosystem-services/"

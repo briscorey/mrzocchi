@@ -44,6 +44,10 @@
   ],
   "a": "Slow erosion plus uplift over millions of years."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u4-l5-weathering-erosion-deposition.svg",
+  "alt": "Rock on a mountain is broken down by weathering, carried away by a river (erosion), and dropped where the river meets the sea, building a delta (deposition)."
+ },
  "prev": {
   "title": "Plate boundaries",
   "url": "/courses/science-6/u4-plates/l04-plate-boundaries/"

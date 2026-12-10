@@ -47,6 +47,10 @@
   ],
   "a": "More water led to more growth (within this range)."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u5-l4-fair-test-plant-growth.svg",
+  "alt": "A fair test on plant growth: change one variable (light level), measure one variable (plant height) and keep everything else the same (water, soil, pot size, type of plant)."
+ },
  "prev": {
   "title": "Genes and environment affect growth",
   "url": "/courses/science-6/u5-growth/l03-genes-and-environment-affect-growth/"

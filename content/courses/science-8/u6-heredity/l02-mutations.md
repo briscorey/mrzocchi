@@ -39,6 +39,10 @@
   ],
   "a": "Yes — helpful in that environment."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u6-l2-mutation.svg",
+  "alt": "A mutation in the haemoglobin gene changes one DNA letter (GAG becomes GTG), which swaps one amino acid (glutamic acid becomes valine). This changes the protein and causes sickle-shaped red blood cells."
+ },
  "prev": {
   "title": "Genes, chromosomes and proteins",
   "url": "/courses/science-8/u6-heredity/l01-genes-chromosomes-and-proteins/"

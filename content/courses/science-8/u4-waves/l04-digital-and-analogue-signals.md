@@ -43,6 +43,10 @@
   ],
   "a": "Digital signals resist noise better."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u4-l4-analogue-vs-digital.svg",
+  "alt": "Noise changes an analogue signal permanently, but a digital signal uses only two values (0 and 1), so the receiver can still read it correctly after noise is added."
+ },
  "prev": {
   "title": "Light: reflect, absorb, transmit",
   "url": "/courses/science-8/u4-waves/l03-light-reflect-absorb-transmit/"

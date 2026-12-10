@@ -14,6 +14,10 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 OUT = os.path.join(ROOT, 'content', 'courses')
 sys.path.insert(0, HERE)
 from standards import STD  # code -> description
+try:
+    from diagrams import DIAGRAMS
+except ImportError:
+    DIAGRAMS = {}
 
 ORDER = ['math-6', 'math-7', 'math-8', 'science-6', 'science-7', 'science-8']
 UCOLORS = ['sky', 'pink', 'mint', 'sun', 'grape', 'tangerine', 'lime', 'coral']
@@ -33,6 +37,17 @@ def write(path, fm):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w') as f:
         f.write(json.dumps(fm, ensure_ascii=False, indent=1) + '\n')
+
+def review_of(L, ui):
+    """Compact lesson data for the end-of-unit review test (static/js/unitreview.js)."""
+    r = {'id': L['id'], 'num': f"{ui}.{L['num']}", 'title': L['t'], 'url': L['url']}
+    if L.get('gens'):
+        r['gens'] = L['gens']
+    if L.get('quiz'):
+        r['quiz'] = [{'q': q[0], 'o': q[1], 'a': q[2], 'why': q[3]} for q in L['quiz']]
+    if L.get('v'):
+        r['vocab'] = [list(v) for v in L['v']]
+    return r
 
 def build():
     if os.path.isdir(OUT):
@@ -78,6 +93,7 @@ def build():
                 'ask': ({'q': L['ask'][0], 'a': L['ask'][1]} if L.get('ask') else None),
                 'ext': L.get('x'), 'extans': L.get('xa'), 'real': L.get('real'),
                 'lab': ({'name': L['lab'][0], 'url': L['lab'][1]} if L.get('lab') else None),
+                'diagram': ({'src': DIAGRAMS[L['id']][0], 'alt': DIAGRAMS[L['id']][1]} if L['id'] in DIAGRAMS else None),
                 'prev': ({'title': prev['t'], 'url': prev['url']} if prev else None),
                 'next': ({'title': nxt['t'], 'url': nxt['url']} if nxt else None),
                 'lesson': {
@@ -109,8 +125,10 @@ def build():
                 'lessons': [{'num': L['num'], 'title': L['t'], 'goal': 'I can ' + L['g'], 'url': L['url'], 'id': L['id'], 'std': L.get('s', [])} for L in u['lessons']],
                 'prev': ({'title': f"Unit {ui-1}: {pu['title']}", 'url': pu['url']} if pu else None),
                 'next': ({'title': f"Unit {ui+1}: {nu['title']}", 'url': nu['url']} if nu else None),
+                'rid': f"{cs}/u{ui}",
+                'review': [review_of(L, ui) for L in u['lessons']],
             })
-            units_fm.append({'num': ui, 'title': u['title'], 'emoji': u['emoji'], 'color': u['color'], 'big': u['big'], 'url': u['url'], 'ids': ids, 'std': ustd,
+            units_fm.append({'rid': f"{cs}/u{ui}", 'num': ui, 'title': u['title'], 'emoji': u['emoji'], 'color': u['color'], 'big': u['big'], 'url': u['url'], 'ids': ids, 'std': ustd,
                              'lessons': [{'num': L['num'], 'title': L['t'], 'url': L['url'], 'id': L['id']} for L in u['lessons']]})
         def skey(c):
             return [(0, int(p), '') if p.isdigit() else (1, 0, p) for p in re.split(r'[.\-]', c)]

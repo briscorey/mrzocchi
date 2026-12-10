@@ -47,6 +47,10 @@
   "name": "Scale of the Universe",
   "url": "/learn/scale-of-the-universe.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u5-l4-gravity-and-orbits.svg",
+  "alt": "A planet's forward motion plus the Sun's gravity pulling it inward combine to make a curved orbit. Without gravity the planet would fly off in a straight line."
+ },
  "prev": {
   "title": "Seasons",
   "url": "/courses/science-8/u5-space/l03-seasons/"

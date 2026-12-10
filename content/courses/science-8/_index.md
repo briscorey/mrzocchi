@@ -41,6 +41,7 @@
  ],
  "units": [
   {
+   "rid": "science-8/u1",
    "num": 1,
    "title": "Forces and Motion",
    "emoji": "🏎️",
@@ -94,6 +95,7 @@
    ]
   },
   {
+   "rid": "science-8/u2",
    "num": 2,
    "title": "Energy",
    "emoji": "⚡",
@@ -132,6 +134,7 @@
    ]
   },
   {
+   "rid": "science-8/u3",
    "num": 3,
    "title": "Fields: Electricity, Magnetism and Gravity",
    "emoji": "🧲",
@@ -170,6 +173,7 @@
    ]
   },
   {
+   "rid": "science-8/u4",
    "num": 4,
    "title": "Waves and Information",
    "emoji": "🌊",
@@ -215,6 +219,7 @@
    ]
   },
   {
+   "rid": "science-8/u5",
    "num": 5,
    "title": "Earth in Space",
    "emoji": "🌙",
@@ -267,6 +272,7 @@
    ]
   },
   {
+   "rid": "science-8/u6",
    "num": 6,
    "title": "Heredity and Genetics",
    "emoji": "🧬",
@@ -319,6 +325,7 @@
    ]
   },
   {
+   "rid": "science-8/u7",
    "num": 7,
    "title": "Evolution and Natural Selection",
    "emoji": "🦋",

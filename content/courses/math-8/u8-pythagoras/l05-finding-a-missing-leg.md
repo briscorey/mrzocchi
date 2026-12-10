@@ -13,6 +13,7 @@
  "num": 5,
  "goal": "find a missing leg using the Pythagorean Theorem.",
  "std": [
+  "8.G.6",
   "8.G.7"
  ],
  "notes": [

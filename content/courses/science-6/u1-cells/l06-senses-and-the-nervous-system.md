@@ -55,6 +55,10 @@
   "name": "Reaction Time lab",
   "url": "/learn/reaction-time.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u1-l6-nervous-pathway.svg",
+  "alt": "The nervous pathway: a stimulus is detected by receptors, sent along sensory neurons to the brain or spinal cord, then along motor neurons to muscles that respond."
+ },
  "prev": {
   "title": "Body systems working together",
   "url": "/courses/science-6/u1-cells/l05-body-systems-working-together/"

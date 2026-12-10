@@ -42,6 +42,10 @@
   ],
   "a": "The whole crop could be wiped out."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u6-l3-asexual-vs-sexual.svg",
+  "alt": "Asexual reproduction has one parent and makes identical offspring. Sexual reproduction has two parents who each give half their chromosomes, so every offspring is unique."
+ },
  "prev": {
   "title": "Mutations",
   "url": "/courses/science-8/u6-heredity/l02-mutations/"

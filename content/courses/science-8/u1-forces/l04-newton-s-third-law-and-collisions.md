@@ -24,7 +24,7 @@
  "vocab": [
   [
    "Newton's third law",
-   "For every action force there is an equal and opposite reaction force."
+   "When A exerts a force on B, B exerts an equal and opposite force on A."
   ],
   [
    "collision",
@@ -46,6 +46,10 @@
  "lab": {
   "name": "Newton's Third Law lab",
   "url": "/learn/newtons-third-law.html"
+ },
+ "diagram": {
+  "src": "/img/courses/science-8-u1-l4-newtons-third-law.svg",
+  "alt": "Newton's third law: forces come in equal and opposite pairs acting on different objects. A rocket pushes gas down and the gas pushes the rocket up; in a collision, a car and a truck push on each other with the same size force."
  },
  "prev": {
   "title": "Newton's first and second laws",
@@ -118,7 +122,7 @@
   "vocab": [
    [
     "Newton's third law",
-    "For every action force there is an equal and opposite reaction force."
+    "When A exerts a force on B, B exerts an equal and opposite force on A."
    ],
    [
     "collision",

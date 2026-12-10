@@ -158,5 +158,138 @@
   "title": "Unit 7: Angles, Triangles and Prisms",
   "url": "/courses/math-7/u7-geometry/"
  },
- "next": null
+ "next": null,
+ "rid": "math-7/u8",
+ "review": [
+  {
+   "id": "math-7/u8/l1",
+   "num": "8.1",
+   "title": "Likelihood and probability",
+   "url": "/courses/math-7/u8-probability/l01-likelihood-and-probability/",
+   "gens": [
+    "probWords"
+   ],
+   "vocab": [
+    [
+     "probability",
+     "A number from 0 to 1 showing how likely an event is."
+    ],
+    [
+     "event",
+     "An outcome or set of outcomes."
+    ],
+    [
+     "outcome",
+     "One possible result."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u8/l2",
+   "num": "8.2",
+   "title": "Theoretical probability",
+   "url": "/courses/math-7/u8-probability/l02-theoretical-probability/",
+   "gens": [
+    "probSimple"
+   ],
+   "vocab": [
+    [
+     "theoretical probability",
+     "Favourable outcomes ÷ total equally likely outcomes."
+    ],
+    [
+     "complement",
+     "The event not happening: P(not A) = 1 − P(A)."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u8/l3",
+   "num": "8.3",
+   "title": "Experimental probability",
+   "url": "/courses/math-7/u8-probability/l03-experimental-probability/",
+   "gens": [
+    "relFreq",
+    "expectedCount"
+   ],
+   "vocab": [
+    [
+     "experimental probability",
+     "Times an event happened ÷ number of trials."
+    ],
+    [
+     "relative frequency",
+     "Another name for experimental probability."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u8/l4",
+   "num": "8.4",
+   "title": "Compound events",
+   "url": "/courses/math-7/u8-probability/l04-compound-events/",
+   "gens": [
+    "compoundProb",
+    "sampleSpace"
+   ],
+   "vocab": [
+    [
+     "compound event",
+     "An event made of two or more simple events."
+    ],
+    [
+     "sample space",
+     "The list of all possible outcomes."
+    ],
+    [
+     "tree diagram",
+     "A branching diagram showing all outcomes."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u8/l5",
+   "num": "8.5",
+   "title": "Samples and populations",
+   "url": "/courses/math-7/u8-probability/l05-samples-and-populations/",
+   "gens": [
+    "sampleInfer",
+    "sampleBias"
+   ],
+   "vocab": [
+    [
+     "population",
+     "The whole group you want to know about."
+    ],
+    [
+     "sample",
+     "Part of the population that you study."
+    ],
+    [
+     "random sample",
+     "Every member has an equal chance of being chosen."
+    ],
+    [
+     "bias",
+     "When a sample does not represent the population fairly."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u8/l6",
+   "num": "8.6",
+   "title": "Comparing two populations",
+   "url": "/courses/math-7/u8-probability/l06-comparing-two-populations/",
+   "gens": [
+    "compareMeans",
+    "mean"
+   ],
+   "vocab": [
+    [
+     "overlap",
+     "How much two distributions cover the same values."
+    ]
+   ]
+  }
+ ]
 }

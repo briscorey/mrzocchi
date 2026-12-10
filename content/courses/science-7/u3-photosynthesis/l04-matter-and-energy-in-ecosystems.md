@@ -52,6 +52,10 @@
   "name": "Food Web Simulator",
   "url": "/learn/food-web-simulator.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u3-l4-energy-pyramid.svg",
+  "alt": "An energy pyramid: producers have the most energy, and only about 10% passes to each higher level (10 000 → 1 000 → 100 → 10 kJ). The rest is lost as heat."
+ },
  "prev": {
   "title": "Food: building and burning molecules",
   "url": "/courses/science-7/u3-photosynthesis/l03-food-building-and-burning-molecules/"

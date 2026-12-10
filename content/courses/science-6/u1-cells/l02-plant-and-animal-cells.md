@@ -60,6 +60,10 @@
   "name": "Cell Explorer",
   "url": "/learn/cell-explorer.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u1-l2-cells.svg",
+  "alt": "An animal cell and a plant cell side by side: both have a nucleus, cell membrane, cytoplasm and mitochondria; only the plant cell has a cell wall, chloroplasts and a large vacuole."
+ },
  "prev": {
   "title": "Living things are made of cells",
   "url": "/courses/science-6/u1-cells/l01-living-things-are-made-of-cells/"

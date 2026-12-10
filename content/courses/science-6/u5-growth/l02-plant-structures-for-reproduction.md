@@ -47,6 +47,10 @@
   ],
   "a": "A hummingbird or other nectar-feeding bird."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u5-l2-flower-parts.svg",
+  "alt": "Cross-section of a flower: petals attract pollinators; the stamen (anther and filament) makes pollen; the carpel (stigma, style and ovary with ovules) receives pollen and becomes the fruit and seeds."
+ },
  "prev": {
   "title": "Animal behaviours for reproduction",
   "url": "/courses/science-6/u5-growth/l01-animal-behaviours-for-reproduction/"

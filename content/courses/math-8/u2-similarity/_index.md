@@ -86,5 +86,65 @@
  "next": {
   "title": "Unit 3: Linear Relationships",
   "url": "/courses/math-8/u3-linear/"
- }
+ },
+ "rid": "math-8/u2",
+ "review": [
+  {
+   "id": "math-8/u2/l1",
+   "num": "2.1",
+   "title": "Dilations",
+   "url": "/courses/math-8/u2-similarity/l01-dilations/",
+   "gens": [
+    "dilatePoint"
+   ],
+   "vocab": [
+    [
+     "dilation",
+     "A transformation that enlarges or reduces a shape from a centre point."
+    ],
+    [
+     "scale factor",
+     "How many times bigger the image is."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u2/l2",
+   "num": "2.2",
+   "title": "Similar figures",
+   "url": "/courses/math-8/u2-similarity/l02-similar-figures/",
+   "gens": [
+    "similarMissing"
+   ],
+   "vocab": [
+    [
+     "similar",
+     "Same shape, possibly different size — related by a dilation and rigid moves."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u2/l3",
+   "num": "2.3",
+   "title": "Slope",
+   "url": "/courses/math-8/u2-similarity/l03-slope/",
+   "gens": [
+    "slope2pts"
+   ],
+   "vocab": [
+    [
+     "slope",
+     "Rise ÷ run: how steep a line is."
+    ],
+    [
+     "rise",
+     "The vertical change."
+    ],
+    [
+     "run",
+     "The horizontal change."
+    ]
+   ]
+  }
+ ]
 }

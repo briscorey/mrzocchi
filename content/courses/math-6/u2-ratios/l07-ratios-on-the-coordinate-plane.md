@@ -50,8 +50,7 @@
  "lesson": {
   "id": "math-6/u2/l7",
   "gens": [
-   "ratioTable",
-   "tableRule"
+   "ratioTable"
   ],
   "quiz": [],
   "vocab": [

@@ -96,5 +96,78 @@
  "next": {
   "title": "Unit 8: Pythagoras and Irrational Numbers",
   "url": "/courses/math-8/u8-pythagoras/"
- }
+ },
+ "rid": "math-8/u7",
+ "review": [
+  {
+   "id": "math-8/u7/l1",
+   "num": "7.1",
+   "title": "Exponent rules",
+   "url": "/courses/math-8/u7-exponents/l01-exponent-rules/",
+   "gens": [
+    "expRules"
+   ],
+   "vocab": [
+    [
+     "product rule",
+     "aᵐ × aⁿ = aᵐ⁺ⁿ"
+    ],
+    [
+     "quotient rule",
+     "aᵐ ÷ aⁿ = aᵐ⁻ⁿ"
+    ],
+    [
+     "power rule",
+     "(aᵐ)ⁿ = aᵐⁿ"
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u7/l2",
+   "num": "7.2",
+   "title": "Zero and negative exponents",
+   "url": "/courses/math-8/u7-exponents/l02-zero-and-negative-exponents/",
+   "gens": [
+    "zeroNeg",
+    "expRules"
+   ],
+   "vocab": [
+    [
+     "negative exponent",
+     "a⁻ⁿ = 1 ÷ aⁿ"
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u7/l3",
+   "num": "7.3",
+   "title": "Scientific notation",
+   "url": "/courses/math-8/u7-exponents/l03-scientific-notation/",
+   "gens": [
+    "sciToStd",
+    "stdToSci"
+   ],
+   "vocab": [
+    [
+     "scientific notation",
+     "A number written as a × 10ⁿ, where 1 ≤ a < 10."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u7/l4",
+   "num": "7.4",
+   "title": "Calculating with scientific notation",
+   "url": "/courses/math-8/u7-exponents/l04-calculating-with-scientific-notation/",
+   "gens": [
+    "sciMultiply"
+   ],
+   "vocab": [
+    [
+     "order of magnitude",
+     "The power of 10 — a rough size."
+    ]
+   ]
+  }
+ ]
 }

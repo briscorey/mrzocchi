@@ -51,6 +51,10 @@
   "name": "Periodic table tool",
   "url": "/tools/periodic-table.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u1-l1-atoms-and-elements.svg",
+  "alt": "A model of a carbon atom with protons and neutrons in the nucleus and electrons around it, next to element symbols such as H, O, C, Na and Fe."
+ },
  "next": {
   "title": "Molecules and compounds",
   "url": "/courses/science-7/u1-matter/l02-molecules-and-compounds/"

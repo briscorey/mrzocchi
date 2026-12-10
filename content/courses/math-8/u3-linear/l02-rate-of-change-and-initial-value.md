@@ -31,7 +31,7 @@
   ],
   [
    "initial value",
-   "The starting amount — the y-intercept."
+   "The value of the output when the input is 0, like a starting fee."
   ]
  ],
  "example": {
@@ -67,7 +67,7 @@
    ],
    [
     "initial value",
-    "The starting amount — the y-intercept."
+    "The value of the output when the input is 0, like a starting fee."
    ]
   ]
  }

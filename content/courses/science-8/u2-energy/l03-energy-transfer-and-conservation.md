@@ -43,6 +43,10 @@
   "name": "Energy Builder",
   "url": "/learn/energy-builder.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u2-l3-pendulum-energy.svg",
+  "alt": "A swinging pendulum swaps energy between gravitational potential energy (highest at the ends of the swing) and kinetic energy (highest at the bottom). Some energy spreads to the surroundings as heat and sound."
+ },
  "prev": {
   "title": "Potential energy",
   "url": "/courses/science-8/u2-energy/l02-potential-energy/"

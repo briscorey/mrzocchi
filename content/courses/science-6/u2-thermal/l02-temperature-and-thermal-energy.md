@@ -45,6 +45,10 @@
   ],
   "a": "The pool has more thermal energy."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u2-l2-temperature-vs-thermal-energy.svg",
+  "alt": "A cup of boiling water has a higher temperature (faster particles), but a warm bathtub has more thermal energy because it has far more particles."
+ },
  "prev": {
   "title": "Particles in motion",
   "url": "/courses/science-6/u2-thermal/l01-particles-in-motion/"
@@ -60,7 +64,7 @@
    {
     "q": "Temperature measures…",
     "o": [
-     "the average speed of particles",
+     "the average kinetic energy (motion) of particles",
      "the total energy of an object",
      "how much matter there is",
      "the size of particles"

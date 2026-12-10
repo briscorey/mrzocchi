@@ -46,6 +46,10 @@
   "name": "Equation Balance lab",
   "url": "/learn/equation-balance.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u2-l4-balancing-equations.svg",
+  "alt": "Particle model of 2H₂ + O₂ → 2H₂O: four hydrogen atoms and two oxygen atoms on each side, so the equation is balanced."
+ },
  "prev": {
   "title": "Conservation of mass",
   "url": "/courses/science-7/u2-reactions/l03-conservation-of-mass/"

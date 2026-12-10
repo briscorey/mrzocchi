@@ -50,6 +50,10 @@
   "name": "Change Classifier game",
   "url": "/games/change-classifier.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u2-l1-physical-vs-chemical-change.svg",
+  "alt": "In a physical change such as melting, the same molecules just rearrange. In a chemical change such as burning carbon, atoms rearrange to make new substances (carbon + oxygen → carbon dioxide)."
+ },
  "prev": {
   "title": "Synthetic materials",
   "url": "/courses/science-7/u1-matter/l05-synthetic-materials/"

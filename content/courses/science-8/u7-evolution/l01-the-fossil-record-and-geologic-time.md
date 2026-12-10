@@ -47,6 +47,10 @@
   ],
   "a": "Trilobites lived earlier than dinosaurs."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u7-l1-rock-layers-fossils.svg",
+  "alt": "In undisturbed rock layers the deepest layers are oldest (superposition). Fossils in lower layers are older and simpler, such as trilobites, while upper layers hold younger fossils such as mammals."
+ },
  "prev": {
   "title": "Genetic technology",
   "url": "/courses/science-8/u6-heredity/l05-genetic-technology/"

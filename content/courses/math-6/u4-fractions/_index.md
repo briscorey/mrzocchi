@@ -111,5 +111,91 @@
  "next": {
   "title": "Unit 5: Arithmetic in Base Ten",
   "url": "/courses/math-6/u5-decimals/"
- }
+ },
+ "rid": "math-6/u4",
+ "review": [
+  {
+   "id": "math-6/u4/l1",
+   "num": "4.1",
+   "title": "The meaning of division",
+   "url": "/courses/math-6/u4-fractions/l01-the-meaning-of-division/",
+   "gens": [
+    "divMeaning"
+   ],
+   "vocab": [
+    [
+     "dividend",
+     "The number being divided."
+    ],
+    [
+     "divisor",
+     "The number you divide by."
+    ],
+    [
+     "quotient",
+     "The answer to a division."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u4/l2",
+   "num": "4.2",
+   "title": "Dividing by unit fractions",
+   "url": "/courses/math-6/u4-fractions/l02-dividing-by-unit-fractions/",
+   "gens": [
+    "divUnitFrac"
+   ],
+   "vocab": [
+    [
+     "unit fraction",
+     "A fraction with numerator 1, like ⅓."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u4/l3",
+   "num": "4.3",
+   "title": "Dividing fractions by fractions",
+   "url": "/courses/math-6/u4-fractions/l03-dividing-fractions-by-fractions/",
+   "gens": [
+    "divFrac"
+   ],
+   "vocab": [
+    [
+     "reciprocal",
+     "The number you multiply by to get 1. The reciprocal of ⅔ is 3/2."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u4/l4",
+   "num": "4.4",
+   "title": "Fraction division word problems",
+   "url": "/courses/math-6/u4-fractions/l04-fraction-division-word-problems/",
+   "gens": [
+    "divFracWord"
+   ],
+   "vocab": [
+    [
+     "mixed number",
+     "A whole number and a fraction, like 2½."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u4/l5",
+   "num": "4.5",
+   "title": "Fractional lengths and areas",
+   "url": "/courses/math-6/u4-fractions/l05-fractional-lengths-and-areas/",
+   "gens": [
+    "fracArea"
+   ],
+   "vocab": [
+    [
+     "improper fraction",
+     "A fraction whose numerator is larger than its denominator, like 7/4."
+    ]
+   ]
+  }
+ ]
 }

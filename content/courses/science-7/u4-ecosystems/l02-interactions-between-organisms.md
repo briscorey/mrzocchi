@@ -36,7 +36,7 @@
   ],
   [
    "parasitism",
-   "One benefits and the other is harmed."
+   "One organism lives on or in a host and feeds on it, harming it."
   ],
   [
    "commensalism",
@@ -44,16 +44,20 @@
   ]
  ],
  "example": {
-  "q": "Oxpecker birds eat ticks off a rhino. What relationship is this?",
+  "q": "Clownfish live among sea-anemone tentacles. The anemone protects the clownfish, and the clownfish chases off fish that eat anemones. What relationship is this?",
   "steps": [
-   "Bird gets food.",
-   "Rhino loses parasites."
+   "The clownfish gets protection.",
+   "The anemone gets defended."
   ],
   "a": "Mutualism — both benefit."
  },
  "lab": {
   "name": "Food Web Simulator",
   "url": "/learn/food-web-simulator.html"
+ },
+ "diagram": {
+  "src": "/img/courses/science-7-u4-l2-symbiosis.svg",
+  "alt": "Three kinds of symbiosis: mutualism, where both benefit (bees and flowers); parasitism, where one benefits and the other is harmed (tick on a dog); commensalism, where one benefits and the other is unaffected (barnacles on a whale)."
  },
  "prev": {
   "title": "Resources and populations",
@@ -138,7 +142,7 @@
    ],
    [
     "parasitism",
-    "One benefits and the other is harmed."
+    "One organism lives on or in a host and feeds on it, harming it."
    ],
    [
     "commensalism",

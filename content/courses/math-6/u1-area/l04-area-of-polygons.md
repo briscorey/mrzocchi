@@ -43,8 +43,8 @@
   ],
   "a": "32 cm²"
  },
- "ext": "A regular hexagon can be split into 6 identical triangles, each with base 4 cm and height 3.5 cm. Find the hexagon's area.",
- "extans": "6 × ½ × 4 × 3.5 = 42 cm²",
+ "ext": "A regular hexagon can be split into 6 identical triangles, each with base 4 cm and height about 3.5 cm. Estimate the hexagon's area.",
+ "extans": "6 × ½ × 4 × 3.5 ≈ 42 cm²",
  "prev": {
   "title": "Area of triangles",
   "url": "/courses/math-6/u1-area/l03-area-of-triangles/"

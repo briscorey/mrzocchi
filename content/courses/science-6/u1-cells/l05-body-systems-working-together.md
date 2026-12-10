@@ -52,6 +52,10 @@
   "name": "Reaction Time lab",
   "url": "/learn/reaction-time.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u1-l5-body-systems-exercise.svg",
+  "alt": "During exercise the muscular, respiratory, circulatory and digestive systems work together, coordinated by the nervous system."
+ },
  "prev": {
   "title": "From cells to systems",
   "url": "/courses/science-6/u1-cells/l04-from-cells-to-systems/"

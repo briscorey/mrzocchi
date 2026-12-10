@@ -194,8 +194,7 @@
    "url": "/courses/math-6/u1-area/l08-squares-and-cubes/",
    "id": "math-6/u1/l8",
    "std": [
-    "6.EE.1",
-    "6.G.2"
+    "6.EE.1"
    ]
   }
  ],
@@ -203,5 +202,202 @@
  "next": {
   "title": "Unit 2: Introducing Ratios",
   "url": "/courses/math-6/u2-ratios/"
- }
+ },
+ "rid": "math-6/u1",
+ "review": [
+  {
+   "id": "math-6/u1/l1",
+   "num": "1.1",
+   "title": "Area of rectangles and composite shapes",
+   "url": "/courses/math-6/u1-area/l01-area-of-rectangles-and-composite-shapes/",
+   "gens": [
+    "areaRect",
+    "areaComposite"
+   ],
+   "vocab": [
+    [
+     "area",
+     "The amount of flat space a shape covers, measured in square units."
+    ],
+    [
+     "composite shape",
+     "A shape made by joining two or more simple shapes."
+    ],
+    [
+     "square unit",
+     "A square with sides of 1 unit, like 1 cm²."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u1/l2",
+   "num": "1.2",
+   "title": "Area of parallelograms",
+   "url": "/courses/math-6/u1-area/l02-area-of-parallelograms/",
+   "gens": [
+    "areaPara"
+   ],
+   "vocab": [
+    [
+     "parallelogram",
+     "A quadrilateral with two pairs of parallel sides."
+    ],
+    [
+     "base",
+     "Any side you choose as the bottom of the shape."
+    ],
+    [
+     "height",
+     "The perpendicular distance from the base to the opposite side."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u1/l3",
+   "num": "1.3",
+   "title": "Area of triangles",
+   "url": "/courses/math-6/u1-area/l03-area-of-triangles/",
+   "gens": [
+    "areaTri"
+   ],
+   "quiz": [
+    {
+     "q": "A triangle and a parallelogram have the same base and height. How do their areas compare?",
+     "o": [
+      "The triangle is half the parallelogram",
+      "They are equal",
+      "The triangle is double",
+      "It depends on the angles"
+     ],
+     "a": 0,
+     "why": "Two identical triangles make one parallelogram."
+    }
+   ],
+   "vocab": [
+    [
+     "triangle",
+     "A polygon with three sides."
+    ],
+    [
+     "perpendicular",
+     "Meeting at a right angle (90°)."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u1/l4",
+   "num": "1.4",
+   "title": "Area of polygons",
+   "url": "/courses/math-6/u1-area/l04-area-of-polygons/",
+   "gens": [
+    "areaTrap",
+    "areaComposite",
+    "areaTri"
+   ],
+   "vocab": [
+    [
+     "polygon",
+     "A closed flat shape with straight sides."
+    ],
+    [
+     "trapezoid",
+     "A quadrilateral with at least one pair of parallel sides."
+    ],
+    [
+     "decompose",
+     "Break a shape into smaller shapes."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u1/l5",
+   "num": "1.5",
+   "title": "Nets and surface area of prisms",
+   "url": "/courses/math-6/u1-area/l05-nets-and-surface-area-of-prisms/",
+   "gens": [
+    "saRectPrism",
+    "saCube"
+   ],
+   "vocab": [
+    [
+     "net",
+     "A flat pattern that folds up to make a 3-D shape."
+    ],
+    [
+     "surface area",
+     "The total area of all the faces of a 3-D shape."
+    ],
+    [
+     "face",
+     "A flat surface of a 3-D shape."
+    ],
+    [
+     "prism",
+     "A 3-D shape with two identical, parallel bases joined by rectangles."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u1/l6",
+   "num": "1.6",
+   "title": "Surface area of pyramids",
+   "url": "/courses/math-6/u1-area/l06-surface-area-of-pyramids/",
+   "gens": [
+    "saPyramid"
+   ],
+   "vocab": [
+    [
+     "pyramid",
+     "A 3-D shape with a polygon base and triangular faces that meet at a point."
+    ],
+    [
+     "slant height",
+     "The height of a triangular face of a pyramid."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u1/l7",
+   "num": "1.7",
+   "title": "Volume with fractional edges",
+   "url": "/courses/math-6/u1-area/l07-volume-with-fractional-edges/",
+   "gens": [
+    "volFrac"
+   ],
+   "vocab": [
+    [
+     "volume",
+     "The amount of space inside a 3-D shape, in cubic units."
+    ],
+    [
+     "cubic unit",
+     "A cube with edges of 1 unit, like 1 cm³."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u1/l8",
+   "num": "1.8",
+   "title": "Squares and cubes",
+   "url": "/courses/math-6/u1-area/l08-squares-and-cubes/",
+   "gens": [
+    "squaresCubes",
+    "exponents"
+   ],
+   "vocab": [
+    [
+     "exponent",
+     "A small raised number showing how many times to multiply the base by itself."
+    ],
+    [
+     "squared",
+     "Raised to the power 2, like 5² = 25."
+    ],
+    [
+     "cubed",
+     "Raised to the power 3, like 2³ = 8."
+    ]
+   ]
+  }
+ ]
 }

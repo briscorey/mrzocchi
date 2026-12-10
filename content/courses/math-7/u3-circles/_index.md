@@ -85,5 +85,67 @@
  "next": {
   "title": "Unit 4: Percentages and Proportional Reasoning",
   "url": "/courses/math-7/u4-percent/"
- }
+ },
+ "rid": "math-7/u3",
+ "review": [
+  {
+   "id": "math-7/u3/l1",
+   "num": "3.1",
+   "title": "Circumference and π",
+   "url": "/courses/math-7/u3-circles/l01-circumference-and/",
+   "gens": [
+    "circumference",
+    "radiusFromC"
+   ],
+   "vocab": [
+    [
+     "radius",
+     "Distance from the centre to the edge."
+    ],
+    [
+     "diameter",
+     "Distance across the circle through the centre: 2 × radius."
+    ],
+    [
+     "circumference",
+     "The distance around a circle."
+    ],
+    [
+     "pi (π)",
+     "Circumference ÷ diameter ≈ 3.14 for every circle."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u3/l2",
+   "num": "3.2",
+   "title": "Area of a circle",
+   "url": "/courses/math-7/u3-circles/l02-area-of-a-circle/",
+   "gens": [
+    "circleArea"
+   ],
+   "vocab": [
+    [
+     "area",
+     "The space inside a shape, in square units."
+    ]
+   ]
+  },
+  {
+   "id": "math-7/u3/l3",
+   "num": "3.3",
+   "title": "Composite shapes with circles",
+   "url": "/courses/math-7/u3-circles/l03-composite-shapes-with-circles/",
+   "gens": [
+    "semicircle",
+    "circleArea"
+   ],
+   "vocab": [
+    [
+     "semicircle",
+     "Half of a circle."
+    ]
+   ]
+  }
+ ]
 }

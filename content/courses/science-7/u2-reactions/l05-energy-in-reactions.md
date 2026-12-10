@@ -17,7 +17,7 @@
  ],
  "notes": [
   "<b>Exothermic</b>: releases energy — burning, hand warmers, respiration.",
-  "<b>Endothermic</b>: absorbs energy — instant cold packs, photosynthesis, baking soda + vinegar (slightly).",
+  "<b>Endothermic</b>: absorbs energy — photosynthesis, baking soda + vinegar (slightly). Instant cold packs use an endothermic <i>process</i> (dissolving).",
   "Measure the temperature change of the surroundings to decide which it is."
  ],
  "vocab": [
@@ -37,6 +37,10 @@
    "Energy was released."
   ],
   "a": "Exothermic."
+ },
+ "diagram": {
+  "src": "/img/courses/science-7-u2-l5-exothermic-endothermic.svg",
+  "alt": "Exothermic reactions release energy so the surroundings get warmer (burning, hand warmers). Endothermic reactions absorb energy so the surroundings get colder (cold packs, photosynthesis)."
  },
  "prev": {
   "title": "Modelling reactions",

@@ -44,6 +44,10 @@
   ],
   "a": "The tail moves the cell and the mitochondria supply the energy to swim to the egg."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u1-l3-specialised-cells.svg",
+  "alt": "Three specialised cells: a red blood cell (no nucleus, dented disc), a nerve cell (long and branched) and a root hair cell (long thin hair for absorbing water)."
+ },
  "prev": {
   "title": "Plant and animal cells",
   "url": "/courses/science-6/u1-cells/l02-plant-and-animal-cells/"

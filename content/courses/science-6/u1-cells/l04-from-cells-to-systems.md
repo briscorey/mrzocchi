@@ -48,6 +48,10 @@
   ],
   "a": "lung cell → lung tissue → lungs → respiratory system"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u1-l4-levels-of-organisation.svg",
+  "alt": "Levels of organisation: a muscle cell forms muscle tissue, which forms the heart (an organ), part of the circulatory system (an organ system), inside a whole organism."
+ },
  "prev": {
   "title": "Specialised cells",
   "url": "/courses/science-6/u1-cells/l03-specialised-cells/"

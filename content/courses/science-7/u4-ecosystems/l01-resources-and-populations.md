@@ -48,6 +48,10 @@
   ],
   "a": "Resource shortage reduced the population."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u4-l1-carrying-capacity.svg",
+  "alt": "A population graph: numbers grow quickly while resources are plentiful, then level off near the carrying capacity when limiting factors such as food or space run short."
+ },
  "prev": {
   "title": "The carbon cycle",
   "url": "/courses/science-7/u3-photosynthesis/l05-the-carbon-cycle/"

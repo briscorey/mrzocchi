@@ -40,6 +40,7 @@
  ],
  "units": [
   {
+   "rid": "science-6/u1",
    "num": 1,
    "title": "Cells and Body Systems",
    "emoji": "🫀",
@@ -100,6 +101,7 @@
    ]
   },
   {
+   "rid": "science-6/u2",
    "num": 2,
    "title": "Thermal Energy and States of Matter",
    "emoji": "🔥",
@@ -161,6 +163,7 @@
    ]
   },
   {
+   "rid": "science-6/u3",
    "num": 3,
    "title": "Weather and Climate",
    "emoji": "⛈️",
@@ -221,6 +224,7 @@
    ]
   },
   {
+   "rid": "science-6/u4",
    "num": 4,
    "title": "Plate Tectonics and Earth's Surface",
    "emoji": "🌋",
@@ -280,6 +284,7 @@
    ]
   },
   {
+   "rid": "science-6/u5",
    "num": 5,
    "title": "Growth and Reproduction of Organisms",
    "emoji": "🌱",

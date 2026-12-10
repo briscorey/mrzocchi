@@ -44,6 +44,10 @@
   ],
   "a": "Clouds and rain are likely."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u3-l2-air-masses.svg",
+  "alt": "Air masses take on the conditions where they form: maritime air is humid, continental air is dry, polar air is cold and tropical air is warm. Wind blows from high to low pressure."
+ },
  "prev": {
   "title": "The water cycle",
   "url": "/courses/science-6/u3-weather/l01-the-water-cycle/"

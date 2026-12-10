@@ -42,6 +42,10 @@
   ],
   "a": "The shape of the crystal reflects the pattern of particles."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u1-l3-extended-structures.svg",
+  "alt": "Water is made of separate small molecules, while salt (sodium chloride) is an extended structure: a huge repeating lattice of sodium and chloride ions, so it is hard with a high melting point."
+ },
  "prev": {
   "title": "Molecules and compounds",
   "url": "/courses/science-7/u1-matter/l02-molecules-and-compounds/"

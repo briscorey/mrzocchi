@@ -52,6 +52,10 @@
   ],
   "a": "All three happen at once."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u2-l5-conduction-convection-radiation.svg",
+  "alt": "Three ways thermal energy moves: conduction through touching (a spoon in hot soup), convection currents in fluids (hot water rises, cool water sinks) and radiation as infrared waves (from the Sun or a fire)."
+ },
  "prev": {
   "title": "Heating different materials",
   "url": "/courses/science-6/u2-thermal/l04-heating-different-materials/"

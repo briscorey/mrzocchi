@@ -43,6 +43,10 @@
   ],
   "a": "A cold front passed."
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u3-l3-fronts.svg",
+  "alt": "Cross-sections of a cold front (cold air pushes warm air up steeply, making tall storm clouds) and a warm front (warm air slides gently over cold air, making layered clouds and light rain)."
+ },
  "prev": {
   "title": "Air pressure and air masses",
   "url": "/courses/science-6/u3-weather/l02-air-pressure-and-air-masses/"

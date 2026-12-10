@@ -16,7 +16,7 @@
   "MS-ESS1-3"
  ],
  "notes": [
-  "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets (Jupiter, Saturn, Uranus, Neptune) are giant and gassy.",
+  "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
   "Distances are huge: Neptune is about 30 AU from the Sun.",
   "Scale models show the planets are tiny compared with the gaps between them.",
   "Data tables let us compare diameter, mass, distance and orbit time."
@@ -45,6 +45,10 @@
  "lab": {
   "name": "Scale of the Universe",
   "url": "/learn/scale-of-the-universe.html"
+ },
+ "diagram": {
+  "src": "/img/courses/science-8-u5-l5-solar-system-scale.svg",
+  "alt": "Distances of the planets from the Sun in astronomical units (Mercury 0.4, Earth 1, Jupiter 5.2, Saturn 9.5, Uranus 19.2, Neptune 30 AU), and the relative sizes of the planets: the inner planets are small and rocky, the outer planets are giants."
  },
  "prev": {
   "title": "Gravity and the solar system",

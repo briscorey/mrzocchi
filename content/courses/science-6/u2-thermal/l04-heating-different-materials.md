@@ -48,6 +48,10 @@
   "name": "Energy Builder",
   "url": "/learn/energy-builder.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u2-l4-heating-sand-and-water.svg",
+  "alt": "Graph of temperature against time for sand and water given the same energy: sand heats up quickly, water heats up slowly because it has a high specific heat."
+ },
  "prev": {
   "title": "Changes of state",
   "url": "/courses/science-6/u2-thermal/l03-changes-of-state/"

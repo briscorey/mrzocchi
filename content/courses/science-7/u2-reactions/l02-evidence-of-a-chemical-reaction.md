@@ -38,6 +38,10 @@
   ],
   "a": "A chemical reaction occurred."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u2-l2-evidence-of-reaction.svg",
+  "alt": "Five signs that a chemical reaction may have happened: gas bubbles, a colour change, a temperature change, a precipitate (solid) forming, and light or smell."
+ },
  "prev": {
   "title": "Physical and chemical changes",
   "url": "/courses/science-7/u2-reactions/l01-physical-and-chemical-changes/"

@@ -34,7 +34,7 @@
   ],
   [
    "initial value",
-   "The starting amount — the y-intercept."
+   "The value of the output when the input is 0, like a starting fee."
   ],
   [
    "slope-intercept form",
@@ -98,5 +98,79 @@
  "next": {
   "title": "Unit 4: Linear Equations and Systems",
   "url": "/courses/math-8/u4-systems/"
- }
+ },
+ "rid": "math-8/u3",
+ "review": [
+  {
+   "id": "math-8/u3/l1",
+   "num": "3.1",
+   "title": "Proportional relationships and slope",
+   "url": "/courses/math-8/u3-linear/l01-proportional-relationships-and-slope/",
+   "gens": [
+    "constantK",
+    "slope2pts"
+   ],
+   "vocab": [
+    [
+     "unit rate",
+     "Amount of y per 1 of x — equal to the slope."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u3/l2",
+   "num": "3.2",
+   "title": "Rate of change and initial value",
+   "url": "/courses/math-8/u3-linear/l02-rate-of-change-and-initial-value/",
+   "gens": [
+    "slopeTable"
+   ],
+   "vocab": [
+    [
+     "rate of change",
+     "How much y changes for each 1 increase in x."
+    ],
+    [
+     "y-intercept",
+     "Where the line crosses the y-axis (the value of y when x = 0)."
+    ],
+    [
+     "initial value",
+     "The value of the output when the input is 0, like a starting fee."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u3/l3",
+   "num": "3.3",
+   "title": "Writing y = mx + b",
+   "url": "/courses/math-8/u3-linear/l03-writing-y-mx-b/",
+   "gens": [
+    "lineFrom2",
+    "evalLinear"
+   ],
+   "vocab": [
+    [
+     "slope-intercept form",
+     "y = mx + b"
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u3/l4",
+   "num": "3.4",
+   "title": "Linear models in context",
+   "url": "/courses/math-8/u3-linear/l04-linear-models-in-context/",
+   "gens": [
+    "linearContext",
+    "evalLinear"
+   ],
+   "vocab": [
+    [
+     "model",
+     "An equation that represents a real situation."
+    ]
+   ]
+  }
+ ]
 }

@@ -51,6 +51,10 @@
   "name": "Food Web Simulator",
   "url": "/learn/food-web-simulator.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u4-l3-food-web.svg",
+  "alt": "A food web: arrows point from the food to the eater, showing the direction energy flows from producers (grass, berry bush) to consumers such as rabbits, mice, snakes, foxes and hawks."
+ },
  "prev": {
   "title": "Interactions between organisms",
   "url": "/courses/science-7/u4-ecosystems/l02-interactions-between-organisms/"

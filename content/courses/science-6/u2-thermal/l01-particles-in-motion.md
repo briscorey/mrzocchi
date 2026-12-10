@@ -51,6 +51,10 @@
   "name": "Particle Simulator",
   "url": "/learn/particle-simulator.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u2-l1-particle-model.svg",
+  "alt": "The particle model: in a solid particles are packed in a regular pattern and vibrate; in a liquid they are close but slide past each other; in a gas they are far apart and move quickly."
+ },
  "prev": {
   "title": "Senses and the nervous system",
   "url": "/courses/science-6/u1-cells/l06-senses-and-the-nervous-system/"

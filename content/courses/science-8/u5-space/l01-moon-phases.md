@@ -51,6 +51,10 @@
   "name": "Moon Phases lab",
   "url": "/learn/moon-phases.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u5-l1-moon-phases.svg",
+  "alt": "As the Moon orbits Earth (about 29.5 days), the half lit by the Sun stays facing the Sun, but we see different amounts of it: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, third quarter and waning crescent."
+ },
  "prev": {
   "title": "Digital and analogue signals",
   "url": "/courses/science-8/u4-waves/l04-digital-and-analogue-signals/"

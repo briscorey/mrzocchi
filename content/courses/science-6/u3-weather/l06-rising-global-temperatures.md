@@ -57,6 +57,10 @@
   "name": "Greenhouse Climate lab",
   "url": "/learn/greenhouse-climate.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-6-u3-l6-greenhouse-effect.svg",
+  "alt": "The greenhouse effect: sunlight passes through the atmosphere and warms Earth; Earth gives off infrared heat; greenhouse gases such as CO₂ absorb some of it and send it back, warming the planet. More CO₂ traps more heat."
+ },
  "prev": {
   "title": "Weather versus climate",
   "url": "/courses/science-6/u3-weather/l05-weather-versus-climate/"

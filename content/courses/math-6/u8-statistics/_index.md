@@ -185,5 +185,165 @@
   "title": "Unit 7: Rational Numbers",
   "url": "/courses/math-6/u7-rational/"
  },
- "next": null
+ "next": null,
+ "rid": "math-6/u8",
+ "review": [
+  {
+   "id": "math-6/u8/l1",
+   "num": "8.1",
+   "title": "Statistical questions",
+   "url": "/courses/math-6/u8-statistics/l01-statistical-questions/",
+   "gens": [
+    "statQuestion"
+   ],
+   "vocab": [
+    [
+     "statistical question",
+     "A question that expects many different answers (variability) in its data."
+    ],
+    [
+     "variability",
+     "How much data values differ from each other."
+    ],
+    [
+     "data",
+     "Facts or numbers collected to answer a question."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u8/l2",
+   "num": "8.2",
+   "title": "Dot plots and histograms",
+   "url": "/courses/math-6/u8-statistics/l02-dot-plots-and-histograms/",
+   "gens": [
+    "dotPlotFreq"
+   ],
+   "vocab": [
+    [
+     "dot plot",
+     "A number line with a dot for each data value."
+    ],
+    [
+     "histogram",
+     "A bar graph of how many values fall into each equal interval."
+    ],
+    [
+     "distribution",
+     "How data values are spread out over the possible values."
+    ],
+    [
+     "frequency",
+     "How many times a value appears."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u8/l3",
+   "num": "8.3",
+   "title": "The mean",
+   "url": "/courses/math-6/u8-statistics/l03-the-mean/",
+   "gens": [
+    "mean"
+   ],
+   "vocab": [
+    [
+     "mean",
+     "The sum of the values divided by how many there are — the “fair share”."
+    ],
+    [
+     "measure of centre",
+     "One number that describes a typical value."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u8/l4",
+   "num": "8.4",
+   "title": "Mean absolute deviation",
+   "url": "/courses/math-6/u8-statistics/l04-mean-absolute-deviation/",
+   "gens": [
+    "mad"
+   ],
+   "vocab": [
+    [
+     "mean absolute deviation (MAD)",
+     "The average distance of the data values from the mean."
+    ],
+    [
+     "measure of variability",
+     "One number that describes how spread out the data is."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u8/l5",
+   "num": "8.5",
+   "title": "Median, range and IQR",
+   "url": "/courses/math-6/u8-statistics/l05-median-range-and-iqr/",
+   "gens": [
+    "median",
+    "iqr",
+    "range"
+   ],
+   "vocab": [
+    [
+     "median",
+     "The middle value when data is in order."
+    ],
+    [
+     "range",
+     "Maximum − minimum."
+    ],
+    [
+     "quartiles",
+     "Values that split ordered data into four equal parts (Q1, median, Q3)."
+    ],
+    [
+     "interquartile range (IQR)",
+     "Q3 − Q1: the spread of the middle half of the data."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u8/l6",
+   "num": "8.6",
+   "title": "Box plots",
+   "url": "/courses/math-6/u8-statistics/l06-box-plots/",
+   "gens": [
+    "fiveNumber"
+   ],
+   "vocab": [
+    [
+     "box plot",
+     "A graph showing the five-number summary."
+    ],
+    [
+     "five-number summary",
+     "Minimum, Q1, median, Q3, maximum."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u8/l7",
+   "num": "8.7",
+   "title": "Choosing measures of centre and spread",
+   "url": "/courses/math-6/u8-statistics/l07-choosing-measures-of-centre-and-spread/",
+   "gens": [
+    "centreChoice",
+    "mean",
+    "median"
+   ],
+   "vocab": [
+    [
+     "outlier",
+     "A value much larger or smaller than the rest."
+    ],
+    [
+     "skewed",
+     "A distribution with a long tail on one side."
+    ]
+   ]
+  }
+ ]
 }

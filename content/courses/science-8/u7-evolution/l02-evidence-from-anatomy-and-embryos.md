@@ -43,6 +43,10 @@
   ],
   "a": "Whales evolved from land-dwelling ancestors."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u7-l2-homologous-limbs.svg",
+  "alt": "A human arm, whale flipper, bat wing and cat leg contain the same set of bones (upper arm bone, two forearm bones, wrist bones and finger bones) in different shapes: evidence of a common ancestor."
+ },
  "prev": {
   "title": "The fossil record and geologic time",
   "url": "/courses/science-8/u7-evolution/l01-the-fossil-record-and-geologic-time/"

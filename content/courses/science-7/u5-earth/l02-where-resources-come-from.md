@@ -52,6 +52,10 @@
   ],
   "a": "Past geology, not today's climate, explains where oil is."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u5-l2-oil-formation.svg",
+  "alt": "How oil and gas formed: tiny sea organisms died and sank, were buried under layers of sediment, and over millions of years heat and pressure turned them into oil and gas trapped in rock."
+ },
  "prev": {
   "title": "The rock cycle",
   "url": "/courses/science-7/u5-earth/l01-the-rock-cycle/"

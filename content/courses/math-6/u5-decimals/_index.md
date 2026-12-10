@@ -151,5 +151,130 @@
  "next": {
   "title": "Unit 6: Expressions and Equations",
   "url": "/courses/math-6/u6-expressions/"
- }
+ },
+ "rid": "math-6/u5",
+ "review": [
+  {
+   "id": "math-6/u5/l1",
+   "num": "5.1",
+   "title": "Adding and subtracting decimals",
+   "url": "/courses/math-6/u5-decimals/l01-adding-and-subtracting-decimals/",
+   "gens": [
+    "decAddSub"
+   ],
+   "vocab": [
+    [
+     "place value",
+     "The value of a digit based on its position, like tenths or hundredths."
+    ],
+    [
+     "decimal point",
+     "The dot separating the whole number part from the fractional part."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u5/l2",
+   "num": "5.2",
+   "title": "Multiplying decimals",
+   "url": "/courses/math-6/u5-decimals/l02-multiplying-decimals/",
+   "gens": [
+    "decMul"
+   ],
+   "vocab": [
+    [
+     "product",
+     "The answer to a multiplication."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u5/l3",
+   "num": "5.3",
+   "title": "Dividing decimals",
+   "url": "/courses/math-6/u5-decimals/l03-dividing-decimals/",
+   "gens": [
+    "decDiv"
+   ],
+   "vocab": [
+    [
+     "equivalent division",
+     "A division with the same answer, like 4.2 ÷ 0.6 = 42 ÷ 6."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u5/l4",
+   "num": "5.4",
+   "title": "Long division",
+   "url": "/courses/math-6/u5-decimals/l04-long-division/",
+   "gens": [
+    "longDiv"
+   ],
+   "vocab": [
+    [
+     "remainder",
+     "What is left over after dividing as many whole times as possible."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u5/l5",
+   "num": "5.5",
+   "title": "Greatest common factor",
+   "url": "/courses/math-6/u5-decimals/l05-greatest-common-factor/",
+   "gens": [
+    "gcf"
+   ],
+   "vocab": [
+    [
+     "factor",
+     "A whole number that divides exactly into another."
+    ],
+    [
+     "GCF",
+     "The greatest common factor — the biggest factor two numbers share."
+    ],
+    [
+     "prime number",
+     "A number with exactly two factors: 1 and itself."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u5/l6",
+   "num": "5.6",
+   "title": "Least common multiple",
+   "url": "/courses/math-6/u5-decimals/l06-least-common-multiple/",
+   "gens": [
+    "lcm"
+   ],
+   "vocab": [
+    [
+     "multiple",
+     "The result of multiplying a number by a whole number."
+    ],
+    [
+     "LCM",
+     "The least common multiple — the smallest multiple two numbers share."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u5/l7",
+   "num": "5.7",
+   "title": "Factoring with the GCF",
+   "url": "/courses/math-6/u5-decimals/l07-factoring-with-the-gcf/",
+   "gens": [
+    "factorGcf",
+    "gcf"
+   ],
+   "vocab": [
+    [
+     "distributive property",
+     "a(b + c) = ab + ac."
+    ]
+   ]
+  }
+ ]
 }

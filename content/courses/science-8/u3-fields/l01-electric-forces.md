@@ -43,6 +43,10 @@
   ],
   "a": "At 10 cm the force is too weak to lift the paper."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u3-l1-electric-charges.svg",
+  "alt": "Like charges repel (positive–positive, negative–negative) and opposite charges attract (positive–negative). The force is stronger with more charge and at shorter distances."
+ },
  "prev": {
   "title": "Energy transfer and conservation",
   "url": "/courses/science-8/u2-energy/l03-energy-transfer-and-conservation/"

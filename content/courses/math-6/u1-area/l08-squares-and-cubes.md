@@ -13,8 +13,7 @@
  "num": 8,
  "goal": "use exponents to write the area of squares and the volume of cubes.",
  "std": [
-  "6.EE.1",
-  "6.G.2"
+  "6.EE.1"
  ],
  "notes": [
   "The area of a square with side s is <span class=\"fml\">s²</span> (\"s squared\").",

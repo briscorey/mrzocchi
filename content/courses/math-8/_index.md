@@ -48,6 +48,7 @@
  ],
  "units": [
   {
+   "rid": "math-8/u1",
    "num": 1,
    "title": "Rigid Transformations and Congruence",
    "emoji": "🔄",
@@ -108,6 +109,7 @@
    ]
   },
   {
+   "rid": "math-8/u2",
    "num": 2,
    "title": "Dilations, Similarity and Slope",
    "emoji": "🔍",
@@ -146,6 +148,7 @@
    ]
   },
   {
+   "rid": "math-8/u3",
    "num": 3,
    "title": "Linear Relationships",
    "emoji": "📉",
@@ -191,6 +194,7 @@
    ]
   },
   {
+   "rid": "math-8/u4",
    "num": 4,
    "title": "Linear Equations and Systems",
    "emoji": "🔗",
@@ -242,6 +246,7 @@
    ]
   },
   {
+   "rid": "math-8/u5",
    "num": 5,
    "title": "Functions and Volume",
    "emoji": "🔁",
@@ -296,6 +301,7 @@
    ]
   },
   {
+   "rid": "math-8/u6",
    "num": 6,
    "title": "Associations in Data",
    "emoji": "🔵",
@@ -335,6 +341,7 @@
    ]
   },
   {
+   "rid": "math-8/u7",
    "num": 7,
    "title": "Exponents and Scientific Notation",
    "emoji": "🚀",
@@ -380,6 +387,7 @@
    ]
   },
   {
+   "rid": "math-8/u8",
    "num": 8,
    "title": "Pythagoras and Irrational Numbers",
    "emoji": "📐",
@@ -690,6 +698,10 @@
     {
      "label": "8.4",
      "url": "/courses/math-8/u8-pythagoras/l04-the-pythagorean-theorem/"
+    },
+    {
+     "label": "8.5",
+     "url": "/courses/math-8/u8-pythagoras/l05-finding-a-missing-leg/"
     }
    ]
   },

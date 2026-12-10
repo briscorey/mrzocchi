@@ -45,6 +45,10 @@
   ],
   "a": "More coils → more paper clips (stronger)."
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u3-l2-magnetic-field.svg",
+  "alt": "Magnetic field lines around a bar magnet run from the north pole to the south pole. Lines closer together show a stronger field, near the poles."
+ },
  "prev": {
   "title": "Electric forces",
   "url": "/courses/science-8/u3-fields/l01-electric-forces/"

@@ -67,6 +67,7 @@
  ],
  "units": [
   {
+   "rid": "math-6/u1",
    "num": 1,
    "title": "Area and Surface Area",
    "emoji": "🟦",
@@ -141,6 +142,7 @@
    ]
   },
   {
+   "rid": "math-6/u2",
    "num": 2,
    "title": "Introducing Ratios",
    "emoji": "🍹",
@@ -207,6 +209,7 @@
    ]
   },
   {
+   "rid": "math-6/u3",
    "num": 3,
    "title": "Unit Rates and Percentages",
    "emoji": "💸",
@@ -274,6 +277,7 @@
    ]
   },
   {
+   "rid": "math-6/u4",
    "num": 4,
    "title": "Dividing Fractions",
    "emoji": "🍕",
@@ -325,6 +329,7 @@
    ]
   },
   {
+   "rid": "math-6/u5",
    "num": 5,
    "title": "Arithmetic in Base Ten",
    "emoji": "🔢",
@@ -392,6 +397,7 @@
    ]
   },
   {
+   "rid": "math-6/u6",
    "num": 6,
    "title": "Expressions and Equations",
    "emoji": "🧮",
@@ -471,6 +477,7 @@
    ]
   },
   {
+   "rid": "math-6/u7",
    "num": 7,
    "title": "Rational Numbers",
    "emoji": "🌡️",
@@ -532,6 +539,7 @@
    ]
   },
   {
+   "rid": "math-6/u8",
    "num": 8,
    "title": "Data Sets and Distributions",
    "emoji": "📊",
@@ -748,10 +756,6 @@
     {
      "label": "1.7",
      "url": "/courses/math-6/u1-area/l07-volume-with-fractional-edges/"
-    },
-    {
-     "label": "1.8",
-     "url": "/courses/math-6/u1-area/l08-squares-and-cubes/"
     }
    ]
   },

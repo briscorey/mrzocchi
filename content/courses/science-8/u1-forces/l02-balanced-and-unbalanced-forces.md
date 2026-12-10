@@ -50,6 +50,10 @@
   "name": "Forces Lab",
   "url": "/learn/forces-lab.html"
  },
+ "diagram": {
+  "src": "/img/courses/science-8-u1-l2-balanced-unbalanced-forces.svg",
+  "alt": "Balanced forces (50 N each way, net force 0 N) cause no change in motion. Unbalanced forces (80 N push, 30 N friction) give a net force of 50 N, so the box speeds up."
+ },
  "prev": {
   "title": "Speed and motion",
   "url": "/courses/science-8/u1-forces/l01-speed-and-motion/"

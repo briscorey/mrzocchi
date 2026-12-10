@@ -44,6 +44,10 @@
   ],
   "a": "Food atoms are rearranged into new molecules."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u3-l3-food-molecules.svg",
+  "alt": "Digestion breaks starch into glucose. Cells then use glucose either to build new molecules for growth or in respiration to release energy. Atoms are rearranged, not lost."
+ },
  "prev": {
   "title": "Cellular respiration",
   "url": "/courses/science-7/u3-photosynthesis/l02-cellular-respiration/"

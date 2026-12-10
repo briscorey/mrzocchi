@@ -53,6 +53,7 @@
  ],
  "units": [
   {
+   "rid": "math-7/u1",
    "num": 1,
    "title": "Scale Drawings",
    "emoji": "🗺️",
@@ -96,6 +97,7 @@
    ]
   },
   {
+   "rid": "math-7/u2",
    "num": 2,
    "title": "Proportional Relationships",
    "emoji": "⚖️",
@@ -151,6 +153,7 @@
    ]
   },
   {
+   "rid": "math-7/u3",
    "num": 3,
    "title": "Measuring Circles",
    "emoji": "⭕",
@@ -188,6 +191,7 @@
    ]
   },
   {
+   "rid": "math-7/u4",
    "num": 4,
    "title": "Percentages and Proportional Reasoning",
    "emoji": "🏷️",
@@ -239,6 +243,7 @@
    ]
   },
   {
+   "rid": "math-7/u5",
    "num": 5,
    "title": "Rational Number Arithmetic",
    "emoji": "➕",
@@ -291,6 +296,7 @@
    ]
   },
   {
+   "rid": "math-7/u6",
    "num": 6,
    "title": "Expressions, Equations and Inequalities",
    "emoji": "🧩",
@@ -357,6 +363,7 @@
    ]
   },
   {
+   "rid": "math-7/u7",
    "num": 7,
    "title": "Angles, Triangles and Prisms",
    "emoji": "📐",
@@ -418,6 +425,7 @@
    ]
   },
   {
+   "rid": "math-7/u8",
    "num": 8,
    "title": "Probability and Sampling",
    "emoji": "🎲",

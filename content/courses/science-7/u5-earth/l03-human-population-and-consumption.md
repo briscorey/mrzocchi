@@ -43,6 +43,10 @@
   ],
   "a": "Country B — per-capita use matters as much as population."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u5-l3-human-population.svg",
+  "alt": "Graph of world population: about 1 billion in 1800, 2 billion around 1927, and over 8 billion by 2022."
+ },
  "prev": {
   "title": "Where resources come from",
   "url": "/courses/science-7/u5-earth/l02-where-resources-come-from/"

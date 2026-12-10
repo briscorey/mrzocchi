@@ -114,5 +114,96 @@
  "next": {
   "title": "Unit 5: Functions and Volume",
   "url": "/courses/math-8/u5-functions/"
- }
+ },
+ "rid": "math-8/u4",
+ "review": [
+  {
+   "id": "math-8/u4/l1",
+   "num": "4.1",
+   "title": "Equations with variables on both sides",
+   "url": "/courses/math-8/u4-systems/l01-equations-with-variables-on-both-sides/",
+   "gens": [
+    "multiStep"
+   ],
+   "vocab": [
+    [
+     "like terms",
+     "Terms with the same variable part."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u4/l2",
+   "num": "4.2",
+   "title": "How many solutions?",
+   "url": "/courses/math-8/u4-systems/l02-how-many-solutions/",
+   "gens": [
+    "solutionCount"
+   ],
+   "vocab": [
+    [
+     "no solution",
+     "No value works — you end up with a false statement like 3 = 5."
+    ],
+    [
+     "infinitely many solutions",
+     "Every value works — you end up with something like 4 = 4."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u4/l3",
+   "num": "4.3",
+   "title": "Systems of equations by graphing",
+   "url": "/courses/math-8/u4-systems/l03-systems-of-equations-by-graphing/",
+   "gens": [
+    "systemSolve",
+    "solutionCount"
+   ],
+   "vocab": [
+    [
+     "system of equations",
+     "Two or more equations with the same variables."
+    ],
+    [
+     "point of intersection",
+     "Where two lines cross."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u4/l4",
+   "num": "4.4",
+   "title": "Solving systems algebraically",
+   "url": "/courses/math-8/u4-systems/l04-solving-systems-algebraically/",
+   "gens": [
+    "systemSolve"
+   ],
+   "vocab": [
+    [
+     "substitution",
+     "Replace one variable with an equal expression."
+    ],
+    [
+     "elimination",
+     "Add or subtract equations to remove a variable."
+    ]
+   ]
+  },
+  {
+   "id": "math-8/u4/l5",
+   "num": "4.5",
+   "title": "Systems in real life",
+   "url": "/courses/math-8/u4-systems/l05-systems-in-real-life/",
+   "gens": [
+    "systemWord"
+   ],
+   "vocab": [
+    [
+     "constraint",
+     "A condition the answer must meet."
+    ]
+   ]
+  }
+ ]
 }

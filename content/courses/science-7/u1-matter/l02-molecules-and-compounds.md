@@ -48,6 +48,10 @@
   ],
   "a": "24 atoms in total."
  },
+ "diagram": {
+  "src": "/img/courses/science-7-u1-l2-molecules.svg",
+  "alt": "Models of molecules: oxygen O₂ (two oxygen atoms, an element), water H₂O (bent, a compound) and carbon dioxide CO₂ (straight, a compound)."
+ },
  "prev": {
   "title": "Atoms and elements",
   "url": "/courses/science-7/u1-matter/l01-atoms-and-elements/"

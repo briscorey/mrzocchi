@@ -144,5 +144,120 @@
  "next": {
   "title": "Unit 8: Data Sets and Distributions",
   "url": "/courses/math-6/u8-statistics/"
- }
+ },
+ "rid": "math-6/u7",
+ "review": [
+  {
+   "id": "math-6/u7/l1",
+   "num": "7.1",
+   "title": "Positive and negative numbers",
+   "url": "/courses/math-6/u7-rational/l01-positive-and-negative-numbers/",
+   "gens": [
+    "intContext"
+   ],
+   "vocab": [
+    [
+     "negative number",
+     "A number less than zero."
+    ],
+    [
+     "opposite",
+     "Numbers the same distance from 0 on opposite sides, like 4 and −4."
+    ],
+    [
+     "integer",
+     "A whole number or its opposite: …, −2, −1, 0, 1, 2, …"
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u7/l2",
+   "num": "7.2",
+   "title": "Comparing and ordering",
+   "url": "/courses/math-6/u7-rational/l02-comparing-and-ordering/",
+   "gens": [
+    "compareRational"
+   ],
+   "vocab": [
+    [
+     "rational number",
+     "A number that can be written as a fraction, including negatives."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u7/l3",
+   "num": "7.3",
+   "title": "Absolute value",
+   "url": "/courses/math-6/u7-rational/l03-absolute-value/",
+   "gens": [
+    "absValue"
+   ],
+   "vocab": [
+    [
+     "absolute value",
+     "The distance a number is from 0. |−7| = 7."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u7/l4",
+   "num": "7.4",
+   "title": "The coordinate plane",
+   "url": "/courses/math-6/u7-rational/l04-the-coordinate-plane/",
+   "gens": [
+    "coordQuad",
+    "reflectPoint"
+   ],
+   "vocab": [
+    [
+     "quadrant",
+     "One of the four regions of the coordinate plane."
+    ],
+    [
+     "origin",
+     "The point (0, 0) where the axes cross."
+    ],
+    [
+     "x-coordinate",
+     "The first number — how far left or right."
+    ],
+    [
+     "y-coordinate",
+     "The second number — how far up or down."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u7/l5",
+   "num": "7.5",
+   "title": "Distance on the coordinate plane",
+   "url": "/courses/math-6/u7-rational/l05-distance-on-the-coordinate-plane/",
+   "gens": [
+    "coordDistance"
+   ],
+   "vocab": [
+    [
+     "distance",
+     "How far apart two points are — always positive."
+    ]
+   ]
+  },
+  {
+   "id": "math-6/u7/l6",
+   "num": "7.6",
+   "title": "Polygons on the coordinate plane",
+   "url": "/courses/math-6/u7-rational/l06-polygons-on-the-coordinate-plane/",
+   "gens": [
+    "coordPolygon",
+    "coordDistance"
+   ],
+   "vocab": [
+    [
+     "vertex",
+     "A corner point of a polygon (plural: vertices)."
+    ]
+   ]
+  }
+ ]
 }

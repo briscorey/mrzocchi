@@ -1,6 +1,7 @@
 {{ define "main" }}
-<link rel="stylesheet" href="/css/courses.css?v=1">
+<link rel="stylesheet" href="/css/courses.css?v=2">
 {{ $k := .Params.ckind }}
+{{ if or (eq $k "unit") (eq $k "course") }}<link rel="stylesheet" href="/css/courses-review.css?v=1">{{ end }}
 
 {{ if eq $k "hub" }}
 <div class="cx-page">
@@ -59,6 +60,7 @@
         <span class="uc-num">Unit {{ .num }}</span><span class="uc-emoji">{{ .emoji }}</span>
         <span class="uc-title">{{ .title }}</span>
         <span class="uc-ring" data-progress-of="{{ delimit .ids "," }}"><span class="ring" style="--pct:0"><span class="ring-num">0%</span></span></span>
+        {{ with .rid }}<span class="uc-review" data-review-of="{{ . }}" hidden></span>{{ end }}
       </a>
       <p class="uc-big">{{ .big }}</p>
       <ol class="uc-lessons">
@@ -99,6 +101,22 @@
     </a>
     {{ end }}
   </div>
+  {{ with .Params.review }}
+  {{ $nl := len . }}{{ $nq := cond (gt $nl 6) 12 10 }}
+  <section id="unit-review" class="cx-card rv-card">
+    <div class="rv-head">
+      <span class="sec-ico rv-ico">🏁</span>
+      <div><h2 class="cx-sec">Unit review test</h2><p class="rv-sub">Finished the lessons? Mix them all together and see what has stuck.</p></div>
+      <span class="rv-best" hidden></span>
+    </div>
+    <div class="rv-intro">
+      <ul class="rv-facts"><li>🧮 {{ $nq }} questions</li><li>📚 All {{ $nl }} lessons mixed</li><li>🥈 Silver level</li><li>🚫 No hints</li></ul>
+      <button class="pq-btn pq-big rv-start" type="button">Start the review test ▸</button>
+    </div>
+    <div class="rv-area" aria-live="polite"></div>
+  </section>
+  <script type="application/json" id="unit-review-data">{{ dict "rid" $.Params.rid "lessons" . | jsonify | safeJS }}</script>
+  {{ end }}
   {{ with .Params.vocab }}
   <section class="cx-vocab-wall">
     <h2 class="cx-h2">🔤 Unit word wall</h2>
@@ -111,5 +129,7 @@
   </nav>
 </div>
 {{ end }}
-<script src="/js/courses.js?v=1" defer></script>
+<script src="/js/courses.js?v=2" defer></script>
+{{ if eq $k "unit" }}<script src="/js/mathgen.js?v=2" defer></script>{{ end }}
+{{ if or (eq $k "unit") (eq $k "course") }}<script src="/js/unitreview.js?v=1" defer></script>{{ end }}
 {{ end }}

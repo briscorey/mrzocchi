@@ -1,0 +1,129 @@
+{
+ "title": "Populations change over time",
+ "type": "courses",
+ "ckind": "lesson",
+ "description": "Grade 8 Science · Unit 7: Evolution and Natural Selection — Populations change over time. I can use data to explain how natural selection changes trait frequencies.",
+ "color": "grape",
+ "ucolor": "lime",
+ "courseurl": "/courses/science-8/",
+ "coursetitle": "Grade 8 Science",
+ "uniturl": "/courses/science-8/u7-evolution/",
+ "unitnum": 7,
+ "unittitle": "Evolution and Natural Selection",
+ "num": 4,
+ "goal": "use data to explain how natural selection changes trait frequencies.",
+ "std": [
+  "MS-LS4-6"
+ ],
+ "notes": [
+  "Track the <b>percentage</b> of a population with a trait across generations.",
+  "Example: before pollution, 2% of peppered moths were dark; after, over 90% in some cities.",
+  "Antibiotic resistance: a few resistant bacteria survive treatment and multiply.",
+  "Fast-breeding organisms evolve fastest."
+ ],
+ "vocab": [
+  [
+   "trait frequency",
+   "The proportion of a population with a trait."
+  ],
+  [
+   "antibiotic resistance",
+   "Bacteria evolving so antibiotics no longer kill them."
+  ],
+  [
+   "generation",
+   "One cycle of parents to offspring."
+  ]
+ ],
+ "example": {
+  "q": "Generation 1: 10% of beetles are green, 90% brown. Birds see green beetles easily. Predict generation 10.",
+  "steps": [
+   "Green beetles are eaten more.",
+   "Brown beetles reproduce more."
+  ],
+  "a": "Brown % rises and green % falls toward 0%."
+ },
+ "lab": {
+  "name": "Outbreak Simulator",
+  "url": "/learn/outbreak-simulator.html"
+ },
+ "prev": {
+  "title": "Natural selection",
+  "url": "/courses/science-8/u7-evolution/l03-natural-selection/"
+ },
+ "lesson": {
+  "id": "science-8/u7/l4",
+  "gens": [],
+  "quiz": [
+   {
+    "q": "Why must you finish a course of antibiotics?",
+    "o": [
+     "To kill all the bacteria so resistant ones don't survive and multiply",
+     "So the pills don't go to waste",
+     "To make the bacteria stronger",
+     "It doesn't matter"
+    ],
+    "a": 0,
+    "why": ""
+   },
+   {
+    "q": "Peppered moths became darker in polluted areas because…",
+    "o": [
+     "dark moths were better camouflaged on sooty trees",
+     "moths painted themselves",
+     "pollution changed their DNA directly",
+     "birds liked dark moths"
+    ],
+    "a": 0,
+    "why": ""
+   },
+   {
+    "q": "Which evolves fastest?",
+    "o": [
+     "Bacteria",
+     "Elephants",
+     "Humans",
+     "Oak trees"
+    ],
+    "a": 0,
+    "why": ""
+   },
+   {
+    "q": "A trait's frequency increasing over generations is evidence of…",
+    "o": [
+     "natural selection",
+     "extinction",
+     "no change",
+     "random colour"
+    ],
+    "a": 0,
+    "why": ""
+   },
+   {
+    "q": "If 30 of 200 beetles are green, the frequency of green is…",
+    "o": [
+     "15%",
+     "30%",
+     "60%",
+     "6%"
+    ],
+    "a": 0,
+    "why": ""
+   }
+  ],
+  "vocab": [
+   [
+    "trait frequency",
+    "The proportion of a population with a trait."
+   ],
+   [
+    "antibiotic resistance",
+    "Bacteria evolving so antibiotics no longer kill them."
+   ],
+   [
+    "generation",
+    "One cycle of parents to offspring."
+   ]
+  ]
+ }
+}

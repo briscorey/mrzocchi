@@ -2,7 +2,7 @@
 global.window=global;global.document={addEventListener:function(){}};global.localStorage={getItem:()=>null,setItem:()=>{}};
 require('../../static/js/courses.js');require('../../static/js/mathgen.js');
 const U=window.MZU,G=window.MZG;let bad=0,n=0;
-function ansStr(it){if(it.type==='frac')return it.ans[0]+'/'+it.ans[1];if(it.type==='text')return [].concat(it.ans)[0];if(it.type==='pair')return '('+it.ans.join(',')+')';return String(it.ans)}
+function ansStr(it){if(it.type==='frac')return it.ans[0]+'/'+it.ans[1];if(it.type==='text')return [].concat(it.ans)[0];if(it.type==='pair')return '('+it.ans.join(',')+')';if(it.type==='sci')return it.ans[0]+' × 10^'+it.ans[1];return String(it.ans)}
 for(const k of Object.keys(G)){for(let t=1;t<=3;t++){for(let i=0;i<300;i++){n++;let it;try{it=G[k](t)}catch(e){console.log('THROW',k,t,e.message);bad++;break}
   const errs=[];if(!it||!it.q)errs.push('no q');
   if(/undefined|NaN|Infinity|\[object/.test(it.q+(it.sol||'')+(it.choices||[]).join()))errs.push('bad text');

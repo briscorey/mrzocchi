@@ -42,6 +42,7 @@ function norm(s){return (''+s).toLowerCase().replace(/[−–—]/g,'-').replace
 function check(item,val){
   if(item.type==='mc')return +val===item.ans;
   if(item.type==='text'){var n=norm(val);return [].concat(item.ans).some(function(a){return norm(a)===n})}
+  if(item.type==='sci'){var t=(''+val).replace(/[−–—]/g,'-').replace(/\s+/g,'').replace(/[×xX*·]10\^?\(?(-?\d+)\)?$/,'e$1');var mm=t.match(/^(-?\d*\.?\d+)e(-?\d+)$/i);if(!mm)return false;var man=+mm[1];return Math.abs(man)>=1&&Math.abs(man)<10&&Math.abs(man-item.ans[0])<1e-9&&+mm[2]===item.ans[1]}
   if(item.type==='pair'){var m=(''+val).replace(/[−–—]/g,'-').match(/-?\d*\.?\d+/g);return !!m&&m.length===2&&Math.abs(+m[0]-item.ans[0])<1e-6&&Math.abs(+m[1]-item.ans[1])<1e-6}
   var v=parseNum(val);if(isNaN(v))return false;
   var target=item.type==='frac'?item.ans[0]/item.ans[1]:item.ans;
@@ -60,7 +61,7 @@ function renderItem(box,item,onDone,opts){
   function finish(ok,given){
     if(answered&&!opts.retry)return;answered=true;
     fb.className='pq-fb '+(ok?'ok':'no');
-    var right=item.type==='mc'?item.choices[item.ans]:item.type==='frac'?(item.show||MZU.frt(item.ans[0],item.ans[1])):item.type==='text'?[].concat(item.ans)[0]:item.type==='pair'?'('+item.ans.join(', ')+')':(item.show||MZU.fmt(item.ans));
+    var right=item.type==='mc'?item.choices[item.ans]:item.type==='frac'?(item.show||MZU.frt(item.ans[0],item.ans[1])):item.type==='text'?[].concat(item.ans)[0]:item.type==='pair'?'('+item.ans.join(', ')+')':item.type==='sci'?item.show:(item.show||MZU.fmt(item.ans));
     fb.innerHTML=(ok?'<b>'+tr('✅ Correct!')+'</b> ':'<b>'+tr('❌ Not quite.')+'</b> '+tr('Answer:')+' <b>'+right+'</b>')+(item.sol?'<div class="pq-sol">'+item.sol+'</div>':'');
     onDone&&onDone(ok);
   }
@@ -71,7 +72,7 @@ function renderItem(box,item,onDone,opts){
     box.appendChild(g);
   }else{
     var f=el('form','pq-form');
-    var inp=el('input','pq-input');inp.setAttribute('autocomplete','off');inp.setAttribute('inputmode',item.type==='text'||item.type==='pair'?'text':'decimal');
+    var inp=el('input','pq-input');inp.setAttribute('autocomplete','off');inp.setAttribute('inputmode',item.type==='text'||item.type==='pair'||item.type==='sci'?'text':'decimal');
     inp.placeholder=item.type==='frac'?tr('e.g. 3/4 or 1 1/2'):item.type==='pair'?'(x, y)':tr('Your answer');
     var pre=item.pre?el('span','pq-unit'):null;if(pre){pre.innerHTML=item.pre;f.appendChild(pre)}
     f.appendChild(inp);
@@ -79,7 +80,7 @@ function renderItem(box,item,onDone,opts){
     var sb=el('button','pq-btn pq-submit');sb.type='submit';sb.textContent=tr('Check');f.appendChild(sb);
     var err=el('div','pq-err');
     f.onsubmit=function(e){e.preventDefault();if(answered)return;if(!inp.value.trim()){err.textContent=tr('Type an answer first.');return}
-      if(item.type!=='text'&&item.type!=='pair'&&isNaN(parseNum(inp.value))){err.textContent=tr('Use a number, like 12, 0.5 or 3/4.');return}
+      if(item.type!=='text'&&item.type!=='pair'&&item.type!=='sci'&&isNaN(parseNum(inp.value))){err.textContent=tr('Use a number, like 12, 0.5 or 3/4.');return}
       err.textContent='';var ok=check(item,inp.value);inp.classList.add(ok?'right':'wrong');inp.disabled=true;sb.disabled=true;finish(ok,inp.value)};
     inp.oninput=function(){err.textContent=''};
     box.appendChild(f);box.appendChild(err);
@@ -91,6 +92,8 @@ function renderItem(box,item,onDone,opts){
 function el(t,c){var e=document.createElement(t);if(c)e.className=c;return e}
 
 /* ---------- item sources ---------- */
+function vocabItem(L,v){var vocab=L.vocab||[];if(vocab.length<2)return null;v=v||U.pick(vocab);var others=U.shuffle(vocab.filter(function(x){return x[0]!==v[0]})).slice(0,3).map(function(x){return x[0]});
+  return U.mcq(tr('Which word matches this meaning?')+'<div class="pq-def">“'+v[1]+'”</div>',v[0],others,'<b>'+v[0]+'</b>: '+v[1]);}
 function dataOf(){var s=document.getElementById('lesson-data');return s?JSON.parse(s.textContent):null}
 function makeItem(L,tier){
   var gens=(L.gens||[]).filter(function(g){return window.MZG&&MZG[g]});
@@ -99,10 +102,7 @@ function makeItem(L,tier){
   if(useGen){try{return MZG[U.pick(gens)](tier)}catch(e){console.error(e)}}
   var vocab=L.vocab||[];
   var pv=tier===1?0.7:tier===2?0.25:0.15;
-  if(vocab.length>=4&&(Math.random()<pv||!bank.length)){
-    var v=U.pick(vocab);var others=U.shuffle(vocab.filter(function(x){return x[0]!==v[0]})).slice(0,3).map(function(x){return x[0]});
-    return U.mcq(tr('Which word matches this meaning?')+'<div class="pq-def">“'+v[1]+'”</div>',v[0],others,'<b>'+v[0]+'</b>: '+v[1]);
-  }
+  if(vocab.length>=4&&(Math.random()<pv||!bank.length))return vocabItem(L);
   if(bank.length){var b=U.pick(bank);var c=b.choices.map(function(x,i){return {x:x,i:i}});c=U.shuffle(c);return {q:b.q,type:'mc',choices:c.map(function(o){return o.x}),ans:c.findIndex(function(o){return o.i===b.ans}),sol:b.sol}}
   return null;
 }
@@ -135,6 +135,8 @@ function initCheck(L){
       if(!(L.gens||[]).length&&bank.length){var b=bank.splice(U.ri(0,bank.length-1),1)[0];var c=U.shuffle(b.o.map(function(x,i){return {x:x,i:i}}));it={q:b.q,type:'mc',choices:c.map(function(o){return o.x}),ans:c.findIndex(function(o){return o.i===b.a}),sol:b.why}}
       else it=makeItem(L,2);
       if(it&&!items.some(function(x){return x.q===it.q}))items.push(it)}
+    U.shuffle(L.vocab||[]).forEach(function(v){if(items.length<5){var it=vocabItem(L,v);if(it&&!items.some(function(x){return x.q===it.q}))items.push(it)}});
+    var N=items.length;
     var i=0,score=0;area.innerHTML='';start.style.display='none';
     var bar=el('div','ck-bar');area.appendChild(bar);
     var qb=el('div','pq-box');area.appendChild(qb);
@@ -146,7 +148,7 @@ function initCheck(L){
     }
     function end(){
       var p=MZP.get(L.id)||{};var mastered=score>=4||p.mastered;
-      MZP.set(L.id,{best:Math.max(score,p.best||0),mastered:mastered,last:Date.now()});
+      score=Math.round(score*5/N);mastered=score>=4||p.mastered;MZP.set(L.id,{best:Math.max(score,p.best||0),mastered:mastered,last:Date.now()});
       var msg=score===5?tr('Perfect! Lesson mastered ⭐'):score>=4?tr('Great work — lesson mastered ⭐'):score>=3?tr('Nearly there. Review the example, then try again.'):tr('Go back over Learn and the worked example, practise a few more, then try again.');
       qb.innerHTML='<div class="ck-result s'+score+'"><div class="ck-score">'+score+'<small>/5</small></div><p>'+msg+'</p></div>';
       var again=el('button','pq-btn');again.textContent=tr('Try again');again.onclick=run;qb.appendChild(again);

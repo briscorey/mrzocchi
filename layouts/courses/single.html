@@ -1,0 +1,83 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=1">
+{{ $L := .Params.lesson }}
+<div class="cx-page c-{{ .Params.color }} u-{{ .Params.ucolor }} cx-lesson">
+  <section class="cx-hero cx-hero-lesson">
+    <div class="cx-blobs" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+    <nav class="cx-crumbs"><a href="/courses/">Courses</a> › <a href="{{ .Params.courseurl }}">{{ .Params.coursetitle }}</a> › <a href="{{ .Params.uniturl }}">Unit {{ .Params.unitnum }}: {{ .Params.unittitle }}</a></nav>
+    <div class="cx-hero-row">
+      <span class="cx-badge cx-badge-l">{{ .Params.unitnum }}.{{ .Params.num }}</span>
+      <div><h1 class="cx-h1">{{ .Title }}</h1>
+        <p class="cx-goal">🎯 <b>I can</b> {{ .Params.goal }}</p></div>
+    </div>
+    <div class="uc-std">{{ range .Params.std }}<span class="chip chip-w">{{ . }}</span>{{ end }}</div>
+    <div class="cx-steps">
+      <a href="#learn" class="st1">📖 Learn</a><a href="#example" class="st2">🧩 Example</a><a href="#practice" class="st3">🎯 Practice</a><a href="#check" class="st4">⭐ Check</a><a href="#further" class="st5">🚀 Further</a>
+    </div>
+  </section>
+
+  <section id="learn" class="cx-card cx-learn">
+    <h2 class="cx-sec"><span class="sec-ico s1">📖</span> Learn</h2>
+    <div class="key-ideas">
+      {{ range $i, $n := .Params.notes }}<div class="ki k{{ mod $i 5 }}"><span class="ki-num">{{ add $i 1 }}</span><div>{{ $n | safeHTML }}</div></div>{{ end }}
+    </div>
+    {{ with .Params.vocab }}
+    <h3 class="cx-sub">🔤 Key words</h3>
+    <div class="vw-grid">{{ range $i, $v := . }}<div class="vw v{{ mod $i 6 }}"><b>{{ index $v 0 }}</b><span>{{ index $v 1 }}</span></div>{{ end }}</div>
+    {{ end }}
+    {{ with .Params.mis }}<div class="cx-callout cl-warn"><b>⚠️ Watch out:</b> {{ . | safeHTML }}</div>{{ end }}
+  </section>
+
+  {{ with .Params.example }}
+  <section id="example" class="cx-card cx-example">
+    <h2 class="cx-sec"><span class="sec-ico s2">🧩</span> Worked example</h2>
+    <div class="ex-card">
+      <div class="ex-q">{{ .q | safeHTML }}</div>
+      <ol class="ex-steps">{{ range .steps }}<li class="ex-step">{{ . | safeHTML }}</li>{{ end }}</ol>
+      <button class="pq-btn ex-next" type="button">Show next step ▸</button>
+      <div class="ex-answer">✅ {{ .a | safeHTML }}</div>
+    </div>
+  </section>
+  {{ end }}
+
+  <section id="practice" class="cx-card cx-practice">
+    <h2 class="cx-sec"><span class="sec-ico s3">🎯</span> Practice</h2>
+    <p class="cx-muted">{{ if $L.gens }}New questions every time. Aim for a streak of 3, then move up a level.{{ else }}Start with the key words, then test the big ideas. Aim for a streak of 5.{{ end }}</p>
+    <div class="tier-row">
+      {{ if $L.gens }}<button class="tier-btn on" data-tier="1" type="button">🥉 Bronze</button>
+      <button class="tier-btn" data-tier="2" type="button">🥈 Silver</button>
+      <button class="tier-btn" data-tier="3" type="button">🥇 Gold</button>{{ else }}<button class="tier-btn on" data-tier="1" type="button">🔤 Key words</button>
+      <button class="tier-btn" data-tier="2" type="button">💡 Ideas</button>
+      <button class="tier-btn" data-tier="3" type="button">🔀 Mix</button>{{ end }}
+      <span class="pq-stats"></span>
+    </div>
+    <div class="pq-box" aria-live="polite"></div>
+  </section>
+
+  <section id="check" class="cx-card cx-check">
+    <h2 class="cx-sec"><span class="sec-ico s4">⭐</span> Lesson check</h2>
+    <p class="cx-muted">5 questions, no hints. Score 4 or 5 to master this lesson. <span class="ck-best"></span></p>
+    <button class="pq-btn pq-big ck-start" type="button">Start the check ▸</button>
+    <div class="ck-area"></div>
+  </section>
+
+  <section id="further" class="cx-card cx-further">
+    <h2 class="cx-sec"><span class="sec-ico s5">🚀</span> Go further</h2>
+    <div class="fx-grid">
+      {{ with .Params.ask }}<div class="fx fx1"><h3>✍️ Explain it</h3><p>{{ .q | safeHTML }}</p><button class="pq-btn reveal-btn" data-target="model-ans" aria-expanded="false" type="button">Show a model answer</button><div id="model-ans" class="fx-model" hidden>{{ .a | safeHTML }}</div></div>{{ end }}
+      {{ with .Params.ext }}<div class="fx fx2"><h3>🧗 Challenge</h3><p>{{ . | safeHTML }}</p>{{ with $.Params.extans }}<button class="pq-btn reveal-btn" data-target="ext-ans" aria-expanded="false" type="button">Show answer</button><div id="ext-ans" class="fx-model" hidden>{{ . | safeHTML }}</div>{{ end }}</div>{{ end }}
+      {{ with .Params.real }}<div class="fx fx3"><h3>🌍 In real life</h3><p>{{ . | safeHTML }}</p></div>{{ end }}
+      {{ with .Params.lab }}<a class="fx fx4" href="{{ .url }}"><h3>🧪 Try it</h3><p>{{ .name }} →</p></a>{{ end }}
+    </div>
+  </section>
+
+  <nav class="cx-pager">
+    {{ with .Params.prev }}<a class="pg pg-prev" href="{{ .url }}">← {{ .title }}</a>{{ end }}
+    <a class="pg pg-up" href="{{ .Params.uniturl }}">☰ Unit {{ .Params.unitnum }}</a>
+    {{ with .Params.next }}<a class="pg pg-next" href="{{ .url }}">{{ .title }} →</a>{{ end }}
+  </nav>
+</div>
+<script type="application/json" id="lesson-data">{{ $L | jsonify | safeJS }}</script>
+<script src="/js/courses.js?v=1" defer></script>
+<script src="/js/mathgen.js?v=1" defer></script>
+{{ end }}

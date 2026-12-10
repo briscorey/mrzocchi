@@ -1,0 +1,59 @@
+{
+ "title": "Inequalities",
+ "type": "courses",
+ "ckind": "lesson",
+ "description": "Grade 6 Maths · Unit 6: Expressions and Equations — Inequalities. I can write inequalities and show their solutions on a number line.",
+ "color": "mint",
+ "ucolor": "tangerine",
+ "courseurl": "/courses/math-6/",
+ "coursetitle": "Grade 6 Maths",
+ "uniturl": "/courses/math-6/u6-expressions/",
+ "unitnum": 6,
+ "unittitle": "Expressions and Equations",
+ "num": 7,
+ "goal": "write inequalities and show their solutions on a number line.",
+ "std": [
+  "6.EE.5",
+  "6.EE.8"
+ ],
+ "notes": [
+  "x > 3 means x is greater than 3 (3 is <b>not</b> included — open circle).",
+  "x ≥ 3 means 3 or more (closed circle).",
+  "Inequalities have <b>infinitely many</b> solutions."
+ ],
+ "vocab": [
+  [
+   "inequality",
+   "A statement that one quantity is greater or less than another."
+  ]
+ ],
+ "example": {
+  "q": "You must be at least 12 to ride. Write an inequality for age a.",
+  "steps": [
+   "“At least 12” includes 12",
+   "Use ≥"
+  ],
+  "a": "a ≥ 12"
+ },
+ "prev": {
+  "title": "Solving one-step equations",
+  "url": "/courses/math-6/u6-expressions/l06-solving-one-step-equations/"
+ },
+ "next": {
+  "title": "Independent and dependent variables",
+  "url": "/courses/math-6/u6-expressions/l08-independent-and-dependent-variables/"
+ },
+ "lesson": {
+  "id": "math-6/u6/l7",
+  "gens": [
+   "inequalityCheck"
+  ],
+  "quiz": [],
+  "vocab": [
+   [
+    "inequality",
+    "A statement that one quantity is greater or less than another."
+   ]
+  ]
+ }
+}

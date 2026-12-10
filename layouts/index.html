@@ -10,6 +10,7 @@
       <div class="home-hero-ctas">
         <a href="#grades" class="btn btn-ink">Choose your grade ↓</a>
         <a href="/revise/" class="btn btn-sun">🧠 How to revise</a>
+        <a href="/courses/" class="btn btn-sun" style="background:var(--mint)">📚 Self-study courses</a>
       </div>
     </div>
     <div class="home-hero-visual fade-up">
@@ -24,6 +25,16 @@
       {{ range seq 2 }}{{ range $i, $t := $topics }}<span class="ticker-pill tp-{{ mod $i 6 }}">{{ $t }}</span>{{ end }}{{ end }}
     </div>
   </div>
+
+  {{/* ── SELF-STUDY COURSES ── */}}
+  <section class="home-section">
+    <a href="/courses/" class="courses-banner fade-up">
+      <span class="cb-emoji" aria-hidden="true">📚</span>
+      <span class="cb-text"><b>Missed a lesson? Want to get ahead?</b><span>Self-study courses for Grades 6–8 Maths (Common Core) and Science (NGSS): notes, worked examples, unlimited practice and a quick check to earn your ⭐.</span></span>
+      <span class="cb-chips"><i style="background:var(--mint)">G6</i><i style="background:var(--coral)">G7</i><i style="background:var(--grape);color:#fff">G8</i></span>
+      <span class="cb-go">Open courses →</span>
+    </a>
+  </section>
 
   {{/* ── GRADES ── */}}
   <section id="grades" class="home-section">

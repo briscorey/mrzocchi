@@ -1,5 +1,5 @@
 {{ define "main" }}
-<link rel="stylesheet" href="/css/courses.css?v=2">
+<link rel="stylesheet" href="/css/courses.css?v=3">
 <link rel="stylesheet" href="/css/courses-print.css?v=1" data-mzp-css>
 {{ $L := .Params.lesson }}
 <div class="cx-page c-{{ .Params.color }} u-{{ .Params.ucolor }} cx-lesson">
@@ -80,6 +80,7 @@
   <nav class="cx-pager">
     {{ with .Params.prev }}<a class="pg pg-prev" href="{{ .url }}">← {{ .title }}</a>{{ end }}
     <a class="pg pg-up" href="{{ .Params.uniturl }}">☰ Unit {{ .Params.unitnum }}</a>
+    <a class="pg pg-up" style="background:var(--grape);color:#fff!important" href="{{ .Params.courseurl }}#next">🧭 What next?</a>
     {{ with .Params.next }}<a class="pg pg-next" href="{{ .url }}">{{ .title }} →</a>{{ end }}
   </nav>
 </div>

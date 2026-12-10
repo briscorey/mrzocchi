@@ -52,6 +52,7 @@ def review_of(L, ui):
 def build():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
+    cmap = []
     groups = {'maths': [], 'science': []}
     problems = []
     for cs in ORDER:
@@ -139,6 +140,9 @@ def build():
             'ids': all_ids, 'units': units_fm,
             'stdmap': [{'code': k, 'text': STD.get(k, ''), 'where': stdmap[k]} for k in sorted(stdmap, key=skey)],
         })
+        cmap.append({'slug': cs, 'title': C['title'], 'emoji': C['emoji'], 'color': C['color'], 'url': curl, 'units': [
+            {'num': u['num'], 'title': u['title'], 'emoji': u['emoji'], 'url': u['url'], 'rid': f"{cs}/u{u['num']}",
+             'lessons': [{'id': L['id'], 'num': f"{u['num']}.{L['num']}", 'title': L['t'], 'url': L['url']} for L in u['lessons']]} for u in C['units']]})
         groups[C['subject']].append({'slug': cs, 'title': C['title'], 'grade': C['grade'], 'emoji': C['emoji'], 'color': C['color'], 'blurb': C['blurb'],
                                      'nunits': len(C['units']), 'nlessons': len(all_ids), 'ids': all_ids})
         print(f'{cs}: {len(C["units"])} units, {len(all_ids)} lessons')
@@ -150,6 +154,8 @@ def build():
             {'name': 'Maths', 'emoji': '📐', 'std': 'Common Core State Standards', 'courses': groups['maths']},
             {'name': 'Science', 'emoji': '🔬', 'std': 'Next Generation Science Standards', 'courses': groups['science']}] if g['courses']],
     })
+    with open(os.path.join(ROOT, 'static', 'courses-map.json'), 'w') as f:
+        json.dump(cmap, f, ensure_ascii=False, separators=(',', ':'))
     for p in problems:
         print('WARN', p)
     return problems

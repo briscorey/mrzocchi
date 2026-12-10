@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 1: Scale Drawings — Area in scaled copies. I can explain how area changes in a scaled copy.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 5: Growth and Reproduction of Organisms — Investigating plant growth. I can plan a fair investigation and use data to explain growth.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

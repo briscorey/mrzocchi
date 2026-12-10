@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Science Unit 4: Ecosystems: Interactions and Biodiversity. Organisms depend on resources and on each other. When an ecosystem changes, populations change — and protecting biodiversity protects the services ecosystems give us.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "num": 4,
  "emoji": "🦊",

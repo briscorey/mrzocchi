@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 1: Area and Surface Area. We can find the area of any polygon by cutting it up and rearranging it into rectangles and triangles — and wrap 3-D shapes in nets.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "num": 1,
  "emoji": "🟦",

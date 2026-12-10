@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 1: Cells and Body Systems — Senses and the nervous system. I can explain how sensory receptors send messages to the brain.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

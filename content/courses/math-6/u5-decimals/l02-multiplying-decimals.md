@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 5: Arithmetic in Base Ten — Multiplying decimals. I can multiply decimals and place the decimal point correctly.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

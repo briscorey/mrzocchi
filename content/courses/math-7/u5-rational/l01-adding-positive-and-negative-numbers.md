@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 5: Rational Number Arithmetic — Adding positive and negative numbers. I can add integers and rational numbers using a number line.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

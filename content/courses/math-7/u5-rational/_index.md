@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 5: Rational Number Arithmetic. Negative numbers follow clear rules. On a number line, adding moves right, subtracting means adding the opposite, and signs decide products.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "num": 5,
  "emoji": "➕",

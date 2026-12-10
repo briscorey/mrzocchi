@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 1: Area and Surface Area — Nets and surface area of prisms. I can use nets to find the surface area of prisms.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

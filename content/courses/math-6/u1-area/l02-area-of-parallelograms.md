@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 1: Area and Surface Area — Area of parallelograms. I can find the area of a parallelogram using its base and height.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

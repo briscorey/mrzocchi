@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 1: Cells and Body Systems — Living things are made of cells. I can give evidence that all living things are made of one or many cells.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 5: Growth and Reproduction of Organisms — Genes and environment affect growth. I can explain how genes and environmental factors affect how organisms grow.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

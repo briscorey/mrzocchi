@@ -3,7 +3,7 @@ def L(t, s, g, v, n, ex, gens, **k):
     d = dict(t=t, s=s, g=g, v=v, n=n, ex=dict(q=ex[0], steps=ex[1], a=ex[2]), gens=gens); d.update(k); return d
 
 COURSE = dict(
- slug='math-7', subject='maths', grade=7, title='Grade 7 Maths', emoji='📏', color='coral', stdset='Common Core State Standards — Grade 7',
+ slug='math-7', subject='maths', grade=7, title='Grade 7 Maths', emoji='📏', color='mint', stdset='Common Core State Standards — Grade 7',
  blurb='Scale drawings, proportional relationships, circles, percentages, negative number arithmetic, equations, geometry and probability.',
  lead='Proportional reasoning is the superpower of Grade 7. Use it everywhere — from maps to discounts to probability.',
  units=[

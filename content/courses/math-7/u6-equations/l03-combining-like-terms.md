@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 6: Expressions, Equations and Inequalities — Combining like terms. I can simplify expressions with negative coefficients.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

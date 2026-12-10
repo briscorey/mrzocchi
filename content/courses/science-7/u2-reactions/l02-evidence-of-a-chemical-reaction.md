@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 2: Chemical Reactions — Evidence of a chemical reaction. I can analyse evidence to decide whether a chemical reaction has happened.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 4: Ecosystems: Interactions and Biodiversity — Biodiversity and ecosystem services. I can evaluate solutions for protecting biodiversity and ecosystem services.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

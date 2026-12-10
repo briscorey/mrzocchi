@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 2: Chemical Reactions — Engineering a hot or cold pack. I can design, test and improve a device that uses a chemical process to heat or cool.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

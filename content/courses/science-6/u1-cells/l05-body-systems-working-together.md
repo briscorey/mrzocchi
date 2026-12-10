@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 1: Cells and Body Systems — Body systems working together. I can explain how body systems interact to keep the body working.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

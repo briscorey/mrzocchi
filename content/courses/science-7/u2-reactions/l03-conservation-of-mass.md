@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 2: Chemical Reactions — Conservation of mass. I can explain why mass is conserved in chemical reactions.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

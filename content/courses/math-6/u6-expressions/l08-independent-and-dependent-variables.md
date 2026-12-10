@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 6: Expressions and Equations — Independent and dependent variables. I can describe how two variables are related using tables, graphs and equations.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

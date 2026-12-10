@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 5: Arithmetic in Base Ten — Factoring with the GCF. I can use the distributive property to rewrite a sum using the GCF.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

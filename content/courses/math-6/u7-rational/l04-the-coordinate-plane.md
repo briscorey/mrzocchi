@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 7: Rational Numbers — The coordinate plane. I can plot and name points in all four quadrants.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "lime",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

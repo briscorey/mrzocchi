@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Science Unit 3: Weather and Climate. The Sun and gravity drive the water cycle. Moving air masses cause weather, and patterns of heating and Earth's rotation create climates — which are now changing.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "num": 3,
  "emoji": "⛈️",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 2: Thermal Energy and States of Matter — Engineering: keep it hot or cold. I can design and evaluate a device that controls thermal energy transfer.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

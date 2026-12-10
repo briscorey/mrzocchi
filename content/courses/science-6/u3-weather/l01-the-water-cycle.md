@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 3: Weather and Climate — The water cycle. I can model how water moves through Earth's systems.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

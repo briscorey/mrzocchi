@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 8: Probability and Sampling — Experimental probability. I can estimate probability from experiments and predict outcomes.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "coral",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

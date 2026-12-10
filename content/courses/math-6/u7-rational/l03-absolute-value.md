@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 7: Rational Numbers — Absolute value. I can find and interpret absolute value.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "lime",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

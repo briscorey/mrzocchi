@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 4: Plate Tectonics and Earth's Surface — Shaping Earth's surface. I can explain how fast and slow processes change Earth's surface.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

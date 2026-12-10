@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 5: Rational Number Arithmetic — Fractions and decimals with negatives. I can compute with negative fractions and decimals.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

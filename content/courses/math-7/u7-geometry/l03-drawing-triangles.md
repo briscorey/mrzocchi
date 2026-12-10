@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 7: Angles, Triangles and Prisms — Drawing triangles. I can decide when three measurements make a unique triangle, no triangle, or many.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "lime",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

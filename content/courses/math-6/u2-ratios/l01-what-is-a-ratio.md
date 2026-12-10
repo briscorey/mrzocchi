@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 2: Introducing Ratios — What is a ratio?. I can use ratio language to describe how two quantities are related.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

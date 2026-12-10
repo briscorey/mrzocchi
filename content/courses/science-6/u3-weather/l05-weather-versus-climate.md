@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 3: Weather and Climate — Weather versus climate. I can tell the difference between weather and climate and explain what shapes a climate.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

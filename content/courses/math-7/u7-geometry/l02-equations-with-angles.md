@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 7: Angles, Triangles and Prisms — Equations with angles. I can write and solve equations to find unknown angles.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "lime",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

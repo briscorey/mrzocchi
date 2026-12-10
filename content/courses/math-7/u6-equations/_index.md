@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 6: Expressions, Equations and Inequalities. We can rewrite expressions to see structure, and solve equations and inequalities by keeping them balanced.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "tangerine",
  "num": 6,
  "emoji": "🧩",

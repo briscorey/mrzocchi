@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 4: Ecosystems: Interactions and Biodiversity — Changes to ecosystems. I can argue how changes to an ecosystem affect its populations.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

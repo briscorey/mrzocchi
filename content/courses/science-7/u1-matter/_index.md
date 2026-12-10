@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Science Unit 1: Atoms, Molecules and Materials. Everything is made of atoms. Atoms join into molecules and extended structures, and each pure substance has its own properties — even the synthetic ones we make.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "num": 1,
  "emoji": "⚛️",

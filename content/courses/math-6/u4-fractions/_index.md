@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 4: Dividing Fractions. Dividing asks “how many groups?” or “how much in each group?”. With fractions, we multiply by the reciprocal.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "num": 4,
  "emoji": "🍕",

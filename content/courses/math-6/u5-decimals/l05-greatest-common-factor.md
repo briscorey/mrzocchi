@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 5: Arithmetic in Base Ten — Greatest common factor. I can find the greatest common factor of two numbers.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

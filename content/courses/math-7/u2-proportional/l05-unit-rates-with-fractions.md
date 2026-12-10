@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 2: Proportional Relationships — Unit rates with fractions. I can find unit rates when quantities are fractions.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

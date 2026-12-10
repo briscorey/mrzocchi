@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 6: Expressions and Equations — Order of operations. I can evaluate expressions using the order of operations.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

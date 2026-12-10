@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 4: Plate Tectonics and Earth's Surface — Sea-floor spreading and plate motion. I can explain how new sea floor forms and what drives plates.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Science Unit 1: Cells and Body Systems. All living things are made of cells. Cells work together as tissues, organs and systems, and our nerves carry messages that let us sense and respond.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "num": 1,
  "emoji": "🫀",

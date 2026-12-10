@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 1: Atoms, Molecules and Materials — Extended structures. I can describe substances made of repeating patterns of atoms.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

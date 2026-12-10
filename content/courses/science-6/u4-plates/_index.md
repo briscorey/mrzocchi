@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Science Unit 4: Plate Tectonics and Earth's Surface. Earth's surface is broken into moving plates. Over millions of years they build mountains and oceans; in seconds they cause earthquakes and eruptions we can learn to forecast.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "num": 4,
  "emoji": "🌋",

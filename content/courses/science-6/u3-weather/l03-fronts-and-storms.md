@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 3: Weather and Climate — Fronts and storms. I can explain how meeting air masses cause changes in weather.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 5: Rational Number Arithmetic — Solving problems with rational numbers. I can solve real-world problems with positive and negative numbers.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 8: Data Sets and Distributions — Statistical questions. I can tell the difference between statistical and non-statistical questions.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "coral",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

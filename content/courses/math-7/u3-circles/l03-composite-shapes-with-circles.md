@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 3: Measuring Circles — Composite shapes with circles. I can find perimeters and areas of shapes with semicircles and quarter circles.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 1: Cells and Body Systems — Plant and animal cells. I can describe the parts of plant and animal cells and what each part does.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

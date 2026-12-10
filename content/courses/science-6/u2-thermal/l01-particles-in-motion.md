@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 2: Thermal Energy and States of Matter — Particles in motion. I can use the particle model to describe solids, liquids and gases.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

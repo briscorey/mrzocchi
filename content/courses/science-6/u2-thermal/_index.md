@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Science Unit 2: Thermal Energy and States of Matter. Adding or removing thermal energy changes how fast particles move, which changes temperature and state. Engineers use this to keep things hot or cold.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "num": 2,
  "emoji": "🔥",

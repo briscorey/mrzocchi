@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 7: Angles, Triangles and Prisms. Angle relationships let us find unknown angles. Slicing and measuring prisms connects 2-D and 3-D geometry.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "lime",
  "num": 7,
  "emoji": "📐",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 8: Data Sets and Distributions. Statistics helps us answer questions where the data varies. We describe a distribution by its centre, spread and shape.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "coral",
  "num": 8,
  "emoji": "📊",

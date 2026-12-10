@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 1: Atoms, Molecules and Materials — Molecules and compounds. I can model molecules and read chemical formulas.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

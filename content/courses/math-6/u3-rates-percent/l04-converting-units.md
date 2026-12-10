@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 3: Unit Rates and Percentages — Converting units. I can use ratio reasoning to convert measurements.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

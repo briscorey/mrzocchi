@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 3: Weather and Climate — Air pressure and air masses. I can describe air masses and how air pressure affects weather.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

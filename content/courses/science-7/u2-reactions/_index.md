@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Science Unit 2: Chemical Reactions. In a chemical reaction, atoms rearrange into new substances. Mass is conserved, and reactions can release or absorb thermal energy.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "num": 2,
  "emoji": "🧪",

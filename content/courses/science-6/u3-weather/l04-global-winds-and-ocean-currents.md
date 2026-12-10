@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 3: Weather and Climate — Global winds and ocean currents. I can model how unequal heating and Earth's rotation create global wind and ocean patterns.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

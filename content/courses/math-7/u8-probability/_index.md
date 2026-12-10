@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 8: Probability and Sampling. Probability measures how likely something is from 0 to 1. Random samples let us make predictions about whole populations.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "coral",
  "num": 8,
  "emoji": "🎲",

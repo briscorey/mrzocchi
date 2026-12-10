@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Science Unit 3: Photosynthesis and Respiration. Plants capture light energy to build sugar from carbon dioxide and water. All organisms break down sugar to release energy and build new molecules.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "num": 3,
  "emoji": "🌿",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 6: Expressions, Equations and Inequalities — Equations with brackets. I can solve equations of the form p(x + q) = r.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 1: Scale Drawings — Scale drawings and floor plans. I can use a scale to find actual lengths from a drawing.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

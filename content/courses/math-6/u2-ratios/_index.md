@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 2: Introducing Ratios. A ratio compares two quantities. Equivalent ratios describe the same mix, and tables, tape diagrams and double number lines help us reason with them.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "num": 2,
  "emoji": "🍹",

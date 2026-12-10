@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 3: Unit Rates and Percentages. A unit rate tells us “how much for one”. Percents are rates per 100, and both help us compare prices, speeds and amounts.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "num": 3,
  "emoji": "💸",

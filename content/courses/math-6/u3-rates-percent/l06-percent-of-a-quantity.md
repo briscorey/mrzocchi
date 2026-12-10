@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 3: Unit Rates and Percentages — Percent of a quantity. I can find a percent of a number.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

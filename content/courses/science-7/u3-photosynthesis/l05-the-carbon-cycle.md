@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 3: Photosynthesis and Respiration — The carbon cycle. I can trace carbon through living and non-living parts of Earth.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

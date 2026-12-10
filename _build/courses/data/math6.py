@@ -1,6 +1,6 @@
 F = lambda n, d: f'<span class="fr"><sup>{n}</sup><span class="fs">/</span><sub>{d}</sub></span>'
 COURSE = dict(
- slug='math-6', subject='maths', grade=6, title='Grade 6 Maths', emoji='📐', color='mint', stdset='Common Core State Standards — Grade 6',
+ slug='math-6', subject='maths', grade=6, title='Grade 6 Maths', emoji='📐', color='tangerine', stdset='Common Core State Standards — Grade 6',
  blurb='Area, ratios, rates and percents, fraction division, decimals, expressions and equations, negative numbers and statistics.',
  lead='Build strong number sense and start thinking like an algebraist. Eight units, one lesson at a time.',
  units=[

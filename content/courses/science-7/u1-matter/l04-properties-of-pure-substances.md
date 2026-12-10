@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 1: Atoms, Molecules and Materials — Properties of pure substances. I can use properties like density, melting point and solubility to identify substances.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

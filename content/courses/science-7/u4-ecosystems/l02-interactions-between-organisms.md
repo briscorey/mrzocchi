@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 4: Ecosystems: Interactions and Biodiversity — Interactions between organisms. I can describe competition, predation and symbiosis.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

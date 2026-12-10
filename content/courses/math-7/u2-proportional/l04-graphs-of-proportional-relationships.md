@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 2: Proportional Relationships — Graphs of proportional relationships. I can recognise and interpret proportional graphs.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

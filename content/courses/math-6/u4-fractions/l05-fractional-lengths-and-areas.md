@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 4: Dividing Fractions — Fractional lengths and areas. I can find areas and missing lengths with fractions.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

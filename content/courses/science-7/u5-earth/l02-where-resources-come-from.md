@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 5: Earth's Materials and Human Impact — Where resources come from. I can explain why Earth's resources are unevenly distributed.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

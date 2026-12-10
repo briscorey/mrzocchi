@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 4: Percentages and Proportional Reasoning — Discounts, tax, tips and markups. I can calculate final prices with discounts, tax, tips and markups.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

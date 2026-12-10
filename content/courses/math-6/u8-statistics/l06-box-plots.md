@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 8: Data Sets and Distributions — Box plots. I can draw and interpret box plots.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "coral",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

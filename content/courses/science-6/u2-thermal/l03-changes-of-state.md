@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 2: Thermal Energy and States of Matter — Changes of state. I can predict what happens to particles when thermal energy is added or removed.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

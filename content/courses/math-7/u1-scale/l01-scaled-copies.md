@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 1: Scale Drawings — Scaled copies. I can recognise scaled copies and find scale factors.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

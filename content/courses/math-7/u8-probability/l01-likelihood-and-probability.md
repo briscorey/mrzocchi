@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 8: Probability and Sampling — Likelihood and probability. I can describe probability on a scale from 0 to 1.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "coral",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

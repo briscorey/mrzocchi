@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 3: Unit Rates and Percentages — What is a percent?. I can write percents as fractions and fractions as percents.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

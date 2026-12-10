@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 2: Introducing Ratios — Ratios on the coordinate plane. I can plot equivalent ratios as points and spot the pattern.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

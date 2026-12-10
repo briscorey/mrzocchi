@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 2: Introducing Ratios — Ratio tables. I can use a ratio table to find missing values.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

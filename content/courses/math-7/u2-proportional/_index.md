@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 2: Proportional Relationships. In a proportional relationship, y = kx. The constant of proportionality k shows up in tables, graphs, equations and stories.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "num": 2,
  "emoji": "⚖️",

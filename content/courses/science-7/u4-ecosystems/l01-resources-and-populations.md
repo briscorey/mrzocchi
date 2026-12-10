@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 4: Ecosystems: Interactions and Biodiversity — Resources and populations. I can analyse data on how resource availability affects populations.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

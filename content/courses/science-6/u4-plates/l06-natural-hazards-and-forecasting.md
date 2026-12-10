@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 4: Plate Tectonics and Earth's Surface — Natural hazards and forecasting. I can use data on natural hazards to forecast them and reduce their effects.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

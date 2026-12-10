@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 1: Scale Drawings. Scaled copies keep the same shape. A scale tells us how lengths on a drawing or map compare with real life.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "num": 1,
  "emoji": "🗺️",

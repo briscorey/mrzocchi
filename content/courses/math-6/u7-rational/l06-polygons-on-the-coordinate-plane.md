@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 7: Rational Numbers — Polygons on the coordinate plane. I can draw polygons from coordinates and find their side lengths, perimeter and area.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "lime",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

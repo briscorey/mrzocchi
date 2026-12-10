@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 6: Expressions and Equations — Writing expressions. I can write expressions with variables from words.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

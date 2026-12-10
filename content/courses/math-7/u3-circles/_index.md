@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 3: Measuring Circles. Every circle has the same ratio of circumference to diameter: π. We use π to find circumference and area.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "num": 3,
  "emoji": "⭕",

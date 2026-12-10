@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "course",
  "description": "Grade 6 Science (NGSS Middle School (integrated Grade 6)): Cells and body systems, thermal energy, weather and climate, plate tectonics, and how living things grow and reproduce.",
- "color": "mint",
+ "color": "tangerine",
  "emoji": "🔬",
  "grade": 6,
  "lead": "Explore living things from the inside out, then zoom out to the energy, weather and moving plates that shape our planet.",

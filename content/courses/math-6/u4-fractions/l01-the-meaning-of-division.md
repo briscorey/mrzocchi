@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 4: Dividing Fractions — The meaning of division. I can explain the two meanings of division.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

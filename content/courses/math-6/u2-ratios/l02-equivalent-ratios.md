@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 2: Introducing Ratios — Equivalent ratios. I can create and recognise equivalent ratios.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

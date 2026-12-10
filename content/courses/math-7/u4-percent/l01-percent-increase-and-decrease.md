@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 4: Percentages and Proportional Reasoning — Percent increase and decrease. I can find percent changes and new amounts.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

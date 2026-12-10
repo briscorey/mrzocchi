@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 6: Expressions, Equations and Inequalities — Inequalities. I can solve two-step inequalities and graph their solutions.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

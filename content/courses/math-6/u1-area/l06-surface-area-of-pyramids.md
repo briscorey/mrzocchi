@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 1: Area and Surface Area — Surface area of pyramids. I can find the surface area of a pyramid from its net.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 2: Proportional Relationships — What makes a relationship proportional?. I can decide if a relationship in a table is proportional.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

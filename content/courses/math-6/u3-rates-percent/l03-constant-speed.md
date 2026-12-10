@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 3: Unit Rates and Percentages — Constant speed. I can solve problems about distance, speed and time.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

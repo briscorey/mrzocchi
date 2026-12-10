@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 3: Photosynthesis and Respiration — Matter and energy in ecosystems. I can model how matter cycles and energy flows through an ecosystem.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

@@ -109,7 +109,7 @@ strong{font-weight:700}
 .lang-label{white-space:nowrap}
 @media (max-width:1440px){.header-nav-link{padding:.4rem .7rem;font-size:.86rem}.header-nav{gap:.35rem}}
 @media (max-width:1260px){.header-subtitle{display:none}}
-@media (max-width:1120px){
+@media (max-width:1180px){
   .site-header{flex-wrap:wrap;position:relative;gap:.6rem}
   .header-nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:.2rem .1rem .45rem;scrollbar-width:none}
   .header-nav::-webkit-scrollbar{display:none}

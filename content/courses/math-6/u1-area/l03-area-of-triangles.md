@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 1: Area and Surface Area — Area of triangles. I can find the area of any triangle.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

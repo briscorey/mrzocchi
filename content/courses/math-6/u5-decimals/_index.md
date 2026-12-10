@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 5: Arithmetic in Base Ten. Our place value system lets us add, subtract, multiply and divide decimals as easily as whole numbers — and factors help us simplify.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "num": 5,
  "emoji": "🔢",

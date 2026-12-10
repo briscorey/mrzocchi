@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 2: Thermal Energy and States of Matter — Temperature and thermal energy. I can explain the difference between temperature and thermal energy.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 5: Earth's Materials and Human Impact — Human population and consumption. I can argue how growing population and consumption affect Earth's systems.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

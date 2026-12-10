@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 1: Area and Surface Area — Area of polygons. I can find the area of trapezoids and other polygons by decomposing them.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 1: Atoms, Molecules and Materials — Atoms and elements. I can describe atoms and elements and use chemical symbols.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 5: Rational Number Arithmetic — Multiplying and dividing. I can multiply and divide integers using the sign rules.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

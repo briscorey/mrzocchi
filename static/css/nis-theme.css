@@ -1,0 +1,77 @@
+/* ==========================================================================
+   School theme layer — warm orange + gold brand palette, loaded after main.css.
+   Brand: orange #ED7100 · gold #FFC55E · bronze #90610C (swap here to retheme).
+   Supporting hues kept so categories stay colourful: jade, deep blue, vermilion,
+   bamboo, peach, sky. Ink is a warm espresso instead of navy.
+   ========================================================================== */
+:root{
+  --brand:#ED7100; --brand-gold:#FFC55E; --brand-bronze:#90610C; --brand-deep:#B85500;
+  --sun:#FFC55E; --tangerine:#ED7100; --coral:#E4512F; --grape:#2C6E91; --sky:#55B6E8; --mint:#19A887; --lime:#B6CF4C; --pink:#F7A88E;
+  --on-bright:#2A1A0D;
+  --g6:var(--tangerine); --g7:var(--mint); --g8:var(--grape);
+}
+:root,[data-theme=light]{
+  --paper:#FFF7EA; --paper-2:#FFEFD6; --card:#FFFFFF; --text:#2A1A0D; --muted:#6E5A48; --line:#2A1A0D;
+  --sun-soft:#FFF0CF; --coral-soft:#FFE0D6; --grape-soft:#DCEBF3; --sky-soft:#DDF1FB; --mint-soft:#D5F3EA; --tangerine-soft:#FFE5CC; --lime-soft:#EEF5D2;
+  --dot:rgba(144,97,12,.13);
+  --shadow:5px 5px 0 var(--line); --shadow-sm:3px 3px 0 var(--line); --shadow-lg:8px 8px 0 var(--line);
+  --navy:#2A1A0D; --navy-light:#4A3220; --navy-dark:#1A0F06;
+  --gray-50:#FFF8EE; --gray-100:#FBF0DF; --gray-200:#F0E2CB; --gray-300:#DECBAE; --gray-400:#A8927A; --gray-600:#6E5A48; --gray-800:#2A1A0D;
+}
+[data-theme=dark]{
+  --paper:#1C130C; --paper-2:#241910; --card:#2E2016; --text:#FFF3E2; --muted:#D7C1A6; --line:#C98A3A;
+  --sun-soft:rgba(255,197,94,.16); --coral-soft:rgba(228,81,47,.2); --grape-soft:rgba(44,110,145,.3); --sky-soft:rgba(85,182,232,.18); --mint-soft:rgba(25,168,135,.2); --tangerine-soft:rgba(237,113,0,.22); --lime-soft:rgba(182,207,76,.16);
+  --dot:rgba(255,197,94,.07);
+  --navy:#FFF3E2;
+  --gray-50:#231811; --gray-100:#2B1E14; --gray-200:#3A2919; --gray-300:#4F3922; --gray-400:#9C8466; --gray-600:#D7C1A6; --gray-800:#FFF3E2;
+}
+[data-theme=dark] .btn-ink,[data-theme=dark] .theme-toggle{background:var(--brand)}
+:focus-visible{outline-color:var(--brand)}
+::selection{background:var(--brand-gold)}
+
+/* Header: brand stripe, warmer bar */
+.rainbow-stripe{height:10px;background:linear-gradient(90deg,var(--brand) 0 28%,var(--brand-gold) 0 52%,var(--coral) 0 66%,var(--mint) 0 80%,var(--grape) 0 92%,var(--brand-bronze) 0)}
+.site-header{background:linear-gradient(180deg,#fff 0%,#FFF9EF 100%)}
+[data-theme=dark] .site-header{background:var(--card)}
+
+/* Mountain skyline — echoes the school's landscape imagery */
+:root{--ridge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0 120V78l90-30 70 22 110-52 95 40 80-24 120 56 90-34 100 30 110-58 90 36 95-20 150 54v42z' fill='%23FFC55E' stroke='%232A1A0D' stroke-width='4'/%3E%3Cpath d='M0 120V98l120-26 110 20 140-30 120 26 130-22 120 30 140-28 110 18 210-8v40z' fill='%23ED7100' stroke='%232A1A0D' stroke-width='4'/%3E%3C/svg%3E")}
+.cx-hero,.home-hero,.dash-hero,.abt-hero{position:relative}
+.cx-hero::after,.home-hero::after,.dash-hero::after,.abt-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:54px;background:var(--ridge) bottom/100% 100% no-repeat;pointer-events:none;opacity:.95}
+.cx-hero{padding-bottom:4.6rem!important}
+.dash-hero,.abt-hero{padding-bottom:3.6rem!important}
+.dash-hero>*,.abt-hero>*{position:relative;z-index:1}
+.cx-hero>*{z-index:1}
+/* Lantern-style corner badge on heroes */
+.cx-badge{background:var(--brand-gold);border-color:var(--line)}
+.cx-hero-hub{background:var(--brand)!important;color:#fff}
+.cx-hero-hub .cx-h1{color:#fff;text-shadow:3px 3px 0 var(--line)}
+.cx-hero-hub .cx-lead{color:#fff;font-weight:600}
+.cx-kicker{background:var(--brand-gold);color:var(--on-bright)}
+/* Cloud (xiangyun) pattern band behind section headings */
+.cx-h2{position:relative;padding-left:.2rem}
+.cx-h2::after{content:"";flex:1;min-width:40px;height:14px;margin-left:.4rem;background:radial-gradient(circle at 7px 7px,var(--brand-gold) 4px,transparent 5px) 0 0/22px 14px repeat-x;opacity:.9}
+/* Section accent colours in lessons */
+.cx-learn{border-top-color:var(--brand)}.cx-practice{border-top-color:var(--mint)}.cx-check{border-top-color:var(--brand-gold)}.cx-further{border-top-color:var(--coral)}.cx-example{border-top-color:var(--sky)}
+.s1{background:var(--brand)}.s2{background:var(--sky)}.s4{background:var(--brand-gold)}.s5{background:var(--coral)}
+.ex-card{background:var(--sky-soft)}
+.pq-big,.nx-ico{background:var(--brand)!important;color:#fff!important}
+.nx-box{border-top-color:var(--brand)!important}
+.pq-btn{background:var(--brand-gold)}
+.pq-next,.tier-btn[data-tier="2"].on{background:var(--sky)}
+.hw1{background:var(--brand-gold)}.hw2{background:var(--sky)}.hw3{background:var(--mint)}.hw5{background:var(--coral);color:#fff}
+/* Course cards get a soft paper-texture stripe + bigger lift */
+.cx-course-card{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.14) 0 10px,transparent 10px 20px)}
+.cx-unit-card .uc-head{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 8px,transparent 8px 16px)}
+/* Rings and chips pick up brand gold */
+.ring{background:conic-gradient(var(--brand) calc(var(--pct)*1%),rgba(255,255,255,.8) 0)}
+.chip{background:var(--sun-soft)}
+.courses-banner{background:var(--brand);color:#fff}.courses-banner .cb-text b{color:#fff;text-shadow:2px 2px 0 var(--line)}
+.cb-go{background:var(--brand-gold);color:var(--on-bright)}
+/* Footer: espresso with gold links */
+.site-footer a:hover{color:var(--brand-gold)}
+.home-hero{padding-bottom:4.5rem}
+
+/* Header fit */
+@media (max-width:1440px){.header-nav-link{padding:.38rem .6rem;font-size:.84rem}.header-nav{gap:.3rem}}
+@media (max-width:1380px){.header-subtitle{display:none}}

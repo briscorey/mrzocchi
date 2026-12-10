@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 2: Proportional Relationships — Equations y = kx. I can write and use equations for proportional relationships.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 6: Expressions and Equations — Equivalent expressions. I can use properties to write equivalent expressions.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

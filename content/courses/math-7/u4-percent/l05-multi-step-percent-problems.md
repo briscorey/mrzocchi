@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 4: Percentages and Proportional Reasoning — Multi-step percent problems. I can solve multi-step percent problems and check if answers are reasonable.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

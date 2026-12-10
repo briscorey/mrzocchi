@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 3: Photosynthesis and Respiration — Food: building and burning molecules. I can model how food molecules are rearranged to support growth and release energy.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

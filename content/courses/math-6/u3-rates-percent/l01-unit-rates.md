@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 3: Unit Rates and Percentages — Unit rates. I can find and interpret a unit rate.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "mint",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

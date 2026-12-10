@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 7: Angles, Triangles and Prisms — Surface area of prisms. I can find the surface area of prisms.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "lime",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

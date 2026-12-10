@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 4: Plate Tectonics and Earth's Surface — Earth's layers. I can describe Earth's layers and how we know about them.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

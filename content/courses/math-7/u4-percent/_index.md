@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Maths Unit 4: Percentages and Proportional Reasoning. Percent problems are proportional relationships. We use them for discounts, tax, tips, interest and error.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sun",
  "num": 4,
  "emoji": "🏷️",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 6: Expressions, Equations and Inequalities — Writing equations from stories. I can write and solve equations for real-world problems.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "tangerine",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

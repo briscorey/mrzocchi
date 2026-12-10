@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 7 Science Unit 5: Earth's Materials and Human Impact. Earth's materials cycle through rocks driven by the Sun and Earth's internal heat. Resources are unevenly spread, and growing human use affects Earth's systems.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "num": 5,
  "emoji": "⛰️",

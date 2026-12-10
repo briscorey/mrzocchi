@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 8: Data Sets and Distributions — Choosing measures of centre and spread. I can choose the best measures to summarise a data set.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "coral",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

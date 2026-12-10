@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 4: Plate Tectonics and Earth's Surface — Evidence for moving continents. I can analyse evidence that the continents have moved.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

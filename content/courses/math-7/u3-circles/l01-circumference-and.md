@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 3: Measuring Circles — Circumference and π. I can find the circumference of a circle.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

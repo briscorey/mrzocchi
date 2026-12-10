@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 5: Arithmetic in Base Ten — Least common multiple. I can find the least common multiple of two numbers.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

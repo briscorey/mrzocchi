@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "course",
  "description": "Grade 7 Science (NGSS Middle School (integrated Grade 7)): Atoms and molecules, chemical reactions, photosynthesis and respiration, ecosystems, the rock cycle and human impact on Earth.",
- "color": "coral",
+ "color": "mint",
  "emoji": "⚗️",
  "grade": 7,
  "lead": "Follow matter and energy everywhere: through reactions in a flask, through cells, through food webs and through Earth itself.",

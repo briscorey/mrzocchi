@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "course",
  "description": "Grade 6 Maths (Common Core State Standards — Grade 6): Area, ratios, rates and percents, fraction division, decimals, expressions and equations, negative numbers and statistics.",
- "color": "mint",
+ "color": "tangerine",
  "emoji": "📐",
  "grade": 6,
  "lead": "Build strong number sense and start thinking like an algebraist. Eight units, one lesson at a time.",

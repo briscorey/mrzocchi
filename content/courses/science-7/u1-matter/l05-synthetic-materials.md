@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 1: Atoms, Molecules and Materials — Synthetic materials. I can explain how synthetic materials are made from natural resources and how they affect society.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

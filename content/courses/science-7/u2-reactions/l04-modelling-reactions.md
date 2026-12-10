@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 2: Chemical Reactions — Modelling reactions. I can use models to show atoms rearranging in a reaction.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

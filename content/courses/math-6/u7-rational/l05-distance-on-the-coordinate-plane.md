@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 7: Rational Numbers — Distance on the coordinate plane. I can find the distance between points that share a coordinate.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "lime",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

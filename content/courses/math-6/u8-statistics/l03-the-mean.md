@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 8: Data Sets and Distributions — The mean. I can calculate and interpret the mean.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "coral",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

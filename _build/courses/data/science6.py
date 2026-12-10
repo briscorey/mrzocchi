@@ -2,7 +2,7 @@ def Q(q, right, w1, w2, w3, why=''):
     return (q, [right, w1, w2, w3], 0, why)
 
 COURSE = dict(
- slug='science-6', subject='science', grade=6, title='Grade 6 Science', emoji='🔬', color='mint', stdset='NGSS Middle School (integrated Grade 6)',
+ slug='science-6', subject='science', grade=6, title='Grade 6 Science', emoji='🔬', color='tangerine', stdset='NGSS Middle School (integrated Grade 6)',
  blurb='Cells and body systems, thermal energy, weather and climate, plate tectonics, and how living things grow and reproduce.',
  lead='Explore living things from the inside out, then zoom out to the energy, weather and moving plates that shape our planet.',
  units=[

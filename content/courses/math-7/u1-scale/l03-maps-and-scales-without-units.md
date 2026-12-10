@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 1: Scale Drawings — Maps and scales without units. I can use ratio scales like 1 : 50 000 on maps.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "sky",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

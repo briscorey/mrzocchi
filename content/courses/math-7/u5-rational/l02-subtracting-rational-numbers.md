@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Maths · Unit 5: Rational Number Arithmetic — Subtracting rational numbers. I can subtract integers by adding the opposite.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "grape",
  "courseurl": "/courses/math-7/",
  "coursetitle": "Grade 7 Maths",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "course",
  "description": "Grade 7 Maths (Common Core State Standards — Grade 7): Scale drawings, proportional relationships, circles, percentages, negative number arithmetic, equations, geometry and probability.",
- "color": "coral",
+ "color": "mint",
  "emoji": "📏",
  "grade": 7,
  "lead": "Proportional reasoning is the superpower of Grade 7. Use it everywhere — from maps to discounts to probability.",

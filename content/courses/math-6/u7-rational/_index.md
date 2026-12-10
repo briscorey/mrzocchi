@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 7: Rational Numbers. Negative numbers extend the number line to the left of zero. Absolute value measures distance from zero, and the coordinate plane has four quadrants.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "lime",
  "num": 7,
  "emoji": "🌡️",

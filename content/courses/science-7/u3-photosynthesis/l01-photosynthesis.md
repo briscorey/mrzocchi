@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 3: Photosynthesis and Respiration — Photosynthesis. I can explain how plants use light energy to make food.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

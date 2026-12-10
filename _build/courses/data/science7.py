@@ -4,7 +4,7 @@ def L(t, s, g, v, n, ex, quiz, **k):
     d = dict(t=t, s=s, g=g, v=v, n=n, ex=dict(q=ex[0], steps=ex[1], a=ex[2]), quiz=quiz); d.update(k); return d
 
 COURSE = dict(
- slug='science-7', subject='science', grade=7, title='Grade 7 Science', emoji='⚗️', color='coral', stdset='NGSS Middle School (integrated Grade 7)',
+ slug='science-7', subject='science', grade=7, title='Grade 7 Science', emoji='⚗️', color='mint', stdset='NGSS Middle School (integrated Grade 7)',
  blurb='Atoms and molecules, chemical reactions, photosynthesis and respiration, ecosystems, the rock cycle and human impact on Earth.',
  lead='Follow matter and energy everywhere: through reactions in a flask, through cells, through food webs and through Earth itself.',
  units=[

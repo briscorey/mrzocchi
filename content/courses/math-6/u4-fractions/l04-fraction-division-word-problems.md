@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Maths · Unit 4: Dividing Fractions — Fraction division word problems. I can solve word problems that involve dividing fractions.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sun",
  "courseurl": "/courses/math-6/",
  "coursetitle": "Grade 6 Maths",

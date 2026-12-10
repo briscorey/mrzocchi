@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Maths Unit 6: Expressions and Equations. Letters can stand for numbers. Expressions describe calculations; equations say two expressions are equal, and we solve them by keeping the balance.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "tangerine",
  "num": 6,
  "emoji": "🧮",

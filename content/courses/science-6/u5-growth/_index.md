@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "unit",
  "description": "Grade 6 Science Unit 5: Growth and Reproduction of Organisms. Animal behaviours and plant structures help organisms reproduce, and both genes and the environment affect how they grow.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "grape",
  "num": 5,
  "emoji": "🌱",

@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 1: Cells and Body Systems — From cells to systems. I can describe how cells form tissues, organs and organ systems.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "sky",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

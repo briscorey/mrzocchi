@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 6 Science · Unit 2: Thermal Energy and States of Matter — Conduction, convection and radiation. I can explain the three ways thermal energy is transferred.",
- "color": "mint",
+ "color": "tangerine",
  "ucolor": "pink",
  "courseurl": "/courses/science-6/",
  "coursetitle": "Grade 6 Science",

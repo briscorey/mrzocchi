@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 2: Chemical Reactions — Physical and chemical changes. I can tell the difference between physical and chemical changes.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "pink",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

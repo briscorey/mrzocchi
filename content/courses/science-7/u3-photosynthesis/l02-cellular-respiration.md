@@ -3,7 +3,7 @@
  "type": "courses",
  "ckind": "lesson",
  "description": "Grade 7 Science · Unit 3: Photosynthesis and Respiration — Cellular respiration. I can explain how cells release energy from food.",
- "color": "coral",
+ "color": "mint",
  "ucolor": "mint",
  "courseurl": "/courses/science-7/",
  "coursetitle": "Grade 7 Science",

@@ -19,6 +19,11 @@
     </div>
   </section>
   <section id="next" class="nx-box" data-nx-course="" aria-live="polite"><div class="nx-head"><span class="nx-ico">🧭</span><div><h2 class="nx-title">What should I do next?</h2><p class="nx-sub">Your plan, based on your progress on this device.</p></div></div><div class="nx-list"><p class="cx-muted">Loading…</p></div></section>
+  <nav class="cx-powerups" aria-label="Power-ups">
+    <a href="/daily/" class="pu pu-daily"><span class="pu-ico">🔥</span><span><b>Daily 5</b><small>Five quick questions a day</small></span></a>
+    <a href="/stickers/" class="pu pu-stick"><span class="pu-ico">🌟</span><span><b>Sticker book</b><small>Collect a sticker for every lesson</small></span></a>
+    <a href="/me/" class="pu pu-me"><span class="pu-ico">📈</span><span><b>My strengths</b><small>See your progress and next steps</small></span></a>
+  </nav>
   {{ range .Params.groups }}
   <h2 class="cx-h2"><span class="cx-h2-ico">{{ .emoji }}</span> {{ .name }} <small>{{ .std }}</small></h2>
   <div class="cx-course-grid">
@@ -135,7 +140,7 @@
 </div>
 {{ end }}
 <script src="/js/courses.js?v=3" defer></script>
-{{ if or (eq $k "hub") (eq $k "course") }}<script src="/js/nextstep.js?v=1" defer></script>{{ end }}
+{{ if or (eq $k "hub") (eq $k "course") }}<script src="/js/nextstep.js?v=1" defer></script><link rel="stylesheet" href="/css/mascot.css?v=1"><script src="/js/mascot.js?v=1" defer></script>{{ end }}
 {{ if eq $k "unit" }}<script src="/js/mathgen.js?v=2" defer></script>{{ end }}
 {{ if or (eq $k "unit") (eq $k "course") }}<script src="/js/unitreview.js?v=1" defer></script>{{ end }}
 {{ end }}

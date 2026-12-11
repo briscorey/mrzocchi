@@ -1,0 +1,32 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/motivation.css?v=1">
+<div class="cx-page mv-page mv-me">
+  <section class="cx-hero mv-hero mv-hero-me">
+    <nav class="mv-links" aria-label="My learning"><a href="/daily/">☀️ Daily 5</a><a href="/stickers/">🌟 Sticker book</a><a href="/me/" aria-current="page">💪 My strengths</a><a href="/courses/">📚 Courses</a></nav>
+    <div class="mv-hero-row">
+      <div class="mv-hero-text">
+        <h1 class="cx-h1">{{ .Title }}</h1>
+        <p class="cx-lead">{{ .Params.lead }}</p>
+      </div>
+      <div class="mv-hero-side" id="me-hero-stats" aria-live="polite"></div>
+    </div>
+  </section>
+  <section id="strengths" class="me-app" aria-label="My progress"><p class="cx-muted">Loading…</p></section>
+  <section class="me-move" aria-labelledby="me-move-h">
+    <div class="me-move-ico" aria-hidden="true">🎒</div>
+    <div class="me-move-body">
+      <h2 id="me-move-h" class="me-move-title">Move my progress to another device</h2>
+      <p class="cx-muted">Your progress is saved in this browser only. Download it as a file, then load that file on your other computer or tablet.</p>
+      <div class="me-move-btns">
+        <button type="button" class="pq-btn me-dl" id="me-download">⬇️ Download my progress</button>
+        <label class="pq-btn me-ul" for="me-file">⬆️ Load progress<input type="file" id="me-file" accept=".json,application/json" class="mv-sr-file"></label>
+      </div>
+      <p class="me-move-msg" id="me-move-msg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+  <dialog class="me-dialog" id="me-dialog" aria-labelledby="me-dialog-h"></dialog>
+</div>
+<script type="application/json" id="mv-meta">{{ $L := dict }}{{ range where site.RegularPages "Params.ckind" "lesson" }}{{ $p := . }}{{ with .Params.lesson }}{{ $L = merge $L (dict (index . "id") $p.Params.goal) }}{{ end }}{{ end }}{{ $U := dict }}{{ range where site.Pages "Params.ckind" "unit" }}{{ $U = merge $U (dict .Params.rid (dict "c" .Params.ucolor "b" .Params.big)) }}{{ end }}{{ dict "l" $L "u" $U | jsonify | safeJS }}</script>
+<script src="/js/strengths.js?v=1" defer></script>
+{{ end }}

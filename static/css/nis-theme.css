@@ -89,3 +89,16 @@
 .cx-page[class*=" u-"]:not(.u-grape) .cx-hero{color:var(--on-bright)}
 .cx-page[class*=" u-"]:not(.u-grape) .cx-hero .cx-h1{text-shadow:none}
 .c-grape .cx-hero .ring-count,.u-grape .cx-hero .ring-count{color:#fff}
+
+/* Power-up links on the courses hub */
+.cx-powerups{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin:0 0 1.8rem}
+.pu{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--on-bright)!important;border:var(--bw) solid var(--line);border-radius:var(--radius-sm);padding:.85rem 1rem;box-shadow:var(--shadow-sm);transition:transform .2s var(--ease)}
+.pu:hover{transform:translate(-3px,-3px) rotate(-.5deg);box-shadow:var(--shadow)}
+.pu b{display:block;font:800 1.15rem var(--font-display)}.pu small{font-size:.88rem}
+.pu-ico{font-size:2rem;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--card);border:2px solid var(--line)}
+.pu-daily{background:var(--brand-gold)}.pu-stick{background:var(--peach,#F7A88E)}.pu-me{background:var(--mint-soft)}
+/* Dark-mode contrast fixes */
+[data-theme=dark] .nx-card:not(.nx-main){color:var(--text)!important}
+[data-theme=dark] .nx-card:not(.nx-main) .nx-cta{color:var(--text)}
+.nx-pick.c-grape{color:#fff}
+[data-theme=dark] .pu-me{color:var(--text)!important}

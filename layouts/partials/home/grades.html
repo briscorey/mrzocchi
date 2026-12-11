@@ -1,0 +1,32 @@
+{{- $grades := slice
+  (dict "n" "6" "label" "Grade Six" "key" "home.grade6" "scene" "science-6-u1" "topics" (slice "Body Systems" "Mixtures" "Forces" "Space") "maths" true)
+  (dict "n" "7" "label" "Grade Seven" "key" "home.grade7" "scene" "science-7-u4" "topics" (slice "Evolution" "Elements" "Electricity" "Climate" "Algebra") "maths" true)
+  (dict "n" "8" "label" "Grade Eight" "key" "home.grade8" "scene" "science-8-u5" "topics" (slice "Cells" "Atoms" "Light" "Plate Tectonics") "maths" false)
+-}}
+<section id="grades" class="hm-sec hm-grades-sec" aria-labelledby="hm-grades-title">
+  <div class="hm-wrap">
+    <div class="hm-head" data-reveal>
+      <span class="hm-kicker">Your classes</span>
+      <h2 id="hm-grades-title" class="hm-h2">Pick your <span class="hm-mark hm-mark-sky">grade</span></h2>
+      <p class="hm-sub">Unit plans, worksheets, slides and games for your class this year.</p>
+    </div>
+    <div class="hm-grades">
+      {{- range $i, $g := $grades }}
+      <article class="hm-grade hm-grade-{{ $g.n }}" data-reveal style="--d:{{ $i }}">
+        <div class="hm-grade-art">
+          <img src="/img/scenes/{{ $g.scene }}.svg" alt="" width="480" height="300" loading="lazy" decoding="async">
+          <span class="hm-grade-num" aria-hidden="true">{{ $g.n }}</span>
+        </div>
+        <div class="hm-grade-body">
+          <h3 class="hm-grade-label" data-i18n="{{ $g.key }}">{{ $g.label }}</h3>
+          <ul class="hm-grade-topics">{{ range $g.topics }}<li>{{ . }}</li>{{ end }}</ul>
+          <div class="hm-grade-links">
+            {{- if $g.maths }}<a href="/grade-{{ $g.n }}/maths/" class="hm-subj" data-i18n="home.maths">📐 Maths</a>{{ end }}
+            <a href="/grade-{{ $g.n }}/science/" class="hm-subj" data-i18n="home.science">🔬 Science</a>
+          </div>
+        </div>
+      </article>
+      {{- end }}
+    </div>
+  </div>
+</section>

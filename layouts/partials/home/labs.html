@@ -1,0 +1,44 @@
+{{- $labs := slice
+  (dict "u" "/learn/reaction-time.html" "e" "⚡" "n" "Reaction Time Lab" "t" "Science")
+  (dict "u" "/learn/newtons-third-law.html" "e" "⛸️" "n" "Skater Push (Newton's 3rd)" "t" "Science")
+  (dict "u" "/learn/scale-of-the-universe.html" "e" "🌌" "n" "Scale of the Universe" "t" "Science")
+  (dict "u" "/learn/greenhouse-climate.html" "e" "🌡️" "n" "Greenhouse & Climate" "t" "Science")
+  (dict "u" "/learn/equation-balance.html" "e" "⚖️" "n" "Equation Balance" "t" "Maths")
+  (dict "u" "/learn/ratio-splitter.html" "e" "🍕" "n" "Ratio Splitter" "t" "Maths")
+  (dict "u" "/learn/outbreak-simulator.html" "e" "🦠" "n" "Outbreak! Vaccines" "t" "Science")
+  (dict "u" "/learn/colour-light-lab.html" "e" "🎨" "n" "Colour & Light" "t" "Science")
+  (dict "u" "/learn/probability-lab.html" "e" "🎲" "n" "Probability Lab" "t" "Maths")
+  (dict "u" "/learn/plate-boundaries.html" "e" "🌋" "n" "Plate Boundaries" "t" "Science")
+  (dict "u" "/learn/particle-simulator.html" "e" "🧊" "n" "Particle Model" "t" "Science")
+  (dict "u" "/tools/fraction-visualizer.html" "e" "🥧" "n" "Fraction Visualiser" "t" "Maths")
+  (dict "u" "/learn/cell-explorer.html" "e" "🧫" "n" "Cell Explorer" "t" "Science")
+  (dict "u" "/learn/forces-lab.html" "e" "🚀" "n" "Forces Lab" "t" "Science")
+  (dict "u" "/tools/graph-plotter.html" "e" "📈" "n" "Graph Plotter" "t" "Maths")
+  (dict "u" "/learn/energy-builder.html" "e" "⚡" "n" "Energy Builder" "t" "Science")
+  (dict "u" "/learn/food-web-simulator.html" "e" "🦊" "n" "Food Web" "t" "Science")
+  (dict "u" "/tools/equation-solver.html" "e" "🧮" "n" "Equation Solver" "t" "Maths")
+  (dict "u" "/learn/moon-phases.html" "e" "🌙" "n" "Moon Phases" "t" "Science")
+  (dict "u" "/tools/periodic-table.html" "e" "⚗️" "n" "Periodic Table" "t" "Science")
+  (dict "u" "/tools/sequence-finder.html" "e" "🔢" "n" "Sequence Finder" "t" "Maths")
+  (dict "u" "/tools/physics-calculator.html" "e" "🧲" "n" "Physics Calculator" "t" "Science")
+  (dict "u" "/tools/energy-calculator.html" "e" "🔋" "n" "Energy Calculator" "t" "Science")
+  (dict "u" "https://learnlattice.org/labs/" "e" "🧪" "n" "44 more labs on LearnLattice" "t" "Science")
+-}}
+<section class="hm-sec hm-labs-sec" aria-labelledby="hm-labs-title">
+  <div class="hm-wrap">
+    <div class="hm-head" data-reveal>
+      <span class="hm-kicker">Click, drag, discover</span>
+      <h2 id="hm-labs-title" class="hm-h2">Interactive <span class="hm-mark hm-mark-bamboo">labs &amp; tools</span></h2>
+      <p class="hm-sub">Click, drag and experiment. Every one works in your browser — and every unit page links the labs that match it.</p>
+    </div>
+    <ul class="hm-labs is-collapsed" id="hm-labs">
+      {{- range $i, $l := $labs }}
+      <li><a href="{{ $l.u }}" class="hm-lab hm-lab-{{ lower $l.t }}" target="_blank" rel="noopener">
+        <span class="hm-lab-e" aria-hidden="true">{{ $l.e }}</span>
+        <span class="hm-lab-txt"><span class="hm-lab-n">{{ $l.n }}</span><span class="hm-lab-t">{{ $l.t }}</span></span>
+      </a></li>
+      {{- end }}
+    </ul>
+    <div class="hm-labs-more"><button type="button" class="hm-btn hm-btn-soft hm-btn-sm" id="hm-labs-btn" aria-controls="hm-labs" aria-expanded="false" hidden>Show all 24 labs ↓</button></div>
+  </div>
+</section>

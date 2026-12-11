@@ -1,0 +1,246 @@
+# Motivation features — visible strings
+
+All strings are passed through `window.T` (i18n.js) at render time; template strings are translated by i18n.js page scan. Add these keys to `/i18n/<lang>.json` to translate them.
+
+## layouts/daily/list.html
+- ☀️ Daily 5
+- 🌟 Sticker book
+- 💪 My strengths
+- 📚 Courses
+- Today's questions
+- Loading…
+- 🧠 How Daily 5 works
+- 1. Mastered or practised a lesson?
+- It joins your memory boxes.
+- 2. Right answer?
+- The lesson moves up a box and comes back later: 1, 2, 4, 8, then 16 days.
+- 3. Wrong answer?
+- No problem. It goes back to box 1 and you see it tomorrow.
+- 4. Mixed questions
+- from different units make your brain work harder, so you remember more.
+- My learning
+
+## layouts/stickers/list.html
+- ☀️ Daily 5
+- 🌟 Sticker book
+- 💪 My strengths
+- 📚 Courses
+- Loading…
+- My learning
+- Sticker book
+
+## layouts/me/list.html
+- ☀️ Daily 5
+- 🌟 Sticker book
+- 💪 My strengths
+- 📚 Courses
+- Loading…
+- 🎒
+- Move my progress to another device
+- Your progress is saved in this browser only. Download it as a file, then load that file on your other computer or tablet.
+- ⬇️ Download my progress
+- ⬆️ Load progress
+- My learning
+- My progress
+
+## content/daily/_index.md
+- Daily 5
+- Five quick questions a day from lessons you have already studied. Spaced repetition keeps maths and science in your long-term memory.
+- Five quick questions from lessons you have studied. A few minutes a day moves them into your long-term memory.
+
+## content/stickers/_index.md
+- My Sticker Book
+- Collect a sticker for every lesson you master, and a shiny badge for every unit you finish.
+- Master a lesson check (4 out of 5) to earn its sticker. Master every lesson in a unit to unlock a shiny unit badge.
+
+## content/me/_index.md
+- My Strengths
+- Your personal progress dashboard: mastery map, unit tests, Daily 5 streak, strong and growing topics, and your next steps.
+- See what you have mastered, what is still growing, and the three best things to do next.
+
+## static/js/daily.js
+- Which word matches this meaning?
+- Best:
+- Daily 5 progress
+- Memory box
+- Box
+- Pick a course to start your first Daily 5
+- You have not studied any lessons on this device yet, so we will start with the first lesson of each unit. Once you practise or master lessons, your Daily 5 is built from them.
+- Unit
+- Bonus round: extra practice from all your lessons. Wrong answers still go back to box 1.
+- A taster from the first lesson of each unit.
+- due for review
+- recently studied
+- Nothing is due today, so here are lessons you studied recently.
+- Bonus round
+- Today's mix
+- Start my Daily 5 ▸
+- Choose another course
+- Question
+- Lesson
+- Review lesson →
+- Next question →
+- See my results ☀️
+- Perfect! Your memory is on fire.
+- Brilliant. Those lessons are sticking.
+- Good work. The ones you missed come back tomorrow.
+- Tricky today, and that is how learning works. Review a lesson, then try again tomorrow.
+- Bonus round done
+- Daily 5 complete!
+- day streak
+- Best streak:
+- Days done:
+- Practise 5 more
+- My sticker book
+- My strengths
+- Last 4 weeks
+- My memory boxes
+- Daily 5 days in the last 4 weeks
+- not done
+- Less
+- 5/5
+- daily
+- days
+- Lessons climb a box each time you get them right. Box 5 means it is in your long-term memory.
+- Daily 5 could not load. Check your connection and refresh the page.
+
+## static/js/stickers.js
+- today
+- yesterday
+- days ago
+- Sticker earned
+- Not earned yet
+- Lesson
+- I can
+- Revisit →
+- A quick revisit keeps it fresh.
+- Earn it →
+- Score 4 or 5 on the lesson check.
+- Show details
+- NEW
+- Flip back
+- Unit
+- badge
+- Unit review test
+- Take the test
+- stickers
+- unit badges
+- Newest sticker
+- Show me
+- Courses
+- of
+- Stickers collected
+- Open course →
+- No stickers in this course yet. Open a lesson, practise, then score 4 or 5 on the lesson check to earn your first one!
+- The sticker book could not load. Check your connection and refresh the page.
+
+## static/js/strengths.js
+- today
+- yesterday
+- days ago
+- Finish what you started
+- Lesson
+- Best check score:
+- you need 4 to master it.
+- You have practised but not taken the lesson check yet.
+- Review and retry →
+- Take the check →
+- Catch up on a missed lesson
+- You have done later lessons but not this one yet.
+- Catch up →
+- Take the unit review test
+- Unit
+- You have mastered every lesson in this unit. Prove it!
+- Start the test →
+- Retake the unit review test
+- Best score:
+- aim for 70% or more.
+- Try again →
+- Refresh a whole unit
+- Last review test
+- A new test keeps it fresh.
+- Refresh →
+- Quick refresh
+- You mastered this
+- One quick check keeps it in your memory.
+- After that
+- Next new lesson
+- Start here
+- Keep going in order: each lesson builds on the last.
+- The next lesson you have not started yet.
+- Begin with Learn, then the worked example, then practise.
+- Go →
+- Box
+- missed in Daily 5
+- check
+- practised
+- Mastery map: one petal per unit
+- of
+- lessons mastered
+- unit test
+- mastered
+- in progress
+- not started
+- Unit review test
+- Ready!
+- Master a lesson check (4 or 5 out of 5) and it shows up here.
+- Nothing growing right now. Start a new lesson!
+- more
+- lessons mastered in all courses
+- day streak
+- Courses
+- unit tests passed
+- to retake
+- day Daily 5 streak
+- done today
+- Best:
+- unit badges
+- stickers
+- My mastery map
+- Each petal is a unit. It fills with colour as you master its lessons. Stripes show lessons in progress. ★ means the unit test is passed.
+- Today's Daily 5 is ready
+- Keep your streak going: five quick questions.
+- Five quick questions to keep your lessons fresh.
+- My 3 next steps
+- Do this first
+- Course complete!
+- Every lesson mastered and every unit test passed. Try Gold practice or the Go further challenges.
+- Strong
+- Mastered and remembered. Revisit now and then to keep them strong.
+- Growing
+- Started but not mastered yet, or missed in Daily 5. A little practice will grow them.
+- Saved a file with
+- mastered lessons
+- unit tests and
+- Daily 5 days.
+- Load it on your other device.
+- That file is too big to be a progress file.
+- That file is not a progress file (it is not valid JSON).
+- That file was not made by “Download my progress” on mrzocchi.com.
+- That file has no progress in it.
+- Could not read that file.
+- unknown date
+- Load this progress?
+- File saved
+- In the file
+- unit tests
+- Daily 5 days
+- On this device now
+- entries in the file were damaged and will be skipped.
+- Merge keeps the best of both. Replace wipes this device and uses the file only.
+- Merge (recommended)
+- Replace
+- Cancel
+- Nothing changed.
+- This device now has
+- Could not save the progress on this device.
+- Your dashboard could not load. Check your connection and refresh the page.
+
+## static/js/sticker-toast.js
+- New sticker!
+- Unit badge unlocked!
+- Lesson
+- Every lesson in this unit is mastered. Your shiny badge is waiting.
+- Lesson mastered. It is now in your sticker book.
+- Open my sticker book →
+- Close

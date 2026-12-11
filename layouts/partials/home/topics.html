@@ -1,0 +1,55 @@
+{{- $map := os.ReadFile "static/courses-map.json" | transform.Unmarshal -}}
+<section class="hm-sec hm-topics" id="topics" aria-labelledby="hm-topics-title">
+  <div class="hm-wrap">
+    <div class="hm-head hm-head-row" data-reveal>
+      <div>
+        <span class="hm-kicker">Play &amp; explore</span>
+        <h2 id="hm-topics-title" class="hm-h2">Explore by <span class="hm-mark hm-mark-gold">topic</span></h2>
+        <p class="hm-sub">Every unit has its own little world. Tap one to open the course.</p>
+      </div>
+      <div class="hm-gal-nav">
+        <button type="button" class="hm-arrow" data-dir="-1" aria-label="Scroll left">←</button>
+        <button type="button" class="hm-arrow" data-dir="1" aria-label="Scroll right">→</button>
+      </div>
+    </div>
+    <div class="hm-filters" role="toolbar" aria-label="Filter topics" data-reveal>
+      <div class="hm-fgroup" data-key="subject">
+        <button type="button" class="hm-chip" data-val="" aria-pressed="true">All</button>
+        <button type="button" class="hm-chip" data-val="science" aria-pressed="false">🔬 Science</button>
+        <button type="button" class="hm-chip" data-val="math" aria-pressed="false">📐 Maths</button>
+      </div>
+      <div class="hm-fgroup" data-key="grade">
+        <button type="button" class="hm-chip" data-val="" aria-pressed="true">All</button>
+        <button type="button" class="hm-chip hm-chip-g6" data-val="6" aria-pressed="false">Grade 6</button>
+        <button type="button" class="hm-chip hm-chip-g7" data-val="7" aria-pressed="false">Grade 7</button>
+        <button type="button" class="hm-chip hm-chip-g8" data-val="8" aria-pressed="false">Grade 8</button>
+      </div>
+    </div>
+  </div>
+  <div class="hm-gallery" tabindex="0" aria-label="Unit topics">
+    <ul class="hm-track">
+    {{- range $g := slice "6" "7" "8" -}}
+      {{- range $s := slice "science" "math" -}}
+        {{- $slug := printf "%s-%s" $s $g -}}
+        {{- range $c := $map -}}{{- if eq $c.slug $slug -}}
+          {{- range $u := $c.units -}}
+          {{- $img := printf "static/img/scenes/%s-u%v.svg" $slug $u.num -}}
+          <li class="hm-topic-li" data-grade="{{ $g }}" data-subject="{{ $s }}">
+            <a class="hm-topic hm-g{{ $g }}" href="{{ $u.url }}">
+              <span class="hm-topic-art">
+                {{- if fileExists $img -}}<img src="/img/scenes/{{ $slug }}-u{{ $u.num }}.svg" alt="" width="480" height="300" loading="lazy" decoding="async">{{- else -}}<span class="hm-topic-emoji" aria-hidden="true">{{ $u.emoji }}</span>{{- end -}}
+                <span class="hm-topic-num" aria-hidden="true">{{ $u.num }}</span>
+              </span>
+              <span class="hm-topic-body">
+                <span class="hm-topic-course">{{ if eq $s "science" }}🔬{{ else }}📐{{ end }} {{ $c.title }}</span>
+                <span class="hm-topic-title">{{ $u.title }}</span>
+              </span>
+            </a>
+          </li>
+          {{- end -}}
+        {{- end -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+    </ul>
+  </div>
+</section>

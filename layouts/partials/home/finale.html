@@ -1,0 +1,26 @@
+<section class="hm-finale" aria-labelledby="hm-fin-title">
+  <div class="hm-fin-sky" aria-hidden="true">
+    <span class="hm-fin-moon"></span>
+    <div class="hm-stars hm-stars-on">{{ range seq 18 }}<i></i>{{ end }}</div>
+  </div>
+  <div class="hm-wrap hm-fin-inner">
+    <div class="hm-fin-copy" data-reveal>
+      <span class="hm-kicker hm-kicker-gold">Three habits that beat cramming</span>
+      <h2 id="hm-fin-title" class="hm-fin-title">10 minutes a day beats 2 hours the night before.</h2>
+      <ol class="hm-habits">
+        <li><b>1</b><span><strong>Test yourself</strong> Close your notes and try the Self-Quiz.</span></li>
+        <li><b>2</b><span><strong>Space it out</strong> A little every day, not everything at once.</span></li>
+        <li><b>3</b><span><strong>Explain it</strong> Teach a friend. If you get stuck, you found a gap.</span></li>
+      </ol>
+      <div class="hm-ctas">
+        <a href="/daily/" class="hm-btn hm-btn-gold">Start today's 5 →</a>
+        <a href="/revise/" class="hm-btn hm-btn-ghost">Read the guide →</a>
+      </div>
+    </div>
+    {{ if fileExists "static/img/mascot/hike.svg" }}<img class="hm-fin-zo" src="/img/mascot/hike.svg" alt="Zo the fox, ready for a hike" width="240" height="240" loading="lazy" decoding="async">{{ end }}
+  </div>
+  <svg class="hm-fin-ridges" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path class="f-1" d="M-20 90 C40 70 90 40 150 44 C210 48 240 100 300 96 C360 92 400 30 470 26 C540 22 570 84 640 86 C710 88 750 50 820 46 C890 42 930 96 1000 92 C1070 88 1110 20 1180 18 C1250 16 1290 74 1350 76 C1400 78 1440 60 1470 56 V260 H-20Z"/>
+    <path class="f-2" d="M-20 140 C80 120 160 104 260 112 C360 120 420 146 540 140 C660 134 720 104 840 106 C960 108 1020 144 1140 142 C1260 140 1360 114 1470 118 V260 H-20Z"/>
+  </svg>
+</section>

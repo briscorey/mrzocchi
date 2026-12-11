@@ -1,0 +1,33 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/motivation.css?v=1">
+<div class="cx-page mv-page mv-daily">
+  <section class="cx-hero mv-hero mv-hero-daily">
+    <div class="mv-sunglow" aria-hidden="true"></div>
+    <nav class="mv-links" aria-label="My learning"><a href="/daily/" aria-current="page">☀️ Daily 5</a><a href="/stickers/">🌟 Sticker book</a><a href="/me/">💪 My strengths</a><a href="/courses/">📚 Courses</a></nav>
+    <div class="mv-hero-row">
+      <div class="mv-hero-text">
+        <h1 class="cx-h1">{{ .Title }}</h1>
+        <p class="cx-lead">{{ .Params.lead }}</p>
+      </div>
+      <div class="mv-hero-side" id="dl-hero-streak" aria-live="polite"></div>
+    </div>
+  </section>
+  <section id="daily" class="dl-app" aria-labelledby="dl-h" data-loading>
+    <h2 id="dl-h" class="mv-sr">Today's questions</h2>
+    <div class="dl-stage"><p class="cx-muted">Loading…</p></div>
+  </section>
+  <section class="mv-how" aria-labelledby="dl-how-h">
+    <h2 id="dl-how-h" class="cx-h2">🧠 How Daily 5 works</h2>
+    <div class="mv-how-grid">
+      <div class="mv-how-card h1"><b>1. Mastered or practised a lesson?</b> It joins your memory boxes.</div>
+      <div class="mv-how-card h2"><b>2. Right answer?</b> The lesson moves up a box and comes back later: 1, 2, 4, 8, then 16 days.</div>
+      <div class="mv-how-card h3"><b>3. Wrong answer?</b> No problem. It goes back to box 1 and you see it tomorrow.</div>
+      <div class="mv-how-card h4"><b>4. Mixed questions</b> from different units make your brain work harder, so you remember more.</div>
+    </div>
+  </section>
+</div>
+<script src="/js/courses.js?v=3" defer></script>
+<script src="/js/mathgen.js?v=2" defer></script>
+<script src="/js/daily.js?v=1" defer></script>
+{{ end }}

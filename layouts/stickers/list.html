@@ -1,0 +1,21 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/motivation.css?v=1">
+<div class="cx-page mv-page mv-stickers">
+  <section class="cx-hero mv-hero mv-hero-stickers">
+    <div class="mv-hero-confetti" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <nav class="mv-links" aria-label="My learning"><a href="/daily/">☀️ Daily 5</a><a href="/stickers/" aria-current="page">🌟 Sticker book</a><a href="/me/">💪 My strengths</a><a href="/courses/">📚 Courses</a></nav>
+    <div class="mv-hero-row">
+      <div class="mv-hero-text">
+        <h1 class="cx-h1">{{ .Title }}</h1>
+        <p class="cx-lead">{{ .Params.lead }}</p>
+      </div>
+      <div class="mv-hero-side" id="sk-hero-stats" aria-live="polite"></div>
+    </div>
+  </section>
+  <section id="sticker-book" class="sk-app" aria-label="Sticker book"><p class="cx-muted">Loading…</p></section>
+</div>
+<script type="application/json" id="mv-meta">{{ $L := dict }}{{ range where site.RegularPages "Params.ckind" "lesson" }}{{ $p := . }}{{ with .Params.lesson }}{{ $L = merge $L (dict (index . "id") $p.Params.goal) }}{{ end }}{{ end }}{{ $U := dict }}{{ range where site.Pages "Params.ckind" "unit" }}{{ $U = merge $U (dict .Params.rid (dict "c" .Params.ucolor "b" .Params.big)) }}{{ end }}{{ dict "l" $L "u" $U | jsonify | safeJS }}</script>
+<script src="/js/sticker-toast.js?v=1" defer></script>
+<script src="/js/stickers.js?v=1" defer></script>
+{{ end }}

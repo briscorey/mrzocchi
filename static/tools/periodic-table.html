@@ -3,40 +3,48 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Periodic Table Explorer</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8f9fa;padding:10px;color:#1B2A4A}
-h1{font-size:1.2em;text-align:center;margin-bottom:2px}
-.sub{text-align:center;color:#888;font-size:.78em;margin-bottom:8px}
-.table{display:grid;grid-template-columns:repeat(18,1fr);gap:2px;max-width:800px;margin:0 auto 10px}
-.el{padding:3px 2px;text-align:center;border-radius:4px;cursor:pointer;font-size:.65em;line-height:1.1;transition:.15s;border:1.5px solid transparent;min-height:36px;display:flex;flex-direction:column;justify-content:center}
-.el:hover{transform:scale(1.15);z-index:10;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-.el .num{font-size:.7em;color:rgba(0,0,0,.5)}
-.el .sym{font-size:1.2em;font-weight:700}
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:880px}
+
+.lc-wrap{align-items:stretch}
+.table{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:3px;width:100%;margin:0 auto .9rem;background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.6rem}
+.el{padding:3px 1px;text-align:center;border-radius:6px;cursor:pointer;font-size:.68rem;line-height:1.1;transition:transform .15s var(--lc-ease);border:2px solid var(--lc-ink);min-height:40px;display:flex;flex-direction:column;justify-content:center;color:#2A1A0D;min-width:0}
+.el:hover{transform:scale(1.18);z-index:10;box-shadow:2px 2px 0 var(--lc-ink)}
+.el .num{font-size:.72em;color:rgba(42,26,13,.6)}
+.el .sym{font-size:1.25em;font-weight:800;font-family:var(--lc-fd)}
 .el .name{font-size:.6em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.el.selected{border-color:#1B2A4A;box-shadow:0 0 0 2px #1B2A4A}
+.el.selected{box-shadow:0 0 0 3px var(--lc-gold),3px 3px 0 3px var(--lc-ink);z-index:5}
 .empty{visibility:hidden}
-.alkali{background:#fde6e6}.alkaline{background:#fff3e0}.transition{background:#e3f2fd}
-.post-trans{background:#e8eaf6}.metalloid{background:#f3e5f5}.nonmetal{background:#e8f5e9}
-.halogen{background:#fff9c4}.noble{background:#fce4ec}.lanthanide{background:#e0f7fa}.actinide{background:#efebe9}
-.info{max-width:800px;margin:0 auto;background:#fff;border-radius:10px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:none}
+.alkali{background:#FFD3C4}.alkaline{background:#FFE2B8}.transition{background:#CFE8F6}
+.post-trans{background:#DCE2F0}.metalloid{background:#EAD9F2}.nonmetal{background:#D5F3E2}
+.halogen{background:#FFF0A8}.noble{background:#FFD6E3}.lanthanide{background:#D0F1F2}.actinide{background:#EADFD7}
+.info{width:100%;margin:0 auto;background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:1rem 1.1rem;display:none}
 .info.show{display:block}
-.info-header{display:flex;align-items:center;gap:14px;margin-bottom:10px}
-.info-sym{font-size:3em;font-weight:700;width:80px;height:80px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff}
-.info-details h2{font-size:1.3em;margin-bottom:2px}
-.info-details .meta{color:#888;font-size:.9em}
-.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
-.info-item{background:#f8f9fa;padding:8px 10px;border-radius:6px}
-.info-item label{font-size:.75em;color:#888;text-transform:uppercase;display:block}
-.info-item span{font-weight:600;font-size:1em}
-.legend{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:8px}
-.leg-item{display:flex;align-items:center;gap:3px;font-size:.7em}
-.leg-dot{width:12px;height:12px;border-radius:3px}
+.info-header{display:flex;align-items:center;gap:1rem;margin-bottom:.7rem}
+.info-sym{font-family:var(--lc-fd);font-size:2.6rem;font-weight:800;width:84px;height:84px;flex:none;border-radius:18px;display:flex;align-items:center;justify-content:center;color:#fff;border:3px solid var(--lc-ink);box-shadow:3px 3px 0 var(--lc-ink);text-shadow:2px 2px 0 rgba(0,0,0,.25)}
+.info-details h2{font-size:1.5rem;margin-bottom:.1rem}
+.info-details .meta{color:var(--lc-muted);font-size:.95rem}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem;margin-top:.7rem}
+.info-item{background:var(--lc-card2);padding:.5rem .7rem;border:2px solid var(--lc-line);border-radius:12px}
+.info-item label{font-size:.72rem;letter-spacing:.06em;color:var(--lc-muted);text-transform:uppercase;display:block;font-weight:700}
+.info-item span{font-weight:800;font-size:1.05rem;font-family:var(--lc-fd)}
+.info p[style]{background:var(--lc-gold-soft)!important;border:2px dashed var(--lc-line);border-radius:12px!important;font-size:.98rem!important}
+.legend{display:flex;gap:.4rem .8rem;flex-wrap:wrap;justify-content:center;margin-bottom:.8rem}
+.leg-item{display:flex;align-items:center;gap:5px;font-size:.85rem;font-weight:700}
+.leg-dot{width:16px;height:16px;border-radius:5px;border:2px solid var(--lc-ink)}
+@media (max-width:640px){.table{gap:2px;padding:.35rem}.el{min-height:30px;border-width:1.5px;border-radius:4px;font-size:.5rem}.el .name{display:none}.el .num{display:none}.el:hover{transform:none}}
 </style>
 </head>
-<body>
-<h1>⚛️ Periodic Table Explorer</h1>
-<p class="sub">Click any element to learn more</p>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-red)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>⚛️ Periodic Table Explorer</h1>
+<p class="sub">Click any element to learn more</p></header>
+<template id="lc-howto"><ol><li>Click any element to see its atomic number, mass, melting and boiling points and a fun fact.</li><li>Colours show the element families (see the key).</li><li>Elements in the same column (group) have similar properties. Compare lithium, sodium and potassium!</li></ol></template>
 <div class="legend">
   <div class="leg-item"><div class="leg-dot alkali"></div>Alkali Metal</div>
   <div class="leg-item"><div class="leg-dot alkaline"></div>Alkaline Earth</div>
@@ -49,6 +57,7 @@ h1{font-size:1.2em;text-align:center;margin-bottom:2px}
 <div class="table" id="table"></div>
 <div class="info" id="info"></div>
 
+</main>
 <script>
 const E=[
 {n:1,s:"H",nm:"Hydrogen",m:1.008,g:1,p:1,cat:"nonmetal",bp:-253,mp:-259,fact:"Makes up 75% of all matter in the universe."},
@@ -156,7 +165,7 @@ function showInfo(e) {
       <div class="info-item"><label>Boiling Point</label><span>${e.bp}°C</span></div>
       <div class="info-item"><label>Category</label><span>${e.cat.replace('-',' ')}</span></div>
     </div>
-    <p style="margin-top:10px;padding:10px;background:#f0f7f6;border-radius:6px;font-size:.9em">💡 ${e.fact}</p>
+    <p style="margin-top:10px;padding:10px;background:var(--lc-gold-soft);border-radius:6px;font-size:.9em">💡 ${e.fact}</p>
   `;
 }
 

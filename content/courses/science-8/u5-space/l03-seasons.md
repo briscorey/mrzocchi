@@ -47,6 +47,7 @@
   ],
   "a": "Winter in Canada."
  },
+ "explorer": "s-seasons",
  "diagram": {
   "src": "/img/courses/science-8-u5-l3-seasons-tilt.svg",
   "alt": "Seasons are caused by Earth's tilted axis. In June the Northern Hemisphere tilts toward the Sun (summer there, winter in the south); in December it tilts away. The tilt always points the same way in space."

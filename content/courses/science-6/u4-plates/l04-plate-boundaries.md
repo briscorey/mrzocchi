@@ -53,6 +53,7 @@
   "name": "Plate Boundaries lab",
   "url": "/learn/plate-boundaries.html"
  },
+ "explorer": "s-plate-boundary",
  "diagram": {
   "src": "/img/courses/science-6-u4-l4-plate-boundaries.svg",
   "alt": "Divergent boundaries pull plates apart (ridges, rift valleys), convergent boundaries push plates together (subduction, trenches, volcanoes, mountains) and transform boundaries slide plates past each other (earthquakes)."

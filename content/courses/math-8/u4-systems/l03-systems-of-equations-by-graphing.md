@@ -38,6 +38,7 @@
   ],
   "a": "(2, 3) is the solution."
  },
+ "explorer": "m8-systems",
  "prev": {
   "title": "How many solutions?",
   "url": "/courses/math-8/u4-systems/l02-how-many-solutions/"

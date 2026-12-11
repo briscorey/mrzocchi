@@ -37,6 +37,7 @@
   ],
   "a": "Yes — they are congruent."
  },
+ "explorer": "m8-transform",
  "prev": {
   "title": "Rotations",
   "url": "/courses/math-8/u1-transformations/l03-rotations/"

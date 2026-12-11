@@ -3,32 +3,40 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sequence Finder — nth Term</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8f9fa;color:#1B2A4A;padding:20px;display:flex;flex-direction:column;align-items:center}
-h1{font-size:1.3em;margin-bottom:4px}
-.sub{color:#888;font-size:.82em;margin-bottom:14px}
-.input-area{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;justify-content:center}
-input{padding:10px;border:2px solid #ddd;border-radius:8px;font-size:1em;width:260px;text-align:center;outline:none}
-input:focus{border-color:#2A9D8F}
-button{padding:10px 18px;background:#2A9D8F;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:.95em}
-button:hover{background:#238577}
-.examples{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:12px}
-.ex{padding:4px 10px;background:#e8f4f2;border:1px solid #2A9D8F;border-radius:6px;font-size:.82em;cursor:pointer}
-.ex:hover{background:#2A9D8F;color:#fff}
-.result{max-width:500px;width:100%;display:none}
-.card{background:#fff;border-radius:10px;padding:16px;margin-bottom:8px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.rule{font-size:1.8em;font-weight:700;color:#2A9D8F;text-align:center;font-family:'Courier New',monospace;margin:8px 0}
-.table-row{display:grid;grid-template-columns:60px 1fr 1fr 1fr;gap:4px;padding:4px 0;font-size:.9em}
-.table-row.header{font-weight:700;color:#2A9D8F;border-bottom:2px solid #2A9D8F}
-.predict-row{display:flex;gap:8px;align-items:center;margin-top:8px}
-.predict-row input{width:60px;padding:6px}
-.predict-row .ans{font-weight:700;color:#2A9D8F;font-size:1.1em}
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:640px}
+
+.examples{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:1rem}
+button.ex{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+button.ex:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+button.ex:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] button.ex{color:var(--lc-text)}
+
+.input-area{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap;justify-content:center;width:100%}
+.input-area input{padding:.6rem .9rem;font-size:1.1rem;width:min(300px,100%);text-align:center;border-radius:999px;box-shadow:var(--lc-shadow-xs)}
+.input-area button{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s;background:var(--lc-orange);color:#fff;font-size:1rem;padding:.6rem 1.3rem}
+.input-area button:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}.input-area button:active{transform:translate(1px,1px);box-shadow:none}
+.result{width:100%;display:none}
+.card{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:1rem 1.1rem;margin-bottom:.9rem}
+.rule{font-size:2rem;font-weight:800;color:var(--lc-ink);text-align:center;font-family:var(--lc-fd);margin:.4rem 0;background:var(--lc-gold);border:3px solid var(--lc-line);border-radius:14px;padding:.2rem}
+.table-row{display:grid;grid-template-columns:60px 1fr 1fr 1fr;gap:4px;padding:.3rem 0;font-size:.95rem;border-bottom:1px dashed var(--lc-gold)}
+.table-row.header{font-weight:800;color:var(--lc-text);border-bottom:3px solid var(--lc-line);font-family:var(--lc-fd)}
+.card div[style*="#888"]{color:var(--lc-muted)!important}
+.predict-row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.6rem}
+.predict-row input{width:76px;padding:.35rem;text-align:center}
+.predict-row .ans{font-weight:800;color:var(--lc-jade);font-size:1.15rem;font-family:var(--lc-fd)}
 </style>
 </head>
-<body>
-<h1>🔢 Sequence Finder</h1>
-<p class="sub">Enter at least 3 terms separated by commas</p>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-gold);--lc-on-accent:var(--lc-ink)">
+<main class="lc-wrap">
+<header class="lc-hero on-light"><h1>🔢 Sequence Finder</h1>
+<p class="sub">Enter at least 3 terms separated by commas</p></header>
+<template id="lc-howto"><ol><li>Type at least 3 terms of a sequence, separated by commas, then press Find Rule.</li><li>Or click an example such as 5, 8, 11, 14, 17.</li><li>Read the nth term rule and the table of differences.</li><li>Use the prediction box to find any term, like the 100th.</li></ol></template>
 <div class="examples">
   <button class="ex" onclick="find('5,8,11,14,17')">5, 8, 11, 14, 17</button>
   <button class="ex" onclick="find('3,7,11,15,19')">3, 7, 11, 15, 19</button>
@@ -42,6 +50,7 @@ button:hover{background:#238577}
 </div>
 <div class="result" id="result"></div>
 
+</main>
 <script>
 function find(preset) {
   const input = preset || document.getElementById('terms').value;
@@ -98,7 +107,7 @@ function find(preset) {
     <p style="text-align:center;font-size:.85em">Common ratio: <strong>×${r}</strong></p></div>`;
     
     html += `<div class="card"><p style="font-weight:600;margin-bottom:6px">Predict any term:</p>
-    <div class="predict-row">n = <input type="number" value="10" onchange="this.nextElementSibling.nextElementSibling.textContent=Math.round(${nums[0]}*Math.pow(${r},this.value-1))"> 
+    <div class="predict-row">n = <input type="number" value="10" onchange="this.nextElementSibling.textContent=Math.round(${nums[0]}*Math.pow(${r},this.value-1))"> 
     → T = <span class="ans">${Math.round(nums[0]*Math.pow(r,9))}</span></div></div>`;
     
   } else {

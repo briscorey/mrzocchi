@@ -1,32 +1,38 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Physics Calculator — Forces, Speed & Pressure</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8f9fa;color:#1B2A4A;padding:16px;display:flex;flex-direction:column;align-items:center}
-h1{font-size:1.3em;margin-bottom:4px;color:#C8372D}
-.sub{color:#888;font-size:.82em;margin-bottom:12px}
-.tabs{display:flex;gap:4px;margin-bottom:12px}
-.tab{padding:8px 16px;border:2px solid #ddd;border-radius:8px 8px 0 0;cursor:pointer;font-size:.9em;background:#fff}
-.tab.active{border-color:#C8372D;background:#C8372D;color:#fff}
-.panel{display:none;max-width:420px;width:100%;background:#fff;border-radius:0 10px 10px 10px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:560px}
+
+.tabs{display:flex;gap:.4rem;margin-bottom:.9rem;flex-wrap:wrap;justify-content:center}
+.tab{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.tab:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.tab:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .tab{color:var(--lc-text)}
+
+.tab.active{background:var(--lc-accent);color:var(--lc-on-accent,#fff)}
+.panel{display:none;width:100%;background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:1rem 1.1rem}
 .panel.active{display:block}
-.formula{text-align:center;font-size:1.5em;font-weight:700;color:#C8372D;margin:8px 0;font-family:'Courier New',monospace}
-.row{display:flex;gap:8px;margin:8px 0;align-items:center}
-.row label{width:100px;font-weight:600;font-size:.9em}
-.row input{flex:1;padding:8px;border:2px solid #ddd;border-radius:6px;font-size:1em;outline:none}
-.row input:focus{border-color:#C8372D}
-.row .unit{font-size:.85em;color:#888;width:40px}
-.calc-btn{padding:8px 16px;background:#C8372D;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:.95em;width:100%}
-.calc-btn:hover{background:#a62d24}
-.answer{text-align:center;font-size:1.4em;font-weight:700;color:#2A9D8F;margin:10px 0;min-height:1.8em}
-.examples{margin-top:8px}
-.ex-row{display:flex;justify-content:space-between;padding:6px 8px;background:#f8f9fa;border-radius:4px;margin:3px 0;font-size:.85em;cursor:pointer}
-.ex-row:hover{background:#e8f4f2}
+.formula{text-align:center;font-size:1.7rem;font-weight:800;color:var(--lc-ink);margin:.2rem 0 .8rem;font-family:var(--lc-fd);background:var(--lc-gold);border:2.5px solid var(--lc-line);border-radius:14px;padding:.3rem}
+.row{display:flex;gap:.6rem;margin:.5rem 0;align-items:center}
+.row label{width:110px;font-weight:700;font-size:.95rem}
+.row input{flex:1;min-width:0;font-size:1.05rem}
+.row .unit{font-size:.9rem;color:var(--lc-muted);width:44px;font-weight:700}
+.answer{text-align:center;font-family:var(--lc-fd);font-size:1.5rem;font-weight:800;color:var(--lc-jade);margin:.6rem 0;min-height:1.8em}
+.examples{margin-top:.6rem}
+.ex-row{display:flex;justify-content:space-between;gap:.5rem;padding:.45rem .7rem;background:var(--lc-card2);border:2px solid var(--lc-line);border-radius:10px;margin:.35rem 0;font-size:.92rem;cursor:pointer;font-weight:700;transition:transform .15s var(--lc-ease),background-color .15s}
+.ex-row:hover{background:var(--lc-gold-soft);transform:translateX(3px)}
 </style></head>
-<body>
-<h1>🔧 Physics Calculator</h1>
-<p class="sub">F = ma · s = d/t · P = F/A</p>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-orange)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>🔧 Physics Calculator</h1>
+<p class="sub">F = ma · s = d/t · P = F/A</p></header>
+<template id="lc-howto"><ol><li>Choose a formula tab: F = ma, Speed, Pressure or Weight.</li><li>Fill in any <b>two</b> boxes and leave the third empty. The answer appears straight away.</li><li>Click an example to load real numbers.</li></ol></template>
 <div class="tabs">
   <div class="tab active" onclick="showTab(0)">F = ma</div>
   <div class="tab" onclick="showTab(1)">Speed</div>
@@ -86,6 +92,7 @@ h1{font-size:1.3em;margin-bottom:4px;color:#C8372D}
   </div>
 </div>
 
+</main>
 <script>
 function showTab(i){document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('active',j===i));document.querySelectorAll('.panel').forEach((p,j)=>p.classList.toggle('active',j===i))}
 function tri(a,b,c,op){const va=parseFloat(a),vb=parseFloat(b),vc=parseFloat(c);if(!isNaN(va)&&!isNaN(vb))return op(va,vb,'c');if(!isNaN(va)&&!isNaN(vc))return op(va,vc,'b');if(!isNaN(vb)&&!isNaN(vc))return op(vb,vc,'a');return null}

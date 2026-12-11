@@ -55,6 +55,7 @@
   "name": "Food Web Simulator",
   "url": "/learn/food-web-simulator.html"
  },
+ "explorer": "s-predator-prey",
  "diagram": {
   "src": "/img/courses/science-7-u4-l2-symbiosis.svg",
   "alt": "Three kinds of symbiosis: mutualism, where both benefit (bees and flowers); parasitism, where one benefits and the other is harmed (tick on a dog); commensalism, where one benefits and the other is unaffected (barnacles on a whale)."

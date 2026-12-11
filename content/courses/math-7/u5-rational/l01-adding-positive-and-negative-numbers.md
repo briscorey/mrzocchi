@@ -37,6 +37,7 @@
   ],
   "a": "−3"
  },
+ "explorer": "m-integer-arrows",
  "prev": {
   "title": "Multi-step percent problems",
   "url": "/courses/math-7/u4-percent/l05-multi-step-percent-problems/"

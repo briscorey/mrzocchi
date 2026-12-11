@@ -33,6 +33,7 @@
   ],
   "a": "7.2 × 10⁻⁴"
  },
+ "explorer": "m8-powers-ten",
  "prev": {
   "title": "Zero and negative exponents",
   "url": "/courses/math-8/u7-exponents/l02-zero-and-negative-exponents/"

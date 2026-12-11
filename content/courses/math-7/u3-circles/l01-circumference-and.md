@@ -44,6 +44,7 @@
   ],
   "a": "≈ 188.4 cm"
  },
+ "explorer": "m-pi-roller",
  "prev": {
   "title": "Unit rates with fractions",
   "url": "/courses/math-7/u2-proportional/l05-unit-rates-with-fractions/"

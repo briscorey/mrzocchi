@@ -2,9 +2,10 @@
 <div class="about-page">
 
   {{/* ── Hero ── */}}
-  <section class="abt-hero">
-    <div class="abt-hero-bg"></div>
-    <div class="abt-hero-content">
+  <section class="abt-hero pg-hero pg-tone-sun">
+    {{ partial "hero-art.html" (dict "pagoda" true) }}
+    <div class="abt-hero-content pg-hero-inner">
+      <div class="pg-hero-copy">
       <a href="/" class="par-back">← Back to Home</a>
       <div class="abt-hero-layout">
         <div class="abt-avatar">
@@ -31,6 +32,11 @@
             </div>
           </div>
         </div>
+      </div>
+      </div>
+      <div class="pg-stage pg-stage-sm">
+        <p class="pg-bubble"><span class="pg-bubble-hi">Hi! I'm Zo.</span> <span>I'm the class lab fox.</span></p>
+        <img class="pg-zo" src="/img/mascot/hike.svg" alt="" width="240" height="240" loading="lazy">
       </div>
     </div>
   </section>

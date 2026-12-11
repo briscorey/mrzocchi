@@ -38,6 +38,7 @@
   "q": "A pizza with double the diameter costs double the price. Is it a good deal?",
   "a": "Yes! Doubling the diameter multiplies the area by 4, so you get 4 times the pizza for 2 times the price."
  },
+ "explorer": "m-scale-area",
  "prev": {
   "title": "Maps and scales without units",
   "url": "/courses/math-7/u1-scale/l03-maps-and-scales-without-units/"

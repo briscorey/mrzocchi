@@ -5,152 +5,56 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Explain to Me | Mr Zocchi</title>
   <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
-  <style>
-    :root {
-      --navy: #1B2A4A; --teal: #2A9D8F; --teal-dark: #1A7A6F; --gold: #E9C46A;
-      --red: #C8372D; --cream: #FAF8F5; --white: #FFFFFF;
-      --gray-50: #F9F8F6; --gray-100: #F3F1EE; --gray-200: #E5E2DC;
-      --gray-300: #D1CEC7; --gray-400: #9B9690; --gray-600: #6B6660; --gray-800: #3D3A36;
-      --font-display: 'Fraunces', Georgia, serif;
-      --font-body: 'DM Sans', system-ui, sans-serif;
-    }
-    [data-theme="dark"] {
-      --cream: #0B0D14; --white: #141722; --gray-50: #1A1D28;
-      --gray-100: #1E2130; --gray-200: #282C3A; --gray-300: #353A4C;
-      --gray-400: #6B7084; --gray-600: #9B9EB0; --gray-800: #E2E4EE;
-      --navy: #E2E4EE;
-    }
-    *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:var(--font-body);background:var(--cream);color:var(--gray-800);min-height:100vh;display:flex;flex-direction:column;transition:background 0.3s,color 0.3s}
-    .header{background:#1B2A4A;padding:12px 24px;display:flex;align-items:center;gap:12px;flex-shrink:0}
-    [data-theme="dark"] .header{background:#080A10}
-    .header img{width:32px;height:32px;border-radius:8px}
-    .header a{color:#fff;text-decoration:none;font-family:var(--font-display);font-weight:600;font-size:1rem}
-    .header a span{color:var(--gold)}
-    .header-right{margin-left:auto;display:flex;gap:12px;align-items:center}
-    .header-back{color:rgba(255,255,255,0.4);font-size:0.8rem;text-decoration:none;transition:color 0.2s}
-    .header-back:hover{color:#fff}
-    .theme-toggle{background:none;border:none;font-size:1.1rem;cursor:pointer}
-    .app{flex:1;display:flex;flex-direction:column;overflow:hidden}
-    .input-bar{padding:16px 24px 12px;background:var(--white);border-bottom:1px solid var(--gray-200);flex-shrink:0;z-index:10}
-    .input-top{display:flex;align-items:center;gap:16px;margin-bottom:10px;flex-wrap:wrap}
-    .input-title{font-family:var(--font-display);font-size:1.3rem;font-weight:800;color:var(--navy);white-space:nowrap}
-    .input-title em{font-style:normal;background:linear-gradient(135deg,var(--teal),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .pill-group{display:flex;gap:3px}
-    .pill{padding:5px 12px;border-radius:7px;border:1.5px solid var(--gray-200);background:var(--white);color:var(--gray-600);font-family:var(--font-body);font-size:0.75rem;font-weight:600;cursor:pointer;transition:all 0.15s}
-    .pill:hover{border-color:var(--gray-300)}
-    .pill.active{background:var(--teal);border-color:var(--teal);color:#fff}
-    .limit-info{margin-left:auto;font-size:0.7rem;color:var(--gray-400);display:flex;align-items:center;gap:5px;white-space:nowrap}
-    .limit-dots{display:flex;gap:2px}
-    .limit-dot{width:7px;height:7px;border-radius:50%;background:var(--teal);transition:all 0.3s}
-    .limit-dot.used{background:var(--gray-200)}
-    .input-row{display:flex;gap:10px;align-items:flex-end}
-    .input-field{flex:1;padding:10px 16px;border-radius:12px;border:1.5px solid var(--gray-200);background:var(--gray-50);font-family:var(--font-body);font-size:0.92rem;color:var(--gray-800);outline:none;resize:none;min-height:42px;max-height:120px;transition:border-color 0.2s,box-shadow 0.2s;line-height:1.4}
-    .input-field:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(42,157,143,0.1);background:var(--white)}
-    .input-field::placeholder{color:var(--gray-300)}
-    .send-btn{padding:10px 22px;background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:#fff;border:none;border-radius:12px;font-family:var(--font-body);font-size:0.85rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:all 0.2s;box-shadow:0 2px 8px rgba(42,157,143,0.25);display:flex;align-items:center;gap:6px}
-    .send-btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 4px 16px rgba(42,157,143,0.35)}
-    .send-btn:disabled{opacity:0.4;cursor:not-allowed;transform:none}
-    .sug-row{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
-    .sug{padding:5px 12px;border-radius:100px;border:1px solid var(--gray-200);background:transparent;color:var(--gray-400);font-size:0.72rem;cursor:pointer;transition:all 0.15s;font-family:var(--font-body)}
-    .sug:hover{border-color:var(--teal);color:var(--teal)}
-    .results{flex:1;overflow-y:auto;padding:20px 24px 40px}
-    .loading{display:none;text-align:center;padding:60px 24px}
-    .loading.show{display:block}
-    .loading-dots{display:inline-flex;gap:6px}
-    .loading-dots span{width:10px;height:10px;background:var(--teal);border-radius:50%;animation:ldB 1.4s infinite ease-in-out}
-    .loading-dots span:nth-child(2){animation-delay:0.16s}
-    .loading-dots span:nth-child(3){animation-delay:0.32s}
-    @keyframes ldB{0%,80%,100%{transform:scale(0.6);opacity:0.4}40%{transform:scale(1);opacity:1}}
-    .loading-text{margin-top:14px;color:var(--gray-400);font-size:0.82rem}
-    .error-msg{display:none;padding:10px 16px;background:rgba(200,55,45,0.06);border:1px solid rgba(200,55,45,0.12);border-radius:10px;color:var(--red);font-size:0.82rem;margin-bottom:12px}
-    .error-msg.show{display:block}
-    .resp{display:none;border-radius:16px;overflow:hidden;max-width:100%;margin-bottom:20px;animation:rSlide 0.4s cubic-bezier(0.22,1,0.36,1);border:1px solid var(--gray-200);background:var(--white)}
-    .resp.show{display:block}
-    @keyframes rSlide{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-    .resp-head{padding:14px 20px;display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,rgba(42,157,143,0.05),rgba(233,196,106,0.03));border-bottom:1px solid var(--gray-200)}
-    .resp-dot{width:32px;height:32px;background:var(--teal);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
-    .resp-q{font-family:var(--font-display);font-weight:600;font-size:0.88rem;color:var(--navy)}
-    .resp-meta{font-size:0.68rem;color:var(--gray-400)}
-    .resp-actions{display:flex;gap:6px;margin-left:auto;flex-shrink:0;flex-wrap:wrap}
-    .lang-btn{padding:5px 10px;border-radius:7px;border:1.5px solid var(--gray-200);background:var(--white);color:var(--gray-600);font-size:0.72rem;font-weight:700;cursor:pointer;transition:all 0.15s;font-family:var(--font-body)}
-    .lang-btn:hover{border-color:var(--teal);color:var(--teal)}
-    .lang-btn.loading-lang{opacity:0.5;pointer-events:none}
-    .lang-btn.active-lang{background:var(--teal);border-color:var(--teal);color:#fff}
-    .view-toggle{display:flex;gap:4px}
-    .vt-btn{padding:4px 10px;border-radius:6px;border:1px solid var(--gray-200);background:transparent;color:var(--gray-400);font-size:0.7rem;cursor:pointer;font-weight:600;transition:all 0.15s}
-    .vt-btn.active{background:var(--teal);border-color:var(--teal);color:#fff}
-    .pane-text{padding:24px;font-size:0.9rem;line-height:1.75}
-    .pane-text p{margin-bottom:10px}
-    .pane-text strong{color:var(--teal-dark);font-weight:700}
-    [data-theme="dark"] .pane-text strong{color:#5EEAD4}
-    .pane-text h3,.pane-text h4{font-family:var(--font-display);color:var(--navy);margin:16px 0 6px;font-size:1rem}
-    .pane-text ul,.pane-text ol{margin:6px 0 10px 20px}
-    .pane-text li{margin-bottom:4px}
-    .pane-text code{background:var(--gray-100);padding:2px 6px;border-radius:4px;font-size:0.85em}
-    .pane-viz{background:#0f172a;border-radius:0 0 16px 16px;padding:16px;min-height:280px;display:flex;align-items:center;justify-content:center}
-    .pane-viz svg{max-width:100%;width:100%;height:auto;display:block}
-    .pane-viz .viz-fallback{color:#94a3b8;font-size:0.85rem;text-align:center;padding:40px 20px}
-    .resp-split{display:grid;grid-template-columns:1fr 1fr;min-height:380px}
-    .resp-split .pane-text{border-right:1px solid var(--gray-200);overflow-y:auto;max-height:550px}
-    .resp-split .pane-viz{min-height:380px;border-radius:0}
-    .resp-split .pane-text,.resp-split .pane-viz{display:block!important}
-    .lang-panel{display:none;border-top:1px solid var(--gray-200)}
-    .lang-panel.show{display:block}
-    .lang-panel-head{padding:10px 20px;background:var(--gray-50);display:flex;align-items:center;gap:8px;font-size:0.75rem;font-weight:700;color:var(--gray-400);text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid var(--gray-200)}
-    .lang-panel-body{padding:20px 24px;font-size:0.9rem;line-height:1.75}
-    .lang-panel-body p{margin-bottom:10px}
-    .lang-panel-body strong{color:var(--teal-dark);font-weight:700}
-    [data-theme="dark"] .lang-panel-body strong{color:#5EEAD4}
-    .lang-loading{text-align:center;padding:24px;color:var(--gray-400);font-size:0.82rem}
-    .empty-state{text-align:center;padding:80px 24px;color:var(--gray-300)}
-    .empty-state .big{font-size:3rem;margin-bottom:12px}
-    .empty-state p{font-size:0.9rem;max-width:400px;margin:0 auto;line-height:1.6}
-    .history-label{font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--gray-300);margin:20px 0 8px}
-    @media(max-width:900px){.resp-split{grid-template-columns:1fr}.resp-split .pane-text{max-height:none;border-right:none;border-bottom:1px solid var(--gray-200)}}
-    @media(max-width:640px){.input-top{gap:8px}.input-title{font-size:1rem}.input-row{flex-direction:column}.send-btn{width:100%;justify-content:center}.results{padding:12px}.resp-head{flex-wrap:wrap;padding:12px 14px}.resp-actions{width:100%;margin-left:44px;margin-top:6px;flex-wrap:wrap}.view-toggle{margin-left:0!important}.pane-text{padding:16px}.resp-split .pane-text{max-height:none}}
-    @media(max-width:400px){.resp-actions{margin-left:0}.vt-btn{padding:3px 8px;font-size:0.65rem}.lang-btn{padding:4px 8px;font-size:0.68rem}}
-  </style>
-<link rel="stylesheet" href="/css/tool-bridge.css?v=1">
+  <link rel="stylesheet" href="/css/games-ai.css?v=1">
+  <meta name="theme-color" content="#ED7100">
+  <script>!function(){try{var t=localStorage.getItem("mrzocchi-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}}()</script>
 </head>
-<body>
-  <div class="header">
-    <a href="/"><img src="/images/logo.svg" alt=""></a>
-    <a href="/">Mr <span>Zocchi</span></a>
-    <div class="header-right">
-      <a href="/" class="header-back">&larr; Home</a>
-      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">🌙</button>
-    </div>
-  </div>
-  <div class="app">
-    <div class="input-bar">
+<body class="ga ga-ai ga-explain">
+  <header class="header ga-top">
+    <a class="ga-back" href="/" data-ga-back>← Back to site</a>
+    <a class="ga-brand" href="/"><img src="/images/logo.svg" alt="" width="38" height="38"><b>Mr <span>Zocchi</span></b></a>
+    <div class="ga-top-r"><button class="theme-toggle" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button></div>
+  </header>
+  <main class="app ga-wrap">
+    <section class="ga-hero">
+      <div>
+        <span class="ga-chip">✨ AI study tool</span>
+        <h1>Explain to Me</h1>
+        <p>Stuck on an idea? Ask Zo. You get a short, clear explanation with a diagram, in the language you choose.</p>
+      </div>
+      <div class="ga-hero-art"><img class="ga-zo" src="/img/mascot/think.svg" alt="Zo the fox thinking" width="210" height="210"></div>
+    </section>
+    <div class="input-bar ga-card">
       <div class="input-top">
-        <span class="input-title">💡 <em>Explain to Me</em></span>
-        <div class="pill-group" id="gradePills">
+        <span class="input-title">💬 Your question</span>
+        <div class="pill-group" id="gradePills" role="group" aria-label="Grade">
           <button class="pill active" data-val="6">G6</button>
           <button class="pill" data-val="7">G7</button>
           <button class="pill" data-val="8">G8</button>
         </div>
-        <div class="pill-group" id="subjectPills">
+        <div class="pill-group" id="subjectPills" role="group" aria-label="Subject">
           <button class="pill active" data-val="science">🔬 Science</button>
           <button class="pill" data-val="maths">📐 Maths</button>
         </div>
-        <div class="limit-info">
+        <div class="limit-info" title="Questions left today">
           <div class="limit-dots" id="limitDots"></div>
           <span id="limitText"></span>
         </div>
       </div>
       <div class="input-row">
-        <textarea class="input-field" id="conceptInput" placeholder="Ask anything… e.g. 'How does photosynthesis work?' or 'Explain fractions'" rows="1" maxlength="300"></textarea>
+        <textarea class="input-field" id="conceptInput" placeholder="Ask anything… e.g. 'How does photosynthesis work?' or 'Explain fractions'" rows="1" maxlength="300" aria-label="Your question"></textarea>
         <button class="send-btn" id="submitBtn">Explain ⚡</button>
       </div>
-      <div class="sug-row" id="suggestions"></div>
+      <div class="sug-wrap"><span class="sug-lab">Try:</span><div class="sug-row" id="suggestions"></div></div>
     </div>
     <div class="results" id="resultsArea">
-      <div class="error-msg" id="errorMsg"></div>
-      <div class="loading" id="loading">
-        <div class="loading-dots"><span></span><span></span><span></span></div>
-        <p class="loading-text" id="loadingText">Building your explanation and diagram…</p>
+      <div class="error-msg" id="errorMsg" role="alert"></div>
+      <div class="loading" id="loading" aria-live="polite">
+        <div class="ga-think">
+          <img class="ga-zo" src="/img/mascot/think.svg" alt="" width="150" height="150">
+          <div class="ga-think-dots"><span></span><span></span><span></span></div>
+          <p class="loading-text" id="loadingText">Building your explanation and diagram…</p>
+        </div>
       </div>
       <div id="responseArea">
         <div class="empty-state" id="emptyState">
@@ -159,7 +63,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </main>
 <script>
 (function(){
 "use strict";
@@ -222,16 +126,45 @@ document.getElementById('suggestions').addEventListener('click',function(e){
 
 function renderMd(t){
   if(!t)return'';
-  return t
-    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
-    .replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>')
-    .replace(/\*([^*]+)\*/g,'<em>$1</em>')
-    .replace(/^### (.+)$/gm,'<h4>$1</h4>')
-    .replace(/^## (.+)$/gm,'<h3>$1</h3>')
-    .replace(/^- (.+)$/gm,'<li>$1</li>')
-    .replace(/`([^`]+)`/g,'<code>$1</code>')
-    .replace(/\n{2,}/g,'</p><p>')
-    .replace(/\n/g,'<br>');
+  var MATH={'\\times':'×','\\div':'÷','\\pm':'±','\\cdot':'·','\\leq':'≤','\\geq':'≥','\\le':'≤','\\ge':'≥','\\neq':'≠','\\approx':'≈','\\pi':'π','\\theta':'θ','\\degree':'°','\\circ':'°','\\rightarrow':'→','\\to':'→','\\Delta':'Δ','\\alpha':'α','\\beta':'β','\\infty':'∞','\\%':'%'};
+  function math(m){
+    m=m.replace(/\\(?:left|right)(?![a-zA-Z])|\\[,;!]/g,'').replace(/\\text\{([^}]*)\}/g,'$1');
+    m=m.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g,'<span class="ga-frac"><span>$1</span><span>$2</span></span>');
+    m=m.replace(/\\sqrt\{([^{}]*)\}/g,'√<span style="text-decoration:overline">$1</span>');
+    Object.keys(MATH).sort(function(a,b){return b.length-a.length;}).forEach(function(k){m=m.split(k).join(MATH[k]);});
+    m=m.replace(/\^\{([^}]*)\}/g,'<sup>$1</sup>').replace(/\^(-?[\w.]+)/g,'<sup>$1</sup>').replace(/_\{([^}]*)\}/g,'<sub>$1</sub>').replace(/_(\w)/g,'<sub>$1</sub>');
+    m=m.replace(/(^|[^\w<\/])([a-z])(?![\w>])/g,'$1<i>$2</i>');
+    return '<span class="ga-math">'+m+'</span>';
+  }
+  function inline(x){
+    var keep=[];
+    x=x.replace(/`([^`]+)`/g,function(_,c){keep.push('<code>'+c+'</code>');return '\u0000'+(keep.length-1)+'\u0000';})
+       .replace(/\$\$([^$]+)\$\$|\$([^$\n]+)\$|\\\((.+?)\\\)/g,function(_,a,b,c){keep.push(math(a||b||c));return '\u0000'+(keep.length-1)+'\u0000';});
+    x=x.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>')
+       .replace(/(^|[^*\w])\*([^*\n]+)\*(?!\*)/g,'$1<em>$2</em>')
+       .replace(/([A-Za-z0-9)])\^(\d+|\{[^}]+\})/g,function(_,b,e){return b+'<sup>'+e.replace(/[{}]/g,'')+'</sup>';});
+    return x.replace(/\u0000(\d+)\u0000/g,function(_,i){return keep[+i];});
+  }
+  var lines=String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').split(/\r?\n/);
+  var out=[],list=null,para=[],kw=false,KW=/key\s*words?|vocabulary|关键词|关键字|키워드|핵심\s*단어|重要語|キーワード|schlüssel|parole chiave/i;
+  function flushP(){if(para.length){out.push('<p>'+para.join('<br>')+'</p>');para=[];}}
+  function flushL(){if(list){out.push('</'+list+'>');list=null;}}
+  function openKw(){if(!kw){out.push('<div class="ga-keywords">');kw=true;}}
+  lines.forEach(function(raw){
+    var l=raw.trim(),m;
+    if(!l){flushP();flushL();return;}
+    if((m=l.match(/^(#{1,6})\s+(.+)$/))){flushP();flushL();
+      if(kw){out.push('</div>');kw=false;}
+      if(KW.test(m[2]))openKw();
+      out.push(m[1].length<=2?'<h3>'+inline(m[2])+'</h3>':'<h4>'+inline(m[2])+'</h4>');return;}
+    if((m=l.match(/^\*\*([^*]+?):?\*\*:?$/))&&KW.test(m[1])){flushP();flushL();openKw();out.push('<h4>'+inline(m[1])+'</h4>');return;}
+    if((m=l.match(/^[-*•]\s+(.+)$/))){flushP();if(list!=='ul'){flushL();out.push('<ul>');list='ul';}out.push('<li>'+inline(m[1])+'</li>');return;}
+    if((m=l.match(/^\d+[.)]\s+(.+)$/))){flushP();if(list!=='ol'){flushL();out.push('<ol>');list='ol';}out.push('<li>'+inline(m[1])+'</li>');return;}
+    if(/^🇨🇳/.test(l)){flushP();flushL();out.push('<span class="ga-zh">'+inline(l)+'</span>');return;}
+    flushL();para.push(inline(l));
+  });
+  flushP();flushL();if(kw)out.push('</div>');
+  return out.join('');
 }
 function esc(t){var d=document.createElement('div');d.textContent=String(t||'');return d.innerHTML;}
 
@@ -302,7 +235,7 @@ function handleLangClick(btn){
 
   var panel=document.createElement('div');
   panel.className='lang-panel show';panel.id=panelId;
-  panel.innerHTML='<div class="lang-panel-head">'+langLabel+' Translation</div><div class="lang-loading"><div class="loading-dots" style="display:inline-flex;gap:6px"><span style="width:8px;height:8px;background:var(--teal);border-radius:50%;animation:ldB 1.4s infinite ease-in-out"></span><span style="width:8px;height:8px;background:var(--teal);border-radius:50%;animation:ldB 1.4s infinite ease-in-out;animation-delay:0.16s"></span><span style="width:8px;height:8px;background:var(--teal);border-radius:50%;animation:ldB 1.4s infinite ease-in-out;animation-delay:0.32s"></span></div><p style="margin-top:8px">Translating…</p></div>';
+  panel.innerHTML='<div class="lang-panel-head">'+langLabel+' Translation</div><div class="lang-loading"><div class="loading-dots" style="display:inline-flex;gap:6px"><span style="width:8px;height:8px;border-radius:50%;animation:ldB 1.4s infinite ease-in-out"></span><span style="width:8px;height:8px;border-radius:50%;animation:ldB 1.4s infinite ease-in-out;animation-delay:0.16s"></span><span style="width:8px;height:8px;border-radius:50%;animation:ldB 1.4s infinite ease-in-out;animation-delay:0.32s"></span></div><p style="margin-top:8px">Translating…</p></div>';
   card.appendChild(panel);
   btn.classList.add('loading-lang');
 
@@ -317,7 +250,7 @@ function handleLangClick(btn){
       panel.querySelector('.lang-loading').innerHTML='<p style="color:var(--red)">'+esc(data.error)+'</p>';
     }else{
       var usage=getUsage();setUsage(usage.count+1);updateLimitDisplay();
-      panel.innerHTML='<div class="lang-panel-head">'+langLabel+' Translation</div><div class="lang-panel-body"><p>'+renderMd(data.explanation)+'</p></div>';
+      panel.innerHTML='<div class="lang-panel-head">'+langLabel+' Translation</div><div class="lang-panel-body ga-prose">'+renderMd(data.explanation)+'</div>';
     }
     btn.classList.remove('loading-lang');btn.classList.add('active-lang');
   }).catch(function(err){
@@ -351,7 +284,7 @@ async function askExplain(){
   document.getElementById('emptyState').style.display='none';
   startLoadingTimer();
 
-  var retryHtml=' <button onclick="document.getElementById(\'loading\').className=\'loading show\';askExplain()" style="margin-left:8px;padding:4px 12px;border-radius:6px;border:1px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;font-weight:600;font-size:0.78rem">↻ Retry</button>';
+  var retryHtml=' <button type="button" onclick="document.getElementById(\'loading\').className=\'loading show\';askExplain()">↻ Retry</button>';
 
   try{
     var controller=new AbortController();
@@ -400,9 +333,9 @@ async function askExplain(){
       var bodyHtml;
       if(hasViz){
         var renderedSvg=renderSvgSafe(data.visualization);
-        bodyHtml='<div class="resp-split"><div class="pane-text"><p>'+renderMd(data.explanation)+'</p></div><div class="pane-viz">'+renderedSvg+'</div></div>';
+        bodyHtml='<div class="resp-split"><div class="pane-text ga-prose">'+renderMd(data.explanation)+'</div><div class="pane-viz">'+renderedSvg+'</div></div>';
       }else{
-        bodyHtml='<div class="pane-text"><p>'+renderMd(data.explanation)+'</p></div>';
+        bodyHtml='<div class="pane-text ga-prose">'+renderMd(data.explanation)+'</div>';
       }
 
       card.innerHTML=headHtml+bodyHtml;
@@ -428,20 +361,13 @@ async function askExplain(){
   document.getElementById('submitBtn').disabled=getUsage().count>=MAX_PER_DAY;
 }
 
+window.askExplain=askExplain;
 document.getElementById('submitBtn').addEventListener('click',askExplain);
 input.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();askExplain();}});
 
-function toggleTheme(){
-  var isDark=document.documentElement.getAttribute('data-theme')==='dark';
-  document.documentElement.setAttribute('data-theme',isDark?'':'dark');
-  lsSet('theme',isDark?'light':'dark');
-  document.getElementById('themeBtn').textContent=isDark?'🌙':'☀️';
-}
-if(lsGet('theme')==='dark'||(!lsGet('theme')&&window.matchMedia('(prefers-color-scheme: dark)').matches)){
-  document.documentElement.setAttribute('data-theme','dark');document.getElementById('themeBtn').textContent='☀️';
-}
 })();
 </script>
 <script src="/js/i18n.js" defer></script>
+<script src="/js/games-ai.js?v=1" defer></script>
 </body>
 </html>

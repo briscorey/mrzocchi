@@ -34,6 +34,7 @@
   ],
   "a": "5 units"
  },
+ "explorer": "m8-distance",
  "prev": {
   "title": "Finding a missing leg",
   "url": "/courses/math-8/u8-pythagoras/l05-finding-a-missing-leg/"

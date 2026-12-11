@@ -36,6 +36,7 @@
   ],
   "a": "≈ 37.68 cm³"
  },
+ "explorer": "m8-volume",
  "prev": {
   "title": "Volume of cylinders",
   "url": "/courses/math-8/u5-functions/l04-volume-of-cylinders/"

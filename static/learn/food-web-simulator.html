@@ -1,25 +1,34 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Food Web Simulator</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a1628;color:#e8f4f2;display:flex;flex-direction:column;align-items:center;padding:16px}
-h1{font-size:1.3em;color:#34d399;margin-bottom:2px}
-.sub{color:#64748b;font-size:.82em;margin-bottom:10px;text-align:center}
-.container{max-width:520px;width:100%}
-canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:block;margin:0 auto;cursor:pointer}
-.controls{display:flex;gap:8px;justify-content:center;margin:10px 0;flex-wrap:wrap}
-.btn{padding:5px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;cursor:pointer;font-size:.8em}
-.btn:hover{border-color:#34d399;color:#34d399}.btn.danger{border-color:#ef4444;color:#ef4444}
-.btn.danger:hover{background:#ef4444;color:#fff}
-.info{background:#1e293b;border-radius:10px;padding:12px;font-size:.82em;line-height:1.5;color:#94a3b8;margin-top:8px}
-.info b{color:#34d399}
-.impact{color:#f97316;font-weight:600}
-.legend{display:flex;gap:12px;justify-content:center;margin:8px 0;flex-wrap:wrap;font-size:.75em}
-.legend span{display:flex;align-items:center;gap:4px}
-.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
-</style></head><body>
-<h1>🕸️ Food Web Simulator</h1>
-<p class="sub">Click an organism to remove it. Watch the cascade ripple through the ecosystem.</p>
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:660px}
+
+.container{width:100%}
+canvas{display:block;margin:0 auto;cursor:pointer}
+.controls{display:flex;gap:.5rem;justify-content:center;margin:.9rem 0 .2rem;flex-wrap:wrap}
+.btn{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.btn:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .btn{color:var(--lc-text)}
+
+.btn.danger{background:var(--lc-red);color:#fff}
+[data-theme=dark] .btn.danger{color:#fff}
+.info{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.85rem 1rem;font-size:.98rem;line-height:1.55;margin-top:.9rem}
+.info b{color:var(--lc-jade)}
+.impact{color:var(--lc-orange);font-weight:700}
+.legend{display:flex;gap:.9rem;justify-content:center;margin:.7rem 0;flex-wrap:wrap;font-size:.88rem;font-weight:700}
+.legend span{display:flex;align-items:center;gap:5px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid var(--lc-line)}
+</style></head><body class="lc lc-classic" style="--lc-accent:var(--lc-bamboo);--lc-on-accent:var(--lc-ink)">
+<main class="lc-wrap">
+<header class="lc-hero on-light"><h1>🕸️ Food Web Simulator</h1>
+<p class="sub">Click an organism to remove it. Watch the cascade ripple through the ecosystem.</p></header>
+<template id="lc-howto"><ol><li>Each circle is an organism. Arrows show energy flow: who is eaten by whom.</li><li>Click an organism to remove it, then read what happens to the rest of the food web.</li><li>Try 💀 Random Extinction, or switch to another ecosystem.</li><li>Press 🔄 Reset Ecosystem to start again.</li></ol></template>
 <div class="container">
 <canvas id="c" width="500" height="360"></canvas>
 <div class="legend">
@@ -37,6 +46,7 @@ canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:bl
 </div>
 <div class="info" id="info"><b>Click any organism</b> to remove it and see how the food web changes. Arrows show energy flow (who eats whom).</div>
 </div>
+</main>
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d'),W=c.width,H=c.height;
 const scenes={
@@ -81,19 +91,19 @@ function getScene(){return JSON.parse(JSON.stringify(scenes[scene]))}
 let data=getScene();
 
 function draw(){
-  ctx.clearRect(0,0,W,H);ctx.fillStyle='#0f1f38';ctx.fillRect(0,0,W,H);
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#2B1D12';ctx.fillRect(0,0,W,H);
   // Draw links
   data.links.forEach(([a,b])=>{
     const oa=data.organisms[a],ob=data.organisms[b];
-    if(!oa.alive||!ob.alive){ctx.strokeStyle='#1e293b44';ctx.setLineDash([4,4])}
-    else{ctx.strokeStyle='#334155';ctx.setLineDash([])}
+    if(!oa.alive||!ob.alive){ctx.strokeStyle='#3D2A1A44';ctx.setLineDash([4,4])}
+    else{ctx.strokeStyle='#5E4632';ctx.setLineDash([])}
     ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(oa.x,oa.y);ctx.lineTo(ob.x,ob.y);ctx.stroke();
     // Arrow
     if(oa.alive&&ob.alive){
       const dx=ob.x-oa.x,dy=ob.y-oa.y,d=Math.sqrt(dx*dx+dy*dy);
       const mx=oa.x+dx*.5,my=oa.y+dy*.5;
       const ax=dx/d*8,ay=dy/d*8;
-      ctx.fillStyle='#4b5563';ctx.beginPath();
+      ctx.fillStyle='#6B5444';ctx.beginPath();
       ctx.moveTo(mx+ax,my+ay);ctx.lineTo(mx-ay*.5-ax*.3,my+ax*.5-ay*.3);ctx.lineTo(mx+ay*.5-ax*.3,my-ax*.5-ay*.3);ctx.fill();
     }
   });
@@ -103,20 +113,20 @@ function draw(){
     const col=colors[o.level];
     ctx.globalAlpha=o.alive?.9:.2;
     // Circle
-    ctx.fillStyle=o.alive?col+'30':'#33415530';
+    ctx.fillStyle=o.alive?col+'30':'#5E463230';
     ctx.beginPath();ctx.arc(o.x,o.y,24,0,Math.PI*2);ctx.fill();
-    ctx.strokeStyle=o.alive?col:'#334155';ctx.lineWidth=2;ctx.stroke();
+    ctx.strokeStyle=o.alive?col:'#5E4632';ctx.lineWidth=2;ctx.stroke();
     // Emoji
     ctx.font='20px serif';ctx.textAlign='center';ctx.textBaseline='middle';
     ctx.fillStyle='#fff';ctx.fillText(o.emoji,o.x,o.y-2);
     // Name
-    ctx.font='bold 9px "Segoe UI",sans-serif';ctx.fillStyle=o.alive?'#cbd5e1':'#475569';
+    ctx.font='bold 9px "Segoe UI",sans-serif';ctx.fillStyle=o.alive?'#EADBC4':'#8C735A';
     ctx.fillText(o.name,o.x,o.y+20);
     if(!o.alive){ctx.font='bold 14px sans-serif';ctx.fillStyle='#ef4444';ctx.fillText('✕',o.x+18,o.y-14)}
     ctx.globalAlpha=1;
   });
   // Scene name
-  ctx.font='bold 11px sans-serif';ctx.fillStyle='#475569';ctx.textAlign='left';
+  ctx.font='bold 11px sans-serif';ctx.fillStyle='#8C735A';ctx.textAlign='left';
   ctx.fillText('🌍 '+data.name,10,H-8);
 }
 

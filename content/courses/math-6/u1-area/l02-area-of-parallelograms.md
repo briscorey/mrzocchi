@@ -48,6 +48,7 @@
   "q": "Explain why a parallelogram has the same area as a rectangle with the same base and height.",
   "a": "You can cut a right triangle off one side and move it to the other side. Nothing is lost or added, and the new shape is a rectangle with the same base and height."
  },
+ "explorer": "m-parallelogram",
  "prev": {
   "title": "Area of rectangles and composite shapes",
   "url": "/courses/math-6/u1-area/l01-area-of-rectangles-and-composite-shapes/"

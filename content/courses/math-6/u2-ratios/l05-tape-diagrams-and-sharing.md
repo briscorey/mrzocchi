@@ -39,6 +39,7 @@
   "name": "Ratio Splitter lab",
   "url": "/learn/ratio-splitter.html"
  },
+ "explorer": "m-tape-share",
  "prev": {
   "title": "Double number lines",
   "url": "/courses/math-6/u2-ratios/l04-double-number-lines/"

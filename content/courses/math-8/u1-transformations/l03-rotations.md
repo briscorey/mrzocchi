@@ -39,6 +39,7 @@
   ],
   "a": "(−1, 3)"
  },
+ "explorer": "m8-transform",
  "prev": {
   "title": "Reflections",
   "url": "/courses/math-8/u1-transformations/l02-reflections/"

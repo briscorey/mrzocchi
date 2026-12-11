@@ -38,6 +38,7 @@
   ],
   "a": "(−4, −1)"
  },
+ "explorer": "m8-transform",
  "prev": {
   "title": "Translations",
   "url": "/courses/math-8/u1-transformations/l01-translations/"

@@ -1,11 +1,25 @@
 {{ define "main" }}
-<div class="page-content">
-  <div class="breadcrumb">
-    <a href="/">Home</a> ›
-    {{ with .Parent }}<a href="{{ .RelPermalink }}">{{ .Title }}</a> › {{ end }}
-    {{ .Title }}
+{{ $tone := "sun" }}{{ with .Section }}{{ if hasPrefix . "grade-" }}{{ $tone = printf "g%s" (strings.TrimPrefix "grade-" .) }}{{ end }}{{ end }}
+<div class="pg-generic">
+  <section class="pg-hero pg-hero-generic pg-tone-{{ $tone }}">
+    {{ partial "hero-art.html" (dict "pagoda" true) }}
+    <div class="pg-hero-inner">
+      <div class="pg-hero-copy">
+        <nav class="breadcrumb pg-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a> ›
+          {{ with .Parent }}{{ if not .IsHome }}<a href="{{ .RelPermalink }}">{{ .Title }}</a> › {{ end }}{{ end }}
+          <span>{{ .Title }}</span>
+        </nav>
+        <h1 class="pg-title">{{ .Title }}</h1>
+        {{ with .Params.description }}<p class="pg-lead">{{ . }}</p>{{ end }}
+      </div>
+      <div class="pg-stage pg-stage-sm">
+        <img class="pg-zo" src="/img/mascot/read.svg" alt="" width="240" height="240" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <div class="page-content pg-prose">
+    {{ .Content }}
   </div>
-  <h1>{{ .Title }}</h1>
-  {{ .Content }}
 </div>
 {{ end }}

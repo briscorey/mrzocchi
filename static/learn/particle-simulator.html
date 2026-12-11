@@ -1,26 +1,35 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Particle Model Simulator</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a1628;color:#e8f4f2;display:flex;flex-direction:column;align-items:center;padding:16px;min-height:100vh}
-h1{font-size:1.4em;color:#2dd4bf;margin-bottom:2px}
-.sub{color:#64748b;font-size:.82em;margin-bottom:12px}
-.container{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:480px;width:100%}
-canvas{border-radius:12px;border:2px solid #1e3a5f;background:#0f1f38;cursor:pointer}
-.controls{display:flex;align-items:center;gap:12px;width:100%;padding:8px 0}
-.temp-label{font-size:.9em;color:#94a3b8;min-width:60px;text-align:right}
-input[type=range]{flex:1;accent-color:#2dd4bf;height:8px}
-.temp-val{font-size:1.4em;font-weight:700;color:#2dd4bf;min-width:70px;text-align:center;font-family:'Courier New',monospace}
-.state-badge{padding:6px 16px;border-radius:20px;font-size:1em;font-weight:700;letter-spacing:1px;transition:.3s}
-.info{background:#1e293b;border-radius:10px;padding:12px;width:100%;font-size:.85em;line-height:1.5;color:#94a3b8}
-.info b{color:#2dd4bf}
-.btn-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-.preset{padding:5px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;cursor:pointer;font-size:.8em}
-.preset:hover{border-color:#2dd4bf;color:#2dd4bf}
-.preset.active{background:#2dd4bf;color:#0a1628;border-color:#2dd4bf;font-weight:700}
-</style></head><body>
-<h1>⚛️ Particle Model Simulator</h1>
-<p class="sub">Adjust temperature to see how particles behave in each state of matter.</p>
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:620px}
+
+.container{display:flex;flex-direction:column;align-items:center;gap:.9rem;width:100%}
+canvas{cursor:pointer}
+.controls{display:flex;align-items:center;gap:.8rem;width:100%;background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:14px;box-shadow:var(--lc-shadow-xs);color:var(--lc-text);padding:.6rem .9rem}
+.temp-label{font-weight:800;font-family:var(--lc-fd);color:var(--lc-text);white-space:nowrap}
+input[type=range]{flex:1;min-width:0}
+.temp-val{font-size:1.4rem;font-weight:800;color:var(--lc-text);min-width:84px;text-align:center;font-family:var(--lc-fd)}
+.state-badge{padding:.4rem 1.2rem;border-radius:999px;font-family:var(--lc-fd);font-size:1.05rem;font-weight:800;letter-spacing:.08em;border:3px solid var(--lc-line);box-shadow:var(--lc-shadow-xs);transition:.3s}
+.info{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.85rem 1rem;width:100%;font-size:.98rem;line-height:1.55}
+.info b{color:var(--lc-blue)}
+[data-theme=dark] .info b{color:var(--lc-sky)}
+.btn-row{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center}
+.preset{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.preset:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.preset:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .preset{color:var(--lc-text)}
+
+.preset.active{background:var(--lc-accent);color:var(--lc-on-accent,#fff)}
+</style></head><body class="lc lc-classic" style="--lc-accent:var(--lc-sky);--lc-on-accent:var(--lc-ink)">
+<main class="lc-wrap">
+<header class="lc-hero on-light"><h1>⚛️ Particle Model Simulator</h1>
+<p class="sub">Adjust temperature to see how particles behave in each state of matter.</p></header>
+<template id="lc-howto"><ol><li>Move the 🌡️ temperature slider, or press one of the example buttons.</li><li>Watch the particles: in a solid they vibrate, in a liquid they slide past each other, in a gas they fly apart.</li><li>Find the temperatures where water melts and boils.</li></ol></template>
 <div class="container">
 <canvas id="c" width="440" height="300"></canvas>
 <div class="controls">
@@ -39,6 +48,7 @@ input[type=range]{flex:1;accent-color:#2dd4bf;height:8px}
 </div>
 <div class="info" id="info"></div>
 </div>
+</main>
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d'),slider=document.getElementById('temp'),tv=document.getElementById('tv'),badge=document.getElementById('badge'),info=document.getElementById('info');
 const N=60; let particles=[], temp=25;
@@ -49,17 +59,17 @@ init();
 
 function getState(t){if(t<0)return'SOLID';if(t<100)return'LIQUID';return'GAS'}
 function getColor(s){return s==='SOLID'?'#60a5fa':s==='LIQUID'?'#3b82f6':'#f97316'}
-function getBg(s){return s==='SOLID'?'#1e3a5f':s==='LIQUID'?'#1e3a5f':'#3b1a08'}
+function getBg(s){return s==='SOLID'?'#5C4128':s==='LIQUID'?'#5C4128':'#3b1a08'}
 
 function update(){
   const state=getState(temp);
   const energy=Math.max(0.1,(temp+60)/80);
   const col=getColor(state);
   
-  ctx.fillStyle='#0f1f38';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#2B1D12';ctx.fillRect(0,0,W,H);
   
   // Container
-  ctx.strokeStyle='#334155';ctx.lineWidth=2;
+  ctx.strokeStyle='#5E4632';ctx.lineWidth=2;
   ctx.strokeRect(20,20,W-40,H-40);
   
   particles.forEach(p=>{

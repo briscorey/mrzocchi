@@ -40,6 +40,7 @@
   ],
   "a": "Yes — both simplify to 3 : 4."
  },
+ "explorer": "m-ratio-mixer",
  "prev": {
   "title": "What is a ratio?",
   "url": "/courses/math-6/u2-ratios/l01-what-is-a-ratio/"

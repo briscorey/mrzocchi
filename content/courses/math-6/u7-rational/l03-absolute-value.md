@@ -34,6 +34,7 @@
   ],
   "a": "−9 is further from 0."
  },
+ "explorer": "m-abs-diver",
  "prev": {
   "title": "Comparing and ordering",
   "url": "/courses/math-6/u7-rational/l02-comparing-and-ordering/"

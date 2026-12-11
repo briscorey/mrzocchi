@@ -2,13 +2,19 @@
 <div class="revise-page">
 
   {{/* ── Hero ── */}}
-  <section class="rev-hero">
-    <div class="rev-hero-bg"></div>
-    <div class="rev-hero-content">
+  <section class="rev-hero pg-hero pg-tone-jade">
+    {{ partial "hero-art.html" (dict "pagoda" true) }}
+    <div class="rev-hero-content pg-hero-inner">
+      <div class="pg-hero-copy">
       <a href="/" class="par-back">← Back to Home</a>
       <div class="par-hero-badge">🧠 Study Smarter, Not Harder</div>
       <h1 class="rev-hero-title">How to <span>Revise</span></h1>
       <p class="rev-hero-sub">Most students revise wrong. They re-read notes, highlight textbooks, and cram the night before. Research shows these methods barely work. This guide shows you what actually works — and how to use this site to do it.</p>
+      </div>
+      <div class="pg-stage">
+        <p class="pg-bubble"><span class="pg-bubble-hi">You've got this!</span> <span>Ten minutes a day beats one long night.</span></p>
+        <img class="pg-zo" src="/img/mascot/encourage.svg" alt="" width="240" height="240" fetchpriority="high">
+      </div>
     </div>
   </section>
 
@@ -294,8 +300,8 @@
         </div>
       </div>
 
-      <div class="par-info-box">
-        <div class="par-info-icon">🚀</div>
+      <div class="par-info-box pg-zo-box">
+        <img class="pg-zo-box-img" src="/img/mascot/cheer.svg" alt="" width="96" height="96" loading="lazy">
         <div>
           <strong>Start now.</strong> Go to your subject page, click <strong>Self-Quiz</strong>, and see what you actually know. The discomfort of forgetting is where real learning begins.
         </div>

@@ -34,6 +34,7 @@
   ],
   "a": "k = 2.5, point (1, 2.5)"
  },
+ "explorer": "m-prop-graph",
  "prev": {
   "title": "Equations y = kx",
   "url": "/courses/math-7/u2-proportional/l03-equations-y-kx/"

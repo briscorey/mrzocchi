@@ -43,6 +43,7 @@
   "q": "Why is there a ½ in the triangle area formula?",
   "a": "Two copies of the triangle always make a parallelogram with area base × height, so one triangle is half of that."
  },
+ "explorer": "m-triangle-half",
  "prev": {
   "title": "Area of parallelograms",
   "url": "/courses/math-6/u1-area/l02-area-of-parallelograms/"

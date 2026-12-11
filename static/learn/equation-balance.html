@@ -1,30 +1,44 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Equation Balance</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a1628;color:#e8f4f2;display:flex;flex-direction:column;align-items:center;padding:16px}
-h1{font-size:1.3em;color:#2dd4bf;margin-bottom:2px}
-.sub{color:#64748b;font-size:.82em;margin-bottom:10px}
-.container{max-width:480px;width:100%}
-.eq-display{background:#0f1f38;border-radius:12px;padding:14px;text-align:center;border:2px solid #1e3a5f;margin-bottom:8px}
-.eq-text{font-size:1.6em;font-weight:700;font-family:'Courier New',monospace;color:#2dd4bf;letter-spacing:2px}
-.eq-text .x{color:#f97316}.eq-text .eq{color:#64748b}
-canvas{border-radius:12px;display:block;margin:0 auto 8px}
-.steps{background:#1e293b;border-radius:10px;padding:10px;max-height:200px;overflow-y:auto;margin-bottom:8px}
-.step{padding:4px 8px;font-size:.82em;color:#94a3b8;border-left:3px solid #334155;margin:4px 0}
-.step.current{border-left-color:#2dd4bf;color:#e8f4f2}
-.step .op{color:#f97316;font-weight:700}
-.btn-row{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}
-.btn{padding:5px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;cursor:pointer;font-size:.82em}
-.btn:hover{border-color:#2dd4bf;color:#2dd4bf}
-.btn.op-btn{background:#0f172a;border-color:#2dd4bf30}
-.preset{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:8px 0}
-.preset-btn{padding:4px 10px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#94a3b8;cursor:pointer;font-size:.75em}
-.preset-btn:hover{border-color:#2dd4bf;color:#2dd4bf}
-.solved{color:#22c55e;font-weight:700;font-size:1.1em;text-align:center;margin:8px 0}
-</style></head><body>
-<h1>⚖️ Equation Balance</h1>
-<p class="sub">Solve equations step by step. Keep the balance equal!</p>
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:620px}
+
+.container{width:100%}
+.eq-display{background:var(--lc-board);border-radius:16px;padding:1rem;text-align:center;border:3px solid var(--lc-line);box-shadow:var(--lc-shadow-sm);margin-bottom:.9rem}
+.eq-text{font-size:clamp(1.5rem,5vw,2rem);font-weight:800;font-family:var(--lc-fd);color:#5FE0C4;letter-spacing:1px}
+.eq-text .x{color:var(--lc-gold)}.eq-text .eq{color:#CDB497}
+canvas{display:block;margin:0 auto .9rem}
+.btn-row{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;align-items:center;margin:.2rem 0 .9rem}
+.btn{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.btn:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .btn{color:var(--lc-text)}
+
+.btn.op-btn{background:var(--lc-gold-soft)}
+.btn-row input{width:70px!important;text-align:center;font-size:1.05rem!important;padding:.4rem!important;background:var(--lc-card2)!important;border:2.5px solid var(--lc-line)!important;color:var(--lc-text)!important;border-radius:10px!important}
+.steps{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.6rem .8rem;max-height:220px;overflow-y:auto;margin-bottom:.8rem}
+.steps:empty{display:none}
+.step{padding:.3rem .6rem;font-size:.95rem;color:var(--lc-muted);border-left:4px solid var(--lc-paper2);margin:.3rem 0}
+.step.current{border-left-color:var(--lc-blue);color:var(--lc-text);font-weight:700}
+[data-theme=dark] .step.current{border-left-color:var(--lc-sky)}
+.step .op{color:var(--lc-orange);font-weight:800}
+.preset{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:.4rem 0}
+.preset-btn{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.preset-btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.preset-btn:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .preset-btn{color:var(--lc-text)}
+
+.solved{color:var(--lc-jade);font-family:var(--lc-fd);font-weight:800;font-size:1.25rem;text-align:center;margin:.3rem 0 .8rem}
+</style></head><body class="lc lc-classic" style="--lc-accent:var(--lc-blue)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>⚖️ Equation Balance</h1>
+<p class="sub">Solve equations step by step. Keep the balance equal!</p></header>
+<template id="lc-howto"><ol><li>Pick an equation from the buttons at the bottom, such as 3x + 5 = 20.</li><li>Type a number in the box, then press + Add, − Subtract, × Multiply or ÷ Divide. The same step happens to <b>both</b> sides.</li><li>Keep going until the left side is just <b>x</b>.</li><li>Each step is listed so you can copy your working.</li></ol></template>
 <div class="container">
 <div class="eq-display"><span class="eq-text" id="eqDisplay"></span></div>
 <canvas id="c" width="440" height="140"></canvas>
@@ -46,6 +60,7 @@ canvas{border-radius:12px;display:block;margin:0 auto 8px}
   <button class="preset-btn" onclick="setEq(1,9,9)">x + 9 = 9</button>
 </div>
 </div>
+</main>
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d'),W=c.width,H=c.height;
 let coeff=3,constant=5,rhs=20,history=[];
@@ -67,7 +82,7 @@ function formatEq(){
 function updateAll(){
   // Display equation
   const eq=formatEq();
-  document.getElementById('eqDisplay').innerHTML=eq.replace(/x/g,'<span class="x">x</span>').replace(/=/g,'<span class="eq"> = </span>');
+  document.getElementById('eqDisplay').innerHTML=eq.replace(/=/g,'<span class="eq"> = </span>').replace(/x/g,'<span class="x">x</span>');
   
   // Draw balance
   ctx.clearRect(0,0,W,H);
@@ -77,15 +92,15 @@ function updateAll(){
   const tilt=Math.max(-15,Math.min(15,diff*.5));
   
   // Base
-  ctx.fillStyle='#334155';
+  ctx.fillStyle='#5E4632';
   ctx.beginPath();ctx.moveTo(W/2-8,H-10);ctx.lineTo(W/2+8,H-10);ctx.lineTo(W/2,H-50);ctx.fill();
   
   // Beam
   ctx.save();ctx.translate(W/2,H-50);ctx.rotate(tilt*Math.PI/180);
-  ctx.strokeStyle='#64748b';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(-160,0);ctx.lineTo(160,0);ctx.stroke();
+  ctx.strokeStyle='#A88F74';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(-160,0);ctx.lineTo(160,0);ctx.stroke();
   
   // Left pan
-  ctx.fillStyle='#1e3a5f';ctx.beginPath();ctx.ellipse(-140,10,45,8,0,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle='#5C4128';ctx.beginPath();ctx.ellipse(-140,10,45,8,0,0,Math.PI*2);ctx.fill();
   ctx.font='bold 12px monospace';ctx.fillStyle='#2dd4bf';ctx.textAlign='center';
   let leftLabel=coeff!==0?(coeff===1?'x':coeff+'x'):'';
   if(constant>0&&coeff!==0)leftLabel+='+'+constant;
@@ -94,7 +109,7 @@ function updateAll(){
   ctx.fillText(leftLabel,-140,-8);
   
   // Right pan
-  ctx.fillStyle='#1e3a5f';ctx.beginPath();ctx.ellipse(140,10,45,8,0,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle='#5C4128';ctx.beginPath();ctx.ellipse(140,10,45,8,0,0,Math.PI*2);ctx.fill();
   ctx.fillStyle='#f97316';ctx.fillText(rhs+'',140,-8);
   
   ctx.restore();

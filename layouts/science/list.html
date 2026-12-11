@@ -6,16 +6,28 @@
 
 <div class="dash-page dash-page-g{{ $grade }} dash-science" style="{{ printf "--grade-color: %s;" $gradeColor | safeCSS }}">
 
-  <div class="dash-hero">
-    <div class="dash-hero-bg" aria-hidden="true"><span class="dh-blob dh-blob-1"></span><span class="dh-blob dh-blob-2"></span><span class="dh-blob dh-blob-3"></span></div>
-    <div class="dash-hero-content">
-      <a href="/" class="dash-hero-back" data-i18n="unit.back">← Back to Home</a>
-      <div class="dash-hero-info">
-        <span class="dash-hero-grade">G{{ $grade }}</span><span class="dash-hero-icon">🔬</span>
-        <div>
-          <h1 class="dash-hero-title">{{ .Title }}</h1>
-          <p class="dash-hero-sub">{{ .Params.subtitle | default "Your Science dashboard" }}</p>
+  {{ $course := site.GetPage (printf "/courses/science-%s" $grade) }}
+  <div class="dash-hero pg-hero pg-tone-g{{ $grade }}">
+    {{ partial "hero-art.html" (dict "pagoda" true) }}
+    <div class="dash-hero-content pg-hero-inner">
+      <div class="pg-hero-copy">
+        <a href="/" class="dash-hero-back" data-i18n="unit.back">← Back to Home</a>
+        <div class="dash-hero-info">
+          <span class="dash-hero-grade">G{{ $grade }}</span><span class="dash-hero-icon">🔬</span>
+          <div>
+            <h1 class="dash-hero-title">{{ .Title }}</h1>
+            <p class="dash-hero-sub">{{ .Params.subtitle | default "Your Science dashboard" }}</p>
+          </div>
         </div>
+        {{ with $course }}
+        <div class="pg-ctas">
+          <a href="{{ .RelPermalink }}" class="pg-btn pg-btn-main"><span class="pg-btn-ico" aria-hidden="true">📚</span> <span>Also try the self-study course →</span></a>
+        </div>
+        {{ end }}
+      </div>
+      <div class="pg-stage">
+        <p class="pg-bubble"><span class="pg-bubble-hi">Hi! I'm Zo.</span> <span>Pick a unit to start.</span></p>
+        <img class="pg-zo" src="/img/mascot/science.svg" alt="" width="240" height="240" fetchpriority="high">
       </div>
     </div>
   </div>
@@ -126,6 +138,18 @@
           </div>
           {{ end }}
 
+          {{ with $course }}
+          <a class="pg-course-card" href="{{ .RelPermalink }}">
+            <img class="pg-course-zo" src="/img/mascot/read.svg" alt="" width="120" height="120" loading="lazy">
+            <span class="pg-course-copy">
+              <span class="pg-kicker">Self-study course</span>
+              <span class="pg-course-title">Missed a lesson?</span>
+              <span class="pg-course-text">Every lesson has a worked example, practice and a quick check you can do on your own.</span>
+            </span>
+            <span class="pg-btn pg-btn-gold pg-btn-sm"><span>Also try the self-study course →</span></span>
+          </a>
+          {{ end }}
+
         </div>
         {{ $page := $ }}
         <div class="dash-content-section" id="criteria-t{{ .num }}">
@@ -151,8 +175,9 @@
         <div class="dash-content-section" id="powerpoints-t{{ .num }}">
           <h2 class="content-heading" data-i18n="heading.ppts">Lesson Slides</h2>
           <div class="res-card-grid">{{ range $i, $p := .powerpoints }}
-            <a href="{{ $p.url }}" class="res-card res-card-ppt" target="_blank">
-              <span class="res-card-num">{{ add $i 1 }}</span>
+            {{ $ext := path.Ext $p.url | lower | strings.TrimPrefix "." | default "pptx" }}
+            <a href="{{ $p.url }}" class="res-card res-card-ppt pg-res pg-res-{{ $ext }}" target="_blank">
+              <span class="pg-res-top"><span class="pg-file pg-file-{{ $ext }}" aria-hidden="true"><b>{{ upper $ext }}</b></span><span class="res-card-num">{{ add $i 1 }}</span></span>
               <span class="res-card-name">{{ $p.name }}</span>
               <span class="res-card-dl">⬇ Download</span>
             </a>
@@ -165,7 +190,9 @@
         <div class="dash-content-section" id="worksheets-t{{ .num }}">
           <h2 class="content-heading" data-i18n="heading.worksheets">Worksheets</h2>
           <div class="res-card-grid">{{ range .worksheets }}
-            <a href="{{ .url }}" class="res-card res-card-ws" target="_blank">
+            {{ $kind := "pdf" }}{{ if strings.Contains .url "/feedback" }}{{ $kind = "ai" }}{{ else if not (strings.HasSuffix (lower .url) ".pdf") }}{{ $kind = "web" }}{{ end }}
+            <a href="{{ .url }}" class="res-card res-card-ws pg-res pg-res-{{ $kind }}" target="_blank">
+              <span class="pg-res-top"><span class="pg-file pg-file-{{ $kind }}" aria-hidden="true"><b>{{ if eq $kind "ai" }}AI{{ else if eq $kind "web" }}WEB{{ else }}PDF{{ end }}</b></span></span>
               <span class="res-card-name">{{ .name }}</span>
               <span class="res-card-dl">{{ if (strings.Contains .url "/feedback") }}🤖 Open{{ else }}⬇ Download{{ end }}</span>
             </a>
@@ -313,7 +340,10 @@
         {{/* Self-Quiz */}}
         {{ if .quiz }}
         <div class="dash-content-section" id="quiz-t{{ .num }}">
-          <h2 class="content-heading" data-i18n="heading.quiz">Self-Quiz</h2>
+          <div class="pg-quiz-head">
+            <h2 class="content-heading" data-i18n="heading.quiz">Self-Quiz</h2>
+            <p class="pg-quiz-tip"><img src="/img/mascot/think.svg" alt="" width="64" height="64" loading="lazy"><span>Say your answer out loud before you peek.</span></p>
+          </div>
 
           <!-- Mode switcher -->
           <div class="quiz-modes">

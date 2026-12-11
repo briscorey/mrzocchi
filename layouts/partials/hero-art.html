@@ -1,64 +1,22 @@
-<svg class="hero-art" viewBox="0 0 540 480" role="img" aria-label="Illustration of a flask, an atom, a planet, a set square and an equation">
-  <defs>
-    <pattern id="ha-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#2A1A0D" opacity=".18"/></pattern>
-  </defs>
-  <!-- blobs -->
-  <path d="M270 40c90-6 190 40 214 130s-20 200-110 246-228 30-290-40S30 210 70 140 180 46 270 40z" fill="#FFC55E" stroke="#2A1A0D" stroke-width="5"/>
-  <path d="M270 40c90-6 190 40 214 130s-20 200-110 246-228 30-290-40S30 210 70 140 180 46 270 40z" fill="url(#ha-dots)"/>
-  <circle cx="455" cy="70" r="44" fill="#E4512F" stroke="#2A1A0D" stroke-width="5" class="ha-float-b"/>
-  <circle cx="70" cy="390" r="30" fill="#55B6E8" stroke="#2A1A0D" stroke-width="5" class="ha-float-a"/>
-
-  <!-- set square -->
-  <g class="ha-float-a" transform="rotate(-12 120 330)">
-    <path d="M60 390 L60 250 L200 390 Z" fill="#19A887" stroke="#2A1A0D" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M85 365 L85 310 L140 365 Z" fill="#FFF7EA" stroke="#2A1A0D" stroke-width="4" stroke-linejoin="round"/>
-    <g stroke="#2A1A0D" stroke-width="3"><path d="M60 280h12M60 305h8M60 330h12M60 355h8"/></g>
-  </g>
-
-  <!-- flask -->
-  <g class="ha-float-b">
-    <path d="M220 120h56M232 120v70l-58 112c-8 16 3 34 21 34h106c18 0 29-18 21-34l-58-112v-70" fill="#FFF7EA" stroke="#2A1A0D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M198 258h100l26 50c6 12-2 24-15 24H187c-13 0-21-12-15-24z" fill="#E4512F"/>
-    <path d="M232 190l-58 112c-8 16 3 34 21 34h106c18 0 29-18 21-34l-58-112" fill="none" stroke="#2A1A0D" stroke-width="6" stroke-linejoin="round"/>
-    <circle cx="228" cy="292" r="9" fill="#FFF7EA" stroke="#2A1A0D" stroke-width="3"/>
-    <circle cx="262" cy="276" r="6" fill="#FFF7EA" stroke="#2A1A0D" stroke-width="3"/>
-    <circle cx="276" cy="306" r="5" fill="#FFF7EA" stroke="#2A1A0D" stroke-width="3"/>
-    <circle cx="246" cy="92" r="8" fill="#FFF7EA" stroke="#2A1A0D" stroke-width="3" class="ha-bubble"/>
-    <circle cx="262" cy="64" r="5" fill="#FFF7EA" stroke="#2A1A0D" stroke-width="3" class="ha-bubble ha-bubble-2"/>
-  </g>
-
-  <!-- atom -->
-  <g class="ha-spin-wrap" transform="translate(395 215)">
-    <g class="ha-spin">
-      <ellipse rx="78" ry="28" fill="none" stroke="#2A1A0D" stroke-width="5"/>
-      <ellipse rx="78" ry="28" fill="none" stroke="#2A1A0D" stroke-width="5" transform="rotate(60)"/>
-      <ellipse rx="78" ry="28" fill="none" stroke="#2A1A0D" stroke-width="5" transform="rotate(-60)"/>
-      <circle cx="78" cy="0" r="9" fill="#55B6E8" stroke="#2A1A0D" stroke-width="3"/>
-      <circle cx="-39" cy="67" r="9" fill="#19A887" stroke="#2A1A0D" stroke-width="3"/>
-      <circle cx="-39" cy="-67" r="9" fill="#E4512F" stroke="#2A1A0D" stroke-width="3"/>
-    </g>
-    <circle r="20" fill="#2C6E91" stroke="#2A1A0D" stroke-width="5"/>
-  </g>
-
-  <!-- planet -->
-  <g class="ha-float-a" transform="translate(400 380)">
-    <circle r="36" fill="#2C6E91" stroke="#2A1A0D" stroke-width="5"/>
-    <path d="M-30 -10c14 6 40 6 58-2" stroke="#2A1A0D" stroke-width="3" fill="none" opacity=".5"/>
-    <ellipse rx="64" ry="16" fill="none" stroke="#2A1A0D" stroke-width="5" transform="rotate(-18)"/>
-    <ellipse rx="64" ry="16" fill="none" stroke="#FFC55E" stroke-width="2" transform="rotate(-18)"/>
-  </g>
-
-  <!-- equation sticker -->
-  <g class="ha-float-b" transform="rotate(-8 120 120)">
-    <rect x="40" y="88" width="170" height="64" rx="14" fill="#fff" stroke="#2A1A0D" stroke-width="5"/>
-    <text x="125" y="131" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="30" fill="#2A1A0D">3x+2=11</text>
-  </g>
-
-  <!-- sparkles -->
-  <g fill="#2A1A0D">
-    <path class="ha-twinkle" d="M330 30l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
-    <path class="ha-twinkle ha-twinkle-2" d="M505 300l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
-    <path class="ha-twinkle ha-twinkle-3" d="M30 200l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
-  </g>
-  <text x="300" y="455" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="46" fill="#2A1A0D" class="ha-float-a">π</text>
+{{- /* Shared illustrated landscape for inner-page heroes (dashboards, About, Parents, Revise, generic pages).
+     Usage: {{ partial "hero-art.html" (dict "trees" true) }} inside an element with class .pg-hero.
+     Colours come from the hero's tone class (.pg-tone-g6 / g7 / g8 / sky / jade / sun) in /css/pages.css. */ -}}
+{{- $p := . | default dict -}}
+<div class="pg-sky" aria-hidden="true">
+  <span class="pg-sun"><i class="pg-sun-rays"></i><i class="pg-sun-disc"></i></span>
+  <svg class="pg-cloud pg-cloud-1" viewBox="0 0 200 80"><path d="M30 66c-16 0-24-18-12-28 2-14 20-20 30-12 6-16 30-22 44-8 12-12 38-6 40 12 18-2 30 16 20 28-2 6-8 8-14 8z" fill="#FFFFFF" stroke="#2A1A0D" stroke-width="4" stroke-linejoin="round"/><path d="M60 40c6-6 14-6 20 0M108 34c6-6 14-6 20 0" fill="none" stroke="#2A1A0D" stroke-width="3" stroke-linecap="round" opacity=".35"/></svg>
+  <svg class="pg-cloud pg-cloud-2" viewBox="0 0 200 80"><path d="M30 66c-16 0-24-18-12-28 2-14 20-20 30-12 6-16 30-22 44-8 12-12 38-6 40 12 18-2 30 16 20 28-2 6-8 8-14 8z" fill="#FFFFFF" stroke="#2A1A0D" stroke-width="4" stroke-linejoin="round"/></svg>
+  <span class="pg-stars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+  <svg class="pg-spark pg-spark-1" viewBox="0 0 40 40"><path d="M20 2l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#FFC55E" stroke="#2A1A0D" stroke-width="3" stroke-linejoin="round"/></svg>
+  <svg class="pg-spark pg-spark-2" viewBox="0 0 40 40"><path d="M20 2l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#FFFFFF" stroke="#2A1A0D" stroke-width="3" stroke-linejoin="round"/></svg>
+</div>
+<svg class="pg-ridges" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+  <path class="r-far" d="M-20 92 C10 86 50 70 90 66 C130 62 150 86 190 82 C230 78 250 34 290 32 C330 30 350 66 390 76 C430 86 470 82 510 70 C550 58 570 24 610 26 C650 28 670 62 710 72 C750 82 790 80 830 66 C870 52 890 30 930 34 C970 38 990 70 1030 78 C1070 86 1110 76 1150 60 C1190 44 1210 22 1250 26 C1290 30 1320 64 1360 72 C1400 80 1440 78 1460 76 V220 H-20Z"/>
+  {{- if $p.pagoda }}
+  <g class="r-pagoda" transform="translate(1250 26)"><path d="M-3 0v-24M0-24v-8"/><path d="M-16-4h32l-6-6h-20zM-13-12h26l-5-6h-16zM-10-20h20l-4-6h-12z"/></g>
+  {{- end }}
+  <path class="r-mid" d="M-20 128 C20 120 70 100 120 100 C170 100 200 124 250 122 C300 120 340 92 390 92 C440 92 470 120 520 120 C570 120 610 98 660 98 C710 98 740 126 790 126 C840 126 880 96 930 96 C980 96 1010 122 1060 122 C1110 122 1150 98 1200 98 C1250 98 1290 122 1340 122 C1390 122 1430 110 1460 106 V220 H-20Z"/>
+  <g class="r-trees"><path d="M388 92l-11 20h7l-9 15h26l-9-15h7z"/><path d="M928 96l-11 20h7l-9 15h26l-9-15h7z"/><path d="M1198 98l-9 17h6l-8 13h22l-8-13h6z"/></g>
+  <path class="r-near" d="M-20 160 C30 154 90 142 160 142 C230 142 270 160 340 160 C410 160 460 140 530 140 C600 140 650 162 720 162 C790 162 840 142 910 142 C980 142 1030 162 1100 162 C1170 162 1220 144 1290 144 C1360 144 1420 154 1460 156 V220 H-20Z"/>
+  <path class="r-fore" d="M-20 180 C60 176 160 170 260 170 C360 170 440 182 540 182 C640 182 720 170 820 170 C920 170 1000 184 1100 184 C1200 184 1300 172 1460 174 V220 H-20Z"/>
 </svg>

@@ -40,6 +40,7 @@
   "q": "Why does dividing by ½ give the same answer as multiplying by 2?",
   "a": "Dividing by ½ asks how many halves fit. There are 2 halves in every whole, so there are twice as many halves as wholes."
  },
+ "explorer": "m-fraction-groups",
  "prev": {
   "title": "Dividing by unit fractions",
   "url": "/courses/math-6/u4-fractions/l02-dividing-by-unit-fractions/"

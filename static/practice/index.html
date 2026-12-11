@@ -5,222 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Practice Builder | Mr Zocchi</title>
   <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
-  <style>
-    :root{--navy:#1B2A4A;--teal:#2A9D8F;--teal-dark:#1A7A6F;--teal-glow:rgba(42,157,143,0.15);--gold:#E9C46A;--red:#E76F51;--green:#10B981;--cream:#FAF8F5;--white:#FFF;--gray-50:#F9F8F6;--gray-100:#F3F1EE;--gray-200:#E5E2DC;--gray-300:#D1CEC7;--gray-400:#9B9690;--gray-600:#6B6660;--gray-800:#3D3A36;--font-display:Georgia,'Times New Roman',serif;--font-body:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--radius:14px}
-    [data-theme="dark"]{--cream:#0B0D14;--white:#141722;--gray-50:#1A1D28;--gray-100:#1E2130;--gray-200:#282C3A;--gray-300:#353A4C;--gray-400:#6B7084;--gray-600:#9B9EB0;--gray-800:#E2E4EE;--navy:#E2E4EE;--teal-glow:rgba(42,157,143,0.08)}
-    *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:var(--font-body);background:var(--cream);color:var(--gray-800);min-height:100vh;display:flex;flex-direction:column}
-
-    /* ── Header ── */
-    .header{background:#1B2A4A;padding:12px 24px;display:flex;align-items:center;gap:12px}
-    [data-theme="dark"] .header{background:#080A10}
-    .header img{width:32px;height:32px;border-radius:8px}
-    .header a{color:#fff;text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:1rem}
-    .header a span{color:var(--gold)}
-    .header-right{margin-left:auto;display:flex;gap:12px;align-items:center}
-    .header-back{color:rgba(255,255,255,0.4);font-size:0.8rem;text-decoration:none}
-    .header-back:hover{color:#fff}
-    .theme-toggle{background:none;border:none;font-size:1.1rem;cursor:pointer}
-
-    /* ── App ── */
-    .app{flex:1;display:flex;flex-direction:column;max-width:1100px;width:100%;margin:0 auto;padding:32px 28px}
-
-    /* ── Panels ── */
-    .panel{display:none;animation:slideUp 0.35s ease}
-    .panel.active{display:block}
-    @keyframes slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes pop{0%{transform:scale(0.8);opacity:0}60%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
-
-    /* ── SETUP ── */
-    .setup-title{font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--navy);margin-bottom:2px}
-    .setup-title em{font-style:normal;color:var(--teal)}
-    .setup-sub{color:var(--gray-400);font-size:1rem;margin-bottom:24px;line-height:1.5}
-    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
-    .form-row.full{grid-template-columns:1fr}
-    .form-label{font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:var(--gray-400);margin-bottom:4px;display:block}
-    .form-select{width:100%;padding:14px 18px;border-radius:12px;border:1.5px solid var(--gray-200);background:var(--white);font-family:var(--font-body);font-size:1.05rem;color:var(--gray-800);outline:none;transition:border-color 0.2s;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%239B9690' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px}
-    .form-select:focus{border-color:var(--teal)}
-
-    .diff-row{display:flex;gap:6px;margin-bottom:16px}
-    .diff-pill{flex:1;padding:12px 8px;border-radius:12px;border:1.5px solid var(--gray-200);background:var(--white);color:var(--gray-600);font-size:0.95rem;font-weight:600;cursor:pointer;transition:all 0.15s;text-align:center}
-    .diff-pill:hover{border-color:var(--gray-300)}
-    .diff-pill.active{border-color:var(--teal);background:var(--teal);color:#fff}
-
-    .about-box{background:var(--white);border:1.5px solid var(--gray-200);border-radius:var(--radius);padding:18px;margin-bottom:18px}
-    .about-title{font-weight:700;font-size:1.05rem;color:var(--navy);margin-bottom:2px}
-    .about-sub{font-size:0.88rem;color:var(--gray-400);margin-bottom:12px}
-    .tag-wrap{display:flex;flex-wrap:wrap;gap:6px;padding:7px 8px;border:1.5px solid var(--gray-200);border-radius:10px;min-height:38px;background:var(--gray-50);transition:border-color 0.2s}
-    .tag-wrap:focus-within{border-color:var(--teal);background:var(--white)}
-    .tag{display:inline-flex;align-items:center;gap:4px;padding:5px 12px;border-radius:8px;background:var(--teal-glow);border:1px solid rgba(42,157,143,0.15);font-size:0.88rem;font-weight:600;color:var(--teal)}
-    .tag-x{cursor:pointer;opacity:0.5;font-size:0.85em}.tag-x:hover{opacity:1}
-    .tag-input{border:none;outline:none;background:transparent;font-family:var(--font-body);font-size:0.95rem;color:var(--gray-800);min-width:60px;flex:1}
-    .tag-input::placeholder{color:var(--gray-300)}
-    .qtags{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
-    .qt{padding:4px 12px;border-radius:100px;border:1px solid var(--gray-200);background:transparent;color:var(--gray-400);font-size:0.82rem;cursor:pointer;transition:all 0.12s}
-    .qt:hover{border-color:var(--teal);color:var(--teal)}
-
-    .gen-btn{width:100%;padding:18px;border-radius:var(--radius);border:none;background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:#fff;font-family:var(--font-body);font-size:1.1rem;font-weight:700;cursor:pointer;transition:all 0.2s;box-shadow:0 2px 12px rgba(42,157,143,0.25)}
-    .gen-btn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 24px rgba(42,157,143,0.35)}
-    .gen-btn:disabled{opacity:0.4;cursor:not-allowed;transform:none}
-
-    .err{display:none;padding:16px 20px;background:rgba(231,111,81,0.08);border:1px solid rgba(231,111,81,0.15);border-radius:12px;color:var(--red);font-size:0.95rem;margin-bottom:12px;line-height:1.5}
-    .err.show{display:flex;align-items:center;gap:8px}
-    .err-retry{padding:5px 16px;border-radius:8px;border:1.5px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;font-weight:600;font-size:0.88rem;white-space:nowrap}
-    .err-retry:hover{background:var(--teal);color:#fff}
-
-    /* ── LOADING ── */
-    .loading-wrap{text-align:center;padding:80px 24px}
-    .spinner{width:48px;height:48px;border:4px solid var(--gray-200);border-top-color:var(--teal);border-radius:50%;animation:spin 0.8s linear infinite;margin:0 auto 20px}
-    @keyframes spin{to{transform:rotate(360deg)}}
-    .ld-msg{color:var(--gray-400);font-size:1.05rem}
-
-    /* ── QUIZ ── */
-    .quiz-bar{display:flex;align-items:center;gap:12px;margin-bottom:20px}
-    .progress-track{flex:1;height:8px;background:var(--gray-200);border-radius:3px;overflow:hidden}
-    .progress-fill{height:100%;background:var(--teal);border-radius:3px;transition:width 0.4s ease}
-    .quiz-counter{font-size:0.95rem;font-weight:700;color:var(--gray-400);white-space:nowrap}
-    .streak{font-size:0.95rem;font-weight:700;color:var(--gold);display:none;align-items:center;gap:3px}
-    .streak.show{display:flex}
-
-    .q-card{background:var(--white);border:1.5px solid var(--gray-200);border-radius:var(--radius);padding:36px 32px;animation:slideUp 0.35s ease}
-    .q-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 14px;border-radius:8px;font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px}
-    .q-badge-mcq{background:rgba(42,157,143,0.1);color:var(--teal)}
-    .q-badge-short{background:rgba(233,196,106,0.15);color:#B8941E}
-    .q-badge-calculation{background:rgba(59,130,246,0.1);color:#3B82F6}
-    .q-badge-extended{background:rgba(168,85,247,0.1);color:#A855F7}
-    .q-text{font-size:1.25rem;line-height:1.7;margin-bottom:18px;color:var(--navy);font-weight:500}
-
-    .q-opts{display:flex;flex-direction:column;gap:8px}
-    .q-opt{padding:16px 20px;border-radius:14px;border:1.5px solid var(--gray-200);background:var(--gray-50);font-size:1.05rem;cursor:pointer;transition:all 0.2s;text-align:left;font-family:var(--font-body);color:var(--gray-800);position:relative}
-    .q-opt:hover:not(.locked){border-color:var(--gray-300);background:var(--white);transform:translateX(4px)}
-    .q-opt.selected{border-color:var(--teal);background:rgba(42,157,143,0.06);font-weight:600}
-    .q-opt.correct{border-color:var(--green);background:rgba(16,185,129,0.08);color:#065F46;cursor:default}
-    .q-opt.correct::after{content:'✓';position:absolute;right:14px;top:50%;transform:translateY(-50%);font-weight:800;color:var(--green)}
-    .q-opt.wrong{border-color:var(--red);background:rgba(231,111,81,0.06);color:#991B1B;opacity:0.5;cursor:default}
-    [data-theme="dark"] .q-opt.correct{color:#6EE7B7}
-    [data-theme="dark"] .q-opt.wrong{color:#FCA5A5}
-
-    .q-input{width:100%;padding:16px 18px;border-radius:12px;border:1.5px solid var(--gray-200);background:var(--gray-50);font-family:var(--font-body);font-size:1.05rem;color:var(--gray-800);outline:none;resize:vertical;min-height:80px;transition:border-color 0.2s}
-    .q-input:focus{border-color:var(--teal);background:var(--white)}
-
-    .q-fb{display:none;margin-top:16px;padding:18px 20px;border-radius:14px;font-size:1rem;line-height:1.6;white-space:pre-line;animation:slideUp 0.3s ease}
-    .q-fb.show{display:block}
-    .q-fb.ok{background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.15);color:#065F46}
-    .q-fb.no{background:rgba(231,111,81,0.06);border:1px solid rgba(231,111,81,0.12);color:#991B1B}
-    [data-theme="dark"] .q-fb.ok{color:#6EE7B7}
-    [data-theme="dark"] .q-fb.no{color:#FCA5A5}
-
-    .q-actions{display:flex;gap:10px;margin-top:18px}
-    .btn{padding:14px 28px;border-radius:12px;font-family:var(--font-body);font-size:1rem;font-weight:600;cursor:pointer;transition:all 0.2s;border:none}
-    .btn-primary{background:var(--teal);color:#fff;box-shadow:0 2px 8px rgba(42,157,143,0.2)}
-    .btn-primary:hover{background:var(--teal-dark);transform:translateY(-1px)}
-    .btn-ghost{background:transparent;border:1.5px solid var(--gray-200);color:var(--gray-600)}
-    .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
-
-    /* ── RESULTS ── */
-    .results{text-align:center;animation:pop 0.5s ease}
-    .results-ring{width:140px;height:140px;margin:0 auto 20px;position:relative}
-    .results-ring svg{transform:rotate(-90deg)}
-    .results-ring circle{fill:none;stroke-width:8;stroke-linecap:round}
-    .ring-bg{stroke:var(--gray-200)}
-    .ring-fill{stroke:var(--teal);transition:stroke-dashoffset 1.2s ease}
-    .ring-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
-    .ring-score{font-size:2.2rem;font-weight:800;color:var(--teal);font-family:var(--font-display)}
-    .ring-label{font-size:0.75rem;color:var(--gray-400)}
-    .results-title{font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--navy);margin-bottom:6px}
-    .results-msg{color:var(--gray-400);font-size:1.05rem;margin-bottom:24px;line-height:1.5}
-    .results-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-
-    .review-list{text-align:left;margin-top:24px;display:none}
-    .review-list.show{display:block}
-    .review-item{padding:14px 16px;background:var(--white);border:1.5px solid var(--gray-200);border-radius:12px;margin-bottom:8px}
-    .review-q{font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:4px}
-    .review-a{font-size:0.95rem;color:var(--gray-600);line-height:1.5;white-space:pre-line}
-    .review-tag{display:inline-block;padding:3px 10px;border-radius:6px;font-size:0.78rem;font-weight:700;text-transform:uppercase;margin-right:6px}
-    .review-ok{background:rgba(16,185,129,0.1);color:var(--green)}
-    .review-no{background:rgba(231,111,81,0.1);color:var(--red)}
-    .review-na{background:rgba(155,150,144,0.1);color:var(--gray-400)}
-
-    @media(max-width:600px){
-      .form-row{grid-template-columns:1fr}
-      .app{padding:16px 14px}
-      .q-card{padding:20px 16px}
-      .q-text{font-size:1.1rem}
-      .results-ring{width:120px;height:120px}
-    }
-
-    /* ── MODE SELECTOR ── */
-    .mode-row{display:flex;gap:8px;margin-bottom:20px}
-    .mode-card{flex:1;padding:18px 16px;border-radius:var(--radius);border:2px solid var(--gray-200);background:var(--white);cursor:pointer;transition:all 0.2s;text-align:center;position:relative;overflow:hidden}
-    .mode-card:hover{border-color:var(--gray-300);transform:translateY(-2px)}
-    .mode-card.active{border-color:var(--teal);box-shadow:0 4px 16px rgba(42,157,143,0.15)}
-    .mode-card.active::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--teal)}
-    .mode-emoji{font-size:1.8rem;margin-bottom:6px;display:block}
-    .mode-name{font-weight:700;font-size:1rem;color:var(--navy);margin-bottom:2px}
-    .mode-desc{font-size:0.78rem;color:var(--gray-400);line-height:1.4}
-
-    /* ── PERSONAL BEST ── */
-    .pb-bar{display:flex;gap:12px;margin-bottom:16px;flex-wrap:wrap}
-    .pb-stat{padding:8px 16px;border-radius:10px;background:var(--gray-50);border:1px solid var(--gray-200);display:flex;align-items:center;gap:6px;font-size:0.82rem;color:var(--gray-600);font-weight:600}
-    .pb-stat .pb-val{color:var(--gold);font-weight:800}
-
-    /* ── CHALLENGE TIMER ── */
-    .challenge-bar{display:flex;align-items:center;gap:14px;margin-bottom:16px;padding:12px 18px;background:linear-gradient(135deg,#1B2A4A,#243660);border-radius:var(--radius);color:#fff}
-    [data-theme="dark"] .challenge-bar{background:linear-gradient(135deg,#0B0D14,#141722);border:1px solid var(--gray-200)}
-    .ch-timer{font-size:1.8rem;font-weight:800;font-family:var(--font-display);min-width:56px;text-align:center}
-    .ch-timer.ch-warning{color:var(--red);animation:pulse 0.5s ease infinite alternate}
-    @keyframes pulse{from{transform:scale(1)}to{transform:scale(1.08)}}
-    .ch-score-live{display:flex;align-items:center;gap:6px;font-size:1.1rem;font-weight:700}
-    .ch-mult{padding:3px 10px;border-radius:6px;background:var(--gold);color:#1B2A4A;font-weight:800;font-size:0.85rem;animation:pop 0.3s ease}
-    .ch-progress{flex:1;height:6px;background:rgba(255,255,255,0.15);border-radius:3px;overflow:hidden}
-    .ch-progress-fill{height:100%;background:var(--teal);border-radius:3px;transition:width 0.3s}
-
-    /* ── EXPLAIN REASONING ── */
-    .explain-prompt{display:none;margin-top:14px;padding:16px;border-radius:12px;background:rgba(168,85,247,0.06);border:1px solid rgba(168,85,247,0.12);animation:slideUp 0.3s ease}
-    .explain-prompt.show{display:block}
-    .explain-prompt-title{font-weight:700;font-size:0.88rem;color:#7C3AED;margin-bottom:6px}
-    [data-theme="dark"] .explain-prompt-title{color:#C4B5FD}
-    .explain-prompt textarea{width:100%;padding:10px 14px;border-radius:8px;border:1.5px solid var(--gray-200);font-family:var(--font-body);font-size:0.9rem;resize:vertical;min-height:60px;outline:none;background:var(--white);color:var(--gray-800)}
-    .explain-prompt textarea:focus{border-color:#7C3AED}
-    .explain-prompt .ep-hint{font-size:0.75rem;color:var(--gray-400);margin-top:4px}
-
-    /* ── BONUS QUESTION ── */
-    .bonus-card{background:linear-gradient(135deg,rgba(233,196,106,0.08),rgba(231,111,81,0.04));border:2px solid var(--gold);border-radius:var(--radius);padding:28px 24px;margin-top:20px;animation:pop 0.5s ease}
-    .bonus-badge{display:inline-flex;align-items:center;gap:5px;padding:5px 14px;border-radius:8px;background:var(--gold);color:#1B2A4A;font-size:0.82rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:12px}
-    .bonus-q{font-size:1.15rem;line-height:1.7;color:var(--navy);font-weight:500;margin-bottom:14px}
-
-    /* ── CHALLENGE RESULTS ── */
-    .ch-results-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:16px 0 20px;text-align:center}
-    .ch-stat{padding:14px;border-radius:12px;background:var(--gray-50);border:1px solid var(--gray-200)}
-    .ch-stat-val{font-size:1.6rem;font-weight:800;font-family:var(--font-display);color:var(--teal)}
-    .ch-stat-label{font-size:0.72rem;color:var(--gray-400);text-transform:uppercase;letter-spacing:0.05em;margin-top:2px}
-    .ch-stat-val.gold{color:var(--gold)}
-    .ch-new-pb{display:inline-flex;align-items:center;gap:5px;padding:5px 14px;border-radius:8px;background:rgba(233,196,106,0.15);color:var(--gold);font-weight:800;font-size:0.88rem;animation:pop 0.5s ease;margin-bottom:12px}
-
-    @media(max-width:600px){
-      .mode-row{flex-direction:column}
-      .ch-results-grid{grid-template-columns:1fr 1fr}
-      .challenge-bar{flex-wrap:wrap;gap:8px}
-    }
-  </style>
-<link rel="stylesheet" href="/css/tool-bridge.css?v=1">
+  <link rel="stylesheet" href="/css/games-ai.css?v=1">
+  <meta name="theme-color" content="#ED7100">
+  <script>!function(){try{var t=localStorage.getItem("mrzocchi-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}}()</script>
 </head>
-<body>
-  <div class="header">
-    <a href="/"><img src="/images/logo.svg" alt=""></a>
-    <a href="/">Mr <span>Zocchi</span></a>
-    <div class="header-right">
-      <a href="/" class="header-back">← Home</a>
-      <button class="theme-toggle" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
-    </div>
-  </div>
+<body class="ga ga-ai ga-practice">
+  <header class="header ga-top">
+    <a class="ga-back" href="/" data-ga-back>← Back to site</a>
+    <a class="ga-brand" href="/"><img src="/images/logo.svg" alt="" width="38" height="38"><b>Mr <span>Zocchi</span></b></a>
+    <div class="ga-top-r"><button class="theme-toggle" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button></div>
+  </header>
 
-  <div class="app">
+  <main class="app">
     <!-- ═══ SETUP ═══ -->
     <div class="panel active" id="panelSetup">
-      <h1 class="setup-title">🎯 <em>Practice Builder</em></h1>
-      <p class="setup-sub">Choose your topic, tell us about yourself, and get a personalised quiz where every question connects to YOUR world.</p>
+      <section class="ga-hero ga-hero-practice">
+        <div>
+          <span class="ga-chip">✨ AI study tool</span>
+          <h1 class="setup-title">🎯 <em>Practice Builder</em></h1>
+          <p class="setup-sub">Choose your topic, tell us about yourself, and get a personalised quiz where every question connects to YOUR world.</p>
+        </div>
+        <div class="ga-hero-art"><img class="ga-zo" src="/img/mascot/encourage.svg" alt="Zo the fox cheering you on" width="210" height="210"></div>
+      </section>
 
+      <div class="ga-card setup-card">
       <div class="form-row">
         <div><label class="form-label" for="pGrade">Grade</label>
           <select class="form-select" id="pGrade"><option value="6">Grade 6</option><option value="7">Grade 7</option><option value="8">Grade 8</option></select></div>
@@ -232,6 +40,7 @@
           <select class="form-select" id="pTopic"><option value="">Choose a topic...</option></select></div>
       </div>
 
+      <div>
       <label class="form-label">Mode</label>
       <div class="mode-row" id="modeRow">
         <div class="mode-card active" data-mode="standard">
@@ -245,14 +54,17 @@
           <div class="mode-desc">12 MCQs in 90 seconds — streak multiplier</div>
         </div>
       </div>
+      </div>
 
       <div class="pb-bar" id="pbBar"></div>
 
+      <div>
       <label class="form-label">Difficulty</label>
       <div class="diff-row" id="diffRow">
         <button class="diff-pill" data-d="easy">🟢 Easy</button>
         <button class="diff-pill active" data-d="medium">🟡 Medium</button>
         <button class="diff-pill" data-d="hard">🔴 Hard</button>
+      </div>
       </div>
 
       <div class="about-box">
@@ -290,16 +102,18 @@
         </div>
       </div>
 
-      <div class="err" id="err"></div>
+      <div class="err" id="err" role="alert"></div>
       <button class="gen-btn" id="genBtn">⚡ Generate My Practice</button>
+      </div>
     </div>
 
     <!-- ═══ LOADING ═══ -->
     <div class="panel" id="panelLoading">
-      <div class="loading-wrap">
-        <div class="spinner"></div>
+      <div class="loading-wrap ga-card ga-think" aria-live="polite">
+        <img class="ga-zo" src="/img/mascot/think.svg" alt="" width="150" height="150">
+        <div class="ga-think-dots"><span></span><span></span><span></span></div>
         <p class="ld-msg" id="ldMsg">Creating your personalised practice...</p>
-        <p style="color:var(--gray-300);font-size:0.82rem;margin-top:8px" id="ldTimer">This usually takes 10-20 seconds</p>
+        <p id="ldTimer">This usually takes 10-20 seconds</p>
       </div>
     </div>
 
@@ -317,7 +131,7 @@
     <div class="panel" id="panelResults">
       <div class="results" id="resultsInner"></div>
     </div>
-  </div>
+  </main>
 
 <script>
 (function(){
@@ -795,19 +609,9 @@
     window.scrollTo({top:0,behavior:'smooth'});
   }
 
-  // ── Theme ──
-  var themeBtn=$('themeBtn');
-  themeBtn.addEventListener('click',function(){
-    var isDark=document.documentElement.getAttribute('data-theme')==='dark';
-    document.documentElement.setAttribute('data-theme',isDark?'':'dark');
-    lsSet('mz-theme',isDark?'light':'dark');
-    themeBtn.textContent=isDark?'🌙':'☀️';
-  });
-  if(lsGet('mz-theme')==='dark'||(!lsGet('mz-theme')&&window.matchMedia('(prefers-color-scheme:dark)').matches)){
-    document.documentElement.setAttribute('data-theme','dark');themeBtn.textContent='☀️';
-  }
 })();
 </script>
 <script src="/js/i18n.js" defer></script>
+<script src="/js/games-ai.js?v=1" defer></script>
 </body>
 </html>

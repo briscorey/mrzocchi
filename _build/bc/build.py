@@ -1,6 +1,6 @@
 import os, re, json, shutil, sys, yaml
 from common import *
-import gen_pdf, gen_pptx, labs_map, gen_practical
+import gen_pdf, gen_pptx, labs_map, gen_practical, game_theme
 LLDATA = json.load(open(f'{ROOT}/data/learnlattice_labs.json'))
 SUBJ_EMO = {'Chemistry':'⚗️','Biology':'🧬','Physics':'🧲','Earth':'🌍'}
 
@@ -60,6 +60,7 @@ def make_game(template, out, title_text, short_title, qs):
         s = s.replace("G6 Chemistry", short_title)
     else:
         s = s.replace("⚗️ Grade 6 Chemistry Review", title_text)
+    s = game_theme.apply(s, "connect4" if "connect4" in template else "review")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(s)
 

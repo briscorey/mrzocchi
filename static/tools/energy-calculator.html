@@ -1,37 +1,46 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Energy Efficiency Calculator</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8f9fa;color:#1B2A4A;padding:16px;display:flex;flex-direction:column;align-items:center}
-h1{font-size:1.3em;color:#B8860B;margin-bottom:4px}
-.sub{color:#888;font-size:.82em;margin-bottom:14px}
-.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.06);max-width:480px;width:100%;margin-bottom:10px}
-.row{display:flex;gap:8px;margin:8px 0;align-items:center}
-.row label{width:110px;font-weight:600;font-size:.9em}
-.row input{flex:1;padding:8px;border:2px solid #ddd;border-radius:6px;font-size:1em;outline:none}
-.row input:focus{border-color:#B8860B}
-.row .unit{font-size:.85em;color:#888;width:30px}
-.eff{font-size:2.5em;font-weight:700;text-align:center;margin:10px 0;transition:.3s}
-.eff-label{text-align:center;font-size:.9em;color:#888}
-.sankey{height:80px;display:flex;align-items:stretch;margin:12px 0;border-radius:6px;overflow:hidden}
-.sankey-useful{background:#2A9D8F;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.85em;transition:.3s}
-.sankey-wasted{background:#E9C46A;display:flex;align-items:center;justify-content:center;color:#1B2A4A;font-weight:700;font-size:.85em;transition:.3s}
-.examples{margin-top:8px}
-.ex{display:flex;justify-content:space-between;padding:6px 8px;background:#f8f9fa;border-radius:4px;margin:3px 0;font-size:.85em;cursor:pointer}
-.ex:hover{background:#fdf6e3}
-.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-.compare-item{text-align:center;padding:8px;background:#f8f9fa;border-radius:6px}
-.compare-item .pct{font-size:1.5em;font-weight:700;color:#B8860B}
-.compare-item .lbl{font-size:.8em;color:#888}
-.trophic{margin-top:8px}
-.trophic-level{display:flex;align-items:center;gap:8px;margin:4px 0}
-.trophic-bar{height:28px;background:#2A9D8F;border-radius:4px;display:flex;align-items:center;padding:0 8px;color:#fff;font-size:.8em;font-weight:600;transition:.3s}
-.trophic-label{width:100px;font-size:.82em;text-align:right}
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:620px}
+
+.card{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:1rem 1.1rem;width:100%;margin-bottom:1.1rem}
+.card h3{font-size:1.1rem!important;margin-bottom:.6rem!important}
+.card>div[style*="Courier"]{font-family:var(--lc-fd)!important;font-weight:800;color:var(--lc-bronze)!important;background:var(--lc-gold-soft);border:2px dashed var(--lc-line);border-radius:12px;padding:.4rem}
+[data-theme=dark] .card>div[style*="Courier"]{color:var(--lc-gold)!important}
+.row{display:flex;gap:.6rem;margin:.5rem 0;align-items:center}
+.row label{width:120px;font-weight:700;font-size:.95rem}
+.row input{flex:1;min-width:0;font-size:1.05rem}
+.row .unit{font-size:.9rem;color:var(--lc-muted);width:30px;font-weight:700}
+.eff{font-family:var(--lc-fd);font-size:2.8rem;font-weight:800;text-align:center;margin:.5rem 0 0;transition:.3s}
+.eff-label{text-align:center;font-size:.95rem;color:var(--lc-muted);font-weight:700}
+.sankey{height:80px;display:flex;align-items:stretch;margin:.8rem 0;border-radius:14px;overflow:hidden;border:3px solid var(--lc-line)}
+.sankey-useful{background:var(--lc-jade);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:.9rem;transition:.3s;text-align:center;border-right:3px solid var(--lc-line)}
+.sankey-wasted{background:var(--lc-gold);display:flex;align-items:center;justify-content:center;color:var(--lc-ink);font-weight:800;font-size:.9rem;transition:.3s;text-align:center}
+.examples{margin-top:.6rem}
+.ex{display:flex;justify-content:space-between;padding:.45rem .7rem;background:var(--lc-card2);border:2px solid var(--lc-line);border-radius:10px;margin:.35rem 0;font-size:.92rem;cursor:pointer;font-weight:700;transition:transform .15s var(--lc-ease),background-color .15s}
+.ex:hover{background:var(--lc-gold-soft);transform:translateX(3px)}
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.6rem;margin-top:.4rem}
+.compare-item{text-align:center;padding:.6rem;background:var(--lc-card2);border:2px solid var(--lc-line);border-radius:12px}
+.compare-item .pct{font-family:var(--lc-fd);font-size:1.6rem;font-weight:800;color:var(--lc-bronze)}
+[data-theme=dark] .compare-item .pct{color:var(--lc-gold)}
+.compare-item .lbl{font-size:.85rem;color:var(--lc-muted);font-weight:700}
+.trophic{margin-top:.6rem}
+.trophic p[style]{color:var(--lc-muted)!important;font-size:.9rem!important}
+.trophic-level{display:flex;align-items:center;gap:.6rem;margin:.35rem 0}
+.trophic-bar{height:30px;background:var(--lc-jade);border:2px solid var(--lc-line);border-radius:8px;display:flex;align-items:center;padding:0 8px;color:#fff;font-size:.85rem;font-weight:800;transition:.3s;max-width:calc(100% - 110px);white-space:nowrap}
+.trophic-label{width:100px;flex:none;font-size:.88rem;text-align:right;font-weight:700}
 </style></head>
-<body>
-<h1>⚡ Energy Calculator</h1>
-<p class="sub">Efficiency, Sankey diagrams & the 10% rule</p>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-bronze)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>⚡ Energy Calculator</h1>
+<p class="sub">Efficiency, Sankey diagrams & the 10% rule</p></header>
+<template id="lc-howto"><ol><li>Type the total energy in and the useful energy out. The efficiency and the Sankey bar update straight away.</li><li>Click a real-world example to load its numbers.</li><li>In the 10% rule section, change the producer energy to see how little reaches the top of a food chain.</li></ol></template>
 
 <div class="card">
   <h3 style="font-size:1em;margin-bottom:8px">Efficiency Calculator</h3>
@@ -72,6 +81,7 @@ h1{font-size:1.3em;color:#B8860B;margin-bottom:4px}
   </div>
 </div>
 
+</main>
 <script>
 function calcEff(){
   const t=parseFloat(document.getElementById('total').value)||0;
@@ -79,7 +89,7 @@ function calcEff(){
   const eff=t>0?(u/t*100):0;
   const w=t-u;
   document.getElementById('efficiency').textContent=eff.toFixed(1)+'%';
-  document.getElementById('efficiency').style.color=eff>60?'#2A9D8F':eff>30?'#B8860B':'#C8372D';
+  document.getElementById('efficiency').style.color=eff>60?'#19A887':eff>30?'#C98A3A':'#E4512F';
   document.getElementById('wasted').textContent=w.toFixed(1)+' J';
   const pct=Math.max(0,Math.min(100,eff));
   document.getElementById('sUseful').style.width=Math.max(pct,5)+'%';

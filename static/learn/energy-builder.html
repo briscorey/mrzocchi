@@ -1,25 +1,36 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Energy Transfer Builder</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a1628;color:#e8f4f2;display:flex;flex-direction:column;align-items:center;padding:16px}
-h1{font-size:1.3em;color:#fbbf24;margin-bottom:2px}
-.sub{color:#64748b;font-size:.82em;margin-bottom:10px}
-.container{max-width:500px;width:100%}
-.scenario{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}
-.sc-btn{padding:5px 10px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#94a3b8;cursor:pointer;font-size:.78em}
-.sc-btn:hover,.sc-btn.active{border-color:#fbbf24;color:#fbbf24}
-canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:block;margin:8px auto}
-.controls{display:flex;gap:6px;align-items:center;justify-content:center;margin:6px 0}
-.controls label{font-size:.82em;color:#94a3b8}
-.controls input{width:60px;background:#0f172a;border:1px solid #334155;color:#e2e8f0;border-radius:4px;padding:3px 6px;text-align:center;font-size:.9em}
-.result{background:#1e293b;border-radius:10px;padding:10px;font-size:.85em;text-align:center;margin-top:6px}
-.result b{color:#fbbf24}
-.eff{font-size:1.3em;font-weight:700}
-.good{color:#22c55e}.ok{color:#f59e0b}.bad{color:#ef4444}
-</style></head><body>
-<h1>⚡ Energy Transfer Builder</h1>
-<p class="sub">Explore how energy transfers between stores. Calculate efficiency.</p>
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:640px}
+
+.container{width:100%}
+.scenario{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:0 0 .9rem}
+.sc-btn{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.sc-btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.sc-btn:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .sc-btn{color:var(--lc-text)}
+
+.sc-btn.active{background:var(--lc-accent);color:var(--lc-on-accent,#fff)}
+canvas{display:block;margin:0 auto}
+.controls{display:flex;gap:.5rem;align-items:center;justify-content:center;flex-wrap:wrap;margin:.9rem 0 0;background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:14px;box-shadow:var(--lc-shadow-xs);color:var(--lc-text);padding:.55rem .8rem;font-family:var(--lc-fd);font-weight:800}
+.controls label{font-size:.88rem;color:var(--lc-muted);font-family:var(--lc-fb);font-weight:700}
+.controls input{width:76px;text-align:center;font-size:1rem}
+.result{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.85rem 1rem;font-size:1rem;text-align:center;margin-top:1rem}
+.result b{color:var(--lc-bronze);font-family:var(--lc-fd);font-size:1.1rem}
+[data-theme=dark] .result b{color:var(--lc-gold)}
+.result span[style]{color:var(--lc-muted)!important;font-size:.9rem!important}
+.eff{font-size:1.3em;font-weight:800;font-family:var(--lc-fd)}
+.good{color:var(--lc-jade)}.ok{color:var(--lc-orange)}.bad{color:var(--lc-red)}
+</style></head><body class="lc lc-classic" style="--lc-accent:var(--lc-orange)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>⚡ Energy Transfer Builder</h1>
+<p class="sub">Explore how energy transfers between stores. Calculate efficiency.</p></header>
+<template id="lc-howto"><ol><li>Pick a device, such as 💡 Light Bulb or 🌊 Hydroelectric Dam.</li><li>The Sankey diagram shows energy going in (blue), useful energy out (green) and wasted energy out (red).</li><li>Change the input energy or the useful % and watch the arrows change width.</li><li>Check the efficiency sum: useful ÷ total × 100.</li></ol></template>
 <div class="container">
 <div class="scenario">
   <button class="sc-btn active" onclick="setScene('bulb')">💡 Light Bulb</button>
@@ -36,6 +47,7 @@ canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:bl
 </div>
 <div class="result" id="result"></div>
 </div>
+</main>
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d'),W=c.width,H=c.height;
 const inputE=document.getElementById('inputE'),effPct=document.getElementById('effPct');
@@ -73,7 +85,7 @@ function draw(){
   const useful=Math.round(input*eff/100);
   const wasted=input-useful;
   
-  ctx.clearRect(0,0,W,H);ctx.fillStyle='#0f1f38';ctx.fillRect(0,0,W,H);
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#2B1D12';ctx.fillRect(0,0,W,H);
   
   // Sankey diagram
   const startX=40,midX=W/2,endX=W-40;
@@ -91,9 +103,9 @@ function draw(){
   ctx.font='bold 14px "Courier New"';ctx.fillText(input+' J',(startX+midX-30)/2,startY+totalH/2+10);
   
   // Device box
-  ctx.fillStyle='#334155';ctx.strokeStyle='#64748b';ctx.lineWidth=2;
+  ctx.fillStyle='#5E4632';ctx.strokeStyle='#A88F74';ctx.lineWidth=2;
   ctx.fillRect(midX-30,startY-10,60,totalH+20);ctx.strokeRect(midX-30,startY-10,60,totalH+20);
-  ctx.fillStyle='#fbbf24';ctx.font='bold 10px sans-serif';ctx.fillText('DEVICE',midX,startY+totalH/2);
+  ctx.fillStyle='#FFC55E';ctx.font='bold 10px sans-serif';ctx.fillText('DEVICE',midX,startY+totalH/2);
   
   // Useful output (top)
   ctx.fillStyle='#22c55e';
@@ -126,7 +138,7 @@ function draw(){
   document.getElementById('result').innerHTML=
     `<b>${sc.name}</b><br>
     Efficiency = useful ÷ total × 100 = ${useful} ÷ ${input} × 100 = <span class="eff ${effClass}">${eff}%</span><br>
-    <span style="color:#64748b;font-size:.8em">${sc.desc}</span>`;
+    <span style="color:#A88F74;font-size:.8em">${sc.desc}</span>`;
 }
 
 [inputE,effPct].forEach(i=>i.oninput=draw);

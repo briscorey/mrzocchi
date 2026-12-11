@@ -42,6 +42,7 @@
   ],
   "a": "y = 3x + 4"
  },
+ "explorer": "m8-linear",
  "prev": {
   "title": "Proportional relationships and slope",
   "url": "/courses/math-8/u3-linear/l01-proportional-relationships-and-slope/"

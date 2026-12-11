@@ -1,35 +1,47 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fraction Visualizer</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8f9fa;color:#1B2A4A;padding:16px;display:flex;flex-direction:column;align-items:center}
-h1{font-size:1.3em;margin-bottom:4px;color:#0D7377}
-.sub{color:#888;font-size:.82em;margin-bottom:12px}
-.wall{max-width:500px;width:100%;margin-bottom:16px}
-.wall-row{display:flex;height:32px;margin:2px 0;position:relative}
-.wall-piece{border:1px solid rgba(255,255,255,.8);display:flex;align-items:center;justify-content:center;font-size:.72em;font-weight:600;color:#fff;cursor:pointer;transition:.15s;border-radius:3px}
-.wall-piece:hover{transform:scaleY(1.15);z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.2)}
-.wall-piece.selected{outline:3px solid #1B2A4A;outline-offset:-1px;z-index:3}
-.wall-label{position:absolute;right:-36px;font-size:.75em;color:#888;top:50%;transform:translateY(-50%)}
-.ops{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap;justify-content:center}
-.op-btn{padding:6px 14px;border:2px solid #0D7377;background:#fff;border-radius:6px;cursor:pointer;font-size:.9em}
-.op-btn.active{background:#0D7377;color:#fff}
-.frac-input{display:flex;gap:8px;align-items:center;margin:8px 0;font-size:1.2em}
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:640px}
+
+.wall{width:100%;margin-bottom:1rem;background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.7rem 2.8rem .7rem .7rem}
+.wall-row{display:flex;height:34px;margin:3px 0;position:relative}
+.wall-piece{border:2px solid var(--lc-ink);margin-left:-2px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:800;color:#fff;cursor:pointer;transition:.15s;border-radius:6px;text-shadow:1px 1px 0 rgba(0,0,0,.3);min-width:0;overflow:hidden}
+.wall-piece:first-child{margin-left:0}
+.wall-piece:hover{transform:scaleY(1.15);z-index:2;box-shadow:2px 2px 0 var(--lc-ink)}
+.wall-piece.selected{outline:3px solid var(--lc-gold);outline-offset:-4px;z-index:3}
+.wall-label{position:absolute;right:-36px;font-size:.8rem;font-weight:800;color:var(--lc-muted);top:50%;transform:translateY(-50%)}
+.ops{display:flex;gap:.5rem;margin:.2rem 0 .9rem;flex-wrap:wrap;justify-content:center}
+.op-btn{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.op-btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.op-btn:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .op-btn{color:var(--lc-text)}
+
+.op-btn.active{background:var(--lc-accent);color:var(--lc-on-accent,#fff)}
+.frac-input{display:flex;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;margin:0 0 1rem;font-size:1.2rem;font-family:var(--lc-fd);font-weight:800}
 .frac-box{display:flex;flex-direction:column;align-items:center}
-.frac-box input{width:40px;text-align:center;border:2px solid #ddd;border-radius:4px;padding:4px;font-size:1em;outline:none}
-.frac-box input:focus{border-color:#0D7377}
-.frac-line{width:40px;height:2px;background:#1B2A4A;margin:2px 0}
-.result-area{background:#fff;border-radius:10px;padding:14px;box-shadow:0 2px 6px rgba(0,0,0,.06);max-width:500px;width:100%;min-height:60px}
-.result-frac{font-size:1.8em;font-weight:700;color:#0D7377;text-align:center;font-family:'Courier New',monospace}
-.result-dec{text-align:center;color:#888;font-size:.9em}
-.result-bar{height:24px;border-radius:4px;margin:8px 0;display:flex;overflow:hidden}
-.result-fill{background:#0D7377;transition:.3s}
-.result-empty{background:#e8f4f2}
+.frac-box input{width:52px;text-align:center;font-size:1.1rem;padding:.25rem}
+.frac-line{width:52px;height:3px;background:var(--lc-text);margin:4px 0;border-radius:2px}
+#opSymbol{color:var(--lc-blue)!important}
+[data-theme=dark] #opSymbol{color:var(--lc-sky)!important}
+.result-area{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:1rem;width:100%;min-height:60px}
+.result-frac{font-size:2rem;font-weight:800;color:var(--lc-blue);text-align:center;font-family:var(--lc-fd)}
+[data-theme=dark] .result-frac{color:var(--lc-sky)}
+.result-dec{text-align:center;color:var(--lc-muted);font-size:.95rem;font-weight:700}
+.result-bar{height:28px;border-radius:10px;margin:.6rem 0;display:flex;overflow:hidden;border:2.5px solid var(--lc-line)}
+.result-fill{background:var(--lc-blue);transition:.3s}
+.result-empty{background:var(--lc-blue-soft)}
 </style></head>
-<body>
-<h1>🍕 Fraction Visualizer</h1>
-<p class="sub">See fractions visually. Click the wall or enter your own.</p>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-blue)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>🍕 Fraction Visualizer</h1>
+<p class="sub">See fractions visually. Click the wall or enter your own.</p></header>
+<template id="lc-howto"><ol><li>Click a piece of the fraction wall to show that fraction. Pieces in the same column are equivalent.</li><li>Or type your own numerator (top) and denominator (bottom).</li><li>Choose Add, Subtract, Multiply or Divide to work with two fractions.</li><li>The result shows as a fraction, a decimal, a percentage and a bar.</li></ol></template>
 
 <div class="wall" id="wall"></div>
 
@@ -56,8 +68,9 @@ h1{font-size:1.3em;margin-bottom:4px;color:#0D7377}
   <div class="result-dec" id="percent"></div>
 </div>
 
+</main>
 <script>
-const wallColors = ['#2A9D8F','#0D7377','#E9C46A','#C8372D','#6A5ACD','#E67E22','#2196F3','#8BC34A','#FF5722','#795548','#607D8B','#9C27B0'];
+const wallColors = ['#2A9D8F','#2C6E91','#E9C46A','#C8372D','#6A5ACD','#E67E22','#2196F3','#8BC34A','#FF5722','#795548','#607D8B','#9C27B0'];
 let op = 'show';
 
 // Build fraction wall

@@ -56,6 +56,7 @@
   "name": "Particle Simulator",
   "url": "/learn/particle-simulator.html"
  },
+ "explorer": "s-particle-heater",
  "diagram": {
   "src": "/img/courses/science-6-u2-l3-heating-curve.svg",
   "alt": "A heating curve for water: temperature rises, then stays flat at 0 °C while ice melts and at 100 °C while water boils, because the energy is changing the state."

@@ -40,6 +40,7 @@
   ],
   "a": "2, 4, 7, 11, 14"
  },
+ "explorer": "m-box-plot",
  "prev": {
   "title": "Median, range and IQR",
   "url": "/courses/math-6/u8-statistics/l05-median-range-and-iqr/"

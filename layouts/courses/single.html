@@ -36,6 +36,7 @@
           {{ range $i, $n := after 1 $notes }}<li class="rd-idea"><span class="rd-n" aria-hidden="true">{{ add $i 1 }}</span><div class="rd-kwscope">{{ $n | safeHTML }}</div></li>{{ end }}
         </ol>
         {{ end }}
+        {{ with .Params.explorer }}<section class="mz-explorer-wrap" aria-label="Interactive explorer"><p class="rd-kicker">🕹️ Explore it</p><div class="mz-explorer" data-explorer="{{ . }}"><p class="mzx-loading">Loading the explorer…</p></div></section>{{ end }}
         {{ with .Parent }}{{ with .Params.big }}<blockquote class="rd-big"><span class="rd-big-lab">The big idea</span><p class="rd-kwscope">{{ . }}</p></blockquote>{{ end }}{{ end }}
         {{ with .Params.mis }}<aside class="cx-callout cl-warn rd-warn" aria-label="Watch out"><span class="rd-warn-ico" aria-hidden="true">!</span><div><b class="rd-warn-t">Watch out</b><p class="rd-kwscope">{{ . | safeHTML }}</p></div></aside>{{ end }}
       </article>
@@ -112,6 +113,7 @@
 <script src="/js/reading.js?v=1" defer></script>
 <script src="/js/mathgen.js?v=2" defer></script>
 <script src="/js/printsheet.js?v=1" defer></script>
+{{ with .Params.explorer }}<link rel="stylesheet" href="/css/explorers.css?v=1"><script src="/js/explorers/loader.js?v=1" defer></script>{{ end }}
 <link rel="stylesheet" href="/css/motivation.css?v=1">
 <script src="/js/sticker-toast.js?v=1" defer></script>
 <link rel="stylesheet" href="/css/mascot.css?v=1">

@@ -177,7 +177,11 @@ def build_all():
             think="".join(f"<li>{html.escape(s)}</li>" for s in L["think"]), note=html.escape(L.get("note", "")),
             cols=repr(L["cols"]).replace("'", '"'), gx=L["gx"], gy=L["gy"], shared=SHARED_JS, js=L["js"])
         path = f"{SITE}/static/learn/{L['file']}"
-        open(path, "w", encoding="utf-8").write(page)
+        import os, sys
+        if os.path.exists(path) and "lab-chrome" in open(path, encoding="utf-8").read() and "--force" not in sys.argv:
+            print("skip (hand-polished; use --force to overwrite)", L["file"])
+        else:
+            open(path, "w", encoding="utf-8").write(page)
         out.append((L["unit"], "/learn/" + L["file"], L["emoji"], L["title"], L["question"]))
         print("lab", L["file"])
     return out

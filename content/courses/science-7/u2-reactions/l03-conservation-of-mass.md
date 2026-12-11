@@ -42,6 +42,7 @@
   "name": "Equation Balance lab",
   "url": "/learn/equation-balance.html"
  },
+ "explorer": "s-mass-balance",
  "diagram": {
   "src": "/img/courses/science-7-u2-l3-conservation-of-mass.svg",
   "alt": "In a closed flask the mass before and after a reaction is the same (150.0 g) because atoms are only rearranged. In an open container gas escapes, so the mass seems to drop."

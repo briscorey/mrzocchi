@@ -42,6 +42,7 @@
   ],
   "a": "The population becomes faster on average."
  },
+ "explorer": "s-moth-selection",
  "diagram": {
   "src": "/img/courses/science-8-u7-l3-natural-selection.svg",
   "alt": "Natural selection in beetles: individuals vary in colour; birds spot and eat more green beetles on brown soil; brown beetles survive and reproduce, passing on their colour; over many generations most beetles are brown."

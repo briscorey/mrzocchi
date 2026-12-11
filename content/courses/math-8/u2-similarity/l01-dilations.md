@@ -38,6 +38,7 @@
   ],
   "a": "(−1, 3)"
  },
+ "explorer": "m8-dilation",
  "prev": {
   "title": "Angles in triangles",
   "url": "/courses/math-8/u1-transformations/l06-angles-in-triangles/"

@@ -45,6 +45,7 @@
   "name": "Forces Lab",
   "url": "/learn/forces-lab.html"
  },
+ "explorer": "s-fma-cart",
  "diagram": {
   "src": "/img/courses/science-8-u1-l3-force-mass-acceleration.svg",
   "alt": "Newton's second law, F = m × a: the same 100 N push gives an empty 10 kg trolley an acceleration of 10 m/s², but a full 50 kg trolley only 2 m/s²."

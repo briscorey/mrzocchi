@@ -46,6 +46,7 @@
   ],
   "a": "2/4 = ½"
  },
+ "explorer": "s-punnett",
  "diagram": {
   "src": "/img/courses/science-8-u6-l4-punnett-square.svg",
   "alt": "A Punnett square for Bb × Bb: the offspring can be BB, Bb, Bb or bb, a 3 : 1 ratio of brown eyes (B, dominant) to blue eyes (bb, recessive). These are probabilities, not guarantees."

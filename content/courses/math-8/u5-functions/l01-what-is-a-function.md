@@ -41,6 +41,7 @@
   ],
   "a": "No"
  },
+ "explorer": "m8-function",
  "prev": {
   "title": "Systems in real life",
   "url": "/courses/math-8/u4-systems/l05-systems-in-real-life/"

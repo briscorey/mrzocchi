@@ -41,6 +41,7 @@
  },
  "ext": "The mean of 4 numbers is 9. Three of them are 6, 8 and 10. What is the fourth?",
  "extans": "Total must be 4 × 9 = 36, so the fourth is 36 − 24 = 12.",
+ "explorer": "m-mean-balance",
  "prev": {
   "title": "Dot plots and histograms",
   "url": "/courses/math-6/u8-statistics/l02-dot-plots-and-histograms/"

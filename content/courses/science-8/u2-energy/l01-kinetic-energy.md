@@ -43,6 +43,7 @@
   "name": "Energy Builder",
   "url": "/learn/energy-builder.html"
  },
+ "explorer": "s-kinetic-energy",
  "diagram": {
   "src": "/img/courses/science-8-u2-l1-kinetic-energy-graphs.svg",
   "alt": "KE = ½ × m × v². Kinetic energy is proportional to mass (a straight-line graph: double the mass, double the KE) but depends on speed squared (a curve: double the speed, four times the KE)."

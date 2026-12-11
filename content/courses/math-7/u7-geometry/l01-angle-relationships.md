@@ -46,6 +46,7 @@
   ],
   "a": "65°, 115°, 115°"
  },
+ "explorer": "m-angle-lines",
  "prev": {
   "title": "Inequalities",
   "url": "/courses/math-7/u6-equations/l07-inequalities/"

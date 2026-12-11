@@ -36,6 +36,7 @@
   "a": "9"
  },
  "real": "Tips, discounts and taxes are all percents of a price.",
+ "explorer": "m-percent-bar",
  "prev": {
   "title": "What is a percent?",
   "url": "/courses/math-6/u3-rates-percent/l05-what-is-a-percent/"

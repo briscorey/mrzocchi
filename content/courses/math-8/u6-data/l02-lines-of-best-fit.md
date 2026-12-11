@@ -34,6 +34,7 @@
   ],
   "a": "44"
  },
+ "explorer": "m8-scatter-fit",
  "prev": {
   "title": "Scatter plots and association",
   "url": "/courses/math-8/u6-data/l01-scatter-plots-and-association/"

@@ -53,6 +53,7 @@
   ],
   "a": "Evaporation → condensation → precipitation → runoff."
  },
+ "explorer": "s-water-cycle",
  "diagram": {
   "src": "/img/courses/science-6-u3-l1-water-cycle.svg",
   "alt": "The water cycle: the Sun powers evaporation from the sea and transpiration from plants, water vapour condenses into clouds, falls as precipitation, and gravity returns it as runoff and groundwater."

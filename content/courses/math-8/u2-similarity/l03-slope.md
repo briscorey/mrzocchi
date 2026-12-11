@@ -42,6 +42,7 @@
   ],
   "a": "m = 2"
  },
+ "explorer": "m8-slope-triangles",
  "prev": {
   "title": "Similar figures",
   "url": "/courses/math-8/u2-similarity/l02-similar-figures/"

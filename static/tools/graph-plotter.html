@@ -3,30 +3,39 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Graph Plotter — y = mx + c</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8f9fa;color:#1B2A4A;padding:16px;display:flex;flex-direction:column;align-items:center}
-h1{font-size:1.3em;margin-bottom:4px}
-.sub{color:#888;font-size:.82em;margin-bottom:12px}
-.controls{display:flex;gap:12px;margin-bottom:12px;flex-wrap:wrap;justify-content:center;align-items:center}
-.slider-group{text-align:center}
-.slider-group label{display:block;font-size:.85em;font-weight:600;color:#1B2A4A}
-.slider-group .val{font-size:1.2em;font-weight:700;color:#2A9D8F;font-family:'Courier New',monospace}
-input[type=range]{width:140px;accent-color:#2A9D8F}
-canvas{border:1px solid #ddd;border-radius:10px;background:#fff;max-width:100%}
-.eq-display{font-size:1.3em;font-weight:700;color:#1B2A4A;font-family:'Courier New',monospace;margin:8px 0;text-align:center}
-.info{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:8px}
-.info-card{background:#fff;border-radius:8px;padding:8px 14px;box-shadow:0 1px 3px rgba(0,0,0,.06);font-size:.85em;text-align:center}
-.info-card strong{color:#2A9D8F;display:block;font-size:1.1em}
-.lines{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:8px 0}
-.line-btn{padding:4px 10px;border:2px solid;border-radius:6px;font-size:.8em;cursor:pointer;background:#fff;transition:.2s}
-.line-btn:hover{transform:scale(1.05)}
-.line-btn.active{color:#fff}
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:640px}
+
+.controls{display:flex;gap:.8rem;margin-bottom:.9rem;flex-wrap:wrap;justify-content:center;align-items:stretch;width:100%}
+.slider-group{text-align:center;background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:14px;box-shadow:var(--lc-shadow-xs);color:var(--lc-text);padding:.55rem .9rem;flex:1;min-width:200px}
+.slider-group label{display:block;font-size:.9rem;font-weight:700;color:var(--lc-muted)}
+.slider-group .val{font-size:1.5rem;font-weight:800;color:var(--lc-text);font-family:var(--lc-fd)}
+input[type=range]{width:100%}
+canvas,.lc-classic canvas{border:3px solid var(--lc-line);border-radius:16px;background:#fff;max-width:100%;height:auto;box-shadow:var(--lc-shadow-sm)}
+.eq-display{font-size:1.5rem;font-weight:800;color:var(--lc-ink);font-family:var(--lc-fd);margin:.2rem 0 .9rem;text-align:center;background:var(--lc-gold);border:3px solid var(--lc-line);border-radius:999px;padding:.25rem 1.2rem;box-shadow:var(--lc-shadow-xs)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin-top:1.1rem;width:100%}
+.info-card{background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:14px;box-shadow:var(--lc-shadow-xs);color:var(--lc-text);padding:.6rem .7rem;font-size:.88rem;text-align:center;color:var(--lc-muted)}
+.info-card strong{color:var(--lc-text);display:block;font-family:var(--lc-fd);font-size:1.25rem}
+.lines{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:0 0 .9rem}
+.line-btn{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s;border-width:3px}
+.line-btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.line-btn:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .line-btn{color:var(--lc-text)}
+
+.line-btn.active{color:#fff;text-shadow:1px 1px 0 rgba(0,0,0,.35)}
+[data-theme=dark] .line-btn.active{color:#fff}
 </style>
 </head>
-<body>
-<h1>📈 Linear Graph Plotter</h1>
-<p class="sub">Adjust gradient (m) and y-intercept (c) to explore y = mx + c</p>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-sky);--lc-on-accent:var(--lc-ink)">
+<main class="lc-wrap">
+<header class="lc-hero on-light"><h1>📈 Linear Graph Plotter</h1>
+<p class="sub">Adjust gradient (m) and y-intercept (c) to explore y = mx + c</p></header>
+<template id="lc-howto"><ol><li>Move the gradient (m) slider to change how steep the line is.</li><li>Move the y-intercept (c) slider to slide the line up or down.</li><li>Press + Add Line to compare up to five lines, and click a line's button to edit it.</li><li>Read the cards under the graph for the gradient, intercepts and direction.</li></ol></template>
 
 <div class="lines" id="linebtns"></div>
 
@@ -53,6 +62,7 @@ canvas{border:1px solid #ddd;border-radius:10px;background:#fff;max-width:100%}
   <div class="info-card">Direction<strong id="dir-info">↗ Uphill</strong>Positive gradient</div>
 </div>
 
+</main>
 <script>
 const colors = ['#2A9D8F','#C8372D','#B8860B','#6A5ACD','#E67E22'];
 const names = ['Line A','Line B','Line C'];

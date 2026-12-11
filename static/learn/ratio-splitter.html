@@ -1,24 +1,32 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ratio Splitter</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a1628;color:#e8f4f2;display:flex;flex-direction:column;align-items:center;padding:16px}
-h1{font-size:1.3em;color:#f87171;margin-bottom:2px}
-.sub{color:#64748b;font-size:.82em;margin-bottom:10px}
-.container{max-width:480px;width:100%}
-.input-row{display:flex;gap:8px;align-items:center;justify-content:center;margin:8px 0;flex-wrap:wrap}
-.input-row label{font-size:.85em;color:#94a3b8}
-.input-row input{width:60px;background:#0f172a;border:1px solid #334155;color:#e2e8f0;border-radius:4px;padding:4px 6px;font-size:.95em;text-align:center}
-.colon{font-size:1.4em;font-weight:700;color:#64748b}
-canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:block;margin:8px auto}
-.result{background:#1e293b;border-radius:10px;padding:12px;text-align:center;font-size:.9em;margin-top:8px}
-.result b{color:#f87171}
-.presets{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}
-.preset{padding:4px 10px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#94a3b8;cursor:pointer;font-size:.75em}
-.preset:hover{border-color:#f87171;color:#f87171}
-</style></head><body>
-<h1>📊 Ratio Splitter</h1>
-<p class="sub">See how quantities are shared in a ratio. Adjust the numbers and watch the bar change.</p>
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:620px}
+
+.container{width:100%}
+.input-row{display:flex;gap:.5rem;align-items:center;justify-content:center;margin:0 0 .8rem;flex-wrap:wrap;background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:14px;box-shadow:var(--lc-shadow-xs);color:var(--lc-text);padding:.6rem .8rem}
+.input-row label{font-weight:700;color:var(--lc-muted)}
+.input-row input{width:76px;text-align:center;font-size:1.05rem}
+.input-row #total{width:96px}
+.colon{font-size:1.4rem;font-weight:800;color:var(--lc-text)}
+canvas{display:block;margin:.9rem auto 0}
+.result{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.85rem 1rem;text-align:center;font-size:1rem;margin-top:1rem;line-height:1.6}
+.result b{font-family:var(--lc-fd)}
+.presets{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:.2rem 0}
+.preset{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.preset:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.preset:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .preset{color:var(--lc-text)}
+</style></head><body class="lc lc-classic" style="--lc-accent:var(--lc-peach);--lc-on-accent:var(--lc-ink)">
+<main class="lc-wrap">
+<header class="lc-hero on-light"><h1>📊 Ratio Splitter</h1>
+<p class="sub">See how quantities are shared in a ratio. Adjust the numbers and watch the bar change.</p></header>
+<template id="lc-howto"><ol><li>Type the total amount and the ratio parts (leave the third part as 0 for a two-part ratio).</li><li>The bar splits the total into equal-sized parts, then groups them for each share.</li><li>Try the examples, such as ₩90,000 shared 1:2:3.</li><li>Check: one part = total ÷ number of parts.</li></ol></template>
 <div class="container">
 <div class="input-row">
   <label>Total:</label><input type="number" id="total" value="180" min="1" max="10000">
@@ -34,6 +42,7 @@ canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:bl
 <canvas id="c" width="460" height="180"></canvas>
 <div class="result" id="result"></div>
 </div>
+</main>
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d'),W=c.width,H=c.height;
 const ti=document.getElementById('total'),ai=document.getElementById('a'),bi=document.getElementById('b'),ci=document.getElementById('cc');
@@ -48,7 +57,7 @@ function update(){
   const onePart=total/totalParts;
   const values=parts.map(p=>Math.round(p*onePart*100)/100);
   
-  ctx.clearRect(0,0,W,H);ctx.fillStyle='#0f1f38';ctx.fillRect(0,0,W,H);
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#2B1D12';ctx.fillRect(0,0,W,H);
   
   const barY=40,barH=60,barX=30,barW=W-60;
   let x=barX;
@@ -79,13 +88,13 @@ function update(){
   });
   
   // Total bar
-  ctx.fillStyle='#334155';ctx.fillRect(barX,barY+barH+30,barW,4);
-  ctx.fillStyle='#94a3b8';ctx.font='10px sans-serif';ctx.textAlign='center';
+  ctx.fillStyle='#5E4632';ctx.fillRect(barX,barY+barH+30,barW,4);
+  ctx.fillStyle='#CDB497';ctx.font='10px sans-serif';ctx.textAlign='center';
   ctx.fillText('Total: '+total,W/2,barY+barH+50);
   
   // One part visualization
-  ctx.fillStyle='#fbbf2440';ctx.fillRect(barX,barY-25,barW/totalParts-2,18);
-  ctx.fillStyle='#fbbf24';ctx.font='bold 9px sans-serif';ctx.textAlign='left';
+  ctx.fillStyle='#FFC55E40';ctx.fillRect(barX,barY-25,barW/totalParts-2,18);
+  ctx.fillStyle='#FFC55E';ctx.font='bold 9px sans-serif';ctx.textAlign='left';
   ctx.fillText('1 part = '+Math.round(onePart*100)/100,barX+4,barY-13);
   
   // Result text

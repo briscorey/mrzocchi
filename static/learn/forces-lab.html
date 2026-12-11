@@ -1,25 +1,30 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Forces Lab</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a1628;color:#e8f4f2;display:flex;flex-direction:column;align-items:center;padding:16px}
-h1{font-size:1.3em;color:#f87171;margin-bottom:2px}
-.sub{color:#64748b;font-size:.82em;margin-bottom:10px;text-align:center}
-canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:block;margin:0 auto}
-.row{display:flex;gap:8px;margin:8px 0;align-items:center;flex-wrap:wrap;justify-content:center}
-.force-input{display:flex;align-items:center;gap:4px;background:#1e293b;padding:6px 10px;border-radius:8px}
-.force-input label{font-size:.8em;color:#94a3b8}
-.force-input input{width:60px;background:#0f172a;border:1px solid #334155;color:#e2e8f0;border-radius:4px;padding:3px 6px;font-size:.9em;text-align:center}
-.btn{padding:5px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;cursor:pointer;font-size:.8em}
-.btn:hover{border-color:#f87171;color:#f87171}
-.result{background:#1e293b;border-radius:10px;padding:10px;font-size:.9em;text-align:center;max-width:480px;width:100%;margin-top:6px}
-.result b{color:#f87171}
-.balanced{color:#22c55e;font-weight:700}.unbalanced{color:#f97316;font-weight:700}
-.preset{padding:4px 10px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#94a3b8;cursor:pointer;font-size:.75em}
-.preset:hover{border-color:#f87171;color:#f87171}
-</style></head><body>
-<h1>⚡ Forces Lab</h1>
-<p class="sub">Adjust forces on the object. See the resultant force and whether forces are balanced.</p>
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:720px}
+
+.row{display:flex;gap:.55rem;margin:.9rem 0 .2rem;align-items:center;flex-wrap:wrap;justify-content:center}
+.force-input{display:flex;align-items:center;gap:.4rem;background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:14px;box-shadow:var(--lc-shadow-xs);color:var(--lc-text);padding:.35rem .6rem;font-family:var(--lc-fd);font-weight:800}
+.force-input label{font-size:.85rem;color:var(--lc-muted);font-family:var(--lc-fb);font-weight:700}
+.force-input input{width:64px;text-align:center;font-size:1rem}
+.preset{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.preset:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.preset:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .preset{color:var(--lc-text)}
+
+.result{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.85rem 1rem;text-align:center;width:100%;margin-top:1rem;font-size:1rem}
+.result b{color:var(--lc-red)}
+.balanced{color:var(--lc-jade);font-weight:800}.unbalanced{color:var(--lc-orange);font-weight:800}
+</style></head><body class="lc lc-classic" style="--lc-accent:var(--lc-red)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>⚡ Forces Lab</h1>
+<p class="sub">Adjust forces on the object. See the resultant force and whether forces are balanced.</p></header>
+<template id="lc-howto"><ol><li>Type a force (in newtons) into each box: left, right, up and down.</li><li>Watch the arrows. A dashed white arrow shows the <b>resultant</b> (overall) force.</li><li>Try the example buttons, like 📖 Book on Table or 🚀 Rocket Launch.</li><li>Ask yourself: are the forces balanced? Will the object speed up, slow down or stay the same?</li></ol></template>
 <canvas id="c" width="480" height="260"></canvas>
 <div class="row">
   <div class="force-input"><label>⬅️ Left</label><input type="number" id="fl" value="30" min="0" max="200" step="5"> N</div>
@@ -36,6 +41,7 @@ canvas{border-radius:12px;background:#0f1f38;border:2px solid #1e3a5f;display:bl
   <button class="preset" onclick="setForces(50,50,60,60)">✈️ Constant Speed</button>
 </div>
 <div class="result" id="result"></div>
+</main>
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d'),W=c.width,H=c.height;
 const fl=document.getElementById('fl'),fr=document.getElementById('fr'),fu=document.getElementById('fu'),fd=document.getElementById('fd');
@@ -73,15 +79,15 @@ function update(){
   if(objX<60)objX=60;if(objX>W-60)objX=W-60;
   const objY=H/2;
   
-  ctx.clearRect(0,0,W,H);ctx.fillStyle='#0f1f38';ctx.fillRect(0,0,W,H);
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#2B1D12';ctx.fillRect(0,0,W,H);
   
   // Ground line
-  if(down>0||up>0){ctx.strokeStyle='#1e3a5f';ctx.lineWidth=1;ctx.setLineDash([4,4]);
+  if(down>0||up>0){ctx.strokeStyle='#5C4128';ctx.lineWidth=1;ctx.setLineDash([4,4]);
     ctx.beginPath();ctx.moveTo(0,H/2+30);ctx.lineTo(W,H/2+30);ctx.stroke();ctx.setLineDash([])}
   
   // Object (box)
   const bw=40,bh=30;
-  ctx.fillStyle=balanced?'#1e3a5f':'#2d1a0a';
+  ctx.fillStyle=balanced?'#5C4128':'#2d1a0a';
   ctx.strokeStyle=balanced?'#60a5fa':'#f97316';ctx.lineWidth=2;
   ctx.fillRect(objX-bw/2,objY-bh/2,bw,bh);ctx.strokeRect(objX-bw/2,objY-bh/2,bw,bh);
   ctx.font='16px serif';ctx.textAlign='center';ctx.textBaseline='middle';

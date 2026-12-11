@@ -42,6 +42,7 @@
   ],
   "a": "10"
  },
+ "explorer": "m8-pythagoras",
  "prev": {
   "title": "Repeating decimals as fractions",
   "url": "/courses/math-8/u8-pythagoras/l03-repeating-decimals-as-fractions/"

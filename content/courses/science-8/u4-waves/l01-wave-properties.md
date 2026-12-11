@@ -46,6 +46,7 @@
   ],
   "a": "10 m/s"
  },
+ "explorer": "s-wave-builder",
  "diagram": {
   "src": "/img/courses/science-8-u4-l1-wave-anatomy.svg",
   "alt": "A transverse wave labelled with crest, trough, wavelength (crest to crest), amplitude (rest position to crest or trough) and rest position. Wave speed = frequency × wavelength."

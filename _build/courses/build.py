@@ -18,6 +18,11 @@ try:
     from diagrams import DIAGRAMS
 except ImportError:
     DIAGRAMS = {}
+import glob as _glob
+EXPLORERS = {}
+for _f in sorted(_glob.glob(os.path.join(HERE, 'explorers_*.py'))):
+    _sp = importlib.util.spec_from_file_location(os.path.basename(_f)[:-3], _f); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
+    EXPLORERS.update(getattr(_m, 'EXPLORERS', {}))
 
 ORDER = ['math-6', 'math-7', 'math-8', 'science-6', 'science-7', 'science-8']
 UCOLORS = ['sky', 'pink', 'mint', 'sun', 'grape', 'tangerine', 'lime', 'coral']
@@ -94,6 +99,7 @@ def build():
                 'ask': ({'q': L['ask'][0], 'a': L['ask'][1]} if L.get('ask') else None),
                 'ext': L.get('x'), 'extans': L.get('xa'), 'real': L.get('real'),
                 'lab': ({'name': L['lab'][0], 'url': L['lab'][1]} if L.get('lab') else None),
+                'explorer': EXPLORERS.get(L['id']),
                 'diagram': ({'src': DIAGRAMS[L['id']][0], 'alt': DIAGRAMS[L['id']][1]} if L['id'] in DIAGRAMS else None),
                 'prev': ({'title': prev['t'], 'url': prev['url']} if prev else None),
                 'next': ({'title': nxt['t'], 'url': nxt['url']} if nxt else None),

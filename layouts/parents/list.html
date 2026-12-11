@@ -2,13 +2,19 @@
 <div class="parents-page">
 
   {{/* ── Hero ── */}}
-  <section class="par-hero">
-    <div class="par-hero-bg"></div>
-    <div class="par-hero-content">
+  <section class="par-hero pg-hero pg-tone-sky">
+    {{ partial "hero-art.html" (dict "pagoda" true) }}
+    <div class="par-hero-content pg-hero-inner">
+      <div class="pg-hero-copy">
       <a href="/" class="par-back">← Back to Home</a>
       <div class="par-hero-badge">👋 Welcome, Parents & Guardians</div>
       <h1 class="par-hero-title">Understanding Your Child's <br><span>Maths & Science</span> Classes</h1>
       <p class="par-hero-sub">Everything you need to know about how assessment works in the IB Middle Years Programme, how to support your child at home, and how to get in touch.</p>
+      </div>
+      <div class="pg-stage">
+        <p class="pg-bubble"><span class="pg-bubble-hi">Welcome!</span> <span>Thanks for supporting your child's learning.</span></p>
+        <img class="pg-zo" src="/img/mascot/hello.svg" alt="" width="240" height="240" fetchpriority="high">
+      </div>
     </div>
   </section>
 

@@ -41,6 +41,7 @@
   "name": "Probability Lab",
   "url": "/learn/probability-lab.html"
  },
+ "explorer": "m-spinner",
  "prev": {
   "title": "Theoretical probability",
   "url": "/courses/math-7/u8-probability/l02-theoretical-probability/"

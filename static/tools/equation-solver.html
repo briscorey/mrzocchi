@@ -3,35 +3,42 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Equation Solver — Step by Step</title>
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8f9fa;color:#1B2A4A;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:20px}
-h1{font-size:1.4em;margin-bottom:4px;color:#1B2A4A}
-.sub{color:#888;font-size:.85em;margin-bottom:16px}
-.input-row{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;justify-content:center}
-input{padding:10px 14px;border:2px solid #ddd;border-radius:8px;font-size:1.1em;width:280px;text-align:center;outline:none;transition:.2s}
-input:focus{border-color:#2A9D8F}
-button{padding:10px 20px;background:#2A9D8F;color:#fff;border:none;border-radius:8px;font-size:1em;cursor:pointer;transition:.2s}
-button:hover{background:#238577}
-.examples{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
-.ex-btn{padding:5px 12px;background:#e8f4f2;border:1px solid #2A9D8F;border-radius:6px;font-size:.85em;cursor:pointer;color:#1B2A4A;transition:.2s}
-.ex-btn:hover{background:#2A9D8F;color:#fff}
-.steps{max-width:500px;width:100%}
-.step{background:#fff;border-radius:10px;padding:14px 18px;margin-bottom:8px;box-shadow:0 1px 4px rgba(0,0,0,.06);animation:fadeIn .4s ease;border-left:4px solid #2A9D8F}
-.step.action{border-left-color:#E9C46A}
-.step-num{font-size:.75em;color:#2A9D8F;font-weight:700;text-transform:uppercase;margin-bottom:4px}
-.step-eq{font-size:1.3em;font-weight:700;color:#1B2A4A;font-family:'Courier New',monospace;margin-bottom:4px}
-.step-explain{font-size:.9em;color:#666}
-.result{background:#e8f4f2;border-left-color:#2A9D8F;border-width:4px}
-.result .step-eq{color:#2A9D8F}
-.error{background:#fde8e8;border-left-color:#C8372D}
-.error .step-eq{color:#C8372D;font-size:1em;font-weight:400}
+.lc-hero h1{font-size:clamp(1.55rem,4.4vw,2.35rem)}
+.lc-wrap{--lc-max:640px}
+
+.examples{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:1rem}
+.ex-btn{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.ex-btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.ex-btn:active{transform:translate(1px,1px);box-shadow:none}
+[data-theme=dark] .ex-btn{color:var(--lc-text)}
+
+.input-row{display:flex;gap:.6rem;margin-bottom:1.1rem;flex-wrap:wrap;justify-content:center;width:100%}
+.input-row input{padding:.6rem .9rem;font-size:1.15rem;width:min(320px,100%);text-align:center;border-radius:999px;box-shadow:var(--lc-shadow-xs)}
+.input-row button{font-family:var(--lc-fd);font-weight:800;font-size:.88rem;line-height:1.2;color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s;background:var(--lc-orange);color:#fff;font-size:1rem;padding:.6rem 1.4rem}
+.input-row button:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}.input-row button:active{transform:translate(1px,1px);box-shadow:none}
+.steps{width:100%}
+.step{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);padding:.8rem 1.1rem;margin-bottom:.8rem;animation:fadeIn .4s ease;border-left:10px solid var(--lc-jade)}
+.step.action{border-left-color:var(--lc-gold)}
+.step-num{font-family:var(--lc-fd);font-size:.75rem;letter-spacing:.08em;color:var(--lc-muted);font-weight:800;text-transform:uppercase;margin-bottom:.2rem}
+.step-eq{font-size:1.4rem;font-weight:800;color:var(--lc-text);font-family:var(--lc-fd);margin-bottom:.2rem}
+.step-explain{font-size:.95rem;color:var(--lc-muted)}
+.step.result{background:var(--lc-jade-soft);border-left-color:var(--lc-jade)}
+.result .step-eq{color:var(--lc-text)}
+.step.error{background:var(--lc-red-soft);border-left-color:var(--lc-red)}
+.error .step-eq{color:var(--lc-red);font-size:1rem;font-weight:700}
 @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 </style>
 </head>
-<body>
-<h1>🧮 Equation Solver</h1>
-<p class="sub">Enter an equation and see every step</p>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-jade)">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>🧮 Equation Solver</h1>
+<p class="sub">Enter an equation and see every step</p></header>
+<template id="lc-howto"><ol><li>Type a linear equation such as 3x + 5 = 20, then press Solve (or Enter).</li><li>Or click one of the example equations.</li><li>Read each step: the yellow cards show what is done to both sides, the green card shows the answer.</li><li>Try the same equation on paper first, then check your working here.</li></ol></template>
 <div class="examples">
   <button class="ex-btn" onclick="solve('3x + 5 = 20')">3x + 5 = 20</button>
   <button class="ex-btn" onclick="solve('5x - 3 = 2x + 18')">5x - 3 = 2x + 18</button>
@@ -45,6 +52,7 @@ button:hover{background:#238577}
 </div>
 <div class="steps" id="steps"></div>
 
+</main>
 <script>
 function solve(preset) {
   const input = preset || document.getElementById('eq').value.trim();

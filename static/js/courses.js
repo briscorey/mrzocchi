@@ -116,7 +116,7 @@ function initPractice(L){
   function draw(){stats.innerHTML='<span class="st st-a">🔥 '+tr('Streak')+' <b>'+streak+'</b></span><span class="st st-b">✅ <b>'+correct+'</b> / '+total+'</span>'}
   var lastQ='';
   function next(){var it=makeItem(L,tier),g=0;while(it&&it.q===lastQ&&g++<8)it=makeItem(L,tier);if(it)lastQ=it.q;if(!it){box.innerHTML='<p>'+tr('Practice coming soon.')+'</p>';return}
-    renderItem(box,it,function(ok){total++;if(ok){correct++;streak++}else streak=0;draw();
+    renderItem(box,it,function(ok){total++;if(ok){correct++;streak++}else streak=0;draw();try{document.dispatchEvent(new CustomEvent('mz:answer',{detail:{id:L.id,ok:ok,streak:streak,where:'practice'}}))}catch(e){}
       var p=MZP.get(L.id)||{};MZP.set(L.id,{practised:(p.practised||0)+1});
       var n=el('button','pq-btn pq-next');n.type='button';n.textContent=tr('Next question →');n.onclick=next;box.appendChild(n);n.focus({preventScroll:true})},{focus:false})}
   draw();next();
@@ -153,6 +153,7 @@ function initCheck(L){
       qb.innerHTML='<div class="ck-result s'+score+'"><div class="ck-score">'+score+'<small>/5</small></div><p>'+msg+'</p></div>';
       var again=el('button','pq-btn');again.textContent=tr('Try again');again.onclick=run;qb.appendChild(again);
       if(score>=4)burst(root);
+      try{document.dispatchEvent(new CustomEvent('mz:check',{detail:{id:L.id,score:score,mastered:mastered,firstMastery:mastered&&!p.mastered}}))}catch(e){}
       root.querySelector('.ck-best').textContent=tr('Best score:')+' '+Math.max(score,p.best||0)+'/5'+(mastered?' ⭐':'');
       markDone();
     }

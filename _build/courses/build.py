@@ -154,6 +154,15 @@ def build():
             {'name': 'Maths', 'emoji': '📐', 'std': 'Common Core State Standards', 'courses': groups['maths']},
             {'name': 'Science', 'emoji': '🔬', 'std': 'Next Generation Science Standards', 'courses': groups['science']}] if g['courses']],
     })
+    items = {}
+    for cs in ORDER:
+        C2 = load(cs)
+        if not C2: continue
+        for ui, u in enumerate(C2['units'], 1):
+            for li, L in enumerate(u['lessons'], 1):
+                items[f"{cs}/u{ui}/l{li}"] = {'gens': L.get('gens', []), 'quiz': [{'q': q[0], 'o': q[1], 'a': q[2], 'why': q[3]} for q in L.get('quiz', [])], 'vocab': [list(v) for v in L.get('v', [])]}
+    with open(os.path.join(ROOT, 'static', 'courses-items.json'), 'w') as f:
+        json.dump(items, f, ensure_ascii=False, separators=(',', ':'))
     with open(os.path.join(ROOT, 'static', 'courses-map.json'), 'w') as f:
         json.dump(cmap, f, ensure_ascii=False, separators=(',', ':'))
     for p in problems:

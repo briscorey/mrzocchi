@@ -1,6 +1,8 @@
 {{ define "main" }}
 <link rel="stylesheet" href="/css/courses.css?v=4">
 <link rel="stylesheet" href="/css/courses-print.css?v=1" data-mzp-css>
+<link rel="preload" href="/fonts/reading/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/reading.css?v=1">
 {{ $L := .Params.lesson }}
 <div class="cx-page c-{{ .Params.color }} u-{{ .Params.ucolor }} cx-lesson">
   <section class="cx-hero cx-hero-lesson">
@@ -17,27 +19,48 @@
     </div>
   </section>
 
-  <section id="learn" class="cx-card cx-learn">
-    <h2 class="cx-sec"><span class="sec-ico s1">📖</span> Learn</h2>
-    {{ with .Params.diagram }}<figure class="cx-diagram"><img src="{{ .src }}" alt="{{ .alt }}" loading="lazy" width="640"><figcaption>🖼️ {{ .alt }}</figcaption></figure>{{ end }}
-    <div class="key-ideas">
-      {{ range $i, $n := .Params.notes }}<div class="ki k{{ mod $i 5 }}"><span class="ki-num">{{ add $i 1 }}</span><div>{{ $n | safeHTML }}</div></div>{{ end }}
+  {{ $notes := .Params.notes }}{{ $words := 0 }}{{ range $notes }}{{ $words = add $words (countwords (plainify .)) }}{{ end }}
+  {{ $mins := math.Max 1 (math.Ceil (div (float $words) 110)) }}
+  <section id="learn" class="cx-card cx-learn rd-learn">
+    <header class="rd-head">
+      <h2 class="cx-sec"><span class="sec-ico s1">📖</span> Learn</h2>
+      <p class="rd-meta"><span>{{ int $mins }} min read</span>{{ with .Params.vocab }}<span>{{ len . }} key words</span>{{ end }}</p>
+    </header>
+    <div class="rd-grid">
+      <article class="rd-article">
+        {{ with $notes }}<p class="rd-lead rd-kwscope">{{ index . 0 | safeHTML }}</p>{{ end }}
+        {{ with .Params.diagram }}<figure class="rd-fig cx-diagram"><img src="{{ .src }}" alt="{{ .alt }}" loading="lazy" width="640"><figcaption><span class="rd-figlab">Figure</span> {{ .alt }}</figcaption></figure>{{ end }}
+        {{ if gt (len $notes) 1 }}
+        <p class="rd-kicker">Key ideas</p>
+        <ol class="rd-ideas">
+          {{ range $i, $n := after 1 $notes }}<li class="rd-idea"><span class="rd-n" aria-hidden="true">{{ add $i 1 }}</span><div class="rd-kwscope">{{ $n | safeHTML }}</div></li>{{ end }}
+        </ol>
+        {{ end }}
+        {{ with .Parent }}{{ with .Params.big }}<blockquote class="rd-big"><span class="rd-big-lab">The big idea</span><p class="rd-kwscope">{{ . }}</p></blockquote>{{ end }}{{ end }}
+        {{ with .Params.mis }}<aside class="cx-callout cl-warn rd-warn" aria-label="Watch out"><span class="rd-warn-ico" aria-hidden="true">!</span><div><b class="rd-warn-t">Watch out</b><p class="rd-kwscope">{{ . | safeHTML }}</p></div></aside>{{ end }}
+      </article>
+      {{ with .Params.vocab }}
+      <aside class="rd-margin" aria-labelledby="rd-kw-h">
+        <div class="rd-margin-in">
+          <div class="rd-mhead"><h3 id="rd-kw-h"><span class="rd-mkick">In the margin</span> Key words</h3><span class="rd-swipe" aria-hidden="true">Swipe →</span></div>
+          <ul class="rd-gls">
+            {{ range $i, $v := . }}<li class="rd-gl" data-ti="{{ $i }}" data-term="{{ index $v 0 }}" data-def="{{ index $v 1 }}"><div class="rd-gl-top"><dfn class="rd-gl-term">{{ index $v 0 }}</dfn><span class="rd-gl-says"></span></div><p class="rd-gl-def">{{ index $v 1 }}</p></li>{{ end }}
+          </ul>
+        </div>
+      </aside>
+      {{ end }}
     </div>
-    {{ with .Params.vocab }}
-    <h3 class="cx-sub">🔤 Key words</h3>
-    <div class="vw-grid">{{ range $i, $v := . }}<div class="vw v{{ mod $i 6 }}"><b>{{ index $v 0 }}</b><span>{{ index $v 1 }}</span></div>{{ end }}</div>
-    {{ end }}
-    {{ with .Params.mis }}<div class="cx-callout cl-warn"><b>⚠️ Watch out:</b> {{ . | safeHTML }}</div>{{ end }}
   </section>
 
   {{ with .Params.example }}
   <section id="example" class="cx-card cx-example">
     <h2 class="cx-sec"><span class="sec-ico s2">🧩</span> Worked example</h2>
     <div class="ex-card">
-      <div class="ex-q">{{ .q | safeHTML }}</div>
+      <span class="rd-ex-note rd-hand" aria-hidden="true">Try it first, then peek!</span>
+      <div class="ex-q"><span class="rd-ex-lab rd-hand">Question</span>{{ .q | safeHTML }}</div>
       <ol class="ex-steps">{{ range .steps }}<li class="ex-step">{{ . | safeHTML }}</li>{{ end }}</ol>
       <button class="pq-btn ex-next" type="button">Show next step ▸</button>
-      <div class="ex-answer">✅ {{ .a | safeHTML }}</div>
+      <div class="ex-answer"><span class="rd-hand">Answer</span> <span>{{ .a | safeHTML }}</span></div>
     </div>
   </section>
   {{ end }}
@@ -85,7 +108,8 @@
   </nav>
 </div>
 <script type="application/json" id="lesson-data">{{ $L | jsonify | safeJS }}</script>
-<script src="/js/courses.js?v=2" defer></script>
+<script src="/js/courses.js?v=3" defer></script>
+<script src="/js/reading.js?v=1" defer></script>
 <script src="/js/mathgen.js?v=2" defer></script>
 <script src="/js/printsheet.js?v=1" defer></script>
 {{ end }}

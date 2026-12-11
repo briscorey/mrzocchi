@@ -1,0 +1,165 @@
+/* ===== Course journey trail map (layouts/partials/courses/journey.html + /js/journey.js) ===== */
+.jt{
+  --jt-ink:#2A1A0D; --jt-sky-a:#BFE6F8; --jt-sky-b:#FFF3DC;
+  --jt-far:#8FCBEA; --jt-snow:#FFFFFF; --jt-mid:#FFC55E; --jt-front:#B6CF4C; --jt-meadow:#D3E487; --jt-summit:#6DB4DC;
+  --jt-pine:#19A887; --jt-pine2:#2C8C6E; --jt-round:#B6CF4C; --jt-trunk:#90610C;
+  --jt-bed:#FFF7EA; --jt-dash:#90610C; --jt-walk:#ED7100;
+  --jt-cloud:#FFFFFF; --jt-sun:#FFC55E;
+  margin:0 0 2rem;background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:1.1rem 1.1rem 1.2rem;border-top:12px solid var(--brand-gold,#FFC55E)
+}
+[data-theme=dark] .jt{
+  --jt-ink:#0E0904; --jt-sky-a:#16263A; --jt-sky-b:#2A2030;
+  --jt-far:#2E5670; --jt-snow:#DCE8F0; --jt-mid:#8A6420; --jt-front:#4D6B2A; --jt-meadow:#3B5524; --jt-summit:#24465C;
+  --jt-pine:#14866C; --jt-pine2:#0F6B57; --jt-round:#6E8A2E; --jt-trunk:#5E3F08;
+  --jt-bed:#E9D9BF; --jt-dash:#6B4A12; --jt-walk:#FF8A1F;
+  --jt-cloud:#C9C3D6; --jt-sun:#FFE6A8;
+}
+.jt-head{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-bottom:.9rem}
+.jt-ico{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--mint);border:var(--bw) solid var(--line);box-shadow:var(--shadow-sm);font-size:1.7rem;transform:rotate(-6deg);flex:none}
+.jt-head-txt{flex:1;min-width:220px}
+.jt-title{font-family:var(--font-display);font-size:1.55rem;margin:0}
+.jt-sub{margin:.1rem 0 0;color:var(--muted);font-size:.92rem}
+.jt-legend{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.jt-legend li{display:flex;align-items:center;gap:.3rem;font-weight:700;font-size:.8rem;background:var(--paper-2);border:2px solid var(--line);border-radius:99px;padding:.1rem .6rem .1rem .2rem}
+.jt-key{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--card);border:2px solid var(--line);font-size:.75rem}
+.jt-key-here{background:var(--brand-gold,#FFC55E)}
+
+/* ---- map ---- */
+.jt-map{position:relative;border:var(--bw) solid var(--line);border-radius:var(--radius-sm);background:linear-gradient(var(--jt-sky-a),var(--jt-sky-b));min-height:220px}
+.jt-svg{position:absolute;inset:0;display:block;border-radius:calc(var(--radius-sm) - 3px);overflow:hidden}
+.jt-map:not(.is-ready) .jt-svg{display:none}
+.jt-sky-a{stop-color:var(--jt-sky-a)}.jt-sky-b{stop-color:var(--jt-sky-b)}
+.jt-svg path,.jt-svg rect,.jt-svg circle{stroke:var(--jt-ink);stroke-linejoin:round;stroke-linecap:round}
+.jt-skyrect{stroke:none!important}
+.jt-far{fill:var(--jt-far);stroke-width:3}
+.jt-snow{fill:var(--jt-snow);stroke-width:2.5}
+.jt-mid{fill:var(--jt-mid);stroke-width:3}
+.jt-front{fill:var(--jt-front);stroke-width:3}
+.jt-meadow{fill:var(--jt-meadow);stroke-width:3}
+.jt-summit{fill:var(--jt-summit);stroke-width:3}
+.jt-cloud{fill:var(--jt-cloud);stroke-width:2.5}
+.jt-bird{fill:none;stroke-width:2.5}
+.jt-sun circle{fill:var(--jt-sun);stroke-width:3}
+.jt-rays path{stroke:var(--brand,#ED7100);stroke-width:4}
+.jt-moon,.jt-stars{display:none}
+.jt-moon path{fill:var(--jt-sun);stroke-width:2.5}
+.jt-stars circle{fill:#FFE6A8;stroke:none!important}
+[data-theme=dark] .jt-sun{display:none}
+[data-theme=dark] .jt-moon,[data-theme=dark] .jt-stars{display:inline}
+.jt-tree .jt-pine{fill:var(--jt-pine);stroke-width:2.5}
+.jt-tree.alt .jt-pine{fill:var(--jt-pine2)}
+.jt-round{fill:var(--jt-round);stroke-width:2.5}
+.jt-tufts path{fill:none;stroke:var(--jt-pine2)!important;stroke-width:2}
+.jt-flowers circle{stroke-width:1.6}
+[data-theme=dark] .jt-flowers circle{opacity:.7}
+.jt-trunk{fill:var(--jt-trunk);stroke-width:2}
+/* trail */
+.jt-trail path{fill:none}
+.jt-bed-edge{stroke:var(--jt-ink)!important;stroke-width:21}
+.jt-bed{stroke:var(--jt-bed)!important;stroke-width:15}
+.jt-dash{stroke:var(--jt-dash)!important;stroke-width:3.5;stroke-dasharray:2 10}
+.jt-walked-edge{stroke:var(--jt-ink)!important;stroke-width:13}
+.jt-walked{stroke:var(--jt-walk)!important;stroke-width:7}
+.jt-drawpath{fill:none;stroke:#fff!important;stroke-width:60}
+.is-v .jt-bed-edge{stroke-width:18}.is-v .jt-bed{stroke-width:12}
+/* signpost + camp */
+.jt-post{fill:var(--jt-trunk);stroke-width:2.5}
+.jt-board{fill:var(--brand-gold,#FFC55E);stroke:var(--jt-ink);stroke-width:2.5}
+.jt-sign text{font:800 12px var(--font-display);fill:#2A1A0D;letter-spacing:.04em;text-transform:uppercase}
+.jt-tent{fill:var(--coral,#E4512F);stroke-width:3}
+.jt-tent-door{fill:#2A1A0D;stroke-width:2}
+.jt-banner{fill:var(--paper-2);stroke-width:2.5;transition:fill .3s}
+.jt-camp.is-done .jt-banner{fill:var(--brand-gold,#FFC55E)}
+.jt-ground{fill:none;stroke-width:3}
+.jt-knob{fill:var(--brand-gold,#FFC55E);stroke-width:2}
+.is-h .jt-label small{display:none}
+.jt-end.lab-above .jt-end-label{top:-136px}
+
+/* ---- stops (HTML layer; positioned by JS at their centre point) ---- */
+.jt-stops{list-style:none;margin:0;padding:0}
+.jt-map:not(.is-ready) .jt-stops{display:flex;flex-wrap:wrap;gap:1rem;padding:1rem;justify-content:center}
+.jt-map:not(.is-ready) .jt-stop{position:relative;width:150px;display:flex;flex-direction:column;align-items:center}
+.jt-map:not(.is-ready) .jt-tip,.jt-map:not(.is-ready) .jt-end{display:none}
+.jt-map.is-ready .jt-stop{position:absolute;width:0;height:0;z-index:2}
+.jt-stop:hover,.jt-stop:focus-within{z-index:6!important}
+.jt-stop{--b:86px}
+.is-v .jt-stop{--b:74px}
+.jt-badge{position:relative;display:block;width:var(--b);height:var(--b);text-decoration:none;color:#2A1A0D!important;transition:transform .25s var(--ease)}
+.is-ready .jt-badge{position:absolute;left:calc(var(--b)/-2);top:calc(var(--b)/-2)}
+.jt-ring{--pct:0;position:absolute;inset:0;border-radius:50%;border:var(--bw) solid var(--jt-ink);background:conic-gradient(var(--mint) calc(var(--pct)*1%),var(--card) 0);box-shadow:4px 4px 0 var(--jt-ink)}
+.jt-disc{position:absolute;inset:9px;border-radius:50%;border:var(--bw) solid var(--jt-ink);background:var(--uc);display:grid;place-items:center;transition:filter .25s,opacity .25s;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.18) 0 6px,transparent 6px 12px)}
+.jt-emoji{font-size:calc(var(--b)*.4);line-height:1;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.18))}
+.jt-num{position:absolute;left:-6px;top:-6px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--card);color:var(--text);border:var(--bw) solid var(--jt-ink);font:800 .95rem var(--font-display);box-shadow:2px 2px 0 var(--jt-ink)}
+.jt-star,.jt-pennant{position:absolute;display:none;place-items:center;width:32px;height:32px;border-radius:50%;border:var(--bw) solid var(--jt-ink);font-size:1.05rem;line-height:1;box-shadow:2px 2px 0 var(--jt-ink)}
+.jt-star{right:-8px;top:-8px;background:var(--brand-gold,#FFC55E);transform:rotate(12deg)}
+.jt-pennant{right:-10px;bottom:-4px;background:var(--card)}
+.is-done .jt-star,.is-passed .jt-pennant{display:grid}
+.is-done .jt-ring{background:conic-gradient(var(--brand-gold,#FFC55E) 0 100%)}
+.jt-badge:hover,.jt-badge:focus-visible{transform:translateY(-5px) rotate(-3deg)}
+.jt-badge:hover .jt-ring,.jt-badge:focus-visible .jt-ring{box-shadow:6px 8px 0 var(--jt-ink)}
+.jt-badge:focus-visible{outline:none}
+.jt-badge:focus-visible .jt-ring{outline:3px dashed var(--brand);outline-offset:5px}
+/* locked-looking future units (still clickable) */
+.is-locked .jt-disc{filter:grayscale(.85) brightness(1.08);opacity:.72}
+[data-theme=dark] .is-locked .jt-disc{opacity:.9;filter:grayscale(.8) brightness(1.15)}
+.is-locked .jt-num{background:var(--paper-2);color:var(--muted)}
+.is-locked .jt-label{color:var(--muted)}
+.is-locked .jt-badge:hover .jt-disc,.is-locked .jt-badge:focus-visible .jt-disc{filter:none;opacity:1}
+/* current unit pulse */
+.is-current .jt-badge::before{content:"";position:absolute;inset:-10px;border-radius:50%;border:4px solid var(--brand);opacity:.0;animation:jt-pulse 2s ease-out infinite}
+@keyframes jt-pulse{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.28);opacity:0}}
+
+/* labels */
+.jt-label{position:absolute;display:flex;flex-direction:column;background:var(--card);color:var(--text);border:2px solid var(--jt-ink);border-radius:12px;padding:.22rem .55rem .28rem;box-shadow:2px 2px 0 var(--jt-ink);font:800 .84rem/1.15 var(--font-display);text-wrap:balance;pointer-events:none}
+.jt-label small{font:700 .66rem var(--font-body);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.jt-lc{display:none;font:700 .72rem var(--font-body);color:var(--muted);margin-top:.1rem}
+.is-ready [data-side=b] .jt-label{left:calc(var(--lw,164px)/-2);width:var(--lw,164px);top:calc(var(--b)/2 + 10px);text-align:center;align-items:center}
+.is-v [data-side=r] .jt-label{left:54px;top:-30px;width:var(--lw,180px);text-align:left}
+.is-v [data-side=l] .jt-label{right:54px;top:-30px;width:var(--lw,180px);text-align:right;align-items:flex-end}
+.is-v .jt-lc{display:block}
+.is-current .jt-label{border-color:var(--brand);box-shadow:2px 2px 0 var(--brand)}
+.jt-map:not(.is-ready) .jt-label{position:static;margin-top:.5rem;text-align:center;align-items:center}
+/* end camp label */
+.jt-end-label{left:calc(var(--lw,150px)/-2);width:var(--lw,150px);top:26px;text-align:center;align-items:center;background:var(--paper-2)}
+.jt-end.is-done .jt-end-label{background:var(--brand-gold,#FFC55E);color:#2A1A0D}
+
+/* tooltip card */
+.jt-tip{position:absolute;left:-150px;bottom:calc(var(--b)/2 + 16px);width:300px;display:grid;grid-template-columns:auto 1fr;gap:.35rem .7rem;align-items:start;background:var(--card);color:var(--text);border:var(--bw) solid var(--jt-ink);border-radius:var(--radius-sm);box-shadow:5px 5px 0 var(--jt-ink);padding:.7rem .75rem .75rem;opacity:0;visibility:hidden;transform:translateY(8px) scale(.96);transition:opacity .18s,transform .22s var(--ease),visibility 0s .2s;z-index:10}
+.tip-below .jt-tip{bottom:auto;top:calc(var(--b)/2 + 16px);transform:translateY(-8px) scale(.96)}
+.tip-l .jt-tip{left:-50px}.tip-r .jt-tip{left:-250px}
+.jt-stop:hover .jt-tip,.jt-stop:focus-within .jt-tip{opacity:1;visibility:visible;transform:none;transition:opacity .18s,transform .22s var(--ease),visibility 0s}
+.jt-stop.tip-off .jt-tip{opacity:0;visibility:hidden}
+.is-v .jt-tip{display:none}
+.jt-thumb{width:64px;height:48px;border-radius:10px;border:2px solid var(--jt-ink);object-fit:cover;background:var(--us,var(--paper-2))}
+.jt-thumb-emoji{display:grid;place-items:center;font-size:1.7rem;background:var(--uc)}
+.jt-tip-body{display:flex;flex-direction:column;gap:.2rem;min-width:0}
+.jt-tip-title{font:800 .98rem/1.15 var(--font-display)}
+.jt-tip-big{font-size:.82rem;line-height:1.35;color:var(--muted)}
+.jt-tip-count{font-weight:700;font-size:.8rem;white-space:nowrap}
+.jt-go{grid-column:1/-1;justify-self:end;text-decoration:none;font:800 .88rem var(--font-display);background:var(--uc);color:#2A1A0D!important;border:2px solid var(--jt-ink);border-radius:99px;padding:.2rem .8rem;box-shadow:2px 2px 0 var(--jt-ink);transition:transform .2s var(--ease)}
+.jt-go:hover{transform:translate(-1px,-2px)}
+
+/* "you are here" hiker */
+.jt-here{position:absolute;z-index:4;display:flex;align-items:center;gap:.2rem;transform:translate(-50%,calc(-100% - 50px));background:var(--brand-gold,#FFC55E);color:#2A1A0D;border:var(--bw) solid var(--jt-ink);border-radius:99px;padding:.1rem .7rem .1rem .3rem;box-shadow:3px 3px 0 var(--jt-ink);font:800 .82rem var(--font-display);white-space:nowrap;pointer-events:none;animation:jt-bob 2.4s ease-in-out infinite}
+.jt-here::after{content:"";position:absolute;left:50%;bottom:-11px;margin-left:-8px;border:8px solid transparent;border-top-color:var(--jt-ink);border-bottom:0}
+.jt-here[hidden]{display:none}
+.is-v .jt-here{transform:translate(-50%,calc(-100% - 44px))}
+.jt-here.at-camp{transform:translate(-50%,-100%)}
+.jt-hiker{flex:none;margin:-8px 0 -4px}
+@keyframes jt-bob{0%,100%{margin-top:0}50%{margin-top:-4px}}
+
+/* intro: trail draws itself, stops pop in */
+.jt-drawpath{stroke-dasharray:1;stroke-dashoffset:0}
+.is-intro .jt-drawpath{animation:jt-draw 1.8s cubic-bezier(.45,.05,.3,1) both}
+@keyframes jt-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.is-intro .jt-stop .jt-badge,.is-intro .jt-stop .jt-label{animation:jt-pop .5s var(--ease) both;animation-delay:calc(.25s + var(--i,0)*.17s)}
+.is-intro .jt-end .jt-label{animation:jt-pop .5s var(--ease) both;animation-delay:1.7s}
+.is-intro .jt-here{animation:jt-pop .5s var(--ease) 1.9s both,jt-bob 2.4s ease-in-out 2.4s infinite}
+@keyframes jt-pop{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+
+@media (max-width:640px){.jt{padding:.8rem .7rem 1rem}.jt-legend{width:100%}.jt-title{font-size:1.35rem}}
+@media (prefers-reduced-motion:reduce){
+  .jt *{animation:none!important;transition:none!important}
+  .is-current .jt-badge::before{opacity:.6;transform:scale(1.08)}
+}
+@media print{.jt{display:none}}

@@ -55,6 +55,7 @@
     <p class="cx-std-line">Aligned to <b>{{ .Params.stdset }}</b></p>
   </section>
   <section id="next" class="nx-box" data-nx-course="{{ path.Base .RelPermalink }}" aria-live="polite"><div class="nx-head"><span class="nx-ico">🧭</span><div><h2 class="nx-title">What should I do next?</h2><p class="nx-sub">Your plan, based on your progress on this device.</p></div></div><div class="nx-list"><p class="cx-muted">Loading…</p></div></section>
+  <link rel="stylesheet" href="/css/journey.css?v=1">{{ partial "courses/journey.html" . }}<script src="/js/journey.js?v=1" defer></script>
   <div class="cx-unit-grid">
     {{ range .Params.units }}
     <article class="cx-unit-card u-{{ .color }}">
@@ -83,7 +84,9 @@
 
 {{ else if eq $k "unit" }}
 <div class="cx-page c-{{ .Params.color }} u-{{ .Params.ucolor }}">
-  <section class="cx-hero cx-hero-unit">
+  {{ $scene := printf "img/scenes/%s.svg" (replace .Params.rid "/" "-") }}{{ $hasScene := fileExists (printf "static/%s" $scene) }}
+  <section class="cx-hero cx-hero-unit{{ if $hasScene }} has-scene{{ end }}">
+    {{ if $hasScene }}<img class="cx-scene" src="/{{ $scene }}" alt="" aria-hidden="true" width="480" height="300">{{ end }}
     <div class="cx-blobs" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
     <a class="cx-back" href="{{ .Params.courseurl }}">← {{ .Params.coursetitle }}</a>
     <div class="cx-hero-row">
@@ -131,7 +134,7 @@
   </nav>
 </div>
 {{ end }}
-<script src="/js/courses.js?v=2" defer></script>
+<script src="/js/courses.js?v=3" defer></script>
 {{ if or (eq $k "hub") (eq $k "course") }}<script src="/js/nextstep.js?v=1" defer></script>{{ end }}
 {{ if eq $k "unit" }}<script src="/js/mathgen.js?v=2" defer></script>{{ end }}
 {{ if or (eq $k "unit") (eq $k "course") }}<script src="/js/unitreview.js?v=1" defer></script>{{ end }}

@@ -43,7 +43,7 @@ var out=H(el,'p','k-eq'),how=H(el,'p','');how.style.cssText='text-align:center;m
 var tk=task(el,'');
 note(el,T('10% is the whole ÷ 10, so every 10% step adds the same amount. To find any percent, build it from 10% and 1% pieces, or multiply by the decimal.'));
 var R=[[80,35],[60,15],[250,40],[120,75],[40,85],[200,65],[150,30]];
-function next(){var r=R[(round*3+Math.floor(Math.random()*3))%R.length];goal={W:r[0],p:r[1],v:r[0]*r[1]/100};W=goal.W;sl.set(W);p=0;tk.set(T('Round')+' '+(round+1)+'/3: '+T('the whole is')+' <b>'+goal.W+'</b>. '+T('Drag until the bottom shows')+' <b>'+fmt(goal.v)+'</b>. '+T('What percent is that?'));draw()}
+function next(){var r=R[(round*3+Math.floor(Math.random()*3))%R.length];goal={W:r[0],p:r[1],v:r[0]*r[1]/100};W=goal.W;sl.set(W);p=0;tk.set(T('Round '+(round+1)+'/3:')+' '+T('the whole is')+' <b>'+goal.W+'</b>. '+T('Drag until the bottom shows')+' <b>'+fmt(goal.v)+'</b>. '+T('What percent is that?'));draw()}
 function draw(){ticks.innerHTML='';ten.innerHTML='';
 for(var k=0;k<=10;k++){var x=x0+k*L/10;S(ticks,'line',{x1:x,y1:58,x2:x,y2:118,stroke:'#B9A78F','stroke-width':1.5});
 if(Math.abs(k*10-p)>5&&(k%2===0||(svg.ks||1)<1.25)){tx(ticks,x,48,k*10+'%',{'text-anchor':'middle','font-size':11.5});tx(ticks,x,136,fmt(W*k/10),{'text-anchor':'middle','font-size':11.5})}

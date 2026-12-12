@@ -34,6 +34,9 @@
 .trophic p[style]{color:var(--lc-muted)!important;font-size:.9rem!important}
 .trophic-level{display:flex;align-items:center;gap:.6rem;margin:.35rem 0}
 .trophic-bar{height:30px;background:var(--lc-jade);border:2px solid var(--lc-line);border-radius:8px;display:flex;align-items:center;padding:0 8px;color:#fff;font-size:.85rem;font-weight:800;transition:.3s;max-width:calc(100% - 110px);white-space:nowrap}
+.trophic-track{flex:1;min-width:0;display:flex;align-items:center;gap:.45rem}
+.trophic-track .trophic-bar{max-width:none;padding:0;flex:none}
+.trophic-val{font-size:.85rem;font-weight:800;white-space:nowrap;color:var(--lc-text)}
 .trophic-label{width:100px;flex:none;font-size:.88rem;text-align:right;font-weight:700}
 </style></head>
 <body class="lc lc-classic" style="--lc-accent:var(--lc-bronze)">
@@ -105,8 +108,9 @@ function calcTrophic(){
   let html='',energy=p;
   const maxW=300;
   for(let i=0;i<5;i++){
-    const w=Math.max((energy/p)*maxW,30);
-    html+=`<div class="trophic-level"><span class="trophic-label">${levels[i]}</span><div class="trophic-bar" style="width:${w}px;opacity:${1-i*0.15}">${energy.toLocaleString()} kJ</div></div>`;
+    const f=p>0?energy/p:0;
+    /* the bar shrinks 10× each level; the value sits beside it so it is always readable */
+    html+=`<div class="trophic-level"><span class="trophic-label">${levels[i]}</span><div class="trophic-track"><div class="trophic-bar" style="width:max(10px,calc((100% - 7.5rem) * ${f}));opacity:${1-i*0.15}"></div><b class="trophic-val">${energy.toLocaleString()} kJ</b></div></div>`;
     energy*=0.1;
   }
   html+=`<p style="font-size:.82em;color:#888;margin-top:6px">Only 10% passes to each level. ${(p*0.9).toLocaleString()} kJ lost as heat at the first step alone!</p>`;

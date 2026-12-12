@@ -23,8 +23,8 @@ fin.innerHTML='';S(fin,'line',{x1:eC,y1:gy-d*s-14,x2:eC,y2:gy+4,stroke:INK,'stro
 tr.setAttribute('x1',x0);tr.setAttribute('x2',x0+t*Cc*s);tr.style.display=t>0?'':'none';
 cir.setAttribute('r',r);dia.setAttribute('x1',-r);dia.setAttribute('x2',r);dia.setAttribute('y1',0);dia.setAttribute('y2',0);dot.setAttribute('cx',0);dot.setAttribute('cy',r);
 wh.setAttribute('transform','translate('+cx+','+cy+') rotate('+(t*360)+')');
-out.innerHTML='C = π × <span class="b">'+fmt(d)+'</span> ≈ 3.14 × '+fmt(d)+' ≈ <span class="o">'+fmt(Cc)+'</span> '+T('units');
-o2.textContent=T('Rolled so far')+': '+fmt(t*Cc)+' '+T('units')+' = '+fmt(t*PI,2)+' '+T('diameters');
+out.innerHTML='C = π × <span class="b">'+fmt(d)+'</span> ≈ 3.14 × '+fmt(d)+' ≈ <span class="o">'+T(fmt(Cc)+' units')+'</span>';
+o2.textContent=T('Rolled so far')+': '+T(fmt(t*Cc)+' units')+' = '+T(fmt(t*PI,2)+' diameters');
 go.textContent=t<1?T('Roll')+' ▶':'◀ '+T('Roll back');
 if(d===3&&t===1)tk.win(T('d = 3: one turn rolls 3 × 3.14 ≈ 9.42 units. Diameter = circumference ÷ π.'))}
 draw()};

@@ -46,6 +46,6 @@ tx(g,x1+ow/2,bot-oh-10,T('original'),{'text-anchor':'middle','font-size':13});tx
 svg.setAttribute('viewBox','0 0 480 '+(bot+34));
 var A=w*h,B=k*w*k*h;
 tb.innerHTML='<table class="sa-tb"><tr><th></th><th>'+T('Original')+'</th><th>'+T('Copy')+'</th><th>'+T('Change')+'</th></tr><tr><th>'+T('Lengths')+'</th><td>'+w+' × '+h+'</td><td>'+fmt(k*w)+' × '+fmt(k*h)+'</td><td class="k">× '+fmt(k)+'</td></tr><tr><th>'+T('Area')+'</th><td>'+A+'</td><td>'+fmt(B)+'</td><td class="k">× '+fmt(k*k)+' = '+fmt(k)+'²</td></tr></table>';
-var goal=G[gi];if(!tk.ok)tk.set(T('Round')+' '+(gi+1)+'/3: '+T('make a copy whose area is')+' <b>× '+fmt(goal)+'</b> '+T('the original area')+'.');
+var goal=G[gi];if(!tk.ok)tk.set(T('Round '+(gi+1)+'/3:')+' '+T('make a copy whose area is')+' <b>× '+fmt(goal)+'</b> '+T('the original area')+'.');
 if(Math.abs(k*k-goal)<1e-9){gi++;if(gi>=3)tk.win(T('Area × 9, × ¼ and × 6.25 need k = 3, ½ and 2.5. Area changes by k².'));else{var gg=goal;tk.set('✔ k = '+fmt(k)+' '+T('gives area')+' × '+fmt(gg)+'!');setTimeout(draw,1300)}}}
 draw()};

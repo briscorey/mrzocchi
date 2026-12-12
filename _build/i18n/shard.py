@@ -88,7 +88,8 @@ def main():
         for pth, c in pages.items():
             ks = c & keys; hit[pth] = ks
             for k in ks: count[k] = count.get(k, 0) + 1
-        core = {k for k in keys if count.get(k, 0) >= COMMON}
+        # common keys, plus every number template ("{0} units"): scripts build those at run time, often before the full dictionary arrives
+        core = {k for k in keys if count.get(k, 0) >= COMMON or '{0}' in k}
         outdir = os.path.join(ROOT, 'static/i18n/p', L)
         shutil.rmtree(outdir, ignore_errors=True); os.makedirs(outdir)
         os.makedirs(os.path.join(ROOT, 'static/i18n/core'), exist_ok=True)

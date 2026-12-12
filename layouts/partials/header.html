@@ -8,6 +8,17 @@
   </a>
   <nav class="header-nav" aria-label="Main">
     <a href="/courses/" class="header-nav-link nav-c3">📚 Courses</a>
+    <details class="nav-ml">
+      <summary class="header-nav-link nav-c2">🎒 My learning</summary>
+      <div class="nav-ml-menu">
+        <a href="/daily/"><span>☀️</span><b>Daily 5</b><small>Five questions a day</small></a>
+        <a href="/mix/"><span>🔀</span><b>Mix it up</b><small>Mixed practice</small></a>
+        <a href="/plan/"><span>🗓️</span><b>Revision planner</b><small>A plan to your exam</small></a>
+        <a href="/stickers/"><span>🌟</span><b>Sticker book</b><small>Your collection</small></a>
+        <a href="/me/"><span>💪</span><b>My strengths</b><small>Progress and next steps</small></a>
+        <a href="/offline/"><span>📥</span><b>Saved offline</b><small>Pages on this device</small></a>
+      </div>
+    </details>
     <a href="/explain/" class="header-nav-link nav-c1" data-i18n="nav.explain">💡 Explain</a>
     <a href="/practice/" class="header-nav-link nav-c2">🎯 Practice</a>
     <a href="/revise/" class="header-nav-link nav-c3" data-i18n="nav.revise">How to Revise</a>
@@ -16,3 +27,7 @@
   </nav>
 </header>
 <div class="rainbow-stripe" aria-hidden="true"></div>
+<script>!function(){var d=document.querySelector(".nav-ml");if(!d)return;var m=d.querySelector(".nav-ml-menu"),sm=d.querySelector("summary");
+function place(){if(!d.open)return;var r=sm.getBoundingClientRect(),w=Math.min(300,innerWidth-16);m.style.width=w+"px";m.style.top=(r.bottom+8)+"px";m.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+"px"}
+d.addEventListener("toggle",place);addEventListener("resize",place);addEventListener("scroll",function(){d.open&&(d.open=!1)},{passive:!0});
+document.addEventListener("click",function(e){d.open&&!d.contains(e.target)&&(d.open=!1)});document.addEventListener("keydown",function(e){"Escape"===e.key&&d.open&&(d.open=!1,sm.focus())})}();</script>

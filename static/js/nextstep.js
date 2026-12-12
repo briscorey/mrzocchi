@@ -11,10 +11,16 @@ function ago(t){var d=Math.floor((Date.now()-t)/DAY);return d<=0?tr('today'):d==
 function started(p){return p&&!p.mastered&&(p.practised||p.best!=null)}
 function activity(c,pr){var t=0;c.units.forEach(function(u){u.lessons.forEach(function(l){var p=pr[l.id];if(p)t=Math.max(t,p.last||0,p.visited||0)});var r=pr[u.rid+'/review'];if(r)t=Math.max(t,r.when||0)});return t}
 
+/* a spaced retake is due 3 and 6 weeks after first passing a unit test (same rule as unitreview.js) */
+function rt(r){if(!r)return 0;var at=r.passedAt||(r.best!=null&&r.best/(r.total||10)*100>=REVIEW_PASS?r.when:null);if(!at)return 0;var h=r.hist||[],w=0;[[1,21],[2,42]].some(function(x){var due=at+x[1]*DAY;if(!h.some(function(e){return e.when>=due})){w=Date.now()>=due?x[0]:0;return true}});return w}
 function plan(c,pr){
   var flat=[];c.units.forEach(function(u){u.lessons.forEach(function(l){flat.push({l:l,u:u,p:pr[l.id]||null})})});
   var out=[],used={};
   function add(o){if(o&&!used[o.url]&&out.length<3){used[o.url]=1;out.push(o)}}
+  // 0. a revision plan with tasks for today comes first
+  try{var PL=JSON.parse(localStorage.getItem('mz-plan'));if(PL&&PL.tasks){var dd=new Date(),td=dd.getFullYear()+'-'+('0'+(dd.getMonth()+1)).slice(-2)+'-'+('0'+dd.getDate()).slice(-2);
+    var left=PL.tasks.filter(function(t){return t.d===td&&!(PL.done||{})[t.k]}).length;
+    if(left)add({ico:'🗓️',col:'coral',title:tr("Today's revision plan"),what:left+' '+tr(left===1?'task left today':'tasks left today'),why:tr('Your plan to your exam on')+' '+new Date(PL.exam+'T12:00:00').toLocaleDateString(undefined,{day:'numeric',month:'short'})+'.',url:'/plan/',cta:tr('Open my plan →')})}}catch(e){}
   // 1. finish what you started
   flat.filter(function(x){return started(x.p)}).sort(function(a,b){return (b.p.last||b.p.visited||0)-(a.p.last||a.p.visited||0)}).slice(0,1).forEach(function(x){
     add({ico:'🔁',col:'sun',title:tr('Finish what you started'),what:tr('Lesson')+' '+x.l.num+': '+x.l.title,
@@ -29,7 +35,8 @@ function plan(c,pr){
   c.units.forEach(function(u){var all=u.lessons.every(function(l){var p=pr[l.id];return p&&p.mastered});if(!all)return;var r=pr[u.rid+'/review'];
     if(!r)add({ico:'🏁',col:'grape',title:tr('Take the unit review test'),what:tr('Unit')+' '+u.num+': '+u.title,why:tr('You have mastered every lesson in this unit. Prove it!'),url:u.url+'#unit-review',cta:tr('Start the test →')});
     else if((r.pct||0)<REVIEW_PASS)add({ico:'🏁',col:'grape',title:tr('Retake the unit review test'),what:tr('Unit')+' '+u.num+': '+u.title,why:tr('Best score:')+' '+r.best+'/'+r.total+' — '+tr('aim for 70% or more.'),url:u.url+'#unit-review',cta:tr('Try again →')});
-    else if(Date.now()-(r.when||0)>3*REFRESH_DAYS*DAY)add({ico:'🧠',col:'sky',title:tr('Refresh a whole unit'),what:tr('Unit')+' '+u.num+': '+u.title,why:tr('Last review test')+' '+ago(r.when)+'. '+tr('A new test keeps it fresh.'),url:u.url+'#unit-review',cta:tr('Refresh →')})});
+    else if(rt(r))add({ico:'🔁',col:'grape',title:tr(rt(r)===1?'3-week retake due':'6-week retake due'),what:tr('Unit')+' '+u.num+': '+u.title,why:tr('Spaced retakes move a whole unit into long-term memory.'),url:u.url+'#unit-review',cta:tr('Retake →')});
+    else if(Date.now()-(r.when||0)>9*REFRESH_DAYS*DAY)add({ico:'🧠',col:'sky',title:tr('Refresh a whole unit'),what:tr('Unit')+' '+u.num+': '+u.title,why:tr('Last review test')+' '+ago(r.when)+'. '+tr('A new test keeps it fresh.'),url:u.url+'#unit-review',cta:tr('Refresh →')})});
   // 4. spaced refresh of mastered lessons
   flat.filter(function(x){return x.p&&x.p.mastered&&x.p.last&&Date.now()-x.p.last>REFRESH_DAYS*DAY}).sort(function(a,b){return a.p.last-b.p.last}).slice(0,1).forEach(function(x){
     add({ico:'🧠',col:'sky',title:tr('Quick refresh'),what:tr('Lesson')+' '+x.l.num+': '+x.l.title,why:tr('You mastered this')+' '+ago(x.p.last)+'. '+tr('One quick check keeps it in your memory.'),url:x.l.url+'#check',cta:tr('Refresh →')})});

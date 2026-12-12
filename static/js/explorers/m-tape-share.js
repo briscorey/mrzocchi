@@ -43,7 +43,7 @@ tx(g,x0+i*uw+uw/2,R[3]+26,money(part).replace('≈ ',''),{'text-anchor':'middle'
 var e=x0+R[1]*uw;tx(g,e+10,R[3]+27,'= '+money(R[1]*part),{'font-size':17})});
 if(a!==b){var lo=Math.min(a,b),hi=Math.max(a,b),yy=(a<b?124:42)+20,xs=x0+lo*uw,xe=x0+hi*uw;
 S(g,'rect',{x:xs+2,y:yy-18,width:xe-xs-4,height:36,fill:'none',stroke:C.red,'stroke-width':2.5,'stroke-dasharray':'6 4',rx:6});
-tx(g,(xs+xe)/2,106,(hi-lo)+' '+T('more')+' = '+money((hi-lo)*part),{'text-anchor':'middle','font-size':13,fill:'#B33A1E'})}
+tx(g,(xs+xe)/2,106,T((hi-lo)+' more')+' = '+money((hi-lo)*part),{'text-anchor':'middle','font-size':13,fill:'#B33A1E'})}
 tx(g,240,22,T('Total')+': '+n+' '+T('parts')+' = $'+tot,{'text-anchor':'middle','font-size':15});
 steps.innerHTML='<span>'+T('Total parts')+': '+a+' + '+b+' = '+n+'</span><span>'+T('One part')+': $'+tot+' ÷ '+n+' = '+money(part)+'</span><span style="color:#C25E00">Ava: '+a+' × '+money(part).replace('≈ ','')+' = '+money(a*part)+'</span><span style="color:#2C6E91">Leo: '+b+' × '+money(part).replace('≈ ','')+' = '+money(b*part)+'</span>';
 if(a===2&&b===5&&tot===35)tk.win(T('Total $35: 3 extra boxes are worth $15, so one box is $5 and 7 boxes make $35.'))}

@@ -1,7 +1,7 @@
 {{ define "main" }}
 <link rel="stylesheet" href="/css/courses.css?v=4">
 {{ $k := .Params.ckind }}
-{{ if or (eq $k "unit") (eq $k "course") }}<link rel="stylesheet" href="/css/courses-review.css?v=1">{{ end }}
+{{ if or (eq $k "unit") (eq $k "course") }}<link rel="stylesheet" href="/css/courses-review.css?v=1"><link rel="stylesheet" href="/css/retrieval.css?v=1">{{ end }}
 
 {{ if eq $k "hub" }}
 <div class="cx-page">
@@ -118,6 +118,14 @@
   </div>
   {{ with .Params.review }}
   {{ $nl := len . }}{{ $nq := cond (gt $nl 6) 12 10 }}
+  <section id="brain-dump" class="cx-card bd-card" aria-labelledby="bd-h">
+    <div class="bd-head">
+      <span class="bd-ico" aria-hidden="true">🧠</span>
+      <div class="bd-ht"><h2 id="bd-h" class="cx-sec">Brain dump</h2><p class="rv-sub">Three minutes. Write down everything you remember about this unit, then see which key words you recalled.</p></div>
+      <div class="bd-hist" aria-label="Past brain dumps"></div>
+    </div>
+    <div class="bd-stage" aria-live="polite"><button type="button" class="pq-btn pq-big bd-go">Start the 3-minute brain dump ⏱️</button></div>
+  </section>
   <section id="unit-review" class="cx-card rv-card">
     <div class="rv-head">
       <span class="sec-ico rv-ico">🏁</span>
@@ -146,8 +154,9 @@
 </div>
 {{ end }}
 <script src="/js/courses.js?v=3" defer></script>
-{{ if or (eq $k "hub") (eq $k "course") }}<script src="/js/nextstep.js?v=1" defer></script><link rel="stylesheet" href="/css/mascot.css?v=1"><script src="/js/mascot.js?v=1" defer></script>{{ end }}
+{{ if or (eq $k "hub") (eq $k "course") }}<script src="/js/nextstep.js?v=2" defer></script><link rel="stylesheet" href="/css/mascot.css?v=1"><script src="/js/mascot.js?v=1" defer></script>{{ end }}
 {{ if eq $k "unit" }}<script src="/js/mathgen.js?v=2" defer></script>{{ end }}
-{{ if or (eq $k "unit") (eq $k "course") }}<script src="/js/unitreview.js?v=1" defer></script>{{ end }}
+{{ if or (eq $k "unit") (eq $k "course") }}<script src="/js/unitreview.js?v=2" defer></script>{{ end }}
+{{ if eq $k "unit" }}<script src="/js/retrieval.js?v=1" defer></script>{{ end }}
 {{ if eq $k "course" }}<script src="/js/mix.js?v=1" defer></script>{{ end }}
 {{ end }}

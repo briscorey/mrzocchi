@@ -50,7 +50,7 @@ lk.setAttribute('x',X(1)+16);lk.setAttribute('y',Y(k)+(k>3?22:-12));lk.setAttrib
 var right=xe>7.5;le.setAttribute('x',X(xe)+(right?-14:14));le.setAttribute('y',Y(ye)+(right?-14:20));le.setAttribute('text-anchor',right?'end':'start');le.textContent='('+fmt(xe)+', '+fmt(ye)+')';
 out.innerHTML='y = <span class="o">'+fmt(k)+'</span>x';o2.textContent=xe>0?fmt(ye)+' ÷ '+fmt(xe)+' = '+fmt(ye/xe)+' = k':T('Move the blue point away from 0');
 tg.innerHTML='';if(!tk.ok&&ri<3){var t=R[ri];S(tg,'path',{d:star(X(t[0]),Y(t[1])),fill:C.gold,stroke:INK,'stroke-width':2.5});
-tk.set(T('Round')+' '+(ri+1)+'/3: '+T('make the line pass through the star at')+' <b>('+t[0]+', '+t[1]+')</b>. '+T('What is k?'));
+tk.set(T('Round '+(ri+1)+'/3:')+' '+T('make the line pass through the star at')+' <b>('+t[0]+', '+t[1]+')</b>. '+T('What is k?'));
 if(Math.abs(k*t[0]-t[1])<1e-9){ri++;if(ri>=3)tk.win(T('k = 2.5, 3.5 and 0.75. To find k from any point, divide: k = y ÷ x.'));else{tk.set('✔ k = '+t[1]+' ÷ '+t[0]+' = '+fmt(k)+'!');setTimeout(draw,1400)}}}}
 function star(cx,cy){var p='';for(var i=0;i<10;i++){var r=i%2?6:14,a=Math.PI/5*i-Math.PI/2;p+=(i?'L':'M')+(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1)}return p+'Z'}
 draw()};

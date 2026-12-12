@@ -21,6 +21,15 @@
 
   {{ $notes := .Params.notes }}{{ $words := 0 }}{{ range $notes }}{{ $words = add $words (countwords (plainify .)) }}{{ end }}
   {{ $mins := math.Max 1 (math.Ceil (div (float $words) 110)) }}
+  <section id="warmup" class="cx-card wu-card" hidden aria-labelledby="wu-h">
+    <div class="wu-intro">
+      <span class="wu-ico" aria-hidden="true">🧪</span>
+      <div class="wu-txt"><h2 id="wu-h" class="cx-sec">Have a go first</h2><p>Three quick questions before you read. Guessing is fine: trying first, even when you are wrong, helps the lesson stick.</p></div>
+      <div class="wu-btns"><button type="button" class="pq-btn pq-big wu-go">Try 3 questions ▸</button><button type="button" class="wu-skip">Skip</button></div>
+    </div>
+    <div class="wu-stage" aria-live="polite"></div>
+  </section>
+
   <section id="learn" class="cx-card cx-learn rd-learn">
     <header class="rd-head">
       <h2 class="cx-sec"><span class="sec-ico s1">📖</span> Learn</h2>
@@ -126,6 +135,8 @@
 <link rel="stylesheet" href="/css/motivation.css?v=1">
 <link rel="stylesheet" href="/css/ladder.css?v=1">
 <script src="/js/ladder.js?v=1" defer></script>
+<link rel="stylesheet" href="/css/retrieval.css?v=1">
+<script src="/js/retrieval.js?v=1" defer></script>
 <script src="/js/sticker-toast.js?v=1" defer></script>
 <link rel="stylesheet" href="/css/mascot.css?v=1">
 <script src="/js/mascot.js?v=1" defer></script>

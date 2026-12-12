@@ -60,6 +60,17 @@ function interleave(items){
   return best;
 }
 
+/* ---------- spaced retakes: 3 and 6 weeks after first passing (70%+) ---------- */
+var PASS=70,DAY=864e5;
+function retake(r){
+  if(!r)return null;
+  var at=r.passedAt||(r.best!=null&&r.best/(r.total||10)*100>=PASS?r.when:null);if(!at)return null;
+  var hist=r.hist||[],out=null;
+  [[1,21],[2,42]].some(function(x){var due=at+x[1]*DAY,done=hist.some(function(h){return h.when>=due});
+    if(!done){out={which:x[0],due:Date.now()>=due,date:new Date(due),days:Math.max(0,Math.ceil((due-Date.now())/DAY))};return true}});
+  return out;
+}
+
 /* ---------- confetti ---------- */
 function burst(host){var c=['#FFC83D','#FF4F6D','#7B5CFF','#2FA8FF','#14B89A','#FF8A3D','#9BD63F'];
   for(var i=0;i<44;i++){var s=el('span','confetto');s.style.left=(5+Math.random()*90)+'%';s.style.top=(30+Math.random()*30)+'%';s.style.background=c[i%c.length];
@@ -75,8 +86,12 @@ function initReview(){
   var rid=D.rid,N=(D.lessons||[]).length>6?12:10;
   var start=root.querySelector('.rv-start'),area=root.querySelector('.rv-area'),intro=root.querySelector('.rv-intro'),bestEl=root.querySelector('.rv-best');
   function showBest(){var p=MZP.get(rid+'/review');if(p&&p.best!=null&&bestEl){bestEl.hidden=false;bestEl.innerHTML='🏆 '+tr('Best')+' <b>'+p.best+'/'+(p.total||N)+'</b>'}}
-  showBest();
+  showBest();showRetake();
   start.onclick=run;
+  function showRetake(){var r=retake(MZP.get(rid+'/review')),n=root.querySelector('.rv-retake');
+    if(!n){n=el('p','rv-retake');var head=root.querySelector('.rv-head');head.parentNode.insertBefore(n,head.nextSibling)}
+    if(!r){n.hidden=true;return}n.hidden=false;n.className='rv-retake'+(r.due?' is-due':'');
+    n.innerHTML=r.due?'🔁 <b>'+tr(r.which===1?'3-week retake due now':'6-week retake due now')+'</b> · '+tr('Take a new test to lock this unit into long-term memory.'):'📅 '+tr(r.which===1?'3-week retake':'6-week retake')+': <b>'+r.date.toLocaleDateString(undefined,{day:'numeric',month:'short'})+'</b> ('+r.days+' '+tr('days')+')';}
 
   function run(){
     var items=buildTest(lessons,N);
@@ -108,7 +123,9 @@ function initReview(){
       var pct=Math.round(score/total*100);
       var p=MZP.get(rid+'/review')||{};
       var best=Math.max(score,p.best!=null&&(p.total||total)===total?p.best:0);
-      MZP.set(rid+'/review',{best:best,total:total,last:score,pct:pct,tries:(p.tries||0)+1,when:Date.now()});
+      var now=Date.now(),h=(p.hist||[]).concat([{when:now,pct:pct}]).slice(-12),passedAt=p.passedAt||(pct>=PASS?now:null);
+      MZP.set(rid+'/review',{best:best,total:total,last:score,pct:pct,tries:(p.tries||0)+1,when:now,hist:h,passedAt:passedAt});
+      showRetake();
       var cls=pct>=80?'great':pct>=60?'ok':'low';
       var msg=pct===100?tr('Perfect! You have nailed this unit 🏆'):pct>=80?tr('Brilliant — this unit is in the bag!'):pct>=60?tr('Good effort! Revise the lessons below, then try again.'):tr('Keep going! Revise the lessons below, practise, then retake the test.');
       var html='<div class="rv-result rv-'+cls+'"><div class="rv-score"><span class="rv-big">'+score+'</span><span class="rv-of">/ '+total+'</span></div>'+
@@ -138,10 +155,10 @@ function badges(){
   if(!window.MZP)return;
   document.querySelectorAll('[data-review-of]').forEach(function(n){
     var p=MZP.get(n.dataset.reviewOf+'/review');
-    if(p&&p.best!=null){var t=p.total||10;n.textContent='🏁 '+p.best+'/'+t;n.hidden=false;n.title=tr('Best unit review score');n.classList.toggle('rv-gold',p.best/t>=.8)}
+    if(p&&p.best!=null){var t=p.total||10,rt=retake(p);n.textContent=(rt&&rt.due?'🔁 '+tr('Retake due'):'🏁 '+p.best+'/'+t);n.hidden=false;n.title=rt&&rt.due?tr('A spaced retake of the unit test is due'):tr('Best unit review score');n.classList.toggle('rv-gold',p.best/t>=.8&&!(rt&&rt.due));n.classList.toggle('rv-due',!!(rt&&rt.due))}
     else n.hidden=true;
   });
 }
 document.addEventListener('DOMContentLoaded',function(){initReview();badges()});
-window.MZReview={badges:badges};
+window.MZReview={badges:badges,retake:retake};
 })();

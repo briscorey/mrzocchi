@@ -1,0 +1,24 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/motivation.css?v=1">
+<link rel="stylesheet" href="/css/plan.css?v=1">
+<div class="cx-page mv-page pl-page">
+  <section class="cx-hero mv-hero pl-hero">
+    <div class="pl-cal-art" aria-hidden="true"><b>📅</b>{{ range seq 21 }}<i></i>{{ end }}</div>
+    <nav class="mv-links" aria-label="My learning"><a href="/daily/">☀️ Daily 5</a><a href="/mix/">🔀 Mix it up</a><a href="/plan/" aria-current="page">🗓️ Revision planner</a><a href="/stickers/">🌟 Sticker book</a><a href="/me/">💪 My strengths</a><a href="/courses/">📚 Courses</a></nav>
+    <div class="mv-hero-row"><div class="mv-hero-text"><h1 class="cx-h1">{{ .Title }}</h1><p class="cx-lead">{{ .Params.lead }}</p></div></div>
+  </section>
+  <section id="plan" class="pl-app" data-loading aria-label="Revision plan"><div class="pl-stage" aria-live="polite"><p class="cx-muted">Loading…</p></div></section>
+  <section class="mv-how" aria-labelledby="pl-how-h">
+    <h2 id="pl-how-h" class="cx-h2">🧠 How the plan works</h2>
+    <div class="mv-how-grid">
+      <div class="mv-how-card h1"><b>Hardest first</b> Lessons you have not mastered, low check scores and ideas you mix up get the most sessions.</div>
+      <div class="mv-how-card h2"><b>Spaced out</b> A hard lesson comes back a couple of days later, then about a week later. Gaps make memories last.</div>
+      <div class="mv-how-card h3"><b>Mixed together</b> Mix it up sessions shuffle the lessons you have revised, so you practise choosing the right method.</div>
+      <div class="mv-how-card h4"><b>Test yourself</b> Unit review tests near the end, then a final mixed review and brain dumps the day before.</div>
+    </div>
+  </section>
+</div>
+<script src="/js/courses.js?v=3" defer></script>
+<script src="/js/plan.js?v=1" defer></script>
+{{ end }}

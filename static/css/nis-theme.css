@@ -103,3 +103,18 @@
 [data-theme=dark] .nx-card:not(.nx-main) .nx-cta{color:var(--text)}
 .nx-pick.c-grape{color:#fff}
 [data-theme=dark] .pu-me{color:var(--text)!important}
+
+/* "My learning" menu in the header */
+.nav-ml{position:relative}
+.nav-ml>summary{list-style:none;cursor:pointer;display:block}
+.nav-ml>summary::-webkit-details-marker{display:none}
+.nav-ml>summary::after{content:"▾";margin-left:.3rem;font-size:.8em}
+.nav-ml[open]>summary{background:var(--brand-gold);color:var(--ink)}
+.nav-ml-menu{position:fixed;z-index:200;display:grid;gap:.25rem;padding:.5rem;background:var(--card);border:2.5px solid var(--line);border-radius:16px;box-shadow:5px 5px 0 var(--line)}
+.nav-ml-menu a{display:grid;grid-template-columns:34px 1fr;grid-template-rows:auto auto;column-gap:.55rem;align-items:center;padding:.45rem .55rem;border-radius:11px;text-decoration:none;color:var(--text)}
+.nav-ml-menu a span{grid-row:1/3;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font-size:1.1rem;border:2px solid var(--line)}
+.nav-ml-menu a b{font:800 .95rem var(--font-display)}
+.nav-ml-menu a small{color:var(--muted);font-size:.78rem}
+.nav-ml-menu a:hover,.nav-ml-menu a:focus-visible{background:var(--sun-soft)}
+.nav-ml-menu a:nth-child(1) span{background:#FFC55E}.nav-ml-menu a:nth-child(2) span{background:#55B6E8}.nav-ml-menu a:nth-child(3) span{background:#F7A88E}
+.nav-ml-menu a:nth-child(4) span{background:#B6CF4C}.nav-ml-menu a:nth-child(5) span{background:#19A887}.nav-ml-menu a:nth-child(6) span{background:#A8DDF5}

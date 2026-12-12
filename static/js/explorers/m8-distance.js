@@ -31,7 +31,7 @@ function render(){var dx=Q[0]-P[0],dy=Q[1]-P[1],R=[Q[0],P[1]],n=d2(),d=Math.sqrt
  L2.textContent=dy?N(Math.abs(dy),0):'';L2.setAttribute('x',G.X(R[0])+(dx>0?10:-10));L2.setAttribute('text-anchor',dx>0?'start':'end');L2.setAttribute('y',G.Y(P[1]+dy/2)+6);
  var mx=G.X((P[0]+Q[0])/2),my=G.Y((P[1]+Q[1])/2),len=Math.hypot(dx,dy)||1;L3.textContent=n?'d':'';L3.setAttribute('x',mx-dy/len*20);L3.setAttribute('y',my-dx/len*20+7);
  [hP,hQ].forEach(function(h,i){var q=i?Q:P;h.setAttribute('transform','translate('+G.X(q[0])+','+G.Y(q[1])+')');h._l.textContent=h._n+' ('+N(q[0],0)+', '+N(q[1],0)+')';h._l.setAttribute('text-anchor',q[0]>3?'end':'start');h._l.setAttribute('x',q[0]>3?-14:14);h._l.setAttribute('y',q[1]>5?30:-14);h.setAttribute('aria-label',h._l.textContent+'. '+t('Use arrow keys to move.'))});
- var r=rad(n);dd.innerHTML='d = '+(d%1?'√'+n+(r!=='√'+n?' = '+r:'')+' ≈ '+N(d,2):N(d,0))+' '+t('units');
+ var r=rad(n);dd.innerHTML='d = '+(d%1?'√'+n+(r!=='√'+n?' = '+r:'')+' ≈ ':'')+t((d%1?N(d,2):N(d,0))+' units');
  cw.innerHTML='<span class="m8-o">'+t('across')+' = |'+N(Q[0],0)+' − '+br(P[0])+'| = <b>'+Math.abs(dx)+'</b></span><br><span class="m8-u">'+t('up')+' = |'+N(Q[1],0)+' − '+br(P[1])+'| = <b>'+Math.abs(dy)+'</b></span><br>d² = '+Math.abs(dx)+'² + '+Math.abs(dy)+'² = '+dx*dx+' + '+dy*dy+' = <b>'+n+'</b><br>d = √'+n+(d%1?' ≈ '+N(d,2):' = '+d);tk.reset()}
 function mover(A,B){return[function(x,y){var u=clamp(Math.round(G.ix(x)),-7,7),v=clamp(Math.round(G.iy(y)),-7,7);if((u!==A[0]||v!==A[1])&&!(u===B[0]&&v===B[1])){A[0]=u;A[1]=v;render()}},function(dx,dy){var u=clamp(A[0]+dx,-7,7),v=clamp(A[1]+dy,-7,7);if(!(u===B[0]&&v===B[1])){A[0]=u;A[1]=v;render()}}]}
 var mp=mover(P,Q),mq=mover(Q,P);drag(svg,hP,mp[0],mp[1]);drag(svg,hQ,mq[0],mq[1]);

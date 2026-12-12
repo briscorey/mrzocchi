@@ -52,6 +52,18 @@
     "bracket",
     "Grouping symbols ( )."
    ]
+  ],
+  "notes": [
+   "Two methods: divide by p first, or expand first.",
+   "3(x + 2) = 21 → x + 2 = 7 → x = 5."
+  ],
+  "others": [
+   "<span class=\"fml\">V = area of base × height (length)</span> for any prism.",
+   "Compare the means (or medians) and the MADs (or IQRs).",
+   "Every proportional relationship can be written <span class=\"fml\">y = kx</span>.",
+   "Discount: subtract the percent. Tax, tip and markup: add the percent.",
+   "The sign rules work for fractions and decimals too.",
+   "Draw the net. Add the areas of all faces."
   ]
  }
 }

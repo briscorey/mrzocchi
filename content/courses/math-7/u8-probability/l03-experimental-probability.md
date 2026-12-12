@@ -66,6 +66,18 @@
     "relative frequency",
     "Another name for experimental probability."
    ]
+  ],
+  "notes": [
+   "Do the experiment many times; relative frequency gets closer to the theoretical probability.",
+   "Expected count = probability × number of trials."
+  ],
+  "others": [
+   "If lengths are multiplied by <b>k</b>, area is multiplied by <b>k²</b>.",
+   "Cut a circle into thin slices and rearrange them into an almost-rectangle: πr long and r tall.",
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>.",
+   "Only combine terms with the same variable.",
+   "Three side lengths make a triangle only if the two shorter sides add to more than the longest.",
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other."
   ]
  }
 }

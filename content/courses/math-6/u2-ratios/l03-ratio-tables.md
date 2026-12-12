@@ -62,6 +62,19 @@
     "scale factor",
     "The number you multiply by to get from one column to another."
    ]
+  ],
+  "notes": [
+   "In a <b>ratio table</b>, every column is an equivalent ratio.",
+   "You can multiply, divide, or <b>add columns</b> together to make new columns.",
+   "Find the scale factor between the known numbers, then use it on the other row."
+  ],
+  "others": [
+   "<span class=\"fml\">speed = distance ÷ time</span>",
+   "To divide by a fraction, <b>multiply by its reciprocal</b>: <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> ÷ <span class=\"fr\"><sup>c</sup><span class=\"fs\">/</span><sub>d</sub></span> = <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> × <span class=\"fr\"><sup>d</sup><span class=\"fs\">/</span><sub>c</sub></span>.",
+   "List the factors of each number and find the biggest one they share.",
+   "<b>Distribute</b>: 3(x + 4) = 3x + 12.",
+   "(x, y): go across first, then up or down.",
+   "Always put the data <b>in order</b> first."
   ]
  }
 }

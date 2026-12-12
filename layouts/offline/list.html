@@ -1,0 +1,18 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/offline.css?v=1">
+<div class="cx-page off-page">
+  <section class="cx-hero off-hero">
+    <div class="off-cloud" aria-hidden="true"><i></i><i></i><i></i><span>📡</span></div>
+    <h1 class="cx-h1">{{ .Title }}</h1>
+    <p class="cx-lead">{{ .Params.lead }}</p>
+    <p class="off-retry"><button type="button" class="pq-btn pq-big" onclick="location.reload()">🔄 Try again</button></p>
+  </section>
+  <section class="off-list" id="off-list" aria-live="polite"><p class="cx-muted">Looking for saved pages…</p></section>
+  <section class="off-tips cx-card">
+    <h2 class="cx-h2">💡 While you wait</h2>
+    <ul><li>Daily 5 and Mix it up work offline once you have opened them before.</li><li>Your progress is saved on this device and will still be here when you are back online.</li><li>Next time, use <b>Save this course for offline</b> on a course page before you travel.</li></ul>
+  </section>
+</div>
+<script src="/js/offline.js?v=1" defer></script>
+{{ end }}

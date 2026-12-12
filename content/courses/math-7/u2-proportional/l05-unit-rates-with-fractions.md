@@ -51,6 +51,18 @@
     "complex fraction",
     "A fraction with a fraction in its numerator or denominator."
    ]
+  ],
+  "notes": [
+   "A rate like ½ mile in ¼ hour: divide to get per 1 hour: ½ ÷ ¼ = 2 miles per hour.",
+   "Use multiplication by the reciprocal."
+  ],
+  "others": [
+   "<span class=\"fml\">percent error = |estimate − actual| ÷ actual × 100</span>",
+   "Multiply the number outside by <b>every</b> term inside.",
+   "Complementary → 90°. Supplementary → 180° (a straight line).",
+   "<span class=\"fml\">P(event) = favourable outcomes ÷ total outcomes</span>",
+   "1 : 50 000 means 1 cm on the map is 50 000 cm in real life — which is 500 m.",
+   "For every circle, circumference ÷ diameter = <b>π ≈ 3.14</b>."
   ]
  }
 }

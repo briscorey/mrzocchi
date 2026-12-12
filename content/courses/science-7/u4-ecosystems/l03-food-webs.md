@@ -140,6 +140,19 @@
     "omnivore",
     "Eats plants and animals."
    ]
+  ],
+  "notes": [
+   "Arrows point in the direction energy flows: grass → rabbit means the rabbit eats grass.",
+   "Removing one species affects many others in the web.",
+   "<b>Keystone species</b> have a huge effect on their ecosystem (sea otters, wolves)."
+  ],
+  "others": [
+   "All matter is made of <b>atoms</b>. There are about 118 kinds — the <b>elements</b>.",
+   "In a reaction, atoms are <b>rearranged</b> — none are created or destroyed.",
+   "<b>Matter cycles</b>: atoms are reused again and again (carbon, nitrogen, water).",
+   "<b>Igneous</b>: cooling magma/lava (granite, basalt).",
+   "Each pure substance has its own <b>characteristic properties</b> that do not depend on the amount: density, melting point, boiling point, solubility.",
+   "Define criteria: how hot or cold, for how long, how safe, how cheap."
   ]
  }
 }

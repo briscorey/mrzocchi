@@ -62,6 +62,19 @@
     "unit rate",
     "How much of one quantity for 1 of the other."
    ]
+  ],
+  "notes": [
+   "A <b>rate</b> compares different units: 150 km in 3 hours.",
+   "The <b>unit rate</b> is the amount for 1: 150 ÷ 3 = <b>50 km per hour</b>.",
+   "Every ratio has two unit rates: 50 km per hour, or <span class=\"fr\"><sup>1</sup><span class=\"fs\">/</span><sub>50</sub></span> hour per km."
+  ],
+  "others": [
+   "12 ÷ 3 can mean “how many <b>groups of 3</b> in 12?” → 4 groups.",
+   "When dividing by a whole number, keep the decimal point lined up in the quotient.",
+   "“5 more than x” → x + 5. “5 less than x” → <b>x − 5</b> (order flips!).",
+   "On a number line, numbers <b>increase to the right</b>.",
+   "<span class=\"fml\">mean = sum of values ÷ number of values</span>",
+   "Two copies of any triangle fit together to make a <b>parallelogram</b>."
   ]
  }
 }

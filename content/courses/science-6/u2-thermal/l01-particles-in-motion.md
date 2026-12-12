@@ -140,6 +140,20 @@
     "gas",
     "Particles far apart, moving fast in all directions."
    ]
+  ],
+  "notes": [
+   "All matter is made of tiny <b>particles</b> that are always moving.",
+   "<b>Solids</b>: fixed shape and volume — particles vibrate in place.",
+   "<b>Liquids</b>: fixed volume, take the shape of the container — particles slide past each other.",
+   "<b>Gases</b>: fill any container — particles move quickly and are far apart."
+  ],
+  "others": [
+   "An <b>air mass</b> takes on the conditions of where it forms: over oceans it is humid, over land it is dry; near the poles it is cold, near the equator warm.",
+   "At <b>mid-ocean ridges</b>, magma rises, cools and forms new crust.",
+   "Write a hypothesis: “If ___, then ___, because ___.”",
+   "An <b>air mass</b> takes on the conditions of where it forms: over oceans it is humid, over land it is dry; near the poles it is cold, near the equator warm.",
+   "At <b>mid-ocean ridges</b>, magma rises, cools and forms new crust.",
+   "Write a hypothesis: “If ___, then ___, because ___.”"
   ]
  }
 }

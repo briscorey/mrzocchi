@@ -128,6 +128,20 @@
     "noise",
     "Unwanted interference added to a signal."
    ]
+  ],
+  "notes": [
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal.",
+   "Digital signals use only two values (0 and 1), so a receiver can still tell them apart even with noise.",
+   "Digital data can be copied, compressed, stored and checked for errors.",
+   "Examples: Wi-Fi, mobile phones, streaming, fibre optics (pulses of light)."
+  ],
+  "others": [
+   "A <b>mutation</b> changes a gene, which can change the protein.",
+   "Track the <b>percentage</b> of a population with a trait across generations.",
+   "Lifting an object higher stores more <b>gravitational PE</b>: <span class=\"fml\">GPE = m × g × h</span>.",
+   "DNA → genes → <b>proteins</b> → traits.",
+   "Darwin's ideas: (1) individuals <b>vary</b>, (2) variation is <b>inherited</b>, (3) more offspring are born than can survive, (4) those with helpful traits <b>survive and reproduce</b> more.",
+   "<span class=\"fml\">KE = ½ × m × v²</span>"
   ]
  }
 }

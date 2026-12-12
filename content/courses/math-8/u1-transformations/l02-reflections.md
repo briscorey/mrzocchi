@@ -62,6 +62,19 @@
     "line of reflection",
     "The mirror line."
    ]
+  ],
+  "notes": [
+   "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y).",
+   "Line y = x: swap coordinates → (y, x).",
+   "Each point and its image are the same distance from the mirror line."
+  ],
+  "others": [
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>",
+   "The solution makes <b>both</b> equations true.",
+   "Cone: <span class=\"fml\">V = ⅓πr²h</span> — one third of the matching cylinder.",
+   "Multiply: multiply the numbers, <b>add</b> the exponents.",
+   "Similar figures have equal angles and proportional sides.",
+   "Same x-coefficient and same constant → <b>infinitely many</b>."
   ]
  }
 }

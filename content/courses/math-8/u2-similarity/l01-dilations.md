@@ -62,6 +62,19 @@
     "scale factor",
     "How many times bigger the image is."
    ]
+  ],
+  "notes": [
+   "From the origin: (x, y) → (kx, ky).",
+   "k > 1 enlarges; 0 < k < 1 reduces.",
+   "Angles stay the same; lengths are multiplied by k."
+  ],
+  "others": [
+   "Expand brackets, collect like terms.",
+   "Read graphs left to right like a story.",
+   "a⁰ = 1 (for a ≠ 0), because aⁿ ÷ aⁿ = 1.",
+   "Missing leg: <span class=\"fml\">a² = c² − b²</span>.",
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)",
+   "Slope = rate (per hour, per km, per item)."
   ]
  }
 }

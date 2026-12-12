@@ -76,6 +76,19 @@
     "height",
     "The perpendicular distance from the base to the opposite side."
    ]
+  ],
+  "notes": [
+   "Cut a triangle off one end of a parallelogram and slide it to the other end — you get a <b>rectangle</b> with the same base and height.",
+   "So <span class=\"fml\">A = base × height</span>.",
+   "The height must be <b>perpendicular</b> (at 90°) to the base. The slanted side is <b>not</b> the height."
+  ],
+  "others": [
+   "A <b>ratio</b> compares two quantities. 3 cups of flour to 2 cups of sugar is written <span class=\"fml\">3 : 2</span>, \"3 to 2\" or <span class=\"fr\"><sup>3</sup><span class=\"fs\">/</span><sub>2</sub></span>.",
+   "A <b>rate</b> compares different units: 150 km in 3 hours.",
+   "12 ÷ 3 can mean “how many <b>groups of 3</b> in 12?” → 4 groups.",
+   "When dividing by a whole number, keep the decimal point lined up in the quotient.",
+   "“5 more than x” → x + 5. “5 less than x” → <b>x − 5</b> (order flips!).",
+   "On a number line, numbers <b>increase to the right</b>."
   ]
  }
 }

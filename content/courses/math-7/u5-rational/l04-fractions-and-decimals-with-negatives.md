@@ -69,6 +69,18 @@
     "repeating decimal",
     "A decimal with a repeating pattern, like 0.333…"
    ]
+  ],
+  "notes": [
+   "The sign rules work for fractions and decimals too.",
+   "Every rational number is a terminating or repeating decimal."
+  ],
+  "others": [
+   "Define your variable: “Let x = …”.",
+   "Draw the net. Add the areas of all faces.",
+   "A <b>scaled copy</b> multiplies every length by the same <b>scale factor</b>. Angles stay the same.",
+   "A proportional graph is a <b>straight line through the origin</b>.",
+   "<span class=\"fml\">I = P × r × t</span>: principal × rate (as a decimal) × time in years.",
+   "Solve like an equation."
   ]
  }
 }

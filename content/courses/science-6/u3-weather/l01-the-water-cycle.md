@@ -147,6 +147,20 @@
     "groundwater",
     "Water stored in soil and rock underground."
    ]
+  ],
+  "notes": [
+   "The <b>Sun</b> provides energy for evaporation and transpiration.",
+   "<b>Gravity</b> pulls precipitation down and makes rivers and groundwater flow downhill.",
+   "Water vapour rises, cools and <b>condenses</b> into clouds, then falls as <b>precipitation</b>.",
+   "Water can be stored in oceans, ice, lakes, groundwater and the atmosphere."
+  ],
+  "others": [
+   "Alfred Wegener (1912) proposed <b>continental drift</b>.",
+   "<b>Genes</b> set the possible range for traits like height (a Great Dane will be bigger than a Chihuahua).",
+   "<b>Receptors</b> in your eyes, ears, skin, nose and tongue detect <b>stimuli</b>.",
+   "Alfred Wegener (1912) proposed <b>continental drift</b>.",
+   "<b>Genes</b> set the possible range for traits like height (a Great Dane will be bigger than a Chihuahua).",
+   "<b>Receptors</b> in your eyes, ears, skin, nose and tongue detect <b>stimuli</b>."
   ]
  }
 }

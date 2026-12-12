@@ -141,6 +141,20 @@
     "magma",
     "Molten rock beneath Earth's surface."
    ]
+  ],
+  "notes": [
+   "<b>Igneous</b>: cooling magma/lava (granite, basalt).",
+   "<b>Sedimentary</b>: weathering, erosion, deposition, compaction (sandstone, limestone).",
+   "<b>Metamorphic</b>: heat and pressure without melting (marble, slate).",
+   "Energy: the <b>Sun</b> drives weathering and erosion; Earth's <b>internal heat</b> drives melting and metamorphism."
+  ],
+  "others": [
+   "Each pure substance has its own <b>characteristic properties</b> that do not depend on the amount: density, melting point, boiling point, solubility.",
+   "Define criteria: how hot or cold, for how long, how safe, how cheap.",
+   "These patterns of interaction happen in every ecosystem — rainforest, ocean, desert.",
+   "Signs of a reaction: <b>gas</b> produced (bubbles), <b>colour change</b>, <b>temperature change</b>, <b>precipitate</b> forms, light or smell.",
+   "Digestion breaks big molecules into small ones: starch → glucose, proteins → amino acids.",
+   "More <b>biodiversity</b> usually makes an ecosystem more stable and resilient."
   ]
  }
 }

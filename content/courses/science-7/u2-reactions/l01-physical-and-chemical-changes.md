@@ -139,6 +139,19 @@
     "product",
     "A new substance made in a reaction."
    ]
+  ],
+  "notes": [
+   "<b>Physical</b>: melting, dissolving, cutting, boiling — the same substance, different form.",
+   "<b>Chemical</b>: burning, rusting, cooking, digesting — new substances form.",
+   "Physical changes are often easy to reverse; chemical changes usually are not."
+  ],
+  "others": [
+   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>",
+   "Physical changes: drought, flood, fire, temperature change.",
+   "A <b>molecule</b> is a group of bonded atoms: O₂, H₂O, CO₂.",
+   "Photosynthesis takes CO₂ <b>out</b> of the air.",
+   "Resources formed through past geological processes, so they are found only in certain places.",
+   "<b>Synthetic</b> materials are made by chemically changing natural resources."
   ]
  }
 }

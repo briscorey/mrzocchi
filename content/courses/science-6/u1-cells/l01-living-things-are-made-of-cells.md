@@ -137,6 +137,20 @@
     "microscope",
     "A tool that magnifies tiny objects so we can see them."
    ]
+  ],
+  "notes": [
+   "Cells are the <b>basic unit of life</b>. Every living thing is made of at least one cell.",
+   "<b>Cell theory</b>: (1) all living things are made of cells, (2) the cell is the basic unit of life, (3) all cells come from existing cells.",
+   "<b>Unicellular</b> organisms (bacteria, yeast, amoebas) do everything in one cell. <b>Multicellular</b> organisms have trillions of specialised cells.",
+   "Most cells are too small to see without a <b>microscope</b>. Robert Hooke named cells in 1665 after seeing cork."
+  ],
+  "others": [
+   "<b>Temperature</b> tells you how fast particles are moving on average.",
+   "When air masses meet, they do not mix easily. The boundary is a <b>front</b>.",
+   "<b>Divergent</b>: apart → ridges, rift valleys (Iceland, East Africa).",
+   "<b>Temperature</b> tells you how fast particles are moving on average.",
+   "When air masses meet, they do not mix easily. The boundary is a <b>front</b>.",
+   "<b>Divergent</b>: apart → ridges, rift valleys (Iceland, East Africa)."
   ]
  }
 }

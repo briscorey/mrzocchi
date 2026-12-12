@@ -141,6 +141,20 @@
     "friction",
     "A force that opposes motion between surfaces."
    ]
+  ],
+  "notes": [
+   "Forces in the same direction add; opposite directions subtract.",
+   "<b>Balanced</b> (net force = 0): no change in motion — still stays still, moving keeps moving at the same speed.",
+   "<b>Unbalanced</b>: the object speeds up, slows down or changes direction.",
+   "Friction and air resistance act against motion."
+  ],
+  "others": [
+   "Like charges <b>repel</b>; opposite charges <b>attract</b>.",
+   "The Moon makes no light — it <b>reflects sunlight</b>.",
+   "<b>Asexual</b>: one parent, identical offspring (bacteria, strawberry runners, potatoes). Fast, but no variation.",
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it.",
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal.",
+   "A <b>mutation</b> changes a gene, which can change the protein."
   ]
  }
 }

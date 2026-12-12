@@ -128,6 +128,20 @@
     "mass",
     "The amount of matter in an object (kg)."
    ]
+  ],
+  "notes": [
+   "Gravity <b>always attracts</b>, never repels.",
+   "Bigger masses → stronger gravity. Greater distance → weaker gravity.",
+   "Your <b>mass</b> is the same everywhere; your <b>weight</b> changes (you weigh about ⅙ as much on the Moon).",
+   "Gravity holds the Moon in orbit around Earth and the planets around the Sun."
+  ],
+  "others": [
+   "Seasons are caused by Earth's <b>tilt</b>, not its distance from the Sun.",
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old.",
+   "<b>First law</b>: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts (inertia).",
+   "<b>Solar</b>: Sun – Moon – Earth in a line (only at new moon).",
+   "Write each parent's alleles along the top and side of a 2 × 2 grid.",
+   "Forces in the same direction add; opposite directions subtract."
   ]
  }
 }

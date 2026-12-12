@@ -136,6 +136,20 @@
     "nectar",
     "A sugary liquid that attracts pollinators."
    ]
+  ],
+  "notes": [
+   "Bright <b>petals</b>, scent and <b>nectar</b> attract pollinators that carry pollen between flowers.",
+   "Wind-pollinated plants (grasses) have small, plain flowers and huge amounts of light pollen.",
+   "<b>Seed dispersal</b> reduces competition with the parent: wings (maple), hooks (burrs), tasty fruit eaten by animals, floating (coconut).",
+   "Plants and pollinators often depend on each other."
+  ],
+  "others": [
+   "No body system works alone.",
+   "Engineers start by defining <b>criteria</b> (keep ice frozen for 1 hour) and <b>constraints</b> (under $5, fits in a lunch box).",
+   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid).",
+   "No body system works alone.",
+   "Engineers start by defining <b>criteria</b> (keep ice frozen for 1 hour) and <b>constraints</b> (under $5, fits in a lunch box).",
+   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid)."
   ]
  }
 }

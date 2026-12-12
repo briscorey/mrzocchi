@@ -59,6 +59,18 @@
     "relative frequency",
     "A count divided by a total."
    ]
+  ],
+  "notes": [
+   "Use row or column totals to find relative frequencies.",
+   "If the percentages differ a lot between rows, there may be an association."
+  ],
+  "others": [
+   "Let x = the decimal. Multiply by 10 (1 repeating digit) or 100 (2 digits).",
+   "Two figures are <b>congruent</b> if one can be mapped onto the other by rigid transformations.",
+   "From a table: slope = change in y ÷ change in x.",
+   "Define two variables.",
+   "√2, √3, π are irrational. √4 = 2 is rational.",
+   "180°: (x, y) → (−x, −y)."
   ]
  }
 }

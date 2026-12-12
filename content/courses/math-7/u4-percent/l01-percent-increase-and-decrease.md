@@ -61,6 +61,19 @@
     "percent decrease",
     "How much it shrank, as a percent of the original."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">percent change = change ÷ original × 100</span>",
+   "Increase by 20% → multiply by 1.2. Decrease by 20% → multiply by 0.8.",
+   "Always divide by the <b>original</b>."
+  ],
+  "others": [
+   "Same signs → <b>positive</b>. Different signs → <b>negative</b>.",
+   "Two methods: divide by p first, or expand first.",
+   "<span class=\"fml\">V = area of base × height (length)</span> for any prism.",
+   "Compare the means (or medians) and the MADs (or IQRs).",
+   "Every proportional relationship can be written <span class=\"fml\">y = kx</span>.",
+   "The sign rules work for fractions and decimals too."
   ]
  }
 }

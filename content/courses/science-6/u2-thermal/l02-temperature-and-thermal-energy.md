@@ -130,6 +130,20 @@
     "kinetic energy",
     "Energy of motion."
    ]
+  ],
+  "notes": [
+   "<b>Temperature</b> tells you how fast particles are moving on average.",
+   "<b>Thermal energy</b> is the total energy of all the particles — it depends on temperature <b>and</b> amount.",
+   "A bathtub of warm water has more thermal energy than a cup of boiling water, even though the cup is hotter.",
+   "Heating makes particles move faster → temperature rises."
+  ],
+  "others": [
+   "When air masses meet, they do not mix easily. The boundary is a <b>front</b>.",
+   "<b>Divergent</b>: apart → ridges, rift valleys (Iceland, East Africa).",
+   "Cells are the <b>basic unit of life</b>. Every living thing is made of at least one cell.",
+   "When air masses meet, they do not mix easily. The boundary is a <b>front</b>.",
+   "<b>Divergent</b>: apart → ridges, rift valleys (Iceland, East Africa).",
+   "Cells are the <b>basic unit of life</b>. Every living thing is made of at least one cell."
   ]
  }
 }

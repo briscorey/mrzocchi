@@ -52,6 +52,18 @@
     "constraint",
     "A condition the answer must meet."
    ]
+  ],
+  "notes": [
+   "Define two variables.",
+   "Write one equation for each piece of information (often “how many” and “how much”)."
+  ],
+  "others": [
+   "Draw it with about the same number of points above and below.",
+   "√2, √3, π are irrational. √4 = 2 is rational.",
+   "180°: (x, y) → (−x, −y).",
+   "In y = kx, the slope is the unit rate k.",
+   "Look for direction (positive, negative, none), form (linear or not), strength and outliers.",
+   "√ undoes squaring; ∛ undoes cubing."
   ]
  }
 }

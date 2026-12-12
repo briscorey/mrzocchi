@@ -52,6 +52,19 @@
     "cross-section",
     "The flat face you see after slicing a solid."
    ]
+  ],
+  "notes": [
+   "Slicing parallel to the base usually gives the base shape.",
+   "Slicing a pyramid vertically through the top gives a triangle.",
+   "Slicing a cylinder vertically gives a rectangle."
+  ],
+  "others": [
+   "A <b>random</b> sample is usually representative.",
+   "k = <b>y ÷ x</b> — it is the unit rate.",
+   "<span class=\"fml\">percent change = change ÷ original × 100</span>",
+   "Same signs → <b>positive</b>. Different signs → <b>negative</b>.",
+   "Two methods: divide by p first, or expand first.",
+   "Compare the means (or medians) and the MADs (or IQRs)."
   ]
  }
 }

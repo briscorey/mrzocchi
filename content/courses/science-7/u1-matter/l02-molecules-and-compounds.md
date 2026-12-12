@@ -139,6 +139,19 @@
     "subscript",
     "The small number showing how many of an atom."
    ]
+  ],
+  "notes": [
+   "A <b>molecule</b> is a group of bonded atoms: O₂, H₂O, CO₂.",
+   "A <b>compound</b> contains different elements bonded together. It has different properties from its elements (sodium + chlorine → salt).",
+   "In H₂O, the subscript 2 means two hydrogen atoms; O has no number, so one oxygen.",
+   "Ball-and-stick and space-filling models show how atoms join."
+  ],
+  "others": [
+   "Reactants → products: e.g. <b>2H₂ + O₂ → 2H₂O</b>.",
+   "Photosynthesis takes CO₂ <b>out</b> of the air.",
+   "Resources formed through past geological processes, so they are found only in certain places.",
+   "<span class=\"fml\">carbon dioxide + water → glucose + oxygen</span> (using light energy)",
+   "Arrows point in the direction energy flows: grass → rabbit means the rabbit eats grass."
   ]
  }
 }

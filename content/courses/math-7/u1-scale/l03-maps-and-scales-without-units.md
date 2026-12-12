@@ -52,6 +52,18 @@
     "ratio scale",
     "A scale with no units, like 1 : 50 000 — both parts in the same unit."
    ]
+  ],
+  "notes": [
+   "1 : 50 000 means 1 cm on the map is 50 000 cm in real life — which is 500 m.",
+   "Convert at the end: 100 cm = 1 m, 100 000 cm = 1 km."
+  ],
+  "others": [
+   "For every circle, circumference ÷ diameter = <b>π ≈ 3.14</b>.",
+   "Break the problem into steps and write what each number means.",
+   "Factoring is expanding in reverse.",
+   "Use the angle fact to write an equation: e.g. supplementary → sum = 180.",
+   "Do the experiment many times; relative frequency gets closer to the theoretical probability.",
+   "Cut a circle into thin slices and rearrange them into an almost-rectangle: πr long and r tall."
   ]
  }
 }

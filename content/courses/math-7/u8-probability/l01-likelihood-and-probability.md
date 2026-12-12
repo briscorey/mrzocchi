@@ -71,6 +71,18 @@
     "outcome",
     "One possible result."
    ]
+  ],
+  "notes": [
+   "0 = impossible, ½ = equally likely, 1 = certain.",
+   "Probability can be a fraction, decimal or percent."
+  ],
+  "others": [
+   "A scale like <b>1 cm : 2 m</b> means every 1 cm on the drawing is 2 m in real life.",
+   "A rate like ½ mile in ¼ hour: divide to get per 1 hour: ½ ÷ ¼ = 2 miles per hour.",
+   "<span class=\"fml\">percent error = |estimate − actual| ÷ actual × 100</span>",
+   "Multiply the number outside by <b>every</b> term inside.",
+   "Complementary → 90°. Supplementary → 180° (a straight line).",
+   "1 : 50 000 means 1 cm on the map is 50 000 cm in real life — which is 500 m."
   ]
  }
 }

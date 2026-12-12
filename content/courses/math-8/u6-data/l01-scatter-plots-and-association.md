@@ -75,6 +75,18 @@
     "outlier",
     "A point far from the others."
    ]
+  ],
+  "notes": [
+   "Look for direction (positive, negative, none), form (linear or not), strength and outliers.",
+   "Association does <b>not</b> prove one thing causes the other."
+  ],
+  "others": [
+   "√ undoes squaring; ∛ undoes cubing.",
+   "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y).",
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>",
+   "The solution makes <b>both</b> equations true.",
+   "Cone: <span class=\"fml\">V = ⅓πr²h</span> — one third of the matching cylinder.",
+   "Multiply: multiply the numbers, <b>add</b> the exponents."
   ]
  }
 }

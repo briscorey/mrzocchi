@@ -61,6 +61,19 @@
     "decimal point",
     "The dot separating the whole number part from the fractional part."
    ]
+  ],
+  "notes": [
+   "<b>Line up the decimal points</b> so digits of the same place value are in the same column.",
+   "Add zeros as placeholders: 4.5 − 1.27 → 4.50 − 1.27.",
+   "Estimate first to check: 4.5 − 1.27 ≈ 3."
+  ],
+  "others": [
+   "<span class=\"fml\">2⁵ = 2 × 2 × 2 × 2 × 2 = 32</span>",
+   "If you earn $12 per hour, pay <b>depends on</b> hours: p = 12h.",
+   "“How old is my teacher?” has one answer — <b>not</b> statistical.",
+   "<b>Area</b> counts how many unit squares cover a shape. A rectangle's area is <span class=\"fml\">A = length × width</span>.",
+   "The area of a square with side s is <span class=\"fml\">s²</span> (\"s squared\").",
+   "Each column of a ratio table can be an <b>ordered pair</b> (x, y)."
   ]
  }
 }

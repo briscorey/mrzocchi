@@ -119,6 +119,18 @@
     "endothermic",
     "A reaction that absorbs thermal energy — the surroundings get cooler."
    ]
+  ],
+  "notes": [
+   "<b>Exothermic</b>: releases energy — burning, hand warmers, respiration.",
+   "<b>Endothermic</b>: absorbs energy — photosynthesis, baking soda + vinegar (slightly). Instant cold packs use an endothermic <i>process</i> (dissolving).",
+   "Measure the temperature change of the surroundings to decide which it is."
+  ],
+  "others": [
+   "When resources are plentiful, populations grow.",
+   "Earth's population has grown from about 1 billion (1800) to over 8 billion.",
+   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>",
+   "Physical changes: drought, flood, fire, temperature change.",
+   "A <b>molecule</b> is a group of bonded atoms: O₂, H₂O, CO₂."
   ]
  }
 }

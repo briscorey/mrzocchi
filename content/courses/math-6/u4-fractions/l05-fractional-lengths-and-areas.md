@@ -54,6 +54,18 @@
     "improper fraction",
     "A fraction whose numerator is larger than its denominator, like 7/4."
    ]
+  ],
+  "notes": [
+   "Area = length × width works with fractions too.",
+   "To find a missing side, <b>divide</b> the area by the known side."
+  ],
+  "others": [
+   "36 + 8 can be rewritten as <b>4(9 + 2)</b> because 4 is the GCF of 36 and 8.",
+   "x > 3 means x is greater than 3 (3 is <b>not</b> included — open circle).",
+   "Plot the vertices in order and join them.",
+   "Symmetric data, no outliers → <b>mean and MAD</b> work well.",
+   "<span class=\"fml\">V = length × width × height</span> works for any edge lengths, including fractions.",
+   "To compare ratios, make one part the <b>same</b> in both (like a common denominator)."
   ]
  }
 }

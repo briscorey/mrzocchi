@@ -133,6 +133,20 @@
     "prototype",
     "A test model of a design."
    ]
+  ],
+  "notes": [
+   "Engineers start by defining <b>criteria</b> (keep ice frozen for 1 hour) and <b>constraints</b> (under $5, fits in a lunch box).",
+   "To slow transfer: block conduction (insulators), stop convection (trapped air, lids), reflect radiation (shiny foil).",
+   "Build a <b>prototype</b>, test it, measure, then improve it.",
+   "Compare designs fairly with a decision matrix: score each design against each criterion."
+  ],
+  "others": [
+   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid).",
+   "Bright <b>petals</b>, scent and <b>nectar</b> attract pollinators that carry pollen between flowers.",
+   "No body system works alone.",
+   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid).",
+   "Bright <b>petals</b>, scent and <b>nectar</b> attract pollinators that carry pollen between flowers.",
+   "No body system works alone."
   ]
  }
 }

@@ -53,6 +53,19 @@
     "percent",
     "A rate per 100. 35% means 35 out of 100."
    ]
+  ],
+  "notes": [
+   "<b>Percent</b> means “per hundred”: 35% = <span class=\"fr\"><sup>35</sup><span class=\"fs\">/</span><sub>100</sub></span> = 0.35.",
+   "To change a fraction to a percent, make the denominator 100 (or divide and × 100).",
+   "Useful benchmarks: 50% = ½, 25% = ¼, 10% = <span class=\"fr\"><sup>1</sup><span class=\"fs\">/</span><sub>10</sub></span>, 75% = ¾."
+  ],
+  "others": [
+   "Area = length × width works with fractions too.",
+   "36 + 8 can be rewritten as <b>4(9 + 2)</b> because 4 is the GCF of 36 and 8.",
+   "x > 3 means x is greater than 3 (3 is <b>not</b> included — open circle).",
+   "Plot the vertices in order and join them.",
+   "Symmetric data, no outliers → <b>mean and MAD</b> work well.",
+   "<span class=\"fml\">V = length × width × height</span> works for any edge lengths, including fractions."
   ]
  }
 }

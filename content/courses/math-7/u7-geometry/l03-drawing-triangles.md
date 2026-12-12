@@ -53,6 +53,19 @@
     "triangle inequality",
     "Any two sides of a triangle must add to more than the third."
    ]
+  ],
+  "notes": [
+   "Three side lengths make a triangle only if the two shorter sides add to more than the longest.",
+   "Angles must add to 180°.",
+   "Three angles alone give many triangles (same shape, different sizes)."
+  ],
+  "others": [
+   "List the <b>sample space</b> using a table or tree diagram.",
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other.",
+   "Split the shape into parts: rectangles, triangles, semicircles.",
+   "<span class=\"fml\">a − b = a + (−b)</span>",
+   "Undo the + or − first, then the × or ÷.",
+   "A <b>random</b> sample is usually representative."
   ]
  }
 }

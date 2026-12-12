@@ -78,6 +78,19 @@
     "adjacent angles",
     "Angles that share a side and a vertex."
    ]
+  ],
+  "notes": [
+   "Complementary → 90°. Supplementary → 180° (a straight line).",
+   "Vertical angles are equal.",
+   "Angles around a point → 360°."
+  ],
+  "others": [
+   "<span class=\"fml\">P(event) = favourable outcomes ÷ total outcomes</span>",
+   "1 : 50 000 means 1 cm on the map is 50 000 cm in real life — which is 500 m.",
+   "For every circle, circumference ÷ diameter = <b>π ≈ 3.14</b>.",
+   "Break the problem into steps and write what each number means.",
+   "Factoring is expanding in reverse.",
+   "Do the experiment many times; relative frequency gets closer to the theoretical probability."
   ]
  }
 }

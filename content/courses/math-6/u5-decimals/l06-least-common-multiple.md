@@ -60,6 +60,18 @@
     "LCM",
     "The least common multiple — the smallest multiple two numbers share."
    ]
+  ],
+  "notes": [
+   "List multiples of each number until one appears in both lists.",
+   "LCM helps when things repeat on different cycles, or when adding fractions."
+  ],
+  "others": [
+   "An equation is like a balanced scale — do the <b>same</b> thing to both sides.",
+   "If two points share an x- or y-coordinate, subtract the other coordinates and take the absolute value.",
+   "A box plot shows the <b>five-number summary</b>: min, Q1, median, Q3, max.",
+   "The net of a square pyramid is <b>1 square + 4 triangles</b>.",
+   "Draw one box for each part of the ratio. For 2 : 3, draw 2 boxes and 3 boxes — 5 boxes in total.",
+   "<b>Percent</b> means “per hundred”: 35% = <span class=\"fr\"><sup>35</sup><span class=\"fs\">/</span><sub>100</sub></span> = 0.35."
   ]
  }
 }

@@ -52,6 +52,18 @@
     "percent error",
     "How far off an estimate or measurement was, as a percent of the actual value."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">percent error = |estimate − actual| ÷ actual × 100</span>",
+   "Used in science experiments and estimating."
+  ],
+  "others": [
+   "Multiply the number outside by <b>every</b> term inside.",
+   "Complementary → 90°. Supplementary → 180° (a straight line).",
+   "<span class=\"fml\">P(event) = favourable outcomes ÷ total outcomes</span>",
+   "1 : 50 000 means 1 cm on the map is 50 000 cm in real life — which is 500 m.",
+   "For every circle, circumference ÷ diameter = <b>π ≈ 3.14</b>.",
+   "Factoring is expanding in reverse."
   ]
  }
 }

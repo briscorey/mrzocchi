@@ -61,6 +61,18 @@
     "sphere",
     "A perfectly round ball."
    ]
+  ],
+  "notes": [
+   "Cone: <span class=\"fml\">V = ⅓πr²h</span> — one third of the matching cylinder.",
+   "Sphere: <span class=\"fml\">V = 4/3 πr³</span>."
+  ],
+  "others": [
+   "Multiply: multiply the numbers, <b>add</b> the exponents.",
+   "A <b>translation</b> slides every point the same way.",
+   "Similar figures have equal angles and proportional sides.",
+   "Same x-coefficient and same constant → <b>infinitely many</b>.",
+   "a must be at least 1 and less than 10.",
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences."
   ]
  }
 }

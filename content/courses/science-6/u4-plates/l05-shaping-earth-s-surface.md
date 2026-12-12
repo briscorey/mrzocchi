@@ -129,6 +129,20 @@
     "deposition",
     "Dropping sediment in a new place."
    ]
+  ],
+  "notes": [
+   "Some changes are <b>fast</b>: earthquakes, landslides, volcanic eruptions, floods.",
+   "Some are <b>slow</b>: weathering, erosion, mountain building, sea-floor spreading.",
+   "Weathering + erosion + deposition can carve canyons and build deltas over millions of years.",
+   "Small changes add up over huge amounts of time — geologists use <b>uniformitarianism</b>: the processes we see today also happened in the past."
+  ],
+  "others": [
+   "Both plant and animal cells have a <b>nucleus</b>, <b>cell membrane</b>, <b>cytoplasm</b> and <b>mitochondria</b>.",
+   "Adding thermal energy: <b>melting</b> (solid → liquid), <b>boiling/evaporation</b> (liquid → gas).",
+   "The <b>equator</b> gets direct sunlight; the <b>poles</b> get spread-out, weaker sunlight.",
+   "Both plant and animal cells have a <b>nucleus</b>, <b>cell membrane</b>, <b>cytoplasm</b> and <b>mitochondria</b>.",
+   "Adding thermal energy: <b>melting</b> (solid → liquid), <b>boiling/evaporation</b> (liquid → gas).",
+   "The <b>equator</b> gets direct sunlight; the <b>poles</b> get spread-out, weaker sunlight."
   ]
  }
 }

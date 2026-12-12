@@ -53,6 +53,18 @@
     "equation",
     "A statement that two expressions are equal."
    ]
+  ],
+  "notes": [
+   "Every proportional relationship can be written <span class=\"fml\">y = kx</span>.",
+   "Use it to find any missing value."
+  ],
+  "others": [
+   "Discount: subtract the percent. Tax, tip and markup: add the percent.",
+   "The sign rules work for fractions and decimals too.",
+   "Define your variable: “Let x = …”.",
+   "Draw the net. Add the areas of all faces.",
+   "A <b>scaled copy</b> multiplies every length by the same <b>scale factor</b>. Angles stay the same.",
+   "<span class=\"fml\">I = P × r × t</span>: principal × rate (as a decimal) × time in years."
   ]
  }
 }

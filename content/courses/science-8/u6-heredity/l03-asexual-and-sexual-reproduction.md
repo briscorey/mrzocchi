@@ -127,6 +127,19 @@
     "genetic variation",
     "Differences in genes between individuals."
    ]
+  ],
+  "notes": [
+   "<b>Asexual</b>: one parent, identical offspring (bacteria, strawberry runners, potatoes). Fast, but no variation.",
+   "<b>Sexual</b>: two parents, each gives half their chromosomes. Offspring are unique.",
+   "Variation helps a population survive changes like new diseases."
+  ],
+  "others": [
+   "<span class=\"fml\">speed = distance ÷ time</span> (m/s)",
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it.",
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal.",
+   "Track the <b>percentage</b> of a population with a trait across generations.",
+   "Lifting an object higher stores more <b>gravitational PE</b>: <span class=\"fml\">GPE = m × g × h</span>.",
+   "Light can travel through a vacuum (it does not need a medium)."
   ]
  }
 }

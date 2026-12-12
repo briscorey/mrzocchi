@@ -131,6 +131,19 @@
     "fossil",
     "Remains or traces of an ancient organism preserved in rock."
    ]
+  ],
+  "notes": [
+   "Alfred Wegener (1912) proposed <b>continental drift</b>.",
+   "Evidence: continents fit like a jigsaw (South America and Africa); the same <b>fossils</b> (like <i>Mesosaurus</i>) on continents now separated by oceans; matching rock layers and mountain belts; signs of ancient glaciers in now-tropical places.",
+   "At first scientists rejected the idea because Wegener could not explain <b>how</b> continents moved."
+  ],
+  "others": [
+   "<b>Genes</b> set the possible range for traits like height (a Great Dane will be bigger than a Chihuahua).",
+   "<b>Receptors</b> in your eyes, ears, skin, nose and tongue detect <b>stimuli</b>.",
+   "The <b>Sun</b> provides energy for evaporation and transpiration.",
+   "<b>Genes</b> set the possible range for traits like height (a Great Dane will be bigger than a Chihuahua).",
+   "<b>Receptors</b> in your eyes, ears, skin, nose and tongue detect <b>stimuli</b>.",
+   "The <b>Sun</b> provides energy for evaporation and transpiration."
   ]
  }
 }

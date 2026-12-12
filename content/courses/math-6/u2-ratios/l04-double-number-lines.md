@@ -54,6 +54,19 @@
     "double number line",
     "Two number lines lined up so that matching values form equivalent ratios."
    ]
+  ],
+  "notes": [
+   "A <b>double number line</b> puts two quantities on parallel lines with equally spaced tick marks.",
+   "Values directly above each other form <b>equivalent ratios</b>.",
+   "They are great for rates like distance and time, or price and quantity."
+  ],
+  "others": [
+   "A conversion is a ratio: <b>1 m : 100 cm</b>.",
+   "Look for “how many … fit in …?” or “how much in each?” — these are division.",
+   "List multiples of each number until one appears in both lists.",
+   "An equation is like a balanced scale — do the <b>same</b> thing to both sides.",
+   "If two points share an x- or y-coordinate, subtract the other coordinates and take the absolute value.",
+   "A box plot shows the <b>five-number summary</b>: min, Q1, median, Q3, max."
   ]
  }
 }

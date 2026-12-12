@@ -70,6 +70,19 @@
     "integer",
     "A whole number or its opposite: …, −2, −1, 0, 1, 2, …"
    ]
+  ],
+  "notes": [
+   "Negative numbers describe values below a zero point: temperatures, depths, debts, losses.",
+   "Every number has an <b>opposite</b>: the opposite of 6 is −6, and the opposite of −6 is 6.",
+   "Zero is neither positive nor negative."
+  ],
+  "others": [
+   "A <b>dot plot</b> shows every individual value.",
+   "Cut a triangle off one end of a parallelogram and slide it to the other end — you get a <b>rectangle</b> with the same base and height.",
+   "A <b>ratio</b> compares two quantities. 3 cups of flour to 2 cups of sugar is written <span class=\"fml\">3 : 2</span>, \"3 to 2\" or <span class=\"fr\"><sup>3</sup><span class=\"fs\">/</span><sub>2</sub></span>.",
+   "A <b>rate</b> compares different units: 150 km in 3 hours.",
+   "12 ÷ 3 can mean “how many <b>groups of 3</b> in 12?” → 4 groups.",
+   "When dividing by a whole number, keep the decimal point lined up in the quotient."
   ]
  }
 }

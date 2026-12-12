@@ -61,6 +61,19 @@
     "zero pair",
     "A positive and negative of the same size that cancel."
    ]
+  ],
+  "notes": [
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>.",
+   "Same signs: add sizes, keep the sign. Different signs: subtract sizes, keep the sign of the bigger one.",
+   "A number plus its opposite is 0."
+  ],
+  "others": [
+   "Only combine terms with the same variable.",
+   "Three side lengths make a triangle only if the two shorter sides add to more than the longest.",
+   "List the <b>sample space</b> using a table or tree diagram.",
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other.",
+   "Split the shape into parts: rectangles, triangles, semicircles.",
+   "Undo the + or − first, then the × or ÷."
   ]
  }
 }

@@ -139,6 +139,20 @@
     "wave speed",
     "frequency × wavelength"
    ]
+  ],
+  "notes": [
+   "Waves transfer <b>energy</b>, not matter.",
+   "A wave with a larger <b>amplitude</b> carries more energy (louder sound, brighter light, bigger ocean wave).",
+   "<span class=\"fml\">wave speed = frequency × wavelength</span>",
+   "Higher frequency → shorter wavelength (at the same speed)."
+  ],
+  "others": [
+   "The Sun has over 99% of the solar system's mass; its <b>gravity</b> keeps the planets in orbit.",
+   "In undisturbed rock, <b>deeper layers are older</b> (superposition).",
+   "When A pushes B, B pushes A back with the <b>same size</b> force in the <b>opposite</b> direction.",
+   "Gravity <b>always attracts</b>, never repels.",
+   "Seasons are caused by Earth's <b>tilt</b>, not its distance from the Sun.",
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old."
   ]
  }
 }

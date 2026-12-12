@@ -53,6 +53,19 @@
     "equivalent division",
     "A division with the same answer, like 4.2 ÷ 0.6 = 42 ÷ 6."
    ]
+  ],
+  "notes": [
+   "When dividing by a whole number, keep the decimal point lined up in the quotient.",
+   "When dividing by a decimal, multiply <b>both</b> numbers by 10, 100… to make the divisor whole.",
+   "4.2 ÷ 0.6 = 42 ÷ 6 = 7."
+  ],
+  "others": [
+   "“5 more than x” → x + 5. “5 less than x” → <b>x − 5</b> (order flips!).",
+   "On a number line, numbers <b>increase to the right</b>.",
+   "<span class=\"fml\">mean = sum of values ÷ number of values</span>",
+   "Two copies of any triangle fit together to make a <b>parallelogram</b>.",
+   "Multiply or divide <b>both</b> parts by the same number to get an <b>equivalent ratio</b>.",
+   "To compare deals, find the <b>unit price</b> of each: price ÷ quantity."
   ]
  }
 }

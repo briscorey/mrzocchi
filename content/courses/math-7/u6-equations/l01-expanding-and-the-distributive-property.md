@@ -60,6 +60,18 @@
     "term",
     "Part of an expression separated by + or −."
    ]
+  ],
+  "notes": [
+   "Multiply the number outside by <b>every</b> term inside.",
+   "−3(x − 4) = −3x + 12 (negative × negative = positive)."
+  ],
+  "others": [
+   "Complementary → 90°. Supplementary → 180° (a straight line).",
+   "<span class=\"fml\">P(event) = favourable outcomes ÷ total outcomes</span>",
+   "1 : 50 000 means 1 cm on the map is 50 000 cm in real life — which is 500 m.",
+   "For every circle, circumference ÷ diameter = <b>π ≈ 3.14</b>.",
+   "Break the problem into steps and write what each number means.",
+   "Use the angle fact to write an equation: e.g. supplementary → sum = 180."
   ]
  }
 }

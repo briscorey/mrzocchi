@@ -133,6 +133,19 @@
     "coefficient",
     "The big number in front of a formula, showing how many molecules."
    ]
+  ],
+  "notes": [
+   "Reactants → products: e.g. <b>2H₂ + O₂ → 2H₂O</b>.",
+   "Count the atoms: 4 H and 2 O on each side — it is <b>balanced</b>.",
+   "Coefficients change the number of molecules; you never change the subscripts."
+  ],
+  "others": [
+   "Photosynthesis takes CO₂ <b>out</b> of the air.",
+   "Resources formed through past geological processes, so they are found only in certain places.",
+   "<b>Synthetic</b> materials are made by chemically changing natural resources.",
+   "<span class=\"fml\">carbon dioxide + water → glucose + oxygen</span> (using light energy)",
+   "Arrows point in the direction energy flows: grass → rabbit means the rabbit eats grass.",
+   "All matter is made of <b>atoms</b>. There are about 118 kinds — the <b>elements</b>."
   ]
  }
 }

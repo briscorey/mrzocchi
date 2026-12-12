@@ -79,6 +79,19 @@
     "perpendicular",
     "Meeting at a right angle (90°)."
    ]
+  ],
+  "notes": [
+   "Two copies of any triangle fit together to make a <b>parallelogram</b>.",
+   "So a triangle is half of that parallelogram: <span class=\"fml\">A = ½ × base × height</span>.",
+   "For an obtuse triangle the height may be <b>outside</b> the triangle — it is still the perpendicular distance from the base line to the top vertex."
+  ],
+  "others": [
+   "Multiply or divide <b>both</b> parts by the same number to get an <b>equivalent ratio</b>.",
+   "To compare deals, find the <b>unit price</b> of each: price ÷ quantity.",
+   "3 ÷ <span class=\"fr\"><sup>1</sup><span class=\"fs\">/</span><sub>4</sub></span> asks: how many quarters fit in 3? Each whole has 4 quarters → 3 × 4 = <b>12</b>.",
+   "Long division steps: <b>Divide, Multiply, Subtract, Bring down</b> — repeat.",
+   "Replace the variable with its value, using brackets: 3x when x = 5 → 3(5) = 15.",
+   "<b>Absolute value</b> is distance from zero, so it is never negative."
   ]
  }
 }

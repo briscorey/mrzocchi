@@ -53,6 +53,19 @@
     "variable",
     "A letter representing an unknown number."
    ]
+  ],
+  "notes": [
+   "Define your variable: “Let x = …”.",
+   "Look for a fixed amount and a rate: total = rate × x + fixed.",
+   "Answer the question in a sentence with units."
+  ],
+  "others": [
+   "Draw the net. Add the areas of all faces.",
+   "A <b>scaled copy</b> multiplies every length by the same <b>scale factor</b>. Angles stay the same.",
+   "A proportional graph is a <b>straight line through the origin</b>.",
+   "<span class=\"fml\">I = P × r × t</span>: principal × rate (as a decimal) × time in years.",
+   "Decide what is positive and what is negative (above/below, gain/loss, deposit/withdrawal).",
+   "0 = impossible, ½ = equally likely, 1 = certain."
   ]
  }
 }

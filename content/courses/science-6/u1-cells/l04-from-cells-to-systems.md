@@ -137,6 +137,19 @@
     "organism",
     "A whole living thing."
    ]
+  ],
+  "notes": [
+   "Levels of organisation: <b>cell → tissue → organ → organ system → organism</b>.",
+   "Example: muscle cells → muscle tissue → heart → circulatory system → you.",
+   "Organs contain several tissues: the stomach has muscle tissue, nerve tissue and lining tissue."
+  ],
+  "others": [
+   "Thermal energy always moves from <b>hotter to colder</b>.",
+   "The natural <b>greenhouse effect</b> keeps Earth warm enough for life.",
+   "Behaviours like <b>courtship displays</b> (peacock tails, bird songs) help animals attract mates.",
+   "Thermal energy always moves from <b>hotter to colder</b>.",
+   "The natural <b>greenhouse effect</b> keeps Earth warm enough for life.",
+   "Behaviours like <b>courtship displays</b> (peacock tails, bird songs) help animals attract mates."
   ]
  }
 }

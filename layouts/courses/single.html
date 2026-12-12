@@ -15,7 +15,7 @@
     </div>
     <div class="uc-std">{{ range .Params.std }}<span class="chip chip-w">{{ . }}</span>{{ end }}</div>
     <div class="cx-steps">
-      <a href="#learn" class="st1">📖 Learn</a><a href="#example" class="st2">🧩 Example</a><a href="#practice" class="st3">🎯 Practice</a><a href="#check" class="st4">⭐ Check</a><a href="#further" class="st5">🚀 Further</a>
+      <a href="#learn" class="st1">📖 Learn</a><a href="#example" class="st2">🧩 Example</a>{{ if $L.gens }}<a href="#ladder" class="st2b">🪜 Ladder</a>{{ end }}<a href="#practice" class="st3">🎯 Practice</a><a href="#check" class="st4">⭐ Check</a><a href="#further" class="st5">🚀 Further</a>
     </div>
   </section>
 
@@ -63,6 +63,15 @@
       <button class="pq-btn ex-next" type="button">Show next step ▸</button>
       <div class="ex-answer"><span class="rd-hand">Answer</span> <span>{{ .a | safeHTML }}</span></div>
     </div>
+  </section>
+  {{ end }}
+
+  {{ if $L.gens }}
+  <section id="ladder" class="cx-card cx-ladder">
+    <h2 class="cx-sec"><span class="sec-ico s2">🪜</span> Step ladder</h2>
+    <p class="cx-muted">Fresh problems, less help each time: watch, finish the last step, keep going from the first step, then solve it on your own.</p>
+    <ol class="ld-rail" aria-label="Ladder rungs"></ol>
+    <div class="ld-stage" aria-live="polite"><div class="ld-intro"><button class="pq-btn pq-big ld-start" type="button">Start climbing 🪜</button></div></div>
   </section>
   {{ end }}
 
@@ -115,6 +124,8 @@
 <script src="/js/printsheet.js?v=1" defer></script>
 {{ with .Params.explorer }}<link rel="stylesheet" href="/css/explorers.css?v=1"><script src="/js/explorers/loader.js?v=1" defer></script>{{ end }}
 <link rel="stylesheet" href="/css/motivation.css?v=1">
+<link rel="stylesheet" href="/css/ladder.css?v=1">
+<script src="/js/ladder.js?v=1" defer></script>
 <script src="/js/sticker-toast.js?v=1" defer></script>
 <link rel="stylesheet" href="/css/mascot.css?v=1">
 <script src="/js/mascot.js?v=1" defer></script>

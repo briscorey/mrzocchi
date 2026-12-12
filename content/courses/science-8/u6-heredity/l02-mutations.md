@@ -120,6 +120,20 @@
     "neutral mutation",
     "A mutation with no effect on the organism."
    ]
+  ],
+  "notes": [
+   "A <b>mutation</b> changes a gene, which can change the protein.",
+   "Most are <b>neutral</b>. Some are <b>harmful</b> (sickle cell disease). Some are <b>beneficial</b> (lactose tolerance in adults).",
+   "Whether a mutation helps or harms can depend on the environment.",
+   "Mutations are the original source of all genetic variation."
+  ],
+  "others": [
+   "Track the <b>percentage</b> of a population with a trait across generations.",
+   "Lifting an object higher stores more <b>gravitational PE</b>: <span class=\"fml\">GPE = m × g × h</span>.",
+   "Light can travel through a vacuum (it does not need a medium).",
+   "Darwin's ideas: (1) individuals <b>vary</b>, (2) variation is <b>inherited</b>, (3) more offspring are born than can survive, (4) those with helpful traits <b>survive and reproduce</b> more.",
+   "<span class=\"fml\">KE = ½ × m × v²</span>",
+   "Sound is a vibration passed through a <b>medium</b> (solid, liquid, gas). It cannot travel through a vacuum."
   ]
  }
 }

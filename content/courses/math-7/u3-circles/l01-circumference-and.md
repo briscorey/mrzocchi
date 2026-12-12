@@ -77,6 +77,18 @@
     "pi (π)",
     "Circumference ÷ diameter ≈ 3.14 for every circle."
    ]
+  ],
+  "notes": [
+   "For every circle, circumference ÷ diameter = <b>π ≈ 3.14</b>.",
+   "<span class=\"fml\">C = πd</span> or <span class=\"fml\">C = 2πr</span>."
+  ],
+  "others": [
+   "Break the problem into steps and write what each number means.",
+   "Factoring is expanding in reverse.",
+   "Use the angle fact to write an equation: e.g. supplementary → sum = 180.",
+   "Do the experiment many times; relative frequency gets closer to the theoretical probability.",
+   "If lengths are multiplied by <b>k</b>, area is multiplied by <b>k²</b>.",
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>."
   ]
  }
 }

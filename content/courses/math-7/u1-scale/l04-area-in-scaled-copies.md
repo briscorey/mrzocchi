@@ -58,6 +58,18 @@
     "area scale factor",
     "How many times bigger the area is: the scale factor squared."
    ]
+  ],
+  "notes": [
+   "If lengths are multiplied by <b>k</b>, area is multiplied by <b>k²</b>.",
+   "Double the lengths → 4 times the area. Triple → 9 times."
+  ],
+  "others": [
+   "Cut a circle into thin slices and rearrange them into an almost-rectangle: πr long and r tall.",
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>.",
+   "Only combine terms with the same variable.",
+   "Three side lengths make a triangle only if the two shorter sides add to more than the longest.",
+   "List the <b>sample space</b> using a table or tree diagram.",
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other."
   ]
  }
 }

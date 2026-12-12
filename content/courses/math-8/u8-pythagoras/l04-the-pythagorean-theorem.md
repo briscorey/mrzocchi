@@ -70,6 +70,18 @@
     "Pythagorean Theorem",
     "a² + b² = c² in a right triangle."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">a² + b² = c²</span> where c is the hypotenuse.",
+   "Proof idea: squares on the legs together have the same area as the square on the hypotenuse."
+  ],
+  "others": [
+   "With parallel lines: corresponding angles are equal, alternate angles are equal.",
+   "Find m from two points.",
+   "Each input has <b>exactly one</b> output.",
+   "Use row or column totals to find relative frequencies.",
+   "Two figures are <b>congruent</b> if one can be mapped onto the other by rigid transformations.",
+   "From a table: slope = change in y ÷ change in x."
   ]
  }
 }

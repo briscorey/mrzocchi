@@ -62,6 +62,18 @@
     "real numbers",
     "All rational and irrational numbers together."
    ]
+  ],
+  "notes": [
+   "√2, √3, π are irrational. √4 = 2 is rational.",
+   "Estimate √n between perfect squares: √30 is between 5 and 6 (closer to 5)."
+  ],
+  "others": [
+   "180°: (x, y) → (−x, −y).",
+   "In y = kx, the slope is the unit rate k.",
+   "<b>Substitution</b>: when one equation already says y = … or x = ….",
+   "Look for direction (positive, negative, none), form (linear or not), strength and outliers.",
+   "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y).",
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>"
   ]
  }
 }

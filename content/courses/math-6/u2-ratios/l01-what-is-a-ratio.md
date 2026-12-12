@@ -78,6 +78,19 @@
     "part-to-whole",
     "A ratio comparing one part to the total."
    ]
+  ],
+  "notes": [
+   "A <b>ratio</b> compares two quantities. 3 cups of flour to 2 cups of sugar is written <span class=\"fml\">3 : 2</span>, \"3 to 2\" or <span class=\"fr\"><sup>3</sup><span class=\"fs\">/</span><sub>2</sub></span>.",
+   "<b>Order matters</b>: the ratio of sugar to flour is 2 : 3.",
+   "Ratios can compare part to part (flour : sugar) or part to whole (flour : total = 3 : 5)."
+  ],
+  "others": [
+   "A <b>rate</b> compares different units: 150 km in 3 hours.",
+   "12 ÷ 3 can mean “how many <b>groups of 3</b> in 12?” → 4 groups.",
+   "When dividing by a whole number, keep the decimal point lined up in the quotient.",
+   "“5 more than x” → x + 5. “5 less than x” → <b>x − 5</b> (order flips!).",
+   "On a number line, numbers <b>increase to the right</b>.",
+   "<span class=\"fml\">mean = sum of values ÷ number of values</span>"
   ]
  }
 }

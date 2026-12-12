@@ -137,6 +137,20 @@
     "producer",
     "An organism that makes its own food."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">carbon dioxide + water → glucose + oxygen</span> (using light energy)",
+   "<span class=\"fml\">6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</span>",
+   "It happens in <b>chloroplasts</b>; chlorophyll absorbs the light.",
+   "Light energy becomes <b>chemical energy</b> stored in glucose. The matter (C, H, O atoms) comes from CO₂ and water — not the soil!"
+  ],
+  "others": [
+   "Arrows point in the direction energy flows: grass → rabbit means the rabbit eats grass.",
+   "All matter is made of <b>atoms</b>. There are about 118 kinds — the <b>elements</b>.",
+   "In a reaction, atoms are <b>rearranged</b> — none are created or destroyed.",
+   "<b>Igneous</b>: cooling magma/lava (granite, basalt).",
+   "Each pure substance has its own <b>characteristic properties</b> that do not depend on the amount: density, melting point, boiling point, solubility.",
+   "Define criteria: how hot or cold, for how long, how safe, how cheap."
   ]
  }
 }

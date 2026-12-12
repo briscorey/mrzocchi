@@ -119,6 +119,18 @@
     "indicator",
     "A substance that changes colour to show a chemical property."
    ]
+  ],
+  "notes": [
+   "Signs of a reaction: <b>gas</b> produced (bubbles), <b>colour change</b>, <b>temperature change</b>, <b>precipitate</b> forms, light or smell.",
+   "The best evidence is a change in <b>characteristic properties</b> — the products have a different density, melting point or solubility.",
+   "Bubbles alone can be physical (boiling)! Look at the properties."
+  ],
+  "others": [
+   "Digestion breaks big molecules into small ones: starch → glucose, proteins → amino acids.",
+   "More <b>biodiversity</b> usually makes an ecosystem more stable and resilient.",
+   "Some substances are small molecules (water, CO₂).",
+   "When resources are plentiful, populations grow.",
+   "Earth's population has grown from about 1 billion (1800) to over 8 billion."
   ]
  }
 }

@@ -64,6 +64,19 @@
     "simplest form",
     "A ratio where the numbers share no common factor except 1."
    ]
+  ],
+  "notes": [
+   "Multiply or divide <b>both</b> parts by the same number to get an <b>equivalent ratio</b>.",
+   "2 : 3 = 4 : 6 = 6 : 9 = 20 : 30 — the mix tastes the same.",
+   "To simplify, divide both parts by their greatest common factor."
+  ],
+  "others": [
+   "To compare deals, find the <b>unit price</b> of each: price ÷ quantity.",
+   "3 ÷ <span class=\"fr\"><sup>1</sup><span class=\"fs\">/</span><sub>4</sub></span> asks: how many quarters fit in 3? Each whole has 4 quarters → 3 × 4 = <b>12</b>.",
+   "Long division steps: <b>Divide, Multiply, Subtract, Bring down</b> — repeat.",
+   "Replace the variable with its value, using brackets: 3x when x = 5 → 3(5) = 15.",
+   "<b>Absolute value</b> is distance from zero, so it is never negative.",
+   "Step 1: find the mean. Step 2: find each value's distance from the mean. Step 3: average those distances."
   ]
  }
 }

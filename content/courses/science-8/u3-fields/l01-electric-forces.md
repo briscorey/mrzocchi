@@ -128,6 +128,20 @@
     "electric field",
     "The region around a charged object where other charges feel a force."
    ]
+  ],
+  "notes": [
+   "Like charges <b>repel</b>; opposite charges <b>attract</b>.",
+   "Electric force gets stronger with <b>more charge</b> and <b>shorter distance</b>.",
+   "Rubbing a balloon on hair moves electrons → the balloon becomes charged and sticks to a wall.",
+   "The force acts through an <b>electric field</b> — no touching needed."
+  ],
+  "others": [
+   "The Moon makes no light — it <b>reflects sunlight</b>.",
+   "<b>Asexual</b>: one parent, identical offspring (bacteria, strawberry runners, potatoes). Fast, but no variation.",
+   "<span class=\"fml\">speed = distance ÷ time</span> (m/s)",
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it.",
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal.",
+   "A <b>mutation</b> changes a gene, which can change the protein."
   ]
  }
 }

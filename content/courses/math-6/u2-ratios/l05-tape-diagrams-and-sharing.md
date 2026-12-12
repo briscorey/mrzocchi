@@ -59,6 +59,19 @@
     "tape diagram",
     "A drawing of equal-sized boxes that shows the parts of a ratio."
    ]
+  ],
+  "notes": [
+   "Draw one box for each part of the ratio. For 2 : 3, draw 2 boxes and 3 boxes — 5 boxes in total.",
+   "Divide the total by the number of boxes to find <b>one part</b>.",
+   "Multiply to find each person's share."
+  ],
+  "others": [
+   "<b>Percent</b> means “per hundred”: 35% = <span class=\"fr\"><sup>35</sup><span class=\"fs\">/</span><sub>100</sub></span> = 0.35.",
+   "Area = length × width works with fractions too.",
+   "36 + 8 can be rewritten as <b>4(9 + 2)</b> because 4 is the GCF of 36 and 8.",
+   "x > 3 means x is greater than 3 (3 is <b>not</b> included — open circle).",
+   "Plot the vertices in order and join them.",
+   "Symmetric data, no outliers → <b>mean and MAD</b> work well."
   ]
  }
 }

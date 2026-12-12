@@ -59,6 +59,19 @@
     "skewed",
     "A distribution with a long tail on one side."
    ]
+  ],
+  "notes": [
+   "Symmetric data, no outliers → <b>mean and MAD</b> work well.",
+   "Skewed data or outliers → <b>median and IQR</b> are better because they are not pulled by extremes.",
+   "Always describe data in context: what do the numbers mean?"
+  ],
+  "others": [
+   "<span class=\"fml\">V = length × width × height</span> works for any edge lengths, including fractions.",
+   "To compare ratios, make one part the <b>same</b> in both (like a common denominator).",
+   "Find <b>10%</b> by dividing by 10, and <b>1%</b> by dividing by 100. Build other percents from these.",
+   "<b>Line up the decimal points</b> so digits of the same place value are in the same column.",
+   "<span class=\"fml\">2⁵ = 2 × 2 × 2 × 2 × 2 = 32</span>",
+   "If you earn $12 per hour, pay <b>depends on</b> hours: p = 12h."
   ]
  }
 }

@@ -54,6 +54,19 @@
     "scientific notation",
     "A number written as a × 10ⁿ, where 1 ≤ a < 10."
    ]
+  ],
+  "notes": [
+   "a must be at least 1 and less than 10.",
+   "Big numbers → positive exponent. Small numbers → negative exponent.",
+   "Earth to Sun ≈ 1.5 × 10⁸ km. A bacterium ≈ 2 × 10⁻⁶ m."
+  ],
+  "others": [
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences.",
+   "From the origin: (x, y) → (kx, ky).",
+   "Expand brackets, collect like terms.",
+   "Read graphs left to right like a story.",
+   "Missing leg: <span class=\"fml\">a² = c² − b²</span>.",
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)"
   ]
  }
 }

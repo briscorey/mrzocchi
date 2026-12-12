@@ -60,6 +60,19 @@
     "reciprocal",
     "The number you multiply by to get 1. The reciprocal of ⅔ is 3/2."
    ]
+  ],
+  "notes": [
+   "To divide by a fraction, <b>multiply by its reciprocal</b>: <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> ÷ <span class=\"fr\"><sup>c</sup><span class=\"fs\">/</span><sub>d</sub></span> = <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> × <span class=\"fr\"><sup>d</sup><span class=\"fs\">/</span><sub>c</sub></span>.",
+   "“Keep, change, flip” helps you remember, but make sure you know why it works.",
+   "Simplify your answer, and change improper fractions to mixed numbers if helpful."
+  ],
+  "others": [
+   "List the factors of each number and find the biggest one they share.",
+   "<b>Distribute</b>: 3(x + 4) = 3x + 12.",
+   "(x, y): go across first, then up or down.",
+   "Always put the data <b>in order</b> first.",
+   "Unfold a 3-D shape into a <b>net</b>. Its surface area is the total area of the net.",
+   "A <b>double number line</b> puts two quantities on parallel lines with equally spaced tick marks."
   ]
  }
 }

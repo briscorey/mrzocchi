@@ -141,6 +141,20 @@
     "homeostasis",
     "Keeping conditions inside the body stable."
    ]
+  ],
+  "notes": [
+   "No body system works alone.",
+   "When you exercise: <b>muscles</b> need more energy → <b>respiratory</b> system breathes faster for oxygen → <b>circulatory</b> system pumps faster to deliver oxygen and glucose (from the <b>digestive</b> system).",
+   "The <b>nervous</b> system coordinates all of these.",
+   "<b>Homeostasis</b>: the body keeps temperature, water and sugar levels steady."
+  ],
+  "others": [
+   "Engineers start by defining <b>criteria</b> (keep ice frozen for 1 hour) and <b>constraints</b> (under $5, fits in a lunch box).",
+   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid).",
+   "Bright <b>petals</b>, scent and <b>nectar</b> attract pollinators that carry pollen between flowers.",
+   "Engineers start by defining <b>criteria</b> (keep ice frozen for 1 hour) and <b>constraints</b> (under $5, fits in a lunch box).",
+   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid).",
+   "Bright <b>petals</b>, scent and <b>nectar</b> attract pollinators that carry pollen between flowers."
   ]
  }
 }

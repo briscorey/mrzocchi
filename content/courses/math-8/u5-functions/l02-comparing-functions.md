@@ -62,6 +62,18 @@
     "non-linear function",
     "A function whose graph is not a straight line."
    ]
+  ],
+  "notes": [
+   "Compare rates of change (slopes) and initial values.",
+   "y = x² and y = 2ˣ are non-linear — their rate of change is not constant."
+  ],
+  "others": [
+   "Multiplying powers with the same base: <b>add</b> the exponents.",
+   "<span class=\"fml\">a² + b² = c²</span> where c is the hypotenuse.",
+   "With parallel lines: corresponding angles are equal, alternate angles are equal.",
+   "Find m from two points.",
+   "Use row or column totals to find relative frequencies.",
+   "Let x = the decimal. Multiply by 10 (1 repeating digit) or 100 (2 digits)."
   ]
  }
 }

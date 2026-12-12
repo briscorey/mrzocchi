@@ -130,6 +130,21 @@
     "convection current",
     "Circulation of hot rock in the mantle."
    ]
+  ],
+  "notes": [
+   "At <b>mid-ocean ridges</b>, magma rises, cools and forms new crust.",
+   "Rocks are <b>youngest at the ridge</b> and older further away — the same pattern on both sides.",
+   "Magnetic stripes in the sea floor record flips in Earth's magnetic field — they are mirror images on each side of the ridge.",
+   "Plates move a few centimetres per year — about as fast as your fingernails grow.",
+   "Plate motion is driven by mantle <b>convection</b> and by gravity pulling sinking plates."
+  ],
+  "others": [
+   "Write a hypothesis: “If ___, then ___, because ___.”",
+   "All matter is made of tiny <b>particles</b> that are always moving.",
+   "An <b>air mass</b> takes on the conditions of where it forms: over oceans it is humid, over land it is dry; near the poles it is cold, near the equator warm.",
+   "Write a hypothesis: “If ___, then ___, because ___.”",
+   "All matter is made of tiny <b>particles</b> that are always moving.",
+   "An <b>air mass</b> takes on the conditions of where it forms: over oceans it is humid, over land it is dry; near the poles it is cold, near the equator warm."
   ]
  }
 }

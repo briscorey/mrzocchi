@@ -5,6 +5,7 @@
    bamboo, peach, sky. Ink is a warm espresso instead of navy.
    ========================================================================== */
 :root{
+  --ink:#2A1A0D;
   --brand:#ED7100; --brand-gold:#FFC55E; --brand-bronze:#90610C; --brand-deep:#B85500;
   --sun:#FFC55E; --tangerine:#ED7100; --coral:#E4512F; --grape:#2C6E91; --sky:#55B6E8; --mint:#19A887; --lime:#B6CF4C; --pink:#F7A88E;
   --on-bright:#2A1A0D;
@@ -96,7 +97,7 @@
 .pu:hover{transform:translate(-3px,-3px) rotate(-.5deg);box-shadow:var(--shadow)}
 .pu b{display:block;font:800 1.15rem var(--font-display)}.pu small{font-size:.88rem}
 .pu-ico{font-size:2rem;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--card);border:2px solid var(--line)}
-.pu-daily{background:var(--brand-gold)}.pu-stick{background:var(--peach,#F7A88E)}.pu-me{background:var(--mint-soft)}
+.pu-daily{background:var(--brand-gold)}.pu-stick{background:var(--peach,#F7A88E)}.pu-me{background:var(--mint-soft)}.pu-mix{background:var(--sky-soft)}
 /* Dark-mode contrast fixes */
 [data-theme=dark] .nx-card:not(.nx-main){color:var(--text)!important}
 [data-theme=dark] .nx-card:not(.nx-main) .nx-cta{color:var(--text)}

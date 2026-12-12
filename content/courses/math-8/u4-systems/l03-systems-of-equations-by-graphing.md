@@ -63,6 +63,19 @@
     "point of intersection",
     "Where two lines cross."
    ]
+  ],
+  "notes": [
+   "The solution makes <b>both</b> equations true.",
+   "On a graph, it is the point where the lines <b>cross</b>.",
+   "Parallel lines → no solution. Same line → infinitely many."
+  ],
+  "others": [
+   "Cone: <span class=\"fml\">V = ⅓πr²h</span> — one third of the matching cylinder.",
+   "Multiply: multiply the numbers, <b>add</b> the exponents.",
+   "A <b>translation</b> slides every point the same way.",
+   "Similar figures have equal angles and proportional sides.",
+   "A cylinder is a circular prism: <span class=\"fml\">V = πr²h</span>.",
+   "a must be at least 1 and less than 10."
   ]
  }
 }

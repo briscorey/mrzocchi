@@ -21,6 +21,7 @@
   <section id="next" class="nx-box" data-nx-course="" aria-live="polite"><div class="nx-head"><span class="nx-ico">🧭</span><div><h2 class="nx-title">What should I do next?</h2><p class="nx-sub">Your plan, based on your progress on this device.</p></div></div><div class="nx-list"><p class="cx-muted">Loading…</p></div></section>
   <nav class="cx-powerups" aria-label="Power-ups">
     <a href="/daily/" class="pu pu-daily"><span class="pu-ico">🔥</span><span><b>Daily 5</b><small>Five quick questions a day</small></span></a>
+    <a href="/mix/" class="pu pu-mix"><span class="pu-ico">🔀</span><span><b>Mix it up</b><small>Mixed questions from many lessons</small></span></a>
     <a href="/stickers/" class="pu pu-stick"><span class="pu-ico">🌟</span><span><b>Sticker book</b><small>Collect a sticker for every lesson</small></span></a>
     <a href="/me/" class="pu pu-me"><span class="pu-ico">📈</span><span><b>My strengths</b><small>See your progress and next steps</small></span></a>
   </nav>
@@ -61,6 +62,10 @@
   </section>
   <section id="next" class="nx-box" data-nx-course="{{ path.Base .RelPermalink }}" aria-live="polite"><div class="nx-head"><span class="nx-ico">🧭</span><div><h2 class="nx-title">What should I do next?</h2><p class="nx-sub">Your plan, based on your progress on this device.</p></div></div><div class="nx-list"><p class="cx-muted">Loading…</p></div></section>
   <link rel="stylesheet" href="/css/journey.css?v=1">{{ partial "courses/journey.html" . }}<script src="/js/journey.js?v=1" defer></script>
+  <link rel="stylesheet" href="/css/mix.css?v=1">
+  <a class="mx-cta" href="/mix/?c={{ path.Base .RelPermalink }}&amp;to={{ len .Params.units }}"><span class="mx-cta-ico" aria-hidden="true">🔀</span><span class="mx-cta-txt"><b>Mix it up</b><small>Shuffle questions from every unit you have done. Spot the right idea, then solve it.</small></span><span class="mx-cta-last" data-mix-last="{{ path.Base .RelPermalink }}" hidden></span></a>
+  <div class="off-save" data-save-course="{{ path.Base .RelPermalink }}" hidden><span class="off-ico" aria-hidden="true">📥</span><span class="off-txt"><b>Save this course for offline</b><small>Every lesson, worksheet page and diagram, so it works without internet.</small></span><button type="button" class="pq-btn off-btn">Save course</button><div class="off-bar" aria-hidden="true"><i></i></div><p class="off-msg" aria-live="polite"></p></div>
+  <link rel="stylesheet" href="/css/offline.css?v=1"><script src="/js/offline.js?v=1" defer></script>
   <div class="cx-unit-grid">
     {{ range .Params.units }}
     <article class="cx-unit-card u-{{ .color }}">
@@ -122,6 +127,7 @@
     <div class="rv-intro">
       <ul class="rv-facts"><li>🧮 {{ $nq }} questions</li><li>📚 All {{ $nl }} lessons mixed</li><li>🥈 Silver level</li><li>🚫 No hints</li></ul>
       <button class="pq-btn pq-big rv-start" type="button">Start the review test ▸</button>
+      {{ $rp := split $.Params.rid "/" }}<p class="rv-mix"><a class="rv-mixlink" href="/mix/?c={{ index $rp 0 }}&amp;to={{ strings.TrimPrefix "u" (index $rp 1) }}">🔀 Mix this unit with earlier units →</a></p>
     </div>
     <div class="rv-area" aria-live="polite"></div>
   </section>
@@ -143,4 +149,5 @@
 {{ if or (eq $k "hub") (eq $k "course") }}<script src="/js/nextstep.js?v=1" defer></script><link rel="stylesheet" href="/css/mascot.css?v=1"><script src="/js/mascot.js?v=1" defer></script>{{ end }}
 {{ if eq $k "unit" }}<script src="/js/mathgen.js?v=2" defer></script>{{ end }}
 {{ if or (eq $k "unit") (eq $k "course") }}<script src="/js/unitreview.js?v=1" defer></script>{{ end }}
+{{ if eq $k "course" }}<script src="/js/mix.js?v=1" defer></script>{{ end }}
 {{ end }}

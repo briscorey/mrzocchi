@@ -60,6 +60,19 @@
     "scale drawing",
     "A drawing where real lengths are scaled up or down."
    ]
+  ],
+  "notes": [
+   "A scale like <b>1 cm : 2 m</b> means every 1 cm on the drawing is 2 m in real life.",
+   "Drawing → real: <b>multiply</b> by the scale. Real → drawing: <b>divide</b>.",
+   "Keep track of units!"
+  ],
+  "others": [
+   "A rate like ½ mile in ¼ hour: divide to get per 1 hour: ½ ÷ ¼ = 2 miles per hour.",
+   "<span class=\"fml\">percent error = |estimate − actual| ÷ actual × 100</span>",
+   "Multiply the number outside by <b>every</b> term inside.",
+   "Complementary → 90°. Supplementary → 180° (a straight line).",
+   "<span class=\"fml\">P(event) = favourable outcomes ÷ total outcomes</span>",
+   "For every circle, circumference ÷ diameter = <b>π ≈ 3.14</b>."
   ]
  }
 }

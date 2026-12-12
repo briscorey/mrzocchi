@@ -50,6 +50,17 @@
     "cylinder",
     "A solid with two parallel circular bases."
    ]
+  ],
+  "notes": [
+   "A cylinder is a circular prism: <span class=\"fml\">V = πr²h</span>."
+  ],
+  "others": [
+   "a must be at least 1 and less than 10.",
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences.",
+   "From the origin: (x, y) → (kx, ky).",
+   "Expand brackets, collect like terms.",
+   "a⁰ = 1 (for a ≠ 0), because aⁿ ÷ aⁿ = 1.",
+   "Missing leg: <span class=\"fml\">a² = c² − b²</span>."
   ]
  }
 }

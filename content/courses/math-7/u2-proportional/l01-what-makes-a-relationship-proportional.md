@@ -63,6 +63,19 @@
     "constant of proportionality",
     "The number k in y = kx."
    ]
+  ],
+  "notes": [
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other.",
+   "Test a table: does <b>y ÷ x</b> give the same value every time?",
+   "If one is 0, the other must be 0 too."
+  ],
+  "others": [
+   "Split the shape into parts: rectangles, triangles, semicircles.",
+   "<span class=\"fml\">a − b = a + (−b)</span>",
+   "Undo the + or − first, then the × or ÷.",
+   "Slicing parallel to the base usually gives the base shape.",
+   "A <b>random</b> sample is usually representative.",
+   "<span class=\"fml\">percent change = change ÷ original × 100</span>"
   ]
  }
 }

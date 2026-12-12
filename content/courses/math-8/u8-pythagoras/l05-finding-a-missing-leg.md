@@ -53,6 +53,18 @@
     "converse",
     "If a² + b² = c², the triangle is right-angled."
    ]
+  ],
+  "notes": [
+   "Missing leg: <span class=\"fml\">a² = c² − b²</span>.",
+   "Converse: test if a triangle is right-angled."
+  ],
+  "others": [
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)",
+   "Slope = rate (per hour, per km, per item).",
+   "Compare rates of change (slopes) and initial values.",
+   "Multiplying powers with the same base: <b>add</b> the exponents.",
+   "With parallel lines: corresponding angles are equal, alternate angles are equal.",
+   "Find m from two points."
   ]
  }
 }

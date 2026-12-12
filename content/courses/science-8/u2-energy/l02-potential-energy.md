@@ -134,6 +134,20 @@
     "elastic potential energy",
     "Energy stored in a stretched or squashed object."
    ]
+  ],
+  "notes": [
+   "Lifting an object higher stores more <b>gravitational PE</b>: <span class=\"fml\">GPE = m × g × h</span>.",
+   "Stretching a spring or rubber band further stores more <b>elastic PE</b>.",
+   "Pulling magnets apart (or pushing like poles together) also stores PE.",
+   "Changing the distance between interacting objects changes the stored energy."
+  ],
+  "others": [
+   "Light can travel through a vacuum (it does not need a medium).",
+   "DNA → genes → <b>proteins</b> → traits.",
+   "Darwin's ideas: (1) individuals <b>vary</b>, (2) variation is <b>inherited</b>, (3) more offspring are born than can survive, (4) those with helpful traits <b>survive and reproduce</b> more.",
+   "Sound is a vibration passed through a <b>medium</b> (solid, liquid, gas). It cannot travel through a vacuum.",
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
+   "A human arm, whale flipper, bat wing and cat leg have the <b>same bones</b> — evidence of a <b>common ancestor</b>."
   ]
  }
 }

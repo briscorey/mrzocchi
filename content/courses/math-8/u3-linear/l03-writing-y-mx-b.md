@@ -54,6 +54,18 @@
     "slope-intercept form",
     "y = mx + b"
    ]
+  ],
+  "notes": [
+   "Find m from two points.",
+   "Substitute one point into y = mx + b to find b."
+  ],
+  "others": [
+   "Each input has <b>exactly one</b> output.",
+   "Use row or column totals to find relative frequencies.",
+   "Let x = the decimal. Multiply by 10 (1 repeating digit) or 100 (2 digits).",
+   "Two figures are <b>congruent</b> if one can be mapped onto the other by rigid transformations.",
+   "Define two variables.",
+   "Draw it with about the same number of points above and below."
   ]
  }
 }

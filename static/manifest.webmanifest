@@ -1,0 +1,20 @@
+{
+  "name": "Mr Zocchi · Maths & Science",
+  "short_name": "Mr Zocchi",
+  "description": "Grade 6–8 maths and science courses, practice, games and labs.",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFF7EA",
+  "theme_color": "#ED7100",
+  "icons": [
+    {"src": "/img/app/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/img/app/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/img/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Daily 5", "url": "/daily/", "icons": [{"src": "/img/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Mix it up", "url": "/mix/", "icons": [{"src": "/img/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Courses", "url": "/courses/", "icons": [{"src": "/img/app/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

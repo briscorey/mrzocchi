@@ -54,6 +54,19 @@
     "remainder",
     "What is left over after dividing as many whole times as possible."
    ]
+  ],
+  "notes": [
+   "Long division steps: <b>Divide, Multiply, Subtract, Bring down</b> — repeat.",
+   "Check by multiplying the quotient by the divisor.",
+   "A remainder can be written as a fraction or continued as a decimal."
+  ],
+  "others": [
+   "Replace the variable with its value, using brackets: 3x when x = 5 → 3(5) = 15.",
+   "<b>Absolute value</b> is distance from zero, so it is never negative.",
+   "Step 1: find the mean. Step 2: find each value's distance from the mean. Step 3: average those distances.",
+   "Any polygon can be <b>decomposed</b> into rectangles and triangles.",
+   "In a <b>ratio table</b>, every column is an equivalent ratio.",
+   "<span class=\"fml\">speed = distance ÷ time</span>"
   ]
  }
 }

@@ -121,6 +121,20 @@
     "mitigate",
     "Reduce harm."
    ]
+  ],
+  "notes": [
+   "Choose an impact: water pollution, litter, air quality, deforestation, energy use.",
+   "<b>Monitor</b>: decide what to measure, where, how often (e.g. weekly water tests for nitrates).",
+   "<b>Reduce</b>: design a solution with criteria and constraints (e.g. plant buffer strips beside farms).",
+   "Use data to check if the solution works and improve it."
+  ],
+  "others": [
+   "Signs of a reaction: <b>gas</b> produced (bubbles), <b>colour change</b>, <b>temperature change</b>, <b>precipitate</b> forms, light or smell.",
+   "Digestion breaks big molecules into small ones: starch → glucose, proteins → amino acids.",
+   "More <b>biodiversity</b> usually makes an ecosystem more stable and resilient.",
+   "Some substances are small molecules (water, CO₂).",
+   "<b>Exothermic</b>: releases energy — burning, hand warmers, respiration.",
+   "When resources are plentiful, populations grow."
   ]
  }
 }

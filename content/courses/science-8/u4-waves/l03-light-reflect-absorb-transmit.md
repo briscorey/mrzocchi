@@ -140,6 +140,20 @@
     "refraction",
     "Light bending as it enters a new material."
    ]
+  ],
+  "notes": [
+   "Light can travel through a vacuum (it does not need a medium).",
+   "<b>Transparent</b> materials transmit light; <b>opaque</b> ones absorb or reflect it.",
+   "We see colours because objects <b>reflect</b> some colours and <b>absorb</b> others: a red apple reflects red light.",
+   "<b>Refraction</b>: light bends going into water or glass — that's how lenses work."
+  ],
+  "others": [
+   "DNA → genes → <b>proteins</b> → traits.",
+   "Darwin's ideas: (1) individuals <b>vary</b>, (2) variation is <b>inherited</b>, (3) more offspring are born than can survive, (4) those with helpful traits <b>survive and reproduce</b> more.",
+   "<span class=\"fml\">KE = ½ × m × v²</span>",
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
+   "A human arm, whale flipper, bat wing and cat leg have the <b>same bones</b> — evidence of a <b>common ancestor</b>.",
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats."
   ]
  }
 }

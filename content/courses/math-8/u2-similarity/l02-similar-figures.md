@@ -53,6 +53,19 @@
     "similar",
     "Same shape, possibly different size — related by a dilation and rigid moves."
    ]
+  ],
+  "notes": [
+   "Similar figures have equal angles and proportional sides.",
+   "Find the scale factor from one pair of matching sides, then use it on others.",
+   "Two triangles with two equal angles are similar (AA)."
+  ],
+  "others": [
+   "Same x-coefficient and same constant → <b>infinitely many</b>.",
+   "A cylinder is a circular prism: <span class=\"fml\">V = πr²h</span>.",
+   "a must be at least 1 and less than 10.",
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences.",
+   "Expand brackets, collect like terms.",
+   "Read graphs left to right like a story."
   ]
  }
 }

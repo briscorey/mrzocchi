@@ -54,6 +54,19 @@
     "mixed number",
     "A whole number and a fraction, like 2½."
    ]
+  ],
+  "notes": [
+   "Look for “how many … fit in …?” or “how much in each?” — these are division.",
+   "Change mixed numbers to improper fractions before dividing.",
+   "Check: does your answer make sense in the story?"
+  ],
+  "others": [
+   "List multiples of each number until one appears in both lists.",
+   "An equation is like a balanced scale — do the <b>same</b> thing to both sides.",
+   "If two points share an x- or y-coordinate, subtract the other coordinates and take the absolute value.",
+   "A box plot shows the <b>five-number summary</b>: min, Q1, median, Q3, max.",
+   "The net of a square pyramid is <b>1 square + 4 triangles</b>.",
+   "Draw one box for each part of the ratio. For 2 : 3, draw 2 boxes and 3 boxes — 5 boxes in total."
   ]
  }
 }

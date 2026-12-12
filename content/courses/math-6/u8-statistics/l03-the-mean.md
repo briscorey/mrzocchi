@@ -65,6 +65,19 @@
     "measure of centre",
     "One number that describes a typical value."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">mean = sum of values ÷ number of values</span>",
+   "The mean is the <b>fair share</b> or balance point of the data.",
+   "Outliers can pull the mean a long way."
+  ],
+  "others": [
+   "Two copies of any triangle fit together to make a <b>parallelogram</b>.",
+   "Multiply or divide <b>both</b> parts by the same number to get an <b>equivalent ratio</b>.",
+   "To compare deals, find the <b>unit price</b> of each: price ÷ quantity.",
+   "3 ÷ <span class=\"fr\"><sup>1</sup><span class=\"fs\">/</span><sub>4</sub></span> asks: how many quarters fit in 3? Each whole has 4 quarters → 3 × 4 = <b>12</b>.",
+   "Long division steps: <b>Divide, Multiply, Subtract, Bring down</b> — repeat.",
+   "Replace the variable with its value, using brackets: 3x when x = 5 → 3(5) = 15."
   ]
  }
 }

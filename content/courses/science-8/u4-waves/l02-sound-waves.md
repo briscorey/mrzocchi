@@ -139,6 +139,20 @@
     "echo",
     "A reflected sound."
    ]
+  ],
+  "notes": [
+   "Sound is a vibration passed through a <b>medium</b> (solid, liquid, gas). It cannot travel through a vacuum.",
+   "Sound travels fastest in solids, slowest in gases.",
+   "High <b>frequency</b> = high <b>pitch</b>. Big <b>amplitude</b> = <b>loud</b>.",
+   "Hard surfaces reflect sound (echoes); soft materials absorb it."
+  ],
+  "others": [
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
+   "A human arm, whale flipper, bat wing and cat leg have the <b>same bones</b> — evidence of a <b>common ancestor</b>.",
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats.",
+   "The Sun has over 99% of the solar system's mass; its <b>gravity</b> keeps the planets in orbit.",
+   "In undisturbed rock, <b>deeper layers are older</b> (superposition).",
+   "When A pushes B, B pushes A back with the <b>same size</b> force in the <b>opposite</b> direction."
   ]
  }
 }

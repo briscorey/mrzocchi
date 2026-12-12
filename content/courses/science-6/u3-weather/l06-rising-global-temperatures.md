@@ -146,6 +146,21 @@
     "climate change",
     "A long-term change in Earth's climate."
    ]
+  ],
+  "notes": [
+   "The natural <b>greenhouse effect</b> keeps Earth warm enough for life.",
+   "Burning <b>fossil fuels</b> and cutting down forests have increased carbon dioxide in the air since about 1850.",
+   "More greenhouse gases trap more heat, so the average global temperature is rising.",
+   "Evidence: temperature records, CO₂ measurements, melting glaciers and sea ice, and rising sea levels.",
+   "Solutions include renewable energy, efficiency and protecting forests."
+  ],
+  "others": [
+   "Behaviours like <b>courtship displays</b> (peacock tails, bird songs) help animals attract mates.",
+   "Levels of organisation: <b>cell → tissue → organ → organ system → organism</b>.",
+   "Thermal energy always moves from <b>hotter to colder</b>.",
+   "Behaviours like <b>courtship displays</b> (peacock tails, bird songs) help animals attract mates.",
+   "Levels of organisation: <b>cell → tissue → organ → organ system → organism</b>.",
+   "Thermal energy always moves from <b>hotter to colder</b>."
   ]
  }
 }

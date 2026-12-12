@@ -136,6 +136,20 @@
     "protein",
     "A molecule that does a job in the body; proteins shape traits."
    ]
+  ],
+  "notes": [
+   "DNA → genes → <b>proteins</b> → traits.",
+   "Humans have 23 pairs of chromosomes; one of each pair comes from each parent.",
+   "Proteins build structures (hair, muscle) and do jobs (enzymes, haemoglobin).",
+   "Different versions of a gene (<b>alleles</b>) make slightly different proteins."
+  ],
+  "others": [
+   "Darwin's ideas: (1) individuals <b>vary</b>, (2) variation is <b>inherited</b>, (3) more offspring are born than can survive, (4) those with helpful traits <b>survive and reproduce</b> more.",
+   "<span class=\"fml\">KE = ½ × m × v²</span>",
+   "Sound is a vibration passed through a <b>medium</b> (solid, liquid, gas). It cannot travel through a vacuum.",
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
+   "A human arm, whale flipper, bat wing and cat leg have the <b>same bones</b> — evidence of a <b>common ancestor</b>.",
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats."
   ]
  }
 }

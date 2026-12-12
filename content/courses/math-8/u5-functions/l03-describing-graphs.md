@@ -69,6 +69,18 @@
     "constant",
     "Flat — not changing."
    ]
+  ],
+  "notes": [
+   "Read graphs left to right like a story.",
+   "Steeper = changing faster. Flat = not changing."
+  ],
+  "others": [
+   "a⁰ = 1 (for a ≠ 0), because aⁿ ÷ aⁿ = 1.",
+   "Missing leg: <span class=\"fml\">a² = c² − b²</span>.",
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)",
+   "Slope = rate (per hour, per km, per item).",
+   "Multiplying powers with the same base: <b>add</b> the exponents.",
+   "<span class=\"fml\">a² + b² = c²</span> where c is the hypotenuse."
   ]
  }
 }

@@ -145,6 +145,21 @@
     "non-renewable",
     "A resource that takes millions of years to form."
    ]
+  ],
+  "notes": [
+   "Resources formed through past geological processes, so they are found only in certain places.",
+   "<b>Oil and gas</b>: ancient marine organisms buried and heated over millions of years.",
+   "<b>Metal ores</b>: often near old volcanic activity and plate boundaries.",
+   "<b>Groundwater</b>: in aquifers of porous rock.",
+   "Using them faster than they form makes them <b>non-renewable</b>."
+  ],
+  "others": [
+   "<b>Synthetic</b> materials are made by chemically changing natural resources.",
+   "<span class=\"fml\">carbon dioxide + water → glucose + oxygen</span> (using light energy)",
+   "Arrows point in the direction energy flows: grass → rabbit means the rabbit eats grass.",
+   "All matter is made of <b>atoms</b>. There are about 118 kinds — the <b>elements</b>.",
+   "In a reaction, atoms are <b>rearranged</b> — none are created or destroyed.",
+   "<b>Matter cycles</b>: atoms are reused again and again (carbon, nitrogen, water)."
   ]
  }
 }

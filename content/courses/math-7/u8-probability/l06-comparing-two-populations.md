@@ -50,6 +50,18 @@
     "overlap",
     "How much two distributions cover the same values."
    ]
+  ],
+  "notes": [
+   "Compare the means (or medians) and the MADs (or IQRs).",
+   "If the difference in means is 2 or more MADs, the groups are clearly different."
+  ],
+  "others": [
+   "Every proportional relationship can be written <span class=\"fml\">y = kx</span>.",
+   "Discount: subtract the percent. Tax, tip and markup: add the percent.",
+   "The sign rules work for fractions and decimals too.",
+   "Define your variable: “Let x = …”.",
+   "Draw the net. Add the areas of all faces.",
+   "A <b>scaled copy</b> multiplies every length by the same <b>scale factor</b>. Angles stay the same."
   ]
  }
 }

@@ -74,6 +74,19 @@
     "decompose",
     "Break a shape into smaller shapes."
    ]
+  ],
+  "notes": [
+   "Any polygon can be <b>decomposed</b> into rectangles and triangles.",
+   "A trapezoid can be split into a rectangle and triangles, or two copies can make a parallelogram, giving <span class=\"fml\">A = ½(a + b) × h</span>.",
+   "Check your answer by trying a second way to split the shape."
+  ],
+  "others": [
+   "In a <b>ratio table</b>, every column is an equivalent ratio.",
+   "<span class=\"fml\">speed = distance ÷ time</span>",
+   "To divide by a fraction, <b>multiply by its reciprocal</b>: <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> ÷ <span class=\"fr\"><sup>c</sup><span class=\"fs\">/</span><sub>d</sub></span> = <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> × <span class=\"fr\"><sup>d</sup><span class=\"fs\">/</span><sub>c</sub></span>.",
+   "List the factors of each number and find the biggest one they share.",
+   "<b>Distribute</b>: 3(x + 4) = 3x + 12.",
+   "(x, y): go across first, then up or down."
   ]
  }
 }

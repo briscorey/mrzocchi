@@ -1,0 +1,34 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/motivation.css?v=1">
+<link rel="stylesheet" href="/css/mix.css?v=1">
+<div class="cx-page mv-page mx-page">
+  <section class="cx-hero mv-hero mx-hero">
+    <div class="mx-cards" aria-hidden="true"><i class="c1">½</i><i class="c2">x²</i><i class="c3">⚡</i><i class="c4">%</i><i class="c5">🧬</i><i class="c6">π</i><i class="c7">🌍</i><i class="c8">÷</i></div>
+    <nav class="mv-links" aria-label="My learning"><a href="/daily/">☀️ Daily 5</a><a href="/mix/" aria-current="page">🔀 Mix it up</a><a href="/stickers/">🌟 Sticker book</a><a href="/me/">💪 My strengths</a><a href="/courses/">📚 Courses</a></nav>
+    <div class="mv-hero-row">
+      <div class="mv-hero-text">
+        <h1 class="cx-h1">{{ .Title }}</h1>
+        <p class="cx-lead">{{ .Params.lead }}</p>
+      </div>
+    </div>
+  </section>
+  <section id="mix" class="mx-app" aria-labelledby="mx-h" data-loading>
+    <h2 id="mx-h" class="mv-sr">Mixed practice</h2>
+    <div class="mx-stage" aria-live="polite"><p class="cx-muted">Loading…</p></div>
+  </section>
+  <section class="mv-how mx-how" aria-labelledby="mx-how-h">
+    <h2 id="mx-how-h" class="cx-h2">🧠 Why mixing works</h2>
+    <div class="mx-why">
+      <div class="mx-why-card w1"><span class="mx-why-ico">🧱</span><b>Blocked practice</b><div class="mx-strip"><i class="a"></i><i class="a"></i><i class="a"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i class="c"></i><i class="c"></i></div><p>Ten questions on one lesson. You already know which method to use, so you never practise choosing.</p></div>
+      <div class="mx-why-card w2"><span class="mx-why-ico">🔀</span><b>Mixed practice</b><div class="mx-strip"><i class="a"></i><i class="c"></i><i class="b"></i><i class="a"></i><i class="b"></i><i class="c"></i><i class="b"></i><i class="a"></i><i class="c"></i></div><p>Every question could need a different idea. You learn to read the clues and pick the right tool, just like in a real test.</p></div>
+      <div class="mx-why-card w3"><span class="mx-why-ico">🎯</span><b>Name it, then solve it</b><p>Saying which idea you need before you start is the key skill. In classroom studies, students who practised mixed scored much higher on later tests.</p></div>
+      <div class="mx-why-card w4"><span class="mx-why-ico">⏰</span><b>When to mix</b><p>Mix lessons you have already met. Learn a new lesson on its own first, then add it to the mix the next day.</p></div>
+    </div>
+  </section>
+</div>
+<script src="/js/courses.js?v=3" defer></script>
+<script src="/js/mathgen.js?v=2" defer></script>
+<script src="/js/mix.js?v=1" defer></script>
+<script src="/js/sticker-toast.js?v=1" defer></script>
+{{ end }}

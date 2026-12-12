@@ -61,6 +61,19 @@
     "elimination",
     "Add or subtract equations to remove a variable."
    ]
+  ],
+  "notes": [
+   "<b>Substitution</b>: when one equation already says y = … or x = ….",
+   "<b>Elimination</b>: when coefficients match or can be made to match.",
+   "Find one variable, then substitute back for the other."
+  ],
+  "others": [
+   "Look for direction (positive, negative, none), form (linear or not), strength and outliers.",
+   "√ undoes squaring; ∛ undoes cubing.",
+   "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y).",
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>",
+   "Cone: <span class=\"fml\">V = ⅓πr²h</span> — one third of the matching cylinder.",
+   "Multiply: multiply the numbers, <b>add</b> the exponents."
   ]
  }
 }

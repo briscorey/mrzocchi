@@ -132,6 +132,19 @@
     "polymer",
     "A long chain molecule made of repeating units."
    ]
+  ],
+  "notes": [
+   "<b>Synthetic</b> materials are made by chemically changing natural resources.",
+   "Examples: plastics and nylon from <b>crude oil</b>; medicines from plants; fuels; synthetic rubber.",
+   "Benefits: cheap, strong, light, waterproof, life-saving medicines.",
+   "Costs: plastic pollution, using non-renewable resources, energy use. Scientists are making bioplastics and recycling systems."
+  ],
+  "others": [
+   "<span class=\"fml\">carbon dioxide + water → glucose + oxygen</span> (using light energy)",
+   "Arrows point in the direction energy flows: grass → rabbit means the rabbit eats grass.",
+   "In a reaction, atoms are <b>rearranged</b> — none are created or destroyed.",
+   "<b>Matter cycles</b>: atoms are reused again and again (carbon, nitrogen, water).",
+   "<b>Igneous</b>: cooling magma/lava (granite, basalt)."
   ]
  }
 }

@@ -62,6 +62,19 @@
     "equivalent expressions",
     "Expressions that are equal for every value of the variable."
    ]
+  ],
+  "notes": [
+   "<b>Distribute</b>: 3(x + 4) = 3x + 12.",
+   "<b>Combine like terms</b>: 3x + 2 + 5x = 8x + 2.",
+   "Test equivalence by substituting a number into both."
+  ],
+  "others": [
+   "(x, y): go across first, then up or down.",
+   "Always put the data <b>in order</b> first.",
+   "Unfold a 3-D shape into a <b>net</b>. Its surface area is the total area of the net.",
+   "A <b>double number line</b> puts two quantities on parallel lines with equally spaced tick marks.",
+   "A conversion is a ratio: <b>1 m : 100 cm</b>.",
+   "Look for “how many … fit in …?” or “how much in each?” — these are division."
   ]
  }
 }

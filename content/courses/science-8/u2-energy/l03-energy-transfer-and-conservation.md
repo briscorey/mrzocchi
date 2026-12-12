@@ -127,6 +127,20 @@
     "energy transfer",
     "Energy moving from one object or store to another."
    ]
+  ],
+  "notes": [
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it.",
+   "A pendulum swaps GPE and KE back and forth.",
+   "Some energy is always transferred to the surroundings as thermal energy and sound (friction) — it is not lost, just spread out.",
+   "Evidence: temperature rise, sound, motion of other objects."
+  ],
+  "others": [
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal.",
+   "A <b>mutation</b> changes a gene, which can change the protein.",
+   "Track the <b>percentage</b> of a population with a trait across generations.",
+   "Light can travel through a vacuum (it does not need a medium).",
+   "DNA → genes → <b>proteins</b> → traits.",
+   "Darwin's ideas: (1) individuals <b>vary</b>, (2) variation is <b>inherited</b>, (3) more offspring are born than can survive, (4) those with helpful traits <b>survive and reproduce</b> more."
   ]
  }
 }

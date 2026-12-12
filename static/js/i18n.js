@@ -82,11 +82,25 @@
     document.documentElement.lang = cur === "zh" ? "zh-Hans" : cur;
     busy = false;
   }
+  /* Fast path: a tiny core file + this page's own shard (built by _build/i18n/shard.py), then the
+     full dictionary in the background so text that scripts add later is translated too. */
+  function fnv(s) { var b = new TextEncoder().encode(s), h = 0x811c9dc5; for (var i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; } return ("0000000" + h.toString(16)).slice(-8); }
+  function pagePath() { var p = location.pathname; try { p = decodeURI(p); } catch (e) {} if (/\/index\.html$/.test(p)) p = p.slice(0, -10); if (!/\/$|\.[a-z0-9]+$/i.test(p)) p += "/"; return p; }
+  function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  var fullP = {};
+  function loadFull(l) {
+    if (!fullP[l]) fullP[l] = getJSON("/i18n/" + l + ".json").then(function (d) { cache[l] = d; return d; });
+    return fullP[l];
+  }
   function load(l) {
     if (l === "en") return Promise.resolve(null);
     if (cache[l]) return Promise.resolve(cache[l]);
-    return fetch("/i18n/" + l + ".json", { cache: "force-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function (d) { cache[l] = d; return d; });
+    var quick = Promise.all([getJSON("/i18n/core/" + l + ".json").catch(function () { return {}; }), getJSON("/i18n/p/" + l + "/" + fnv(pagePath()) + ".json").catch(function () { return {}; })])
+      .then(function (a) { var d = Object.assign({}, a[0], a[1]); if (!Object.keys(d).length) throw 0; return d; });
+    var later = function () {
+      loadFull(l).then(function (d) { if (cur === l && dict !== d) { dict = d; translateAll(); } }).catch(function () {});
+    };
+    return quick.then(function (d) { setTimeout(function () { if (window.requestIdleCallback) requestIdleCallback(later, { timeout: 2500 }); else later(); }, 900); return d; }, function () { return loadFull(l); });
   }
   function setLang(l, save) {
     return load(l).then(function (d) {
@@ -144,4 +158,20 @@
     paint(); if (saved !== "en") setLang(saved, false);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+
+  /* Offline support: register the service worker (every page loads this file), and hand it the
+     files this page already downloaded so they are saved for next time. */
+  if ("serviceWorker" in navigator && location.protocol === "https:" || location.hostname === "localhost") {
+    window.addEventListener("load", function () {
+      if (!("serviceWorker" in navigator)) return;
+      navigator.serviceWorker.register("/sw.js").then(function (reg) {
+        var send = function () {
+          var sw = navigator.serviceWorker.controller || reg.active; if (!sw || !performance.getEntriesByType) return;
+          var urls = performance.getEntriesByType("resource").map(function (e) { return e.name; }).filter(function (u) { return u.indexOf(location.origin) === 0; });
+          sw.postMessage({ type: "cache-these", urls: urls });
+        };
+        if (reg.active) send(); else navigator.serviceWorker.addEventListener("controllerchange", send, { once: true });
+      }).catch(function () {});
+    });
+  }
 })();

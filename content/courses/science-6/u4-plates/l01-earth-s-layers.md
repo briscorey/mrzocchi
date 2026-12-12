@@ -137,6 +137,20 @@
     "lithosphere",
     "The crust plus the rigid top of the mantle, broken into plates."
    ]
+  ],
+  "notes": [
+   "Earth has a <b>crust</b>, <b>mantle</b>, <b>outer core</b> (liquid) and <b>inner core</b> (solid).",
+   "Temperature and pressure increase with depth.",
+   "We learn about the inside of Earth from <b>seismic waves</b> — earthquake waves change speed and direction in different layers.",
+   "The <b>lithosphere</b> is broken into tectonic plates that move over the weak, slowly flowing upper mantle beneath."
+  ],
+  "others": [
+   "Bright <b>petals</b>, scent and <b>nectar</b> attract pollinators that carry pollen between flowers.",
+   "No body system works alone.",
+   "Engineers start by defining <b>criteria</b> (keep ice frozen for 1 hour) and <b>constraints</b> (under $5, fits in a lunch box).",
+   "Bright <b>petals</b>, scent and <b>nectar</b> attract pollinators that carry pollen between flowers.",
+   "No body system works alone.",
+   "Engineers start by defining <b>criteria</b> (keep ice frozen for 1 hour) and <b>constraints</b> (under $5, fits in a lunch box)."
   ]
  }
 }

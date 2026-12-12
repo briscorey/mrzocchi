@@ -82,6 +82,20 @@
     "prism",
     "A 3-D shape with two identical, parallel bases joined by rectangles."
    ]
+  ],
+  "notes": [
+   "Unfold a 3-D shape into a <b>net</b>. Its surface area is the total area of the net.",
+   "A rectangular prism has <b>3 pairs</b> of identical rectangles: <span class=\"fml\">SA = 2lw + 2lh + 2wh</span>.",
+   "A cube has 6 identical square faces: <span class=\"fml\">SA = 6s²</span>.",
+   "Surface area is in <b>square</b> units — it is a flat covering."
+  ],
+  "others": [
+   "A <b>double number line</b> puts two quantities on parallel lines with equally spaced tick marks.",
+   "A conversion is a ratio: <b>1 m : 100 cm</b>.",
+   "Look for “how many … fit in …?” or “how much in each?” — these are division.",
+   "List multiples of each number until one appears in both lists.",
+   "An equation is like a balanced scale — do the <b>same</b> thing to both sides.",
+   "If two points share an x- or y-coordinate, subtract the other coordinates and take the absolute value."
   ]
  }
 }

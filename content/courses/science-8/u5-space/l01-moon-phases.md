@@ -140,6 +140,20 @@
     "waning",
     "The lit part shrinking."
    ]
+  ],
+  "notes": [
+   "The Moon makes no light — it <b>reflects sunlight</b>.",
+   "Half the Moon is always lit; as it <b>orbits Earth</b> (about 29.5 days), we see different amounts of the lit half.",
+   "New moon → waxing crescent → first quarter → waxing gibbous → full → waning gibbous → last quarter → waning crescent.",
+   "The phases are <b>not</b> caused by Earth's shadow."
+  ],
+  "others": [
+   "<b>Asexual</b>: one parent, identical offspring (bacteria, strawberry runners, potatoes). Fast, but no variation.",
+   "<span class=\"fml\">speed = distance ÷ time</span> (m/s)",
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it.",
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal.",
+   "A <b>mutation</b> changes a gene, which can change the protein.",
+   "Track the <b>percentage</b> of a population with a trait across generations."
   ]
  }
 }

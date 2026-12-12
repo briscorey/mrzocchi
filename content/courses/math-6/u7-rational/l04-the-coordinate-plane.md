@@ -79,6 +79,19 @@
     "y-coordinate",
     "The second number — how far up or down."
    ]
+  ],
+  "notes": [
+   "(x, y): go across first, then up or down.",
+   "Quadrants are numbered I to IV, starting top right and going anticlockwise.",
+   "Reflecting across the x-axis changes the sign of y; across the y-axis changes the sign of x."
+  ],
+  "others": [
+   "Always put the data <b>in order</b> first.",
+   "Unfold a 3-D shape into a <b>net</b>. Its surface area is the total area of the net.",
+   "A <b>double number line</b> puts two quantities on parallel lines with equally spaced tick marks.",
+   "A conversion is a ratio: <b>1 m : 100 cm</b>.",
+   "Look for “how many … fit in …?” or “how much in each?” — these are division.",
+   "List multiples of each number until one appears in both lists."
   ]
  }
 }

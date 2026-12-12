@@ -126,6 +126,19 @@
     "carbon sink",
     "Something that stores more carbon than it releases, like forests and oceans."
    ]
+  ],
+  "notes": [
+   "Photosynthesis takes CO₂ <b>out</b> of the air.",
+   "Respiration, decomposition and burning put CO₂ <b>back</b>.",
+   "Carbon can be stored for millions of years in fossil fuels and limestone.",
+   "Burning fossil fuels releases ancient stored carbon quickly, increasing CO₂ in the air."
+  ],
+  "others": [
+   "Resources formed through past geological processes, so they are found only in certain places.",
+   "<b>Synthetic</b> materials are made by chemically changing natural resources.",
+   "Arrows point in the direction energy flows: grass → rabbit means the rabbit eats grass.",
+   "All matter is made of <b>atoms</b>. There are about 118 kinds — the <b>elements</b>.",
+   "In a reaction, atoms are <b>rearranged</b> — none are created or destroyed."
   ]
  }
 }

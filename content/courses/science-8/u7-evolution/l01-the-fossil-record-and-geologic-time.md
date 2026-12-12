@@ -136,6 +136,20 @@
     "extinction",
     "When every member of a species has died."
    ]
+  ],
+  "notes": [
+   "In undisturbed rock, <b>deeper layers are older</b> (superposition).",
+   "The fossil record shows life began simple and became more diverse; many species went <b>extinct</b>.",
+   "The <b>geologic time scale</b> divides history into eons, eras and periods, marked by big events like mass extinctions.",
+   "If Earth's history were one day, humans appear in the last few seconds."
+  ],
+  "others": [
+   "When A pushes B, B pushes A back with the <b>same size</b> force in the <b>opposite</b> direction.",
+   "Gravity <b>always attracts</b>, never repels.",
+   "Seasons are caused by Earth's <b>tilt</b>, not its distance from the Sun.",
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old.",
+   "<b>First law</b>: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts (inertia).",
+   "Like poles repel; opposite poles attract."
   ]
  }
 }

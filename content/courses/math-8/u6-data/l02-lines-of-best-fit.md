@@ -54,6 +54,19 @@
     "line of best fit",
     "A straight line that follows the trend of the data."
    ]
+  ],
+  "notes": [
+   "Draw it with about the same number of points above and below.",
+   "Use its equation to predict. Slope = change per unit; intercept = starting value.",
+   "Be careful predicting far outside the data."
+  ],
+  "others": [
+   "√2, √3, π are irrational. √4 = 2 is rational.",
+   "180°: (x, y) → (−x, −y).",
+   "In y = kx, the slope is the unit rate k.",
+   "<b>Substitution</b>: when one equation already says y = … or x = ….",
+   "√ undoes squaring; ∛ undoes cubing.",
+   "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y)."
   ]
  }
 }

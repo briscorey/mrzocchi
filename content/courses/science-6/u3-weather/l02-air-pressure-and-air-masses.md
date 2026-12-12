@@ -129,6 +129,20 @@
     "humidity",
     "The amount of water vapour in the air."
    ]
+  ],
+  "notes": [
+   "An <b>air mass</b> takes on the conditions of where it forms: over oceans it is humid, over land it is dry; near the poles it is cold, near the equator warm.",
+   "<b>High pressure</b>: sinking air → usually clear, dry weather.",
+   "<b>Low pressure</b>: rising air → clouds and rain.",
+   "Air flows from high pressure to low pressure — that is <b>wind</b>."
+  ],
+  "others": [
+   "At <b>mid-ocean ridges</b>, magma rises, cools and forms new crust.",
+   "Write a hypothesis: “If ___, then ___, because ___.”",
+   "All matter is made of tiny <b>particles</b> that are always moving.",
+   "At <b>mid-ocean ridges</b>, magma rises, cools and forms new crust.",
+   "Write a hypothesis: “If ___, then ___, because ___.”",
+   "All matter is made of tiny <b>particles</b> that are always moving."
   ]
  }
 }

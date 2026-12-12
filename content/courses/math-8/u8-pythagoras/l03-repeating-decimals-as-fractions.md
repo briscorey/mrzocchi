@@ -52,6 +52,18 @@
     "repeating decimal",
     "A decimal with digits that repeat forever, like 0.272727…"
    ]
+  ],
+  "notes": [
+   "Let x = the decimal. Multiply by 10 (1 repeating digit) or 100 (2 digits).",
+   "Subtract to cancel the repeating part, then solve."
+  ],
+  "others": [
+   "Two figures are <b>congruent</b> if one can be mapped onto the other by rigid transformations.",
+   "From a table: slope = change in y ÷ change in x.",
+   "Define two variables.",
+   "Draw it with about the same number of points above and below.",
+   "180°: (x, y) → (−x, −y).",
+   "In y = kx, the slope is the unit rate k."
   ]
  }
 }

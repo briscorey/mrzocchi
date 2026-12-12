@@ -69,6 +69,19 @@
     "quotient",
     "The answer to a division."
    ]
+  ],
+  "notes": [
+   "12 ÷ 3 can mean “how many <b>groups of 3</b> in 12?” → 4 groups.",
+   "It can also mean “share 12 into <b>3 groups</b> — how many in each?” → 4 each.",
+   "Every division has a related multiplication: 12 ÷ 3 = 4 because 3 × 4 = 12."
+  ],
+  "others": [
+   "When dividing by a whole number, keep the decimal point lined up in the quotient.",
+   "“5 more than x” → x + 5. “5 less than x” → <b>x − 5</b> (order flips!).",
+   "On a number line, numbers <b>increase to the right</b>.",
+   "<span class=\"fml\">mean = sum of values ÷ number of values</span>",
+   "Two copies of any triangle fit together to make a <b>parallelogram</b>.",
+   "Multiply or divide <b>both</b> parts by the same number to get an <b>equivalent ratio</b>."
   ]
  }
 }

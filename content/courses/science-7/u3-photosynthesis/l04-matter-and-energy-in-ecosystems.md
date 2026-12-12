@@ -142,6 +142,20 @@
     "energy pyramid",
     "A diagram showing energy decreasing at each feeding level."
    ]
+  ],
+  "notes": [
+   "<b>Matter cycles</b>: atoms are reused again and again (carbon, nitrogen, water).",
+   "<b>Energy flows</b> one way: Sun → producers → consumers, and is lost as heat at each step.",
+   "Only about <b>10%</b> of energy passes to the next level — that is why food chains are short.",
+   "<b>Decomposers</b> (bacteria, fungi) return matter to the soil and air."
+  ],
+  "others": [
+   "<b>Igneous</b>: cooling magma/lava (granite, basalt).",
+   "Each pure substance has its own <b>characteristic properties</b> that do not depend on the amount: density, melting point, boiling point, solubility.",
+   "Define criteria: how hot or cold, for how long, how safe, how cheap.",
+   "These patterns of interaction happen in every ecosystem — rainforest, ocean, desert.",
+   "Choose an impact: water pollution, litter, air quality, deforestation, energy use.",
+   "Signs of a reaction: <b>gas</b> produced (bubbles), <b>colour change</b>, <b>temperature change</b>, <b>precipitate</b> forms, light or smell."
   ]
  }
 }

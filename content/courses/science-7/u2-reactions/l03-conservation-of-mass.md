@@ -127,6 +127,18 @@
     "closed system",
     "A system where no matter can get in or out."
    ]
+  ],
+  "notes": [
+   "In a reaction, atoms are <b>rearranged</b> — none are created or destroyed.",
+   "So in a <b>closed system</b>, mass before = mass after.",
+   "In an open container, gas can escape, so the mass seems to drop — but it went into the air."
+  ],
+  "others": [
+   "<b>Matter cycles</b>: atoms are reused again and again (carbon, nitrogen, water).",
+   "<b>Igneous</b>: cooling magma/lava (granite, basalt).",
+   "Each pure substance has its own <b>characteristic properties</b> that do not depend on the amount: density, melting point, boiling point, solubility.",
+   "These patterns of interaction happen in every ecosystem — rainforest, ocean, desert.",
+   "Choose an impact: water pollution, litter, air quality, deforestation, energy use."
   ]
  }
 }

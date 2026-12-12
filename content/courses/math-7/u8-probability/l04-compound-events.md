@@ -70,6 +70,19 @@
     "tree diagram",
     "A branching diagram showing all outcomes."
    ]
+  ],
+  "notes": [
+   "List the <b>sample space</b> using a table or tree diagram.",
+   "Count the outcomes you want and divide by the total.",
+   "For independent events, total outcomes = multiply the choices."
+  ],
+  "others": [
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other.",
+   "Split the shape into parts: rectangles, triangles, semicircles.",
+   "<span class=\"fml\">a − b = a + (−b)</span>",
+   "Undo the + or − first, then the × or ÷.",
+   "Slicing parallel to the base usually gives the base shape.",
+   "k = <b>y ÷ x</b> — it is the unit rate."
   ]
  }
 }

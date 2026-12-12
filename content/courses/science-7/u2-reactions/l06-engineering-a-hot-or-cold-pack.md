@@ -118,6 +118,19 @@
     "trade-off",
     "Giving up some of one quality to gain another."
    ]
+  ],
+  "notes": [
+   "Define criteria: how hot or cold, for how long, how safe, how cheap.",
+   "Variables to test: amount of chemical, amount of water, insulation of the pack.",
+   "Collect temperature data over time, compare designs, then modify and retest.",
+   "Trade-offs: more chemical = colder but more expensive."
+  ],
+  "others": [
+   "These patterns of interaction happen in every ecosystem — rainforest, ocean, desert.",
+   "Choose an impact: water pollution, litter, air quality, deforestation, energy use.",
+   "Digestion breaks big molecules into small ones: starch → glucose, proteins → amino acids.",
+   "More <b>biodiversity</b> usually makes an ecosystem more stable and resilient.",
+   "Some substances are small molecules (water, CO₂)."
   ]
  }
 }

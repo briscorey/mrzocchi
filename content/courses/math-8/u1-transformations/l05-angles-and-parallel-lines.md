@@ -67,6 +67,18 @@
     "corresponding angles",
     "Equal angles in matching positions."
    ]
+  ],
+  "notes": [
+   "With parallel lines: corresponding angles are equal, alternate angles are equal.",
+   "Co-interior (same-side interior) angles add to 180°."
+  ],
+  "others": [
+   "Find m from two points.",
+   "Each input has <b>exactly one</b> output.",
+   "Use row or column totals to find relative frequencies.",
+   "Let x = the decimal. Multiply by 10 (1 repeating digit) or 100 (2 digits).",
+   "From a table: slope = change in y ÷ change in x.",
+   "Define two variables."
   ]
  }
 }

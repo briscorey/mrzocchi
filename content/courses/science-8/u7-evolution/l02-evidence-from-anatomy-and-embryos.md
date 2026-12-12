@@ -128,6 +128,20 @@
     "embryo",
     "An early stage of development."
    ]
+  ],
+  "notes": [
+   "A human arm, whale flipper, bat wing and cat leg have the <b>same bones</b> — evidence of a <b>common ancestor</b>.",
+   "Vestigial structures (whale hip bones) are leftovers from ancestors.",
+   "Early <b>embryos</b> of fish, chickens and humans look very similar (gill-like folds, tails).",
+   "More similarities → more closely related."
+  ],
+  "others": [
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats.",
+   "Waves transfer <b>energy</b>, not matter.",
+   "The Sun has over 99% of the solar system's mass; its <b>gravity</b> keeps the planets in orbit.",
+   "When A pushes B, B pushes A back with the <b>same size</b> force in the <b>opposite</b> direction.",
+   "Gravity <b>always attracts</b>, never repels.",
+   "Seasons are caused by Earth's <b>tilt</b>, not its distance from the Sun."
   ]
  }
 }

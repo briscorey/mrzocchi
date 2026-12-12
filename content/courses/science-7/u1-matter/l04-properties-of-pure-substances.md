@@ -138,6 +138,20 @@
     "solubility",
     "How much of a substance dissolves in a solvent."
    ]
+  ],
+  "notes": [
+   "Each pure substance has its own <b>characteristic properties</b> that do not depend on the amount: density, melting point, boiling point, solubility.",
+   "<span class=\"fml\">density = mass ÷ volume</span>",
+   "Objects less dense than water (1 g/cm³) float; denser ones sink.",
+   "A pure substance melts at one exact temperature; mixtures melt over a range."
+  ],
+  "others": [
+   "Define criteria: how hot or cold, for how long, how safe, how cheap.",
+   "These patterns of interaction happen in every ecosystem — rainforest, ocean, desert.",
+   "Choose an impact: water pollution, litter, air quality, deforestation, energy use.",
+   "Signs of a reaction: <b>gas</b> produced (bubbles), <b>colour change</b>, <b>temperature change</b>, <b>precipitate</b> forms, light or smell.",
+   "Digestion breaks big molecules into small ones: starch → glucose, proteins → amino acids.",
+   "More <b>biodiversity</b> usually makes an ecosystem more stable and resilient."
   ]
  }
 }

@@ -51,6 +51,18 @@
     "distance formula",
     "Pythagoras applied to coordinates."
    ]
+  ],
+  "notes": [
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences.",
+   "In a box, use Pythagoras twice (or √(l² + w² + h²))."
+  ],
+  "others": [
+   "From the origin: (x, y) → (kx, ky).",
+   "Expand brackets, collect like terms.",
+   "Read graphs left to right like a story.",
+   "a⁰ = 1 (for a ≠ 0), because aⁿ ÷ aⁿ = 1.",
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)",
+   "Slope = rate (per hour, per km, per item)."
   ]
  }
 }

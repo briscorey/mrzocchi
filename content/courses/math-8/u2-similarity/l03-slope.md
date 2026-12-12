@@ -70,6 +70,19 @@
     "run",
     "The horizontal change."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>",
+   "Positive slope: up to the right. Negative: down to the right. Zero: horizontal.",
+   "Slope triangles on the same line are similar, so slope is the same anywhere on the line."
+  ],
+  "others": [
+   "The solution makes <b>both</b> equations true.",
+   "Cone: <span class=\"fml\">V = ⅓πr²h</span> — one third of the matching cylinder.",
+   "Multiply: multiply the numbers, <b>add</b> the exponents.",
+   "A <b>translation</b> slides every point the same way.",
+   "Same x-coefficient and same constant → <b>infinitely many</b>.",
+   "A cylinder is a circular prism: <span class=\"fml\">V = πr²h</span>."
   ]
  }
 }

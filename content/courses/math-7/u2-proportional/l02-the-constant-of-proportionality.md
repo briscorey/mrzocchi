@@ -51,6 +51,18 @@
     "unit rate",
     "The amount of y for 1 of x — the same as k."
    ]
+  ],
+  "notes": [
+   "k = <b>y ÷ x</b> — it is the unit rate.",
+   "k can be a decimal or a fraction."
+  ],
+  "others": [
+   "<span class=\"fml\">percent change = change ÷ original × 100</span>",
+   "Same signs → <b>positive</b>. Different signs → <b>negative</b>.",
+   "Two methods: divide by p first, or expand first.",
+   "<span class=\"fml\">V = area of base × height (length)</span> for any prism.",
+   "Compare the means (or medians) and the MADs (or IQRs).",
+   "Discount: subtract the percent. Tax, tip and markup: add the percent."
   ]
  }
 }

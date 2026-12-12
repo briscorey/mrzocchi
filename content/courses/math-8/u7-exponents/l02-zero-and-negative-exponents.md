@@ -52,6 +52,18 @@
     "negative exponent",
     "a⁻ⁿ = 1 ÷ aⁿ"
    ]
+  ],
+  "notes": [
+   "a⁰ = 1 (for a ≠ 0), because aⁿ ÷ aⁿ = 1.",
+   "a⁻ⁿ = 1/aⁿ. So 2⁻³ = ⅛."
+  ],
+  "others": [
+   "Missing leg: <span class=\"fml\">a² = c² − b²</span>.",
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)",
+   "Slope = rate (per hour, per km, per item).",
+   "Compare rates of change (slopes) and initial values.",
+   "<span class=\"fml\">a² + b² = c²</span> where c is the hypotenuse.",
+   "With parallel lines: corresponding angles are equal, alternate angles are equal."
   ]
  }
 }

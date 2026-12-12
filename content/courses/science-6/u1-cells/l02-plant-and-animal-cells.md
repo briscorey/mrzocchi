@@ -157,6 +157,19 @@
     "cell wall",
     "Stiff outer layer that supports plant cells."
    ]
+  ],
+  "notes": [
+   "Both plant and animal cells have a <b>nucleus</b>, <b>cell membrane</b>, <b>cytoplasm</b> and <b>mitochondria</b>.",
+   "Plant cells also have a <b>cell wall</b> (support), <b>chloroplasts</b> (photosynthesis) and a large <b>vacuole</b> (stores water).",
+   "Think of the cell as a city: the nucleus is city hall, mitochondria are power stations, the membrane is the border control."
+  ],
+  "others": [
+   "Adding thermal energy: <b>melting</b> (solid → liquid), <b>boiling/evaporation</b> (liquid → gas).",
+   "The <b>equator</b> gets direct sunlight; the <b>poles</b> get spread-out, weaker sunlight.",
+   "Some changes are <b>fast</b>: earthquakes, landslides, volcanic eruptions, floods.",
+   "Adding thermal energy: <b>melting</b> (solid → liquid), <b>boiling/evaporation</b> (liquid → gas).",
+   "The <b>equator</b> gets direct sunlight; the <b>poles</b> get spread-out, weaker sunlight.",
+   "Some changes are <b>fast</b>: earthquakes, landslides, volcanic eruptions, floods."
   ]
  }
 }

@@ -60,6 +60,18 @@
     "volume",
     "Space inside a solid, in cubic units."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">V = area of base × height (length)</span> for any prism.",
+   "Triangular base area = ½ × b × h."
+  ],
+  "others": [
+   "Compare the means (or medians) and the MADs (or IQRs).",
+   "Every proportional relationship can be written <span class=\"fml\">y = kx</span>.",
+   "Discount: subtract the percent. Tax, tip and markup: add the percent.",
+   "The sign rules work for fractions and decimals too.",
+   "Define your variable: “Let x = …”.",
+   "A <b>scaled copy</b> multiplies every length by the same <b>scale factor</b>. Angles stay the same."
   ]
  }
 }

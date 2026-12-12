@@ -51,6 +51,18 @@
     "exterior angle",
     "The angle between one side and the extension of the next side."
    ]
+  ],
+  "notes": [
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)",
+   "An exterior angle = the sum of the two opposite interior angles."
+  ],
+  "others": [
+   "Slope = rate (per hour, per km, per item).",
+   "Compare rates of change (slopes) and initial values.",
+   "Multiplying powers with the same base: <b>add</b> the exponents.",
+   "<span class=\"fml\">a² + b² = c²</span> where c is the hypotenuse.",
+   "Find m from two points.",
+   "Each input has <b>exactly one</b> output."
   ]
  }
 }

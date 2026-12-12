@@ -68,6 +68,19 @@
     "perfect square",
     "A number like 1, 4, 9, 16, 25…"
    ]
+  ],
+  "notes": [
+   "√ undoes squaring; ∛ undoes cubing.",
+   "x² = 25 has two solutions: 5 and −5.",
+   "Learn perfect squares to 15² = 225 and cubes to 5³ = 125."
+  ],
+  "others": [
+   "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y).",
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>",
+   "The solution makes <b>both</b> equations true.",
+   "Cone: <span class=\"fml\">V = ⅓πr²h</span> — one third of the matching cylinder.",
+   "Multiply: multiply the numbers, <b>add</b> the exponents.",
+   "A <b>translation</b> slides every point the same way."
   ]
  }
 }

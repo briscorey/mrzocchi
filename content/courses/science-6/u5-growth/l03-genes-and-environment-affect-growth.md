@@ -126,6 +126,20 @@
     "trait",
     "A characteristic of an organism."
    ]
+  ],
+  "notes": [
+   "<b>Genes</b> set the possible range for traits like height (a Great Dane will be bigger than a Chihuahua).",
+   "The <b>environment</b> decides where in that range an organism ends up: food, water, light, temperature, space, disease.",
+   "Plants grown with little light become tall, pale and weak; plants without nutrients have yellow leaves.",
+   "Example: hydrangea flower colour changes with soil acidity; a puppy fed poorly will be smaller than its genes allow."
+  ],
+  "others": [
+   "<b>Receptors</b> in your eyes, ears, skin, nose and tongue detect <b>stimuli</b>.",
+   "The <b>Sun</b> provides energy for evaporation and transpiration.",
+   "Alfred Wegener (1912) proposed <b>continental drift</b>.",
+   "<b>Receptors</b> in your eyes, ears, skin, nose and tongue detect <b>stimuli</b>.",
+   "The <b>Sun</b> provides energy for evaporation and transpiration.",
+   "Alfred Wegener (1912) proposed <b>continental drift</b>."
   ]
  }
 }

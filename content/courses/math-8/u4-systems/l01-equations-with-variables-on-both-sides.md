@@ -53,6 +53,19 @@
     "like terms",
     "Terms with the same variable part."
    ]
+  ],
+  "notes": [
+   "Expand brackets, collect like terms.",
+   "Move the x-terms to one side, numbers to the other.",
+   "Check by substituting."
+  ],
+  "others": [
+   "Read graphs left to right like a story.",
+   "a⁰ = 1 (for a ≠ 0), because aⁿ ÷ aⁿ = 1.",
+   "Missing leg: <span class=\"fml\">a² = c² − b²</span>.",
+   "Angles in a triangle add to 180°. (Proof: draw a parallel line through one vertex.)",
+   "Slope = rate (per hour, per km, per item).",
+   "Compare rates of change (slopes) and initial values."
   ]
  }
 }

@@ -54,6 +54,19 @@
     "rational number",
     "A number that can be written as a fraction, including negatives."
    ]
+  ],
+  "notes": [
+   "On a number line, numbers <b>increase to the right</b>.",
+   "So −2 > −5, because −2 is further right.",
+   "−3.5 < −3, even though 3.5 > 3."
+  ],
+  "others": [
+   "<span class=\"fml\">mean = sum of values ÷ number of values</span>",
+   "Two copies of any triangle fit together to make a <b>parallelogram</b>.",
+   "Multiply or divide <b>both</b> parts by the same number to get an <b>equivalent ratio</b>.",
+   "To compare deals, find the <b>unit price</b> of each: price ÷ quantity.",
+   "3 ÷ <span class=\"fr\"><sup>1</sup><span class=\"fs\">/</span><sub>4</sub></span> asks: how many quarters fit in 3? Each whole has 4 quarters → 3 × 4 = <b>12</b>.",
+   "Long division steps: <b>Divide, Multiply, Subtract, Bring down</b> — repeat."
   ]
  }
 }

@@ -56,6 +56,19 @@
     "reasonable",
     "Makes sense when you estimate."
    ]
+  ],
+  "notes": [
+   "Break the problem into steps and write what each number means.",
+   "Estimate first: 18% tip on $42 is about 20% of 40 = $8.",
+   "Successive percents don't add: 10% off then 10% off is 19% off, not 20%."
+  ],
+  "others": [
+   "Factoring is expanding in reverse.",
+   "Use the angle fact to write an equation: e.g. supplementary → sum = 180.",
+   "Do the experiment many times; relative frequency gets closer to the theoretical probability.",
+   "If lengths are multiplied by <b>k</b>, area is multiplied by <b>k²</b>.",
+   "Cut a circle into thin slices and rearrange them into an almost-rectangle: πr long and r tall.",
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>."
   ]
  }
 }

@@ -63,6 +63,19 @@
     "rigid transformation",
     "A move that keeps lengths and angles: translation, reflection or rotation."
    ]
+  ],
+  "notes": [
+   "Two figures are <b>congruent</b> if one can be mapped onto the other by rigid transformations.",
+   "Corresponding sides and angles are equal.",
+   "A dilation is <b>not</b> rigid — it changes size."
+  ],
+  "others": [
+   "From a table: slope = change in y ÷ change in x.",
+   "Define two variables.",
+   "Draw it with about the same number of points above and below.",
+   "√2, √3, π are irrational. √4 = 2 is rational.",
+   "In y = kx, the slope is the unit rate k.",
+   "<b>Substitution</b>: when one equation already says y = … or x = …."
   ]
  }
 }

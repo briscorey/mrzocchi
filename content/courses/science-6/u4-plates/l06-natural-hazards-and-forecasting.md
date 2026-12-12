@@ -137,6 +137,20 @@
     "mitigation",
     "Actions that reduce the harm from a hazard."
    ]
+  ],
+  "notes": [
+   "Hazards include earthquakes, volcanic eruptions, tsunamis, floods, hurricanes and landslides.",
+   "Some can be <b>forecast</b>: volcanoes often show warning signs (small earthquakes, swelling ground, gas). Hurricanes are tracked by satellite.",
+   "Earthquakes cannot be predicted exactly, but maps of past events show <b>where</b> they are likely.",
+   "<b>Mitigation</b>: earthquake-resistant buildings, tsunami warning systems, evacuation plans, sea walls."
+  ],
+  "others": [
+   "In multicellular organisms, cells <b>specialise</b>: structure matches function.",
+   "The same amount of energy raises the temperature of different materials by <b>different amounts</b>.",
+   "<b>Weather</b> is what is happening now; <b>climate</b> is what you expect over many years.",
+   "In multicellular organisms, cells <b>specialise</b>: structure matches function.",
+   "The same amount of energy raises the temperature of different materials by <b>different amounts</b>.",
+   "<b>Weather</b> is what is happening now; <b>climate</b> is what you expect over many years."
   ]
  }
 }

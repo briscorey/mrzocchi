@@ -53,6 +53,18 @@
     "unit rate",
     "Amount of y per 1 of x — equal to the slope."
    ]
+  ],
+  "notes": [
+   "In y = kx, the slope is the unit rate k.",
+   "To compare two relationships, compare their slopes (unit rates)."
+  ],
+  "others": [
+   "<b>Substitution</b>: when one equation already says y = … or x = ….",
+   "Look for direction (positive, negative, none), form (linear or not), strength and outliers.",
+   "√ undoes squaring; ∛ undoes cubing.",
+   "x-axis: (x, y) → (x, −y). y-axis: (x, y) → (−x, y).",
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>",
+   "The solution makes <b>both</b> equations true."
   ]
  }
 }

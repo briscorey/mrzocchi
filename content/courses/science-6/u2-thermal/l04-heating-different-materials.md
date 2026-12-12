@@ -133,6 +133,20 @@
     "controlled variable",
     "A factor kept the same to make a test fair."
    ]
+  ],
+  "notes": [
+   "The same amount of energy raises the temperature of different materials by <b>different amounts</b>.",
+   "Water needs a lot of energy to heat up (high specific heat); sand and metal heat up quickly.",
+   "More <b>mass</b> needs more energy for the same temperature rise.",
+   "This is why beaches feel hotter than the sea on a sunny day."
+  ],
+  "others": [
+   "<b>Weather</b> is what is happening now; <b>climate</b> is what you expect over many years.",
+   "Hazards include earthquakes, volcanic eruptions, tsunamis, floods, hurricanes and landslides.",
+   "In multicellular organisms, cells <b>specialise</b>: structure matches function.",
+   "<b>Weather</b> is what is happening now; <b>climate</b> is what you expect over many years.",
+   "Hazards include earthquakes, volcanic eruptions, tsunamis, floods, hurricanes and landslides.",
+   "In multicellular organisms, cells <b>specialise</b>: structure matches function."
   ]
  }
 }

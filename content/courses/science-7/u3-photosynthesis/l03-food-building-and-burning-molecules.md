@@ -129,6 +129,20 @@
     "protein",
     "Molecules used to build and repair the body."
    ]
+  ],
+  "notes": [
+   "Digestion breaks big molecules into small ones: starch → glucose, proteins → amino acids.",
+   "Cells then <b>rearrange</b> these atoms through chemical reactions to build new molecules (muscle, bone) for <b>growth</b>.",
+   "Or they use them in respiration to release <b>energy</b>.",
+   "Atoms are conserved — just rearranged."
+  ],
+  "others": [
+   "More <b>biodiversity</b> usually makes an ecosystem more stable and resilient.",
+   "Some substances are small molecules (water, CO₂).",
+   "<b>Exothermic</b>: releases energy — burning, hand warmers, respiration.",
+   "When resources are plentiful, populations grow.",
+   "Earth's population has grown from about 1 billion (1800) to over 8 billion.",
+   "<b>Physical</b>: melting, dissolving, cutting, boiling — the same substance, different form."
   ]
  }
 }

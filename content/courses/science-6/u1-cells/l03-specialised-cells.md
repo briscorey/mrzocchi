@@ -129,6 +129,20 @@
     "nerve cell (neuron)",
     "Carries electrical messages; long and branched."
    ]
+  ],
+  "notes": [
+   "In multicellular organisms, cells <b>specialise</b>: structure matches function.",
+   "<b>Red blood cells</b>: no nucleus and a dented disc shape → more room and surface for oxygen.",
+   "<b>Nerve cells</b>: very long with branches → carry messages over long distances.",
+   "<b>Root hair cells</b>: long thin extension → big surface area to absorb water."
+  ],
+  "others": [
+   "The same amount of energy raises the temperature of different materials by <b>different amounts</b>.",
+   "<b>Weather</b> is what is happening now; <b>climate</b> is what you expect over many years.",
+   "Hazards include earthquakes, volcanic eruptions, tsunamis, floods, hurricanes and landslides.",
+   "The same amount of energy raises the temperature of different materials by <b>different amounts</b>.",
+   "<b>Weather</b> is what is happening now; <b>climate</b> is what you expect over many years.",
+   "Hazards include earthquakes, volcanic eruptions, tsunamis, floods, hurricanes and landslides."
   ]
  }
 }

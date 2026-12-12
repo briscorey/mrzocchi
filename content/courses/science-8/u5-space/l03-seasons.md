@@ -137,6 +137,20 @@
     "equinox",
     "When day and night are about equal."
    ]
+  ],
+  "notes": [
+   "Seasons are caused by Earth's <b>tilt</b>, not its distance from the Sun.",
+   "When your hemisphere tilts <b>toward</b> the Sun: more direct sunlight + longer days → summer.",
+   "Tilted <b>away</b>: sunlight spread out + shorter days → winter.",
+   "Northern and southern hemispheres have opposite seasons."
+  ],
+  "others": [
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old.",
+   "<b>First law</b>: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts (inertia).",
+   "Like poles repel; opposite poles attract.",
+   "Write each parent's alleles along the top and side of a 2 × 2 grid.",
+   "Forces in the same direction add; opposite directions subtract.",
+   "Like charges <b>repel</b>; opposite charges <b>attract</b>."
   ]
  }
 }

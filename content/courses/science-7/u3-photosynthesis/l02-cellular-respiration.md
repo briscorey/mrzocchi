@@ -128,6 +128,19 @@
     "ATP",
     "The energy-carrying molecule cells use."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>",
+   "It happens in the <b>mitochondria</b> of plant AND animal cells.",
+   "The energy powers movement, growth, repair and keeping warm.",
+   "Its overall equation is the reverse of photosynthesis."
+  ],
+  "others": [
+   "Physical changes: drought, flood, fire, temperature change.",
+   "A <b>molecule</b> is a group of bonded atoms: O₂, H₂O, CO₂.",
+   "Reactants → products: e.g. <b>2H₂ + O₂ → 2H₂O</b>.",
+   "Resources formed through past geological processes, so they are found only in certain places.",
+   "<b>Synthetic</b> materials are made by chemically changing natural resources."
   ]
  }
 }

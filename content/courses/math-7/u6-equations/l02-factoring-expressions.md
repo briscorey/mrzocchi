@@ -62,6 +62,19 @@
     "GCF",
     "Greatest common factor."
    ]
+  ],
+  "notes": [
+   "Factoring is expanding in reverse.",
+   "Find the GCF of the terms, put it outside the bracket.",
+   "Check by expanding."
+  ],
+  "others": [
+   "Use the angle fact to write an equation: e.g. supplementary → sum = 180.",
+   "Do the experiment many times; relative frequency gets closer to the theoretical probability.",
+   "If lengths are multiplied by <b>k</b>, area is multiplied by <b>k²</b>.",
+   "Cut a circle into thin slices and rearrange them into an almost-rectangle: πr long and r tall.",
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>.",
+   "Three side lengths make a triangle only if the two shorter sides add to more than the longest."
   ]
  }
 }

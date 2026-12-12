@@ -32,3 +32,13 @@ title = "Mr Zocchi | Maths & Science"
       keepCSS2 = true
     [minify.tdewolff.js]
       keepVarNames = false
+
+# Service worker (offline + fast repeat visits). Built from layouts/index.sw.js so each deploy gets a new cache version.
+[outputFormats.SW]
+  mediaType = "text/javascript"
+  baseName = "sw"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "SW"]

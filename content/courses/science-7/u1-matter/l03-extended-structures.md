@@ -127,6 +127,20 @@
     "ionic compound",
     "A compound made of charged particles in a lattice, like salt."
    ]
+  ],
+  "notes": [
+   "Some substances are small molecules (water, CO₂).",
+   "Others are <b>extended structures</b>: billions of atoms in a repeating pattern — salt (NaCl), diamond (carbon), metals.",
+   "Extended structures are usually hard solids with high melting points.",
+   "Diamond and graphite are both pure carbon but with different structures — so different properties."
+  ],
+  "others": [
+   "<b>Exothermic</b>: releases energy — burning, hand warmers, respiration.",
+   "When resources are plentiful, populations grow.",
+   "Earth's population has grown from about 1 billion (1800) to over 8 billion.",
+   "<b>Physical</b>: melting, dissolving, cutting, boiling — the same substance, different form.",
+   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>",
+   "Physical changes: drought, flood, fire, temperature change."
   ]
  }
 }

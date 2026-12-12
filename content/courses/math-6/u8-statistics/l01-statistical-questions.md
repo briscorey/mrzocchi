@@ -69,6 +69,19 @@
     "data",
     "Facts or numbers collected to answer a question."
    ]
+  ],
+  "notes": [
+   "“How old is my teacher?” has one answer — <b>not</b> statistical.",
+   "“How old are the teachers at our school?” expects <b>variability</b> — statistical.",
+   "Good statistical questions say who you will ask and what you will measure."
+  ],
+  "others": [
+   "<b>Area</b> counts how many unit squares cover a shape. A rectangle's area is <span class=\"fml\">A = length × width</span>.",
+   "The area of a square with side s is <span class=\"fml\">s²</span> (\"s squared\").",
+   "Each column of a ratio table can be an <b>ordered pair</b> (x, y).",
+   "If you know a part and its percent, find <b>1%</b> or <b>10%</b> first, then scale up to 100%.",
+   "Multiply as if there were no decimal points.",
+   "<b>B</b>rackets → <b>E</b>xponents → <b>M</b>ultiply/<b>D</b>ivide (left to right) → <b>A</b>dd/<b>S</b>ubtract (left to right)."
   ]
  }
 }

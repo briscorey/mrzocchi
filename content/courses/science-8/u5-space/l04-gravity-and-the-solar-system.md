@@ -132,6 +132,20 @@
     "Milky Way",
     "The galaxy our solar system belongs to."
    ]
+  ],
+  "notes": [
+   "The Sun has over 99% of the solar system's mass; its <b>gravity</b> keeps the planets in orbit.",
+   "Planets' gravity holds their moons in orbit.",
+   "Gravity also pulled gas and dust together to form the Sun and planets.",
+   "Galaxies like the <b>Milky Way</b> are held together by gravity; our Sun orbits the centre every ~230 million years."
+  ],
+  "others": [
+   "In undisturbed rock, <b>deeper layers are older</b> (superposition).",
+   "When A pushes B, B pushes A back with the <b>same size</b> force in the <b>opposite</b> direction.",
+   "Gravity <b>always attracts</b>, never repels.",
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old.",
+   "<b>First law</b>: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts (inertia).",
+   "Like poles repel; opposite poles attract."
   ]
  }
 }

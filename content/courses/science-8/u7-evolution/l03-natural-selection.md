@@ -128,6 +128,19 @@
     "variation",
     "Differences between individuals."
    ]
+  ],
+  "notes": [
+   "Darwin's ideas: (1) individuals <b>vary</b>, (2) variation is <b>inherited</b>, (3) more offspring are born than can survive, (4) those with helpful traits <b>survive and reproduce</b> more.",
+   "Over many generations, helpful traits become more common.",
+   "Individuals do <b>not</b> change on purpose — the population changes."
+  ],
+  "others": [
+   "<span class=\"fml\">KE = ½ × m × v²</span>",
+   "Sound is a vibration passed through a <b>medium</b> (solid, liquid, gas). It cannot travel through a vacuum.",
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats.",
+   "Waves transfer <b>energy</b>, not matter.",
+   "The Sun has over 99% of the solar system's mass; its <b>gravity</b> keeps the planets in orbit."
   ]
  }
 }

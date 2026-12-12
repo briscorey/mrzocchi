@@ -68,6 +68,19 @@
     "power rule",
     "(aᵐ)ⁿ = aᵐⁿ"
    ]
+  ],
+  "notes": [
+   "Multiplying powers with the same base: <b>add</b> the exponents.",
+   "Dividing: <b>subtract</b>.",
+   "Power of a power: <b>multiply</b>."
+  ],
+  "others": [
+   "<span class=\"fml\">a² + b² = c²</span> where c is the hypotenuse.",
+   "With parallel lines: corresponding angles are equal, alternate angles are equal.",
+   "Find m from two points.",
+   "Each input has <b>exactly one</b> output.",
+   "Use row or column totals to find relative frequencies.",
+   "Let x = the decimal. Multiply by 10 (1 repeating digit) or 100 (2 digits)."
   ]
  }
 }

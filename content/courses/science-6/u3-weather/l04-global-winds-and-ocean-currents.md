@@ -129,6 +129,20 @@
     "ocean current",
     "A large, continuous flow of ocean water."
    ]
+  ],
+  "notes": [
+   "The <b>equator</b> gets direct sunlight; the <b>poles</b> get spread-out, weaker sunlight.",
+   "Warm air rises at the equator and cold air sinks near the poles, making giant <b>convection cells</b>.",
+   "Earth's rotation curves the winds (<b>Coriolis effect</b>), creating trade winds and westerlies.",
+   "Ocean currents carry warm water toward the poles and cold water toward the equator, moving heat around the planet."
+  ],
+  "others": [
+   "Some changes are <b>fast</b>: earthquakes, landslides, volcanic eruptions, floods.",
+   "Both plant and animal cells have a <b>nucleus</b>, <b>cell membrane</b>, <b>cytoplasm</b> and <b>mitochondria</b>.",
+   "Adding thermal energy: <b>melting</b> (solid → liquid), <b>boiling/evaporation</b> (liquid → gas).",
+   "Some changes are <b>fast</b>: earthquakes, landslides, volcanic eruptions, floods.",
+   "Both plant and animal cells have a <b>nucleus</b>, <b>cell membrane</b>, <b>cytoplasm</b> and <b>mitochondria</b>.",
+   "Adding thermal energy: <b>melting</b> (solid → liquid), <b>boiling/evaporation</b> (liquid → gas)."
   ]
  }
 }

@@ -71,6 +71,20 @@
     "inverse operation",
     "The operation that undoes another: + and −, × and ÷."
    ]
+  ],
+  "notes": [
+   "An equation is like a balanced scale — do the <b>same</b> thing to both sides.",
+   "x + 7 = 15 → subtract 7 → x = 8.",
+   "4x = 28 → divide by 4 → x = 7.",
+   "Check by substituting back in."
+  ],
+  "others": [
+   "If two points share an x- or y-coordinate, subtract the other coordinates and take the absolute value.",
+   "A box plot shows the <b>five-number summary</b>: min, Q1, median, Q3, max.",
+   "The net of a square pyramid is <b>1 square + 4 triangles</b>.",
+   "Draw one box for each part of the ratio. For 2 : 3, draw 2 boxes and 3 boxes — 5 boxes in total.",
+   "<b>Percent</b> means “per hundred”: 35% = <span class=\"fr\"><sup>35</sup><span class=\"fs\">/</span><sub>100</sub></span> = 0.35.",
+   "Area = length × width works with fractions too."
   ]
  }
 }

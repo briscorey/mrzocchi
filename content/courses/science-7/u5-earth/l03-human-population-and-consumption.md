@@ -128,6 +128,20 @@
     "sustainable",
     "Meeting today's needs without harming the future."
    ]
+  ],
+  "notes": [
+   "Earth's population has grown from about 1 billion (1800) to over 8 billion.",
+   "Impact depends on both <b>how many people</b> and <b>how much each person uses</b> (per-capita consumption).",
+   "Effects: habitat loss, pollution, climate change, water shortages, species extinction.",
+   "Technology and choices can reduce impact: efficiency, renewables, recycling, eating less meat."
+  ],
+  "others": [
+   "<b>Physical</b>: melting, dissolving, cutting, boiling — the same substance, different form.",
+   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>",
+   "Physical changes: drought, flood, fire, temperature change.",
+   "A <b>molecule</b> is a group of bonded atoms: O₂, H₂O, CO₂.",
+   "Reactants → products: e.g. <b>2H₂ + O₂ → 2H₂O</b>.",
+   "Photosynthesis takes CO₂ <b>out</b> of the air."
   ]
  }
 }

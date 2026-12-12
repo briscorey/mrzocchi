@@ -124,6 +124,20 @@
     "latitude",
     "Distance north or south of the equator."
    ]
+  ],
+  "notes": [
+   "<b>Weather</b> is what is happening now; <b>climate</b> is what you expect over many years.",
+   "Climate depends on <b>latitude</b>, distance from the ocean, <b>altitude</b>, ocean currents and mountains.",
+   "Coastal places have milder climates because water warms and cools slowly.",
+   "Mountains can cause a <b>rain shadow</b>: wet on the windward side, dry on the other side."
+  ],
+  "others": [
+   "Hazards include earthquakes, volcanic eruptions, tsunamis, floods, hurricanes and landslides.",
+   "In multicellular organisms, cells <b>specialise</b>: structure matches function.",
+   "The same amount of energy raises the temperature of different materials by <b>different amounts</b>.",
+   "Hazards include earthquakes, volcanic eruptions, tsunamis, floods, hurricanes and landslides.",
+   "In multicellular organisms, cells <b>specialise</b>: structure matches function.",
+   "The same amount of energy raises the temperature of different materials by <b>different amounts</b>."
   ]
  }
 }

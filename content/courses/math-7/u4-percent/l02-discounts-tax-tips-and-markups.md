@@ -69,6 +69,18 @@
     "markup",
     "The amount a store adds to its cost to set a selling price."
    ]
+  ],
+  "notes": [
+   "Discount: subtract the percent. Tax, tip and markup: add the percent.",
+   "Shortcut: price × (1 + rate) or price × (1 − rate)."
+  ],
+  "others": [
+   "The sign rules work for fractions and decimals too.",
+   "Define your variable: “Let x = …”.",
+   "Draw the net. Add the areas of all faces.",
+   "A <b>scaled copy</b> multiplies every length by the same <b>scale factor</b>. Angles stay the same.",
+   "A proportional graph is a <b>straight line through the origin</b>.",
+   "Decide what is positive and what is negative (above/below, gain/loss, deposit/withdrawal)."
   ]
  }
 }

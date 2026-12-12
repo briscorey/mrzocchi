@@ -124,6 +124,20 @@
     "parental care",
     "Actions parents take to help offspring survive."
    ]
+  ],
+  "notes": [
+   "Behaviours like <b>courtship displays</b> (peacock tails, bird songs) help animals attract mates.",
+   "<b>Nest building</b>, guarding eggs and feeding young increase the chance offspring survive.",
+   "Living in <b>groups or herds</b> protects young from predators.",
+   "Trade-off: animals with lots of parental care usually have fewer offspring; animals with none (many fish) lay thousands of eggs."
+  ],
+  "others": [
+   "Levels of organisation: <b>cell → tissue → organ → organ system → organism</b>.",
+   "Thermal energy always moves from <b>hotter to colder</b>.",
+   "The natural <b>greenhouse effect</b> keeps Earth warm enough for life.",
+   "Levels of organisation: <b>cell → tissue → organ → organ system → organism</b>.",
+   "Thermal energy always moves from <b>hotter to colder</b>.",
+   "The natural <b>greenhouse effect</b> keeps Earth warm enough for life."
   ]
  }
 }

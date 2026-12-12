@@ -128,6 +128,20 @@
     "warm front",
     "Warm air slides over cold air — slow, steady rain."
    ]
+  ],
+  "notes": [
+   "When air masses meet, they do not mix easily. The boundary is a <b>front</b>.",
+   "<b>Cold front</b>: dense cold air pushes warm air up quickly → tall clouds, thunderstorms, then cooler, clearer weather.",
+   "<b>Warm front</b>: warm air rises gently over cold air → layered clouds and long, light rain.",
+   "Meteorologists track fronts and pressure to <b>forecast</b> weather."
+  ],
+  "others": [
+   "<b>Divergent</b>: apart → ridges, rift valleys (Iceland, East Africa).",
+   "Cells are the <b>basic unit of life</b>. Every living thing is made of at least one cell.",
+   "<b>Temperature</b> tells you how fast particles are moving on average.",
+   "<b>Divergent</b>: apart → ridges, rift valleys (Iceland, East Africa).",
+   "Cells are the <b>basic unit of life</b>. Every living thing is made of at least one cell.",
+   "<b>Temperature</b> tells you how fast particles are moving on average."
   ]
  }
 }

@@ -63,6 +63,20 @@
     "centre of rotation",
     "The point a shape turns around."
    ]
+  ],
+  "notes": [
+   "180°: (x, y) → (−x, −y).",
+   "90° clockwise: (x, y) → (y, −x).",
+   "90° anticlockwise: (x, y) → (−y, x).",
+   "Tracing paper helps check!"
+  ],
+  "others": [
+   "In y = kx, the slope is the unit rate k.",
+   "<b>Substitution</b>: when one equation already says y = … or x = ….",
+   "Look for direction (positive, negative, none), form (linear or not), strength and outliers.",
+   "√ undoes squaring; ∛ undoes cubing.",
+   "<span class=\"fml\">m = (y₂ − y₁) ÷ (x₂ − x₁)</span>",
+   "The solution makes <b>both</b> equations true."
   ]
  }
 }

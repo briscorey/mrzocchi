@@ -132,6 +132,20 @@
     "mean",
     "The average of the results."
    ]
+  ],
+  "notes": [
+   "Write a hypothesis: “If ___, then ___, because ___.”",
+   "Change <b>one</b> variable, measure one, control the rest.",
+   "Repeat trials and calculate the <b>mean</b> to make results more reliable.",
+   "Use a line graph for continuous data (growth over time), a bar chart for categories."
+  ],
+  "others": [
+   "All matter is made of tiny <b>particles</b> that are always moving.",
+   "An <b>air mass</b> takes on the conditions of where it forms: over oceans it is humid, over land it is dry; near the poles it is cold, near the equator warm.",
+   "At <b>mid-ocean ridges</b>, magma rises, cools and forms new crust.",
+   "All matter is made of tiny <b>particles</b> that are always moving.",
+   "An <b>air mass</b> takes on the conditions of where it forms: over oceans it is humid, over land it is dry; near the poles it is cold, near the equator warm.",
+   "At <b>mid-ocean ridges</b>, magma rises, cools and forms new crust."
   ]
  }
 }

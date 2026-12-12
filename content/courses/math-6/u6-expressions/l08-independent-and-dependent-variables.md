@@ -61,6 +61,19 @@
     "dependent variable",
     "The output — it depends on the independent variable."
    ]
+  ],
+  "notes": [
+   "If you earn $12 per hour, pay <b>depends on</b> hours: p = 12h.",
+   "Hours (h) is <b>independent</b>; pay (p) is <b>dependent</b>.",
+   "Tables, graphs and equations can show the same relationship."
+  ],
+  "others": [
+   "“How old is my teacher?” has one answer — <b>not</b> statistical.",
+   "<b>Area</b> counts how many unit squares cover a shape. A rectangle's area is <span class=\"fml\">A = length × width</span>.",
+   "The area of a square with side s is <span class=\"fml\">s²</span> (\"s squared\").",
+   "Each column of a ratio table can be an <b>ordered pair</b> (x, y).",
+   "If you know a part and its percent, find <b>1%</b> or <b>10%</b> first, then scale up to 100%.",
+   "Multiply as if there were no decimal points."
   ]
  }
 }

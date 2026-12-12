@@ -1,0 +1,31 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/teacher.css?v=1">
+<div class="cx-page tv-page" id="teacher" data-loading>
+  <section class="cx-hero tv-hero">
+    <div class="tv-grid-art" aria-hidden="true">{{ range seq 40 }}<i></i>{{ end }}</div>
+    <span class="cx-kicker">🧑‍🏫 For teachers</span>
+    <h1 class="cx-h1">{{ .Title }}</h1>
+    <p class="cx-lead">{{ .Params.lead }}</p>
+  </section>
+  <section class="tv-panel tv-addbox">
+    <div class="tv-add-l">
+      <h2>📥 Add progress codes</h2>
+      <p class="tv-hint">Students make a code on <a href="/me/#me-share">My strengths</a> and send it to you. Paste one or many codes here (any text around them is ignored), or load a text file.</p>
+      <label class="mv-sr" for="tv-paste">Progress codes</label>
+      <textarea id="tv-paste" class="tv-paste" rows="3" placeholder="MZ1.eyJuIjoi…"></textarea>
+      <div class="tv-add-row"><button type="button" class="pq-btn tv-add">➕ Add codes</button><label class="pq-btn tv-filebtn" for="tv-file">📄 Load file<input type="file" id="tv-file" accept=".txt,.csv,text/plain" class="mv-sr-file"></label><span class="tv-addmsg" role="status" aria-live="polite"></span></div>
+    </div>
+    <div class="tv-add-r">
+      <p class="tv-count"></p>
+      <div class="tv-classes"></div>
+      <div class="tv-tools"><button type="button" class="pq-btn tv-csv">⬇️ Export CSV</button><button type="button" class="pq-btn tv-clear">🧹 Remove all students</button></div>
+      <p class="tv-privacy">🔒 Codes are stored only in this browser. Nothing is uploaded.</p>
+    </div>
+  </section>
+  <nav class="tv-tabs" role="tablist" aria-label="Course"></nav>
+  <div class="tv-body" aria-live="polite"><p class="cx-muted">Loading…</p></div>
+</div>
+<script src="/js/report.js?v=1" defer></script>
+<script src="/js/teacher.js?v=1" defer></script>
+{{ end }}

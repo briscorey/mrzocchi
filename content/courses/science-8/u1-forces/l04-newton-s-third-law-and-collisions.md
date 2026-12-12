@@ -132,6 +132,20 @@
     "force pair",
     "Two equal and opposite forces acting on two different objects."
    ]
+  ],
+  "notes": [
+   "When A pushes B, B pushes A back with the <b>same size</b> force in the <b>opposite</b> direction.",
+   "The forces act on <b>different</b> objects, so they do not cancel.",
+   "In a collision, both objects feel the same force — but the one with less mass accelerates more.",
+   "Rockets push gas down; gas pushes the rocket up."
+  ],
+  "others": [
+   "Gravity <b>always attracts</b>, never repels.",
+   "Seasons are caused by Earth's <b>tilt</b>, not its distance from the Sun.",
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old.",
+   "Like poles repel; opposite poles attract.",
+   "<b>Solar</b>: Sun – Moon – Earth in a line (only at new moon).",
+   "Write each parent's alleles along the top and side of a 2 × 2 grid."
   ]
  }
 }

@@ -56,6 +56,19 @@
     "percent of",
     "A part of a quantity: 20% of 80 is 16."
    ]
+  ],
+  "notes": [
+   "Find <b>10%</b> by dividing by 10, and <b>1%</b> by dividing by 100. Build other percents from these.",
+   "Or multiply: 35% of 80 = 0.35 × 80 = 28.",
+   "A double number line with 0% to 100% helps you see it."
+  ],
+  "others": [
+   "<b>Line up the decimal points</b> so digits of the same place value are in the same column.",
+   "<span class=\"fml\">2⁵ = 2 × 2 × 2 × 2 × 2 = 32</span>",
+   "If you earn $12 per hour, pay <b>depends on</b> hours: p = 12h.",
+   "“How old is my teacher?” has one answer — <b>not</b> statistical.",
+   "<b>Area</b> counts how many unit squares cover a shape. A rectangle's area is <span class=\"fml\">A = length × width</span>.",
+   "The area of a square with side s is <span class=\"fml\">s²</span> (\"s squared\")."
   ]
  }
 }

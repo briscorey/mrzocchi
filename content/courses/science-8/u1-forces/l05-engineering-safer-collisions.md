@@ -121,6 +121,19 @@
     "impact time",
     "How long a collision lasts."
    ]
+  ],
+  "notes": [
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats.",
+   "Egg-drop challenge: criteria (egg survives), constraints (materials, size, mass).",
+   "Test, measure (drop height survived), improve."
+  ],
+  "others": [
+   "Waves transfer <b>energy</b>, not matter.",
+   "The Sun has over 99% of the solar system's mass; its <b>gravity</b> keeps the planets in orbit.",
+   "In undisturbed rock, <b>deeper layers are older</b> (superposition).",
+   "Gravity <b>always attracts</b>, never repels.",
+   "Seasons are caused by Earth's <b>tilt</b>, not its distance from the Sun.",
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old."
   ]
  }
 }

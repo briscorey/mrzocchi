@@ -54,6 +54,19 @@
     "absolute value",
     "The distance a number is from 0. |−7| = 7."
    ]
+  ],
+  "notes": [
+   "<b>Absolute value</b> is distance from zero, so it is never negative.",
+   "|−7| = 7 and |7| = 7.",
+   "In context: a debt of −$30 has an absolute value of $30 — the size of the debt."
+  ],
+  "others": [
+   "Step 1: find the mean. Step 2: find each value's distance from the mean. Step 3: average those distances.",
+   "Any polygon can be <b>decomposed</b> into rectangles and triangles.",
+   "In a <b>ratio table</b>, every column is an equivalent ratio.",
+   "<span class=\"fml\">speed = distance ÷ time</span>",
+   "To divide by a fraction, <b>multiply by its reciprocal</b>: <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> ÷ <span class=\"fr\"><sup>c</sup><span class=\"fs\">/</span><sub>d</sub></span> = <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> × <span class=\"fr\"><sup>d</sup><span class=\"fs\">/</span><sub>c</sub></span>.",
+   "List the factors of each number and find the biggest one they share."
   ]
  }
 }

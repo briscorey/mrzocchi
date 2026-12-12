@@ -146,6 +146,20 @@
     "conductor",
     "A material that transfers thermal energy easily."
    ]
+  ],
+  "notes": [
+   "Thermal energy always moves from <b>hotter to colder</b>.",
+   "<b>Conduction</b>: through touching (a metal spoon in hot soup). Metals are good conductors.",
+   "<b>Convection</b>: hot fluid rises, cool fluid sinks, making a current (boiling water, sea breezes).",
+   "<b>Radiation</b>: infrared waves travel through empty space (sunlight, a campfire)."
+  ],
+  "others": [
+   "The natural <b>greenhouse effect</b> keeps Earth warm enough for life.",
+   "Behaviours like <b>courtship displays</b> (peacock tails, bird songs) help animals attract mates.",
+   "Levels of organisation: <b>cell → tissue → organ → organ system → organism</b>.",
+   "The natural <b>greenhouse effect</b> keeps Earth warm enough for life.",
+   "Behaviours like <b>courtship displays</b> (peacock tails, bird songs) help animals attract mates.",
+   "Levels of organisation: <b>cell → tissue → organ → organ system → organism</b>."
   ]
  }
 }

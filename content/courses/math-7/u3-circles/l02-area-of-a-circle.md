@@ -55,6 +55,19 @@
     "area",
     "The space inside a shape, in square units."
    ]
+  ],
+  "notes": [
+   "Cut a circle into thin slices and rearrange them into an almost-rectangle: πr long and r tall.",
+   "So <span class=\"fml\">A = πr²</span>.",
+   "Halve the diameter to get r first!"
+  ],
+  "others": [
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>.",
+   "Only combine terms with the same variable.",
+   "Three side lengths make a triangle only if the two shorter sides add to more than the longest.",
+   "List the <b>sample space</b> using a table or tree diagram.",
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other.",
+   "<span class=\"fml\">a − b = a + (−b)</span>"
   ]
  }
 }

@@ -68,6 +68,19 @@
     "corresponding parts",
     "Matching sides or angles in a figure and its copy."
    ]
+  ],
+  "notes": [
+   "A <b>scaled copy</b> multiplies every length by the same <b>scale factor</b>. Angles stay the same.",
+   "Scale factor greater than 1 → bigger copy; between 0 and 1 → smaller copy.",
+   "Scale factor = copy length ÷ original length."
+  ],
+  "others": [
+   "A proportional graph is a <b>straight line through the origin</b>.",
+   "<span class=\"fml\">I = P × r × t</span>: principal × rate (as a decimal) × time in years.",
+   "Decide what is positive and what is negative (above/below, gain/loss, deposit/withdrawal).",
+   "Solve like an equation.",
+   "0 = impossible, ½ = equally likely, 1 = certain.",
+   "A rate like ½ mile in ¼ hour: divide to get per 1 hour: ½ ÷ ¼ = 2 miles per hour."
   ]
  }
 }

@@ -131,6 +131,20 @@
     "gas giant",
     "A large outer planet made mostly of gas."
    ]
+  ],
+  "notes": [
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
+   "Distances are huge: Neptune is about 30 AU from the Sun.",
+   "Scale models show the planets are tiny compared with the gaps between them.",
+   "Data tables let us compare diameter, mass, distance and orbit time."
+  ],
+  "others": [
+   "A human arm, whale flipper, bat wing and cat leg have the <b>same bones</b> — evidence of a <b>common ancestor</b>.",
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats.",
+   "Waves transfer <b>energy</b>, not matter.",
+   "In undisturbed rock, <b>deeper layers are older</b> (superposition).",
+   "When A pushes B, B pushes A back with the <b>same size</b> force in the <b>opposite</b> direction.",
+   "Gravity <b>always attracts</b>, never repels."
   ]
  }
 }

@@ -53,6 +53,19 @@
     "order of magnitude",
     "The power of 10 — a rough size."
    ]
+  ],
+  "notes": [
+   "Multiply: multiply the numbers, <b>add</b> the exponents.",
+   "Divide: divide the numbers, <b>subtract</b> the exponents.",
+   "Adjust so the first number is between 1 and 10."
+  ],
+  "others": [
+   "A <b>translation</b> slides every point the same way.",
+   "Similar figures have equal angles and proportional sides.",
+   "Same x-coefficient and same constant → <b>infinitely many</b>.",
+   "A cylinder is a circular prism: <span class=\"fml\">V = πr²h</span>.",
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences.",
+   "From the origin: (x, y) → (kx, ky)."
   ]
  }
 }

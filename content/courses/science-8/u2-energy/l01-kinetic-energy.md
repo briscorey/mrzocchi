@@ -127,6 +127,20 @@
     "joule (J)",
     "The unit of energy."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">KE = ½ × m × v²</span>",
+   "KE is <b>proportional to mass</b>: double the mass → double KE (a straight-line graph).",
+   "KE depends on <b>speed squared</b>: double the speed → 4× the KE (a curved graph).",
+   "That is why speeding is so dangerous."
+  ],
+  "others": [
+   "Sound is a vibration passed through a <b>medium</b> (solid, liquid, gas). It cannot travel through a vacuum.",
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.",
+   "A human arm, whale flipper, bat wing and cat leg have the <b>same bones</b> — evidence of a <b>common ancestor</b>.",
+   "Making a collision last <b>longer</b> reduces the force: airbags, crumple zones, helmets, bike-helmet foam, landing mats.",
+   "Waves transfer <b>energy</b>, not matter.",
+   "The Sun has over 99% of the solar system's mass; its <b>gravity</b> keeps the planets in orbit."
   ]
  }
 }

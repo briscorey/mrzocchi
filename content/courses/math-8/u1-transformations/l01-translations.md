@@ -67,6 +67,19 @@
     "image",
     "The shape after a transformation."
    ]
+  ],
+  "notes": [
+   "A <b>translation</b> slides every point the same way.",
+   "On coordinates: (x, y) → (x + a, y + b).",
+   "The image is the same size and shape, facing the same way."
+  ],
+  "others": [
+   "Similar figures have equal angles and proportional sides.",
+   "Same x-coefficient and same constant → <b>infinitely many</b>.",
+   "A cylinder is a circular prism: <span class=\"fml\">V = πr²h</span>.",
+   "a must be at least 1 and less than 10.",
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences.",
+   "From the origin: (x, y) → (kx, ky)."
   ]
  }
 }

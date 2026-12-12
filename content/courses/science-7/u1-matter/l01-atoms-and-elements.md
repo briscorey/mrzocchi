@@ -138,6 +138,20 @@
     "periodic table",
     "A chart organising all the elements."
    ]
+  ],
+  "notes": [
+   "All matter is made of <b>atoms</b>. There are about 118 kinds — the <b>elements</b>.",
+   "Each element has a <b>symbol</b>: H (hydrogen), O (oxygen), C (carbon), Na (sodium), Fe (iron).",
+   "The <b>periodic table</b> arranges elements in rows and columns with similar properties in each column.",
+   "Atoms are made of protons, neutrons and electrons."
+  ],
+  "others": [
+   "In a reaction, atoms are <b>rearranged</b> — none are created or destroyed.",
+   "<b>Matter cycles</b>: atoms are reused again and again (carbon, nitrogen, water).",
+   "<b>Igneous</b>: cooling magma/lava (granite, basalt).",
+   "Define criteria: how hot or cold, for how long, how safe, how cheap.",
+   "These patterns of interaction happen in every ecosystem — rainforest, ocean, desert.",
+   "Choose an impact: water pollution, litter, air quality, deforestation, energy use."
   ]
  }
 }

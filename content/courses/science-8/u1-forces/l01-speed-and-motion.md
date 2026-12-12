@@ -128,6 +128,19 @@
     "acceleration",
     "A change in speed or direction."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">speed = distance ÷ time</span> (m/s)",
+   "<b>Velocity</b> includes direction; <b>acceleration</b> means speeding up, slowing down, or turning.",
+   "On a distance–time graph, a steeper line means faster; a flat line means stopped."
+  ],
+  "others": [
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it.",
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal.",
+   "A <b>mutation</b> changes a gene, which can change the protein.",
+   "Track the <b>percentage</b> of a population with a trait across generations.",
+   "Lifting an object higher stores more <b>gravitational PE</b>: <span class=\"fml\">GPE = m × g × h</span>.",
+   "Light can travel through a vacuum (it does not need a medium)."
   ]
  }
 }

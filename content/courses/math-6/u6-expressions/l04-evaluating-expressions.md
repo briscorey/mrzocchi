@@ -61,6 +61,18 @@
     "evaluate",
     "Find the value of an expression."
    ]
+  ],
+  "notes": [
+   "Replace the variable with its value, using brackets: 3x when x = 5 → 3(5) = 15.",
+   "Then use the order of operations."
+  ],
+  "others": [
+   "<b>Absolute value</b> is distance from zero, so it is never negative.",
+   "Step 1: find the mean. Step 2: find each value's distance from the mean. Step 3: average those distances.",
+   "Any polygon can be <b>decomposed</b> into rectangles and triangles.",
+   "In a <b>ratio table</b>, every column is an equivalent ratio.",
+   "<span class=\"fml\">speed = distance ÷ time</span>",
+   "To divide by a fraction, <b>multiply by its reciprocal</b>: <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> ÷ <span class=\"fr\"><sup>c</sup><span class=\"fs\">/</span><sub>d</sub></span> = <span class=\"fr\"><sup>a</sup><span class=\"fs\">/</span><sub>b</sub></span> × <span class=\"fr\"><sup>d</sup><span class=\"fs\">/</span><sub>c</sub></span>."
   ]
  }
 }

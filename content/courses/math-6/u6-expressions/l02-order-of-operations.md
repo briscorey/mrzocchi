@@ -55,6 +55,18 @@
     "order of operations",
     "The agreed order for calculating: brackets, exponents, × ÷, + −."
    ]
+  ],
+  "notes": [
+   "<b>B</b>rackets → <b>E</b>xponents → <b>M</b>ultiply/<b>D</b>ivide (left to right) → <b>A</b>dd/<b>S</b>ubtract (left to right).",
+   "Multiplication does <b>not</b> always come before division — go left to right."
+  ],
+  "others": [
+   "Negative numbers describe values below a zero point: temperatures, depths, debts, losses.",
+   "A <b>dot plot</b> shows every individual value.",
+   "Cut a triangle off one end of a parallelogram and slide it to the other end — you get a <b>rectangle</b> with the same base and height.",
+   "A <b>ratio</b> compares two quantities. 3 cups of flour to 2 cups of sugar is written <span class=\"fml\">3 : 2</span>, \"3 to 2\" or <span class=\"fr\"><sup>3</sup><span class=\"fs\">/</span><sub>2</sub></span>.",
+   "A <b>rate</b> compares different units: 150 km in 3 hours.",
+   "12 ÷ 3 can mean “how many <b>groups of 3</b> in 12?” → 4 groups."
   ]
  }
 }

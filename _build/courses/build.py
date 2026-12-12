@@ -107,6 +107,10 @@ def build():
                     'id': L['id'], 'gens': L.get('gens', []),
                     'quiz': [{'q': q[0], 'o': q[1], 'a': q[2], 'why': q[3]} for q in L.get('quiz', [])],
                     'vocab': [list(v) for v in L.get('v', [])],
+                    # for the self-explanation prompt: this lesson's key ideas + key ideas from other units as distractors
+                    'notes': L.get('n', []),
+                    'others': [flat[(i + k * 7) % len(flat)][1]['n'][0] for k in range(1, 8)
+                               if flat[(i + k * 7) % len(flat)][1].get('n') and flat[(i + k * 7) % len(flat)][0] is not u][:6],
                 },
             }
             fm = {k: v for k, v in fm.items() if v not in (None, [], '')}

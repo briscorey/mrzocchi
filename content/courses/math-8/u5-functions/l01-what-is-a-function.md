@@ -69,6 +69,19 @@
     "output",
     "The y-value."
    ]
+  ],
+  "notes": [
+   "Each input has <b>exactly one</b> output.",
+   "In a table or list of pairs: an x-value must not repeat with a different y.",
+   "On a graph: the vertical line test."
+  ],
+  "others": [
+   "Use row or column totals to find relative frequencies.",
+   "Let x = the decimal. Multiply by 10 (1 repeating digit) or 100 (2 digits).",
+   "Two figures are <b>congruent</b> if one can be mapped onto the other by rigid transformations.",
+   "From a table: slope = change in y ÷ change in x.",
+   "Define two variables.",
+   "Draw it with about the same number of points above and below."
   ]
  }
 }

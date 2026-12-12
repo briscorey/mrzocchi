@@ -53,6 +53,18 @@
     "unknown angle",
     "An angle given as an expression like (3x + 10)°."
    ]
+  ],
+  "notes": [
+   "Use the angle fact to write an equation: e.g. supplementary → sum = 180.",
+   "Solve for x, then substitute to find the angle."
+  ],
+  "others": [
+   "Do the experiment many times; relative frequency gets closer to the theoretical probability.",
+   "If lengths are multiplied by <b>k</b>, area is multiplied by <b>k²</b>.",
+   "Cut a circle into thin slices and rearrange them into an almost-rectangle: πr long and r tall.",
+   "Adding a positive → move <b>right</b>. Adding a negative → move <b>left</b>.",
+   "Only combine terms with the same variable.",
+   "List the <b>sample space</b> using a table or tree diagram."
   ]
  }
 }

@@ -78,6 +78,19 @@
     "frequency",
     "How many times a value appears."
    ]
+  ],
+  "notes": [
+   "A <b>dot plot</b> shows every individual value.",
+   "A <b>histogram</b> groups data into equal intervals (bins) — useful for large data sets.",
+   "Describe the <b>shape</b>: symmetric, skewed left or right, clusters, gaps, peaks."
+  ],
+  "others": [
+   "Cut a triangle off one end of a parallelogram and slide it to the other end — you get a <b>rectangle</b> with the same base and height.",
+   "A <b>ratio</b> compares two quantities. 3 cups of flour to 2 cups of sugar is written <span class=\"fml\">3 : 2</span>, \"3 to 2\" or <span class=\"fr\"><sup>3</sup><span class=\"fs\">/</span><sub>2</sub></span>.",
+   "A <b>rate</b> compares different units: 150 km in 3 hours.",
+   "12 ÷ 3 can mean “how many <b>groups of 3</b> in 12?” → 4 groups.",
+   "When dividing by a whole number, keep the decimal point lined up in the quotient.",
+   "“5 more than x” → x + 5. “5 less than x” → <b>x − 5</b> (order flips!)."
   ]
  }
 }

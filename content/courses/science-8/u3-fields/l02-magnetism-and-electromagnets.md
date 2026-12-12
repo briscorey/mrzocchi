@@ -130,6 +130,20 @@
     "poles",
     "The ends of a magnet (north and south) where the force is strongest."
    ]
+  ],
+  "notes": [
+   "Like poles repel; opposite poles attract.",
+   "Field lines go from north to south; closer lines = stronger field.",
+   "An electric current makes a magnetic field. Coil the wire around iron → <b>electromagnet</b>.",
+   "Stronger electromagnet: <b>more coils</b>, <b>more current</b>, an <b>iron core</b>. Switch it off and it stops."
+  ],
+  "others": [
+   "<b>Solar</b>: Sun – Moon – Earth in a line (only at new moon).",
+   "Write each parent's alleles along the top and side of a 2 × 2 grid.",
+   "Forces in the same direction add; opposite directions subtract.",
+   "The Moon makes no light — it <b>reflects sunlight</b>.",
+   "<b>Asexual</b>: one parent, identical offspring (bacteria, strawberry runners, potatoes). Fast, but no variation.",
+   "<span class=\"fml\">speed = distance ÷ time</span> (m/s)"
   ]
  }
 }

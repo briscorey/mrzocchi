@@ -79,6 +79,19 @@
     "bias",
     "When a sample does not represent the population fairly."
    ]
+  ],
+  "notes": [
+   "A <b>random</b> sample is usually representative.",
+   "Use the sample proportion to estimate the population: (sample fraction) × population size.",
+   "Different random samples give slightly different results — that is normal variability."
+  ],
+  "others": [
+   "k = <b>y ÷ x</b> — it is the unit rate.",
+   "<span class=\"fml\">percent change = change ÷ original × 100</span>",
+   "Same signs → <b>positive</b>. Different signs → <b>negative</b>.",
+   "Two methods: divide by p first, or expand first.",
+   "<span class=\"fml\">V = area of base × height (length)</span> for any prism.",
+   "Every proportional relationship can be written <span class=\"fml\">y = kx</span>."
   ]
  }
 }

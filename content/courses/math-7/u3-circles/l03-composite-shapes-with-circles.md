@@ -55,6 +55,19 @@
     "semicircle",
     "Half of a circle."
    ]
+  ],
+  "notes": [
+   "Split the shape into parts: rectangles, triangles, semicircles.",
+   "A semicircle's area is ½πr². Its curved edge is ½πd.",
+   "Perimeter: only add the outside edges."
+  ],
+  "others": [
+   "<span class=\"fml\">a − b = a + (−b)</span>",
+   "Undo the + or − first, then the × or ÷.",
+   "Slicing parallel to the base usually gives the base shape.",
+   "A <b>random</b> sample is usually representative.",
+   "k = <b>y ÷ x</b> — it is the unit rate.",
+   "<span class=\"fml\">percent change = change ÷ original × 100</span>"
   ]
  }
 }

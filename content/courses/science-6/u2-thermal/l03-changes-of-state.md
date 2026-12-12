@@ -150,6 +150,20 @@
     "sublimation",
     "Solid → gas directly."
    ]
+  ],
+  "notes": [
+   "Adding thermal energy: <b>melting</b> (solid → liquid), <b>boiling/evaporation</b> (liquid → gas).",
+   "Removing thermal energy: <b>condensation</b> (gas → liquid), <b>freezing</b> (liquid → solid).",
+   "During a change of state the temperature stays <b>flat</b> — the energy breaks or forms the bonds between particles.",
+   "Mass is conserved: ice melting into water keeps the same mass."
+  ],
+  "others": [
+   "The <b>equator</b> gets direct sunlight; the <b>poles</b> get spread-out, weaker sunlight.",
+   "Some changes are <b>fast</b>: earthquakes, landslides, volcanic eruptions, floods.",
+   "Both plant and animal cells have a <b>nucleus</b>, <b>cell membrane</b>, <b>cytoplasm</b> and <b>mitochondria</b>.",
+   "The <b>equator</b> gets direct sunlight; the <b>poles</b> get spread-out, weaker sunlight.",
+   "Some changes are <b>fast</b>: earthquakes, landslides, volcanic eruptions, floods.",
+   "Both plant and animal cells have a <b>nucleus</b>, <b>cell membrane</b>, <b>cytoplasm</b> and <b>mitochondria</b>."
   ]
  }
 }

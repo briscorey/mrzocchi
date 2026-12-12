@@ -128,6 +128,20 @@
     "generation",
     "One cycle of parents to offspring."
    ]
+  ],
+  "notes": [
+   "Track the <b>percentage</b> of a population with a trait across generations.",
+   "Example: dark peppered moths were very rare before industrial pollution (first recorded in 1848); later, over 90% were dark in some polluted cities.",
+   "Antibiotic resistance: a few resistant bacteria survive treatment and multiply.",
+   "Fast-breeding organisms evolve fastest."
+  ],
+  "others": [
+   "Lifting an object higher stores more <b>gravitational PE</b>: <span class=\"fml\">GPE = m × g × h</span>.",
+   "Light can travel through a vacuum (it does not need a medium).",
+   "DNA → genes → <b>proteins</b> → traits.",
+   "<span class=\"fml\">KE = ½ × m × v²</span>",
+   "Sound is a vibration passed through a <b>medium</b> (solid, liquid, gas). It cannot travel through a vacuum.",
+   "Inner planets (Mercury, Venus, Earth, Mars) are small and rocky; outer planets are giants — Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants."
   ]
  }
 }

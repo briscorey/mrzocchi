@@ -56,6 +56,19 @@
     "vertex",
     "A corner point of a polygon (plural: vertices)."
    ]
+  ],
+  "notes": [
+   "Plot the vertices in order and join them.",
+   "Horizontal and vertical side lengths come from subtracting coordinates.",
+   "Then use perimeter and area formulas."
+  ],
+  "others": [
+   "Symmetric data, no outliers → <b>mean and MAD</b> work well.",
+   "<span class=\"fml\">V = length × width × height</span> works for any edge lengths, including fractions.",
+   "To compare ratios, make one part the <b>same</b> in both (like a common denominator).",
+   "Find <b>10%</b> by dividing by 10, and <b>1%</b> by dividing by 100. Build other percents from these.",
+   "<b>Line up the decimal points</b> so digits of the same place value are in the same column.",
+   "<span class=\"fml\">2⁵ = 2 × 2 × 2 × 2 × 2 = 32</span>"
   ]
  }
 }

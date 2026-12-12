@@ -133,6 +133,19 @@
     "Newton's second law",
     "F = m × a"
    ]
+  ],
+  "notes": [
+   "<b>First law</b>: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts (inertia).",
+   "<b>Second law</b>: <span class=\"fml\">F = m × a</span>. More force → more acceleration. More mass → less acceleration.",
+   "That is why a full shopping trolley is harder to start and stop than an empty one."
+  ],
+  "others": [
+   "Like poles repel; opposite poles attract.",
+   "<b>Solar</b>: Sun – Moon – Earth in a line (only at new moon).",
+   "Write each parent's alleles along the top and side of a 2 × 2 grid.",
+   "Like charges <b>repel</b>; opposite charges <b>attract</b>.",
+   "The Moon makes no light — it <b>reflects sunlight</b>.",
+   "<b>Asexual</b>: one parent, identical offspring (bacteria, strawberry runners, potatoes). Fast, but no variation."
   ]
  }
 }

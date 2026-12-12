@@ -138,6 +138,20 @@
     "phenotype",
     "The trait you can see, like brown eyes."
    ]
+  ],
+  "notes": [
+   "Write each parent's alleles along the top and side of a 2 × 2 grid.",
+   "Fill in each box: one allele from each parent.",
+   "Count: Bb × Bb gives BB, Bb, Bb, bb → 3 brown : 1 blue.",
+   "These are <b>probabilities</b>, not guarantees."
+  ],
+  "others": [
+   "Forces in the same direction add; opposite directions subtract.",
+   "Like charges <b>repel</b>; opposite charges <b>attract</b>.",
+   "The Moon makes no light — it <b>reflects sunlight</b>.",
+   "<span class=\"fml\">speed = distance ÷ time</span> (m/s)",
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it.",
+   "Analogue signals change smoothly; any <b>noise</b> picked up becomes part of the signal."
   ]
  }
 }

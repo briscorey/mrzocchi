@@ -53,6 +53,19 @@
     "opposite",
     "The same distance from 0 on the other side."
    ]
+  ],
+  "notes": [
+   "<span class=\"fml\">a − b = a + (−b)</span>",
+   "So 3 − (−5) = 3 + 5 = 8.",
+   "Subtraction also gives the <b>distance</b> between two numbers."
+  ],
+  "others": [
+   "Undo the + or − first, then the × or ÷.",
+   "Slicing parallel to the base usually gives the base shape.",
+   "A <b>random</b> sample is usually representative.",
+   "k = <b>y ÷ x</b> — it is the unit rate.",
+   "<span class=\"fml\">percent change = change ÷ original × 100</span>",
+   "Two methods: divide by p first, or expand first."
   ]
  }
 }

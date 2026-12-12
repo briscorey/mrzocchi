@@ -143,6 +143,20 @@
     "subduction",
     "One plate sinks beneath another into the mantle."
    ]
+  ],
+  "notes": [
+   "<b>Divergent</b>: apart → ridges, rift valleys (Iceland, East Africa).",
+   "<b>Convergent</b>: together → ocean plate <b>subducts</b> under continental plate making trenches and volcanoes (Andes); two continental plates crumple into mountains (Himalayas).",
+   "<b>Transform</b>: sideways → earthquakes (San Andreas Fault).",
+   "Most earthquakes and volcanoes happen along plate boundaries — like the <b>Ring of Fire</b> around the Pacific."
+  ],
+  "others": [
+   "Cells are the <b>basic unit of life</b>. Every living thing is made of at least one cell.",
+   "<b>Temperature</b> tells you how fast particles are moving on average.",
+   "When air masses meet, they do not mix easily. The boundary is a <b>front</b>.",
+   "Cells are the <b>basic unit of life</b>. Every living thing is made of at least one cell.",
+   "<b>Temperature</b> tells you how fast particles are moving on average.",
+   "When air masses meet, they do not mix easily. The boundary is a <b>front</b>."
   ]
  }
 }

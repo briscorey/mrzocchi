@@ -62,6 +62,19 @@
     "quotient",
     "The result of dividing."
    ]
+  ],
+  "notes": [
+   "Same signs → <b>positive</b>. Different signs → <b>negative</b>.",
+   "The rules are the same for division.",
+   "An even number of negatives multiplied gives a positive."
+  ],
+  "others": [
+   "Two methods: divide by p first, or expand first.",
+   "<span class=\"fml\">V = area of base × height (length)</span> for any prism.",
+   "Compare the means (or medians) and the MADs (or IQRs).",
+   "Every proportional relationship can be written <span class=\"fml\">y = kx</span>.",
+   "Discount: subtract the percent. Tax, tip and markup: add the percent.",
+   "Define your variable: “Let x = …”."
   ]
  }
 }

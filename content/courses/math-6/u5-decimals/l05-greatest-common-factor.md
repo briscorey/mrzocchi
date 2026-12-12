@@ -69,6 +69,19 @@
     "prime number",
     "A number with exactly two factors: 1 and itself."
    ]
+  ],
+  "notes": [
+   "List the factors of each number and find the biggest one they share.",
+   "Or use prime factorisation: 24 = 2·2·2·3, 36 = 2·2·3·3 → shared 2·2·3 = 12.",
+   "GCF is useful for simplifying fractions and sharing things into equal groups."
+  ],
+  "others": [
+   "<b>Distribute</b>: 3(x + 4) = 3x + 12.",
+   "(x, y): go across first, then up or down.",
+   "Always put the data <b>in order</b> first.",
+   "Unfold a 3-D shape into a <b>net</b>. Its surface area is the total area of the net.",
+   "A <b>double number line</b> puts two quantities on parallel lines with equally spaced tick marks.",
+   "A conversion is a ratio: <b>1 m : 100 cm</b>."
   ]
  }
 }

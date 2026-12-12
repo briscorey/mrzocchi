@@ -54,6 +54,20 @@
     "conversion factor",
     "A rate like 100 cm per 1 m used to change units."
    ]
+  ],
+  "notes": [
+   "A conversion is a ratio: <b>1 m : 100 cm</b>.",
+   "Big unit → small unit: <b>multiply</b> (there will be more of them).",
+   "Small unit → big unit: <b>divide</b>.",
+   "Common facts: 1 km = 1000 m, 1 kg = 1000 g, 1 L = 1000 mL, 1 ft = 12 in, 1 h = 60 min."
+  ],
+  "others": [
+   "Look for “how many … fit in …?” or “how much in each?” — these are division.",
+   "List multiples of each number until one appears in both lists.",
+   "An equation is like a balanced scale — do the <b>same</b> thing to both sides.",
+   "If two points share an x- or y-coordinate, subtract the other coordinates and take the absolute value.",
+   "A box plot shows the <b>five-number summary</b>: min, Q1, median, Q3, max.",
+   "The net of a square pyramid is <b>1 square + 4 triangles</b>."
   ]
  }
 }

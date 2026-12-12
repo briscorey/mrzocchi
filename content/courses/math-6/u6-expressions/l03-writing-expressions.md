@@ -70,6 +70,19 @@
     "coefficient",
     "The number multiplied by a variable, like 5 in 5x."
    ]
+  ],
+  "notes": [
+   "“5 more than x” → x + 5. “5 less than x” → <b>x − 5</b> (order flips!).",
+   "“The product of 3 and x” → 3x. “x divided by 4” → x ÷ 4 or <span class=\"fr\"><sup>x</sup><span class=\"fs\">/</span><sub>4</sub></span>.",
+   "“Twice the sum of x and 3” → 2(x + 3)."
+  ],
+  "others": [
+   "On a number line, numbers <b>increase to the right</b>.",
+   "<span class=\"fml\">mean = sum of values ÷ number of values</span>",
+   "Two copies of any triangle fit together to make a <b>parallelogram</b>.",
+   "Multiply or divide <b>both</b> parts by the same number to get an <b>equivalent ratio</b>.",
+   "To compare deals, find the <b>unit price</b> of each: price ÷ quantity.",
+   "3 ÷ <span class=\"fr\"><sup>1</sup><span class=\"fs\">/</span><sub>4</sub></span> asks: how many quarters fit in 3? Each whole has 4 quarters → 3 × 4 = <b>12</b>."
   ]
  }
 }

@@ -131,6 +131,19 @@
     "umbra",
     "The darkest part of a shadow."
    ]
+  ],
+  "notes": [
+   "<b>Solar</b>: Sun – Moon – Earth in a line (only at new moon).",
+   "<b>Lunar</b>: Sun – Earth – Moon in a line (only at full moon) — the Moon can look red.",
+   "Eclipses do not happen every month because the Moon's orbit is tilted about 5°."
+  ],
+  "others": [
+   "Write each parent's alleles along the top and side of a 2 × 2 grid.",
+   "Forces in the same direction add; opposite directions subtract.",
+   "Like charges <b>repel</b>; opposite charges <b>attract</b>.",
+   "<b>Asexual</b>: one parent, identical offspring (bacteria, strawberry runners, potatoes). Fast, but no variation.",
+   "<span class=\"fml\">speed = distance ÷ time</span> (m/s)",
+   "When an object speeds up or slows down, energy has been <b>transferred</b> to or from it."
   ]
  }
 }

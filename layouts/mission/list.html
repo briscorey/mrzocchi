@@ -1,0 +1,17 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/courses.css?v=4">
+<link rel="stylesheet" href="/css/teacher.css?v=1">
+<link rel="stylesheet" href="/css/mix.css?v=1">
+<div class="cx-page ms-page" id="mission" data-loading>
+  <section class="cx-hero ms-hero">
+    <div class="ms-target" aria-hidden="true"><i></i><i></i><i></i><span>🎯</span></div>
+    <span class="cx-kicker">🎯 Mission</span>
+    <h1 class="cx-h1 ms-title">{{ .Title }}</h1>
+    <p class="cx-lead">{{ .Params.lead }}</p>
+    <p class="ms-due" hidden></p>
+  </section>
+  <div class="ms-body" aria-live="polite"><p class="cx-muted">Loading…</p></div>
+</div>
+<script src="/js/courses.js?v=3" defer></script>
+<script src="/js/mission.js?v=1" defer></script>
+{{ end }}

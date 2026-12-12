@@ -144,6 +144,20 @@
     "reflex",
     "A fast, automatic response that does not need the brain to decide."
    ]
+  ],
+  "notes": [
+   "<b>Receptors</b> in your eyes, ears, skin, nose and tongue detect <b>stimuli</b>.",
+   "They send electrical messages along <b>neurons</b> to the <b>brain</b>, which processes them and can store them as <b>memories</b>.",
+   "The brain sends signals to muscles to respond.",
+   "<b>Reflexes</b> (like pulling your hand from something hot) go through the spinal cord to be faster."
+  ],
+  "others": [
+   "The <b>Sun</b> provides energy for evaporation and transpiration.",
+   "Alfred Wegener (1912) proposed <b>continental drift</b>.",
+   "<b>Genes</b> set the possible range for traits like height (a Great Dane will be bigger than a Chihuahua).",
+   "The <b>Sun</b> provides energy for evaporation and transpiration.",
+   "Alfred Wegener (1912) proposed <b>continental drift</b>.",
+   "<b>Genes</b> set the possible range for traits like height (a Great Dane will be bigger than a Chihuahua)."
   ]
  }
 }

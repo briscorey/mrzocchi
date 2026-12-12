@@ -60,6 +60,18 @@
     "coefficient",
     "The number in front of a variable."
    ]
+  ],
+  "notes": [
+   "Only combine terms with the same variable.",
+   "Keep the sign in front of each term with it."
+  ],
+  "others": [
+   "Three side lengths make a triangle only if the two shorter sides add to more than the longest.",
+   "List the <b>sample space</b> using a table or tree diagram.",
+   "Two quantities are <b>proportional</b> if you always multiply one by the same number to get the other.",
+   "Split the shape into parts: rectangles, triangles, semicircles.",
+   "<span class=\"fml\">a − b = a + (−b)</span>",
+   "Slicing parallel to the base usually gives the base shape."
   ]
  }
 }

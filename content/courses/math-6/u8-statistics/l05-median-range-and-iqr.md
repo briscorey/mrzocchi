@@ -83,6 +83,20 @@
     "interquartile range (IQR)",
     "Q3 − Q1: the spread of the middle half of the data."
    ]
+  ],
+  "notes": [
+   "Always put the data <b>in order</b> first.",
+   "Even number of values? The median is the mean of the two middle values.",
+   "Q1 is the median of the lower half; Q3 is the median of the upper half.",
+   "The IQR is not affected by outliers, unlike the range."
+  ],
+  "others": [
+   "Unfold a 3-D shape into a <b>net</b>. Its surface area is the total area of the net.",
+   "A <b>double number line</b> puts two quantities on parallel lines with equally spaced tick marks.",
+   "A conversion is a ratio: <b>1 m : 100 cm</b>.",
+   "Look for “how many … fit in …?” or “how much in each?” — these are division.",
+   "List multiples of each number until one appears in both lists.",
+   "An equation is like a balanced scale — do the <b>same</b> thing to both sides."
   ]
  }
 }

@@ -136,6 +136,20 @@
     "gene therapy",
     "Changing genes to treat disease."
    ]
+  ],
+  "notes": [
+   "<b>Artificial selection</b>: dog breeds, crops with bigger fruit — thousands of years old.",
+   "<b>Genetic engineering</b>: insulin made by bacteria, pest-resistant crops, CRISPR gene editing.",
+   "<b>Gene therapy</b>: treating genetic diseases.",
+   "Debates: safety, fairness, effects on ecosystems, ethics of editing humans."
+  ],
+  "others": [
+   "<b>First law</b>: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts (inertia).",
+   "Like poles repel; opposite poles attract.",
+   "<b>Solar</b>: Sun – Moon – Earth in a line (only at new moon).",
+   "Forces in the same direction add; opposite directions subtract.",
+   "Like charges <b>repel</b>; opposite charges <b>attract</b>.",
+   "The Moon makes no light — it <b>reflects sunlight</b>."
   ]
  }
 }

@@ -55,6 +55,19 @@
     "origin",
     "The point (0, 0)."
    ]
+  ],
+  "notes": [
+   "A proportional graph is a <b>straight line through the origin</b>.",
+   "The point <b>(1, k)</b> shows the unit rate.",
+   "Steeper line → bigger k."
+  ],
+  "others": [
+   "<span class=\"fml\">I = P × r × t</span>: principal × rate (as a decimal) × time in years.",
+   "Decide what is positive and what is negative (above/below, gain/loss, deposit/withdrawal).",
+   "Solve like an equation.",
+   "0 = impossible, ½ = equally likely, 1 = certain.",
+   "A scale like <b>1 cm : 2 m</b> means every 1 cm on the drawing is 2 m in real life.",
+   "<span class=\"fml\">percent error = |estimate − actual| ÷ actual × 100</span>"
   ]
  }
 }

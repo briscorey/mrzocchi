@@ -54,6 +54,19 @@
     "model",
     "An equation that represents a real situation."
    ]
+  ],
+  "notes": [
+   "Slope = rate (per hour, per km, per item).",
+   "Intercept = starting or fixed amount.",
+   "Negative slope = decreasing (a candle burning down, a phone battery draining)."
+  ],
+  "others": [
+   "Compare rates of change (slopes) and initial values.",
+   "Multiplying powers with the same base: <b>add</b> the exponents.",
+   "<span class=\"fml\">a² + b² = c²</span> where c is the hypotenuse.",
+   "With parallel lines: corresponding angles are equal, alternate angles are equal.",
+   "Each input has <b>exactly one</b> output.",
+   "Use row or column totals to find relative frequencies."
   ]
  }
 }

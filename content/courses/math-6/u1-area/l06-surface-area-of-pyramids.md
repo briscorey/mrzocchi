@@ -63,6 +63,19 @@
     "slant height",
     "The height of a triangular face of a pyramid."
    ]
+  ],
+  "notes": [
+   "The net of a square pyramid is <b>1 square + 4 triangles</b>.",
+   "Use the <b>slant height</b> (height of each triangle), not the height of the pyramid.",
+   "<span class=\"fml\">SA = base area + 4 × ½ × base edge × slant height</span>"
+  ],
+  "others": [
+   "Draw one box for each part of the ratio. For 2 : 3, draw 2 boxes and 3 boxes — 5 boxes in total.",
+   "<b>Percent</b> means “per hundred”: 35% = <span class=\"fr\"><sup>35</sup><span class=\"fs\">/</span><sub>100</sub></span> = 0.35.",
+   "Area = length × width works with fractions too.",
+   "36 + 8 can be rewritten as <b>4(9 + 2)</b> because 4 is the GCF of 36 and 8.",
+   "x > 3 means x is greater than 3 (3 is <b>not</b> included — open circle).",
+   "Plot the vertices in order and join them."
   ]
  }
 }

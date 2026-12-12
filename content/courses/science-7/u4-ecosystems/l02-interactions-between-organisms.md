@@ -149,6 +149,19 @@
     "commensalism",
     "One benefits and the other is unaffected."
    ]
+  ],
+  "notes": [
+   "These patterns of interaction happen in every ecosystem — rainforest, ocean, desert.",
+   "<b>Competition</b> for food, space or mates.",
+   "<b>Predator–prey</b>: populations rise and fall in linked cycles.",
+   "<b>Symbiosis</b>: mutualism (bees and flowers), parasitism (ticks on dogs), commensalism (barnacles on whales)."
+  ],
+  "others": [
+   "Choose an impact: water pollution, litter, air quality, deforestation, energy use.",
+   "Signs of a reaction: <b>gas</b> produced (bubbles), <b>colour change</b>, <b>temperature change</b>, <b>precipitate</b> forms, light or smell.",
+   "Digestion breaks big molecules into small ones: starch → glucose, proteins → amino acids.",
+   "Some substances are small molecules (water, CO₂).",
+   "<b>Exothermic</b>: releases energy — burning, hand warmers, respiration."
   ]
  }
 }

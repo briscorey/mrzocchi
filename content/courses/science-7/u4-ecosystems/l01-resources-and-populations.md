@@ -137,6 +137,20 @@
     "carrying capacity",
     "The largest population an environment can support."
    ]
+  ],
+  "notes": [
+   "When resources are plentiful, populations grow.",
+   "When a resource runs short, it becomes a <b>limiting factor</b>: birth rate falls or death rate rises.",
+   "Populations level off near the <b>carrying capacity</b>.",
+   "Graphs of population over time often show growth, then levelling off, or boom and bust."
+  ],
+  "others": [
+   "Earth's population has grown from about 1 billion (1800) to over 8 billion.",
+   "<b>Physical</b>: melting, dissolving, cutting, boiling — the same substance, different form.",
+   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>",
+   "A <b>molecule</b> is a group of bonded atoms: O₂, H₂O, CO₂.",
+   "Reactants → products: e.g. <b>2H₂ + O₂ → 2H₂O</b>.",
+   "Photosynthesis takes CO₂ <b>out</b> of the air."
   ]
  }
 }

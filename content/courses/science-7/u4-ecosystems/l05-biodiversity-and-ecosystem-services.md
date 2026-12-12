@@ -128,6 +128,19 @@
     "conservation",
     "Protecting and managing natural resources."
    ]
+  ],
+  "notes": [
+   "More <b>biodiversity</b> usually makes an ecosystem more stable and resilient.",
+   "<b>Ecosystem services</b>: pollination, clean water, fertile soil, oxygen, medicine, recreation.",
+   "Solutions: protected areas, wildlife corridors, sustainable fishing, replanting, removing invasive species.",
+   "Evaluate solutions using criteria (effectiveness, cost) and constraints (land, people's needs)."
+  ],
+  "others": [
+   "Some substances are small molecules (water, CO₂).",
+   "<b>Exothermic</b>: releases energy — burning, hand warmers, respiration.",
+   "Earth's population has grown from about 1 billion (1800) to over 8 billion.",
+   "<b>Physical</b>: melting, dissolving, cutting, boiling — the same substance, different form.",
+   "<span class=\"fml\">glucose + oxygen → carbon dioxide + water + energy</span>"
   ]
  }
 }

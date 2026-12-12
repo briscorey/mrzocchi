@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="/css/motivation.css?v=1">
 <div class="cx-page mv-page mv-me">
   <section class="cx-hero mv-hero mv-hero-me">
-    <nav class="mv-links" aria-label="My learning"><a href="/daily/">☀️ Daily 5</a><a href="/stickers/">🌟 Sticker book</a><a href="/me/" aria-current="page">💪 My strengths</a><a href="/courses/">📚 Courses</a></nav>
+    <nav class="mv-links" aria-label="My learning"><a href="/daily/">☀️ Daily 5</a><a href="/mix/">🔀 Mix it up</a><a href="/stickers/">🌟 Sticker book</a><a href="/me/" aria-current="page">💪 My strengths</a><a href="/courses/">📚 Courses</a></nav>
     <div class="mv-hero-row">
       <div class="mv-hero-text">
         <h1 class="cx-h1">{{ .Title }}</h1>
@@ -25,8 +25,28 @@
       <p class="me-move-msg" id="me-move-msg" role="status" aria-live="polite"></p>
     </div>
   </section>
+  <section class="sh-card" id="me-share" aria-labelledby="sh-h">
+    <div class="sh-ico" aria-hidden="true">📤</div>
+    <div class="sh-body">
+      <h2 id="sh-h" class="me-move-title">Share my progress with my teacher</h2>
+      <p class="cx-muted">Make a progress code and send it to your teacher (for example in a message or assignment). Nothing is uploaded: the code holds only your name, class and lesson progress.</p>
+      <div class="sh-fields">
+        <label>Your name<input id="sh-name" type="text" autocomplete="name" maxlength="40" placeholder="e.g. Mia W."></label>
+        <label>Class<input id="sh-class" type="text" maxlength="20" placeholder="e.g. 7B"></label>
+        <button type="button" class="pq-btn sh-make">🔐 Make my code</button>
+      </div>
+      <div class="sh-out" hidden>
+        <label class="mv-sr" for="sh-code">Your progress code</label>
+        <textarea id="sh-code" class="sh-code" rows="3" readonly></textarea>
+        <button type="button" class="pq-btn sh-copy">📋 Copy code</button>
+      </div>
+      <p class="sh-msg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
   <dialog class="me-dialog" id="me-dialog" aria-labelledby="me-dialog-h"></dialog>
 </div>
 <script type="application/json" id="mv-meta">{{ $L := dict }}{{ range where site.RegularPages "Params.ckind" "lesson" }}{{ $p := . }}{{ with .Params.lesson }}{{ $L = merge $L (dict (index . "id") $p.Params.goal) }}{{ end }}{{ end }}{{ $U := dict }}{{ range where site.Pages "Params.ckind" "unit" }}{{ $U = merge $U (dict .Params.rid (dict "c" .Params.ucolor "b" .Params.big)) }}{{ end }}{{ dict "l" $L "u" $U | jsonify | safeJS }}</script>
 <script src="/js/strengths.js?v=1" defer></script>
+<link rel="stylesheet" href="/css/teacher.css?v=1">
+<script src="/js/report.js?v=1" defer></script>
 {{ end }}

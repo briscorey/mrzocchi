@@ -61,6 +61,19 @@
     "infinitely many solutions",
     "Every value works — you end up with something like 4 = 4."
    ]
+  ],
+  "notes": [
+   "Same x-coefficient and same constant → <b>infinitely many</b>.",
+   "Same x-coefficient, different constant → <b>no solution</b>.",
+   "Different x-coefficients → <b>exactly one</b>."
+  ],
+  "others": [
+   "A cylinder is a circular prism: <span class=\"fml\">V = πr²h</span>.",
+   "a must be at least 1 and less than 10.",
+   "Draw a right triangle between two points: legs are the horizontal and vertical differences.",
+   "From the origin: (x, y) → (kx, ky).",
+   "Read graphs left to right like a story.",
+   "a⁰ = 1 (for a ≠ 0), because aⁿ ÷ aⁿ = 1."
   ]
  }
 }

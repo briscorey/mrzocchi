@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Driver's Seat: Agency in Learning</title>
+<!-- Driver's Seat — a short game about New Metrics and Agency in Learning (Grades 6–8).
+   Learn: grades show what you know; New Metrics (University of Melbourne) shows how you learn.
+   Level 1: driver or passenger? Level 2: which of the four skills? Level 3: is it evidence?
+   Each correct answer adds an evidence dot and moves the car and the rocket.
+   The end screen draws a practice fan from Level 2. It is practice only, not a real report.
+   Skill labels: Start on my own (Acting with autonomy), Talk to learn (Engaging in dialogue),
+   Try new ways (Being open to the new), Check and fix (Being reflective). -->
+<link rel="icon" href="/images/logo.svg">
+<link rel="stylesheet" href="/css/lab-chrome.css">
+<script src="/js/lab-chrome.js"></script>
+<style>
+*{box-sizing:border-box}
+.lc-wrap{--lc-max:900px}
+.ds{width:100%;color:var(--lc-text);font-family:var(--lc-fb)}
+.ds-card{background:var(--lc-card);border:3px solid var(--lc-line);border-radius:20px;box-shadow:var(--lc-shadow-sm);padding:1.1rem 1.2rem;margin:0 0 1rem}
+.ds h2{font:800 1.45rem/1.15 var(--lc-fd);margin:0 0 .5rem;color:var(--lc-text)}
+.ds p{margin:.35rem 0;font-size:1.05rem;line-height:1.5}
+.ds-btn{font:800 1.02rem/1.2 var(--lc-fd);color:var(--lc-ink);background:var(--lc-card);border:2.5px solid var(--lc-line);border-radius:999px;padding:.65rem 1.15rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;transition:transform .18s var(--lc-ease),box-shadow .18s,background-color .2s}
+.ds-btn:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.ds-btn:active{transform:translate(1px,1px);box-shadow:none}
+.ds-btn:focus-visible{outline:3px solid var(--lc-sky);outline-offset:3px}
+.ds-btn.go{background:var(--lc-orange);color:#fff}
+[data-theme=dark] .ds-btn{color:var(--lc-text)}
+[data-theme=dark] .ds-btn.go{color:#fff}
+.ds-center{text-align:center}
+/* learn cards */
+.ds-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.8rem;margin:.6rem 0 1rem}
+.ds-step{border:2.5px solid var(--lc-line);border-radius:16px;padding:.85rem .9rem;background:var(--lc-paper);opacity:0;transform:translateY(14px);animation:dsIn .5s var(--lc-ease) forwards}
+.ds-step>b{display:block;font:800 1.08rem/1.2 var(--lc-fd);margin:.35rem 0 .2rem}
+.ds-step span.n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--lc-ink);color:#fff;font:800 1rem var(--lc-fd)}
+.ds-step p{font-size:.98rem;margin:0}
+.ds-step svg{display:block;margin:.4rem auto 0}
+@keyframes dsIn{to{opacity:1;transform:none}}
+.ds-skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.6rem;margin:.5rem 0}
+.ds-skill{display:flex;align-items:center;gap:.6rem;border:2.5px solid var(--lc-line);border-radius:14px;padding:.55rem .7rem;color:#fff}
+.ds-skill b{font:800 1.02rem/1.15 var(--lc-fd);display:block}
+.ds-skill small{font-size:.85rem;opacity:.95;display:block}
+.k-start{background:#12806C}.k-talk{background:#2C6E91}.k-new{background:#B8423F}.k-check{background:#F2B33D;color:var(--lc-ink)}
+.ds-skill svg{flex:none}
+/* game */
+.ds-top{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between;margin-bottom:.6rem}
+.ds-pill{font:800 .95rem var(--lc-fd);padding:.35rem .85rem;border-radius:999px;border:2.5px solid var(--lc-line);background:var(--lc-gold);color:var(--lc-ink)}
+.ds-count{font:800 .95rem var(--lc-fd);color:var(--lc-muted)}
+.ds-stage{display:grid;grid-template-columns:1fr 78px;gap:.8rem;align-items:stretch}
+.ds-road{border:3px solid var(--lc-line);border-radius:18px;overflow:hidden;background:#BFE6F7;position:relative}
+[data-theme=dark] .ds-road{background:#1D2F45}
+.ds-road svg{display:block;width:100%;height:auto}
+#dsCar{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.ds-wheel{transform-box:fill-box;transform-origin:center}
+.ds-rolling .ds-wheel{animation:dsRoll .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes dsRoll{to{transform:rotate(540deg)}}
+.ds-meter{--p:0;border:3px solid var(--lc-line);border-radius:18px;background:#22284A;position:relative;overflow:hidden;min-height:150px}
+.ds-meter .fill{position:absolute;left:0;right:0;bottom:0;height:calc(var(--p)*100%);background:linear-gradient(180deg,#7DE3C2,#19A887);transition:height .8s var(--lc-ease),width .8s var(--lc-ease)}
+.ds-meter .rk{position:absolute;left:50%;bottom:calc(20% + var(--p)*62%);width:34px;margin-left:-17px;transition:bottom .8s var(--lc-ease),left .8s var(--lc-ease);font-size:28px;line-height:1;text-align:center}
+.ds-meter .lab{position:absolute;top:6px;left:0;right:0;text-align:center;color:#fff;font:800 .72rem var(--lc-fd)}
+.ds-meter .num{position:absolute;bottom:6px;left:0;right:0;text-align:center;color:#fff;font:800 1.05rem var(--lc-fd);text-shadow:1px 1px 0 #000}
+.ds-q{margin-top:.9rem;font:800 clamp(1.2rem,3.2vw,1.55rem)/1.3 var(--lc-fd);text-align:center;padding:1rem;border:3px solid var(--lc-line);border-radius:18px;background:var(--lc-gold-soft);color:var(--lc-ink)}
+[data-theme=dark] .ds-q{background:#3A2A12;color:var(--lc-text)}
+.ds-ask{text-align:center;font:800 1.02rem var(--lc-fd);color:var(--lc-muted);margin:.7rem 0 .4rem}
+.ds-answers{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.ds-ans{font:800 1.05rem/1.2 var(--lc-fd);border:2.5px solid var(--lc-line);border-radius:16px;padding:.75rem 1rem;box-shadow:var(--lc-shadow-xs);cursor:pointer;display:flex;align-items:center;gap:.5rem;min-width:160px;justify-content:center;color:#fff;transition:transform .18s var(--lc-ease),box-shadow .18s,opacity .2s}
+.ds-ans:hover{transform:translate(-2px,-2px);box-shadow:var(--lc-shadow-sm)}
+.ds-ans:focus-visible{outline:3px solid var(--lc-sky);outline-offset:3px}
+.ds-ans[disabled]{cursor:default;opacity:.45;transform:none;box-shadow:none}
+.ds-ans.is-right{opacity:1;outline:4px solid #19A887;outline-offset:2px}
+.ds-ans.is-wrong{opacity:1;outline:4px dashed #E4512F;outline-offset:2px}
+.a-driver{background:#E4512F}.a-pass{background:#6E6A75}.a-yes{background:#19A887;color:#06241C}.a-no{background:#6E6A75}
+.ds-fb{margin-top:.8rem;border:3px solid var(--lc-line);border-radius:16px;padding:.8rem 1rem;display:none;gap:.8rem;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.ds-fb.show{display:flex;animation:dsIn .35s var(--lc-ease)}
+.ds-fb.ok{background:var(--lc-jade-soft)}.ds-fb.no{background:var(--lc-red-soft)}
+[data-theme=dark] .ds-fb.ok{background:#123A31}[data-theme=dark] .ds-fb.no{background:#4A1E14}
+.ds-fb p{margin:0;flex:1 1 300px;font-size:1.05rem}
+.ds-fb b{font-family:var(--lc-fd)}
+/* end */
+.ds-end{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;align-items:center}
+.ds-fan-key{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-top:.5rem}
+.ds-fan-key span{font:800 .88rem var(--lc-fd);padding:.3rem .5rem;border-radius:10px;border:2px solid var(--lc-line);color:#fff;text-align:center}
+.ds-note{font-size:.92rem!important;color:var(--lc-muted)}
+.ds-blade{transform-box:view-box;transform-origin:150px 150px;transform:scale(0);animation:dsGrow .7s var(--lc-ease) forwards}
+@keyframes dsGrow{to{transform:scale(1)}}
+.ds-hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.ds-step{opacity:1;transform:none}.ds-blade{transform:none}}
+@media (max-width:560px){.ds-stage{grid-template-columns:1fr}.ds-meter{min-height:48px}.ds-meter .fill{top:0;height:100%;width:calc(var(--p)*100%);background:linear-gradient(90deg,#19A887,#7DE3C2)}.ds-meter .rk{bottom:auto;top:50%;margin:-14px 0 0 0;left:calc(2% + var(--p)*82%);transform:rotate(45deg)}.ds-meter .lab{top:50%;left:10px;right:auto;margin-top:-.45rem}.ds-meter .num{bottom:auto;top:50%;left:auto;right:10px;margin-top:-.65rem}.ds-ans{min-width:130px;flex:1 1 40%}}
+</style>
+</head>
+<body class="lc lc-classic" style="--lc-accent:var(--lc-jade);--lc-on-accent:#fff">
+<main class="lc-wrap">
+<header class="lc-hero"><h1>🚗 Driver's Seat</h1>
+<p class="sub">What is New Metrics? Learn it in one minute, then play three quick levels.</p></header>
+<template id="lc-howto"><ol><li>Read the four steps to learn what New Metrics and Agency in Learning mean.</li><li>Press Start the game. Answer each question by pressing a button.</li><li>Every right answer is a piece of evidence. Your car drives forward and your rocket climbs.</li><li>Wrong answer? Read the tip, then keep going. You can play again as many times as you like.</li></ol></template>
+
+<div class="ds">
+
+<!-- LEARN -->
+<section id="sLearn">
+<div class="ds-card">
+<h2>New Metrics in four steps</h2>
+<div class="ds-steps">
+<div class="ds-step" style="animation-delay:.05s"><span class="n">1</span><b>Grades show what you know.</b><p>Your test and task grades show what you know and can do in each subject.</p>
+<svg width="120" height="64" viewBox="0 0 120 64" aria-hidden="true"><rect x="18" y="4" width="84" height="56" rx="8" fill="#fff" stroke="#2A1A0D" stroke-width="3"/><rect x="30" y="16" width="24" height="16" rx="4" fill="#FFCB52"/><rect x="66" y="16" width="24" height="16" rx="4" fill="#FFCB52"/><rect x="30" y="38" width="60" height="6" rx="3" fill="#D7C1A6"/></svg></div>
+<div class="ds-step" style="animation-delay:.2s"><span class="n">2</span><b>New Metrics shows how you learn.</b><p>It is a new way, made by the University of Melbourne, to see big skills that grades can miss. It is extra. Your grades stay the same.</p>
+<svg width="120" height="64" viewBox="0 0 120 64" aria-hidden="true"><rect x="14" y="36" width="92" height="22" rx="7" fill="#19A887" stroke="#2A1A0D" stroke-width="3"/><rect x="24" y="20" width="72" height="18" rx="7" fill="#2C6E91" stroke="#2A1A0D" stroke-width="3"/><rect x="36" y="4" width="48" height="18" rx="7" fill="#8E7CF0" stroke="#2A1A0D" stroke-width="3"/><path d="M60 0 l3 6 6 1-5 4 2 6-6-3-6 3 2-6-5-4 6-1z" fill="#FFCB52"/></svg></div>
+<div class="ds-step" style="animation-delay:.35s"><span class="n">3</span><b>Be the driver of your learning.</b><p>A passenger waits to be told. A driver chooses, asks, tries and checks.</p><p><b>This big skill is called Agency in Learning.</b></p>
+<svg width="120" height="64" viewBox="0 0 120 64" aria-hidden="true"><path d="M14 40 q4-18 22-20 h34 q14 2 24 20 z" fill="#E4512F" stroke="#2A1A0D" stroke-width="3"/><rect x="10" y="38" width="100" height="12" rx="6" fill="#E4512F" stroke="#2A1A0D" stroke-width="3"/><circle cx="34" cy="52" r="9" fill="#2A1A0D"/><circle cx="88" cy="52" r="9" fill="#2A1A0D"/><circle cx="34" cy="52" r="3.5" fill="#fff"/><circle cx="88" cy="52" r="3.5" fill="#fff"/><circle cx="70" cy="30" r="6" fill="#F7A88E"/><circle cx="46" cy="30" r="6" fill="#B9B3AA"/></svg></div>
+<div class="ds-step" style="animation-delay:.5s"><span class="n">4</span><b>Teachers notice evidence.</b><p>There is no test. Teachers notice what you do, say or change.</p><p><b>Rocket report: one skill, during the year.</b></p><p><b>Fan report: your skills together, later.</b></p>
+<svg width="120" height="64" viewBox="0 0 120 64" aria-hidden="true"><circle cx="40" cy="28" r="18" fill="#fff" stroke="#2A1A0D" stroke-width="4"/><path d="M53 41 l16 16" stroke="#2A1A0D" stroke-width="7" stroke-linecap="round"/><circle cx="36" cy="26" r="4" fill="#19A887"/><circle cx="46" cy="32" r="4" fill="#19A887"/><path d="M84 52 l14-40 l6 14 z" fill="#E4512F" stroke="#2A1A0D" stroke-width="3"/><circle cx="94" cy="58" r="3" fill="#FFCB52"/></svg></div>
+</div>
+<h2>The four driving skills</h2>
+<div class="ds-skills">
+<div class="ds-skill k-start"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="none" stroke="#fff" stroke-width="4"/><circle cx="17" cy="17" r="4" fill="#fff"/><path d="M17 17v13M17 17L5 14M17 17l12-3" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><div><b>Start on my own</b><small>Acting with autonomy</small></div></div>
+<div class="ds-skill k-talk"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="5" fill="#fff"/><path d="M6 17l-1 6 6-5z" fill="#fff"/><rect x="12" y="14" width="20" height="14" rx="5" fill="#BFE0F2"/><path d="M28 27l1 5-6-4z" fill="#BFE0F2"/></svg><div><b>Talk to learn</b><small>Engaging in dialogue</small></div></div>
+<div class="ds-skill k-new"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="15" y="4" width="4" height="28" rx="2" fill="#fff"/><path d="M6 6h18l5 4-5 4H6z" fill="#fff"/><path d="M28 17H10l-5 4 5 4h18z" fill="#FFD3C7"/></svg><div><b>Try new ways</b><small>Being open to the new</small></div></div>
+<div class="ds-skill k-check"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="14" fill="none" stroke="#2A1A0D" stroke-width="3.5"/><path d="M10 17l5 5 9-10" fill="none" stroke="#2A1A0D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Check and fix</b><small>Being reflective</small></div></div>
+</div>
+<p class="ds-center" style="margin-top:1rem"><button class="ds-btn go" id="dsStart" type="button">Start the game →</button></p>
+</div>
+</section>
+
+<!-- GAME -->
+<section id="sGame" class="ds-hide" aria-live="polite">
+<div class="ds-card">
+<div class="ds-top"><span class="ds-pill" id="dsLevel">Level 1: Driver or passenger?</span><span class="ds-count"><span>Question</span> <span id="dsQn">1</span>/<span id="dsQt">6</span></span></div>
+<div class="ds-stage">
+<div class="ds-road">
+<svg viewBox="0 0 600 170" aria-hidden="true">
+<circle cx="540" cy="36" r="20" fill="#FFCB52"/>
+<path d="M0 104 Q80 70 170 92 T340 84 T600 80 V170 H0z" fill="#9DD36A"/>
+<rect x="0" y="118" width="600" height="40" fill="#3B3F57"/>
+<path d="M0 138 H600" stroke="#FFE7A3" stroke-width="4" stroke-dasharray="22 18"/>
+<g id="dsSigns"></g>
+<g id="dsFlag"><rect x="566" y="66" width="5" height="54" fill="#2A1A0D"/><path d="M571 66 h24 l-6 8 6 8 h-24z" fill="#E4512F"/></g>
+<g id="dsCar" transform="translate(10 0)">
+<g id="dsCarBody"><path d="M18 118 q6-26 32-28 h40 q20 2 32 28 z" fill="#E4512F" stroke="#2A1A0D" stroke-width="3"/><rect x="10" y="112" width="128" height="16" rx="7" fill="#E4512F" stroke="#2A1A0D" stroke-width="3"/><path d="M40 112 q4-14 14-15 h12 v15z" fill="#DDF1FB" stroke="#2A1A0D" stroke-width="2.5"/><path d="M72 112 v-15 h14 q10 1 16 15z" fill="#DDF1FB" stroke="#2A1A0D" stroke-width="2.5"/><circle cx="88" cy="104" r="6" fill="#F7A88E"/><path d="M82 101 q6-8 12 0z" fill="#19A887"/><circle cx="136" cy="118" r="4" fill="#FFCB52"/></g>
+<g class="ds-wheel"><circle cx="40" cy="130" r="13" fill="#2A1A0D"/><circle cx="40" cy="130" r="5.5" fill="#D7DCE6"/><path d="M40 121v18M31 130h18" stroke="#D7DCE6" stroke-width="2.5"/></g>
+<g class="ds-wheel"><circle cx="110" cy="130" r="13" fill="#2A1A0D"/><circle cx="110" cy="130" r="5.5" fill="#D7DCE6"/><path d="M110 121v18M101 130h18" stroke="#D7DCE6" stroke-width="2.5"/></g>
+</g>
+</svg>
+</div>
+<div class="ds-meter" id="dsMeter" title="Evidence dots"><span class="lab">EVIDENCE</span><div class="fill" id="dsFill"></div><div class="rk" id="dsRk">🚀</div><span class="num" id="dsDots">0</span></div>
+</div>
+<div class="ds-q" id="dsQ">…</div>
+<p class="ds-ask" id="dsAsk">Is this a driver or a passenger?</p>
+<div class="ds-answers" id="dsAns"></div>
+<div class="ds-fb" id="dsFb" role="status"><p id="dsFbText"></p><button class="ds-btn go" id="dsNext" type="button">Next →</button></div>
+</div>
+</section>
+
+<!-- END -->
+<section id="sEnd" class="ds-hide">
+<div class="ds-card">
+<h2 class="ds-center">You reached the finish!</h2>
+<div class="ds-end">
+<div class="ds-center">
+<svg width="300" height="170" viewBox="0 0 300 170" role="img" aria-label="Your practice fan: one slice for each skill"><g id="dsFan"></g><path d="M20 150 H280" stroke="#2A1A0D" stroke-width="4"/><circle cx="150" cy="150" r="9" fill="#2A1A0D"/></svg>
+<div class="ds-fan-key"><span class="k-start">Start on my own</span><span class="k-talk">Talk to learn</span><span class="k-new">Try new ways</span><span class="k-check">Check and fix</span></div>
+<p class="ds-note">Practice fan: a longer slice means you found that skill more often in Level 2. This is a game, not a real report.</p>
+</div>
+<div>
+<p style="font:800 1.3rem var(--lc-fd)"><span>Evidence dots:</span> <span id="dsScore">0</span>/<span id="dsTotal">18</span></p>
+<p id="dsMsg"></p>
+<p><b>Remember:</b> a driver chooses, asks, tries and checks. Asking for help can be driving too, when you choose what to ask.</p>
+<p><b>Your turn in class:</b> pick one skill and try it in your next lesson.</p>
+<p style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem"><button class="ds-btn go" id="dsAgain" type="button">Play again ↻</button><button class="ds-btn" id="dsLearn" type="button">Read the four steps again</button></p>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</main>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var SK={start:{n:"Start on my own",c:"k-start",col:"#12806C"},talk:{n:"Talk to learn",c:"k-talk",col:"#2C6E91"},new:{n:"Try new ways",c:"k-new",col:"#B8423F"},check:{n:"Check and fix",c:"k-check",col:"#F2B33D"}};
+var L1=[
+["I choose a method and start.","d","A driver chooses and starts without waiting."],
+["I wait for the teacher to tell me what to do.","p","Waiting to be told is being a passenger."],
+["I ask my group: “Why did you choose that?”","d","Asking good questions is driving your learning."],
+["I copy my friend's answer.","p","Copying is riding along. A driver thinks for themselves."],
+["The first way does not work, so I try a new way.","d","Trying again in a new way is driving."],
+["I say “I'm finished” and stop working.","p","Stopping early is being a passenger. A driver checks and improves."],
+["I check my answer and fix a mistake.","d","Checking and fixing is driving."],
+["I say “I don't know” and wait.","p","Waiting is being a passenger. A driver tries something or asks a clear question."],
+["I am stuck, so I ask the teacher a clear question about step 2.","d","Asking for help can be driving when you choose what to ask."]
+];
+var L2=[
+["I pick a shape and drop it. I don't wait for instructions.","start","You started on your own."],
+["I decide where to start my homework.","start","You chose where to begin, on your own."],
+["I get my equipment ready by myself.","start","You got ready without being told."],
+["I explain why my method should work.","talk","Explaining your thinking is talking to learn."],
+["I ask my partner a question about their idea.","talk","Asking about an idea is talking to learn."],
+["I add to my friend's idea: “Yes, and…”","talk","Building on an idea is talking to learn."],
+["I try a graph instead of a table.","new","A different way to show it means trying new ways."],
+["I test a design that nobody else is using.","new","A design nobody else tried means trying new ways."],
+["I solve the equation a second, different way.","new","A second method means trying new ways."],
+["I put my answer back into the equation to check it.","check","Testing your answer means checking."],
+["I look at my results and fix a mistake.","check","Finding and fixing a mistake is check and fix."],
+["I compare Round 1 and Round 2 to see what got better.","check","Looking back to improve is check and fix."]
+];
+var L3=[
+["Mei folds her paper and drops it first.","y","Yes. You can see it. That is evidence."],
+["Jun says: “I think mine is slow because it is wide.”","y","Yes. You can hear it. That is evidence."],
+["Ali changes his design after he hears an idea.","y","Yes. You can see the change. That is evidence."],
+["Sara writes a second way to solve the problem.","y","Yes. You can see her work. That is evidence."],
+["Tom is clever.","n","No. That is an opinion. Evidence is something you see or hear."],
+["Lina probably likes science.","n","No. That is a guess. Evidence is something you see or hear."],
+["Ben looks like he wants to talk.","n","No. That is a guess. Did he say anything? Evidence is what you see or hear."],
+["I think Ana is a good learner.","n","No. That is an opinion. What did Ana do or say?"]
+];
+var LEVELS=[
+{name:"Level 1: Driver or passenger?",ask:"Is this a driver or a passenger?",pool:L1,n:6,type:"dp"},
+{name:"Level 2: Which skill?",ask:"Which driving skill is this?",pool:L2,n:8,type:"sk"},
+{name:"Level 3: Is it evidence?",ask:"Could a teacher see or hear this?",pool:L3,n:6,type:"ev"}
+];
+var TOTAL=LEVELS.reduce(function(a,l){return a+l.n},0);
+var st;
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function pickBalanced(level){
+  if(level.type==="sk"){ // two of each skill
+    var g={start:[],talk:[],new:[],check:[]};shuffle(level.pool).forEach(function(q){g[q[1]].push(q)});
+    var out=[];Object.keys(g).forEach(function(k){out=out.concat(g[k].slice(0,2))});return shuffle(out);
+  }
+  var a=shuffle(level.pool.filter(function(q){return q[1]!=="p"&&q[1]!=="n"})),b=shuffle(level.pool.filter(function(q){return q[1]==="p"||q[1]==="n"}));
+  var h=level.n/2;return shuffle(a.slice(0,h).concat(b.slice(0,h)));
+}
+function show(id){["sLearn","sGame","sEnd"].forEach(function(s){$(s).classList.toggle("ds-hide",s!==id)});window.scrollTo({top:0,behavior:"smooth"})}
+function start(){st={lv:0,qi:0,dots:0,asked:0,skillHit:{start:0,talk:0,new:0,check:0},qs:pickBalanced(LEVELS[0])};show("sGame");drawSigns();moveCar(true);meter();render()}
+function drawSigns(){
+  var g=$("dsSigns");g.innerHTML="";
+  if(LEVELS[st.lv].type!=="sk")return;
+  var xs=[150,270,390,500],ks=["start","talk","new","check"],IC={"start": "<circle cx=\"0\" cy=\"0\" r=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"/><circle r=\"2.5\" fill=\"#fff\"/><path d=\"M0 0v8M0 0l-7-2M0 0l7-2\" stroke=\"#fff\" stroke-width=\"2.2\"/>", "talk": "<rect x=\"-11\" y=\"-8\" width=\"13\" height=\"9\" rx=\"3\" fill=\"#fff\"/><rect x=\"-3\" y=\"-2\" width=\"13\" height=\"9\" rx=\"3\" fill=\"#BFE0F2\"/>", "new": "<rect x=\"-1.5\" y=\"-9\" width=\"3\" height=\"18\" fill=\"#fff\"/><path d=\"M-8-8h12l4 3-4 3h-12z\" fill=\"#fff\"/><path d=\"M8 1h-12l-4 3 4 3h12z\" fill=\"#FFD3C7\"/>", "check": "<path d=\"M-7 0l5 5 9-10\" fill=\"none\" stroke=\"#2A1A0D\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"};
+  ks.forEach(function(k,i){var x=xs[i];g.insertAdjacentHTML("beforeend",'<rect x="'+(x-2)+'" y="62" width="4" height="56" fill="#2A1A0D"/><rect x="'+(x-22)+'" y="40" width="44" height="26" rx="6" fill="'+SK[k].col+'" stroke="#2A1A0D" stroke-width="2.5"/><g transform="translate('+x+' 53)">'+IC[k]+'</g>')});
+}
+function moveCar(instant){
+  var p=st.asked/TOTAL, x=10+p*420;
+  var car=$("dsCar"); if(instant){car.style.transition="none"} else {car.style.transition=""}
+  car.style.transform="translateX("+x+"px)";
+  if(!instant){var s=$("dsCar").closest("svg");s.classList.remove("ds-rolling");void s.getBoundingClientRect();s.classList.add("ds-rolling")}
+  if(instant){void car.getBoundingClientRect();car.style.transition=""}
+}
+function meter(){$("dsMeter").style.setProperty("--p",(st.dots/TOTAL).toFixed(3));$("dsDots").textContent=st.dots}
+function btn(label,cls,val,icon){var b=document.createElement("button");b.type="button";b.className="ds-ans "+cls;b.innerHTML=(icon||"")+"<span>"+label+"</span>";b.dataset.v=val;b.addEventListener("click",function(){answer(val,b)});return b}
+function render(){
+  var lv=LEVELS[st.lv],q=st.qs[st.qi];
+  $("dsLevel").textContent=lv.name;$("dsQn").textContent=st.qi+1;$("dsQt").textContent=lv.n;
+  $("dsQ").textContent=q[0];$("dsAsk").textContent=lv.ask;
+  var A=$("dsAns");A.innerHTML="";
+  if(lv.type==="dp"){A.appendChild(btn("Driver","a-driver","d","🚗"));A.appendChild(btn("Passenger","a-pass","p","🧍"))}
+  else if(lv.type==="ev"){A.appendChild(btn("Yes, it is evidence","a-yes","y","🔍"));A.appendChild(btn("No, it is a guess or opinion","a-no","n","💭"))}
+  else{["start","talk","new","check"].forEach(function(k){A.appendChild(btn(SK[k].n,SK[k].c,k))})}
+  $("dsFb").className="ds-fb";
+  var f=A.querySelector("button");if(f)f.focus({preventScroll:true});
+}
+function answer(v,b){
+  var q=st.qs[st.qi],ok=v===q[1];
+  [].forEach.call($("dsAns").children,function(x){x.disabled=true;if(x.dataset.v===q[1])x.classList.add("is-right")});
+  if(!ok)b.classList.add("is-wrong");
+  st.asked++;
+  if(ok){st.dots++;if(LEVELS[st.lv].type==="sk")st.skillHit[q[1]]++}
+  var head=ok?"Correct! +1 evidence dot.":"Not quite.";
+  var extra="";
+  if(!ok&&LEVELS[st.lv].type==="sk")extra="The answer is: "+SK[q[1]].n;
+  $("dsFbText").innerHTML="<b></b> <span></span> <span></span>";
+  var ps=$("dsFbText").children;ps[0].textContent=head;ps[1].textContent=q[2];ps[2].textContent=extra;
+  $("dsFb").className="ds-fb show "+(ok?"ok":"no");
+  moveCar(false);meter();
+  $("dsNext").focus({preventScroll:true});
+}
+function next(){
+  var lv=LEVELS[st.lv];
+  if(st.qi<lv.n-1){st.qi++;render();return}
+  if(st.lv<LEVELS.length-1){st.lv++;st.qi=0;st.qs=pickBalanced(LEVELS[st.lv]);drawSigns();render();return}
+  end();
+}
+function end(){
+  show("sEnd");$("dsScore").textContent=st.dots;$("dsTotal").textContent=TOTAL;
+  var r=st.dots/TOTAL;
+  $("dsMsg").textContent=r>=.85?"Amazing driving! You really understand Agency in Learning.":r>=.6?"Good driving! Play again to find even more evidence.":"Good start! Read the four steps again, then play one more time.";
+  var g=$("dsFan");g.innerHTML="";
+  var ks=["start","talk","new","check"],a0=Math.PI;
+  ks.forEach(function(k,i){
+    var a1=Math.PI+i*Math.PI/4,a2=Math.PI+(i+1)*Math.PI/4,rFull=128,r=40+88*(st.skillHit[k]/2);
+    function arc(R,col,op,cls,delay){var x1=150+R*Math.cos(a1),y1=150+R*Math.sin(a1),x2=150+R*Math.cos(a2),y2=150+R*Math.sin(a2);
+      return '<path'+(cls?' class="'+cls+'" style="animation-delay:'+delay+'s"':'')+' d="M150 150 L'+x1.toFixed(1)+' '+y1.toFixed(1)+' A'+R+' '+R+' 0 0 1 '+x2.toFixed(1)+' '+y2.toFixed(1)+' Z" fill="'+col+'" fill-opacity="'+op+'" stroke="#2A1A0D" stroke-width="2"/>'}
+    g.insertAdjacentHTML("beforeend",arc(rFull,SK[k].col,.18)+arc(r,SK[k].col,1,"ds-blade",.15+i*.18));
+  });
+}
+$("dsStart").addEventListener("click",start);
+$("dsNext").addEventListener("click",next);
+$("dsAgain").addEventListener("click",start);
+$("dsLearn").addEventListener("click",function(){show("sLearn")});
+})();
+</script><script src="/js/i18n.js" defer></script>
+</body></html>

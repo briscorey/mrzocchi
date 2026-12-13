@@ -1,15 +1,16 @@
 {{ define "main" }}
+<link rel="stylesheet" href="/css/parents.css?v=1">
 <div class="parents-page">
 
   {{/* ── Hero ── */}}
   <section class="par-hero pg-hero pg-tone-sky">
-    {{ partial "hero-art.html" (dict "pagoda" true) }}
+    {{ partial "hero-art.html" (dict) }}
     <div class="par-hero-content pg-hero-inner">
       <div class="pg-hero-copy">
       <a href="/" class="par-back">← Back to Home</a>
       <div class="par-hero-badge">👋 Welcome, Parents & Guardians</div>
-      <h1 class="par-hero-title">Understanding Your Child's <br><span>Maths & Science</span> Classes</h1>
-      <p class="par-hero-sub">Everything you need to know about how assessment works in the IB Middle Years Programme, how to support your child at home, and how to get in touch.</p>
+      <h1 class="par-hero-title">Helping at home with <br><span>Maths & Science</span></h1>
+      <p class="par-hero-sub">This site is free, needs no account and works in six languages. Here is how your child can use it, about 10 minutes a day, and how you can help.</p>
       </div>
       <div class="pg-stage">
         <p class="pg-bubble"><span class="pg-bubble-hi">Welcome!</span> <span>Thanks for supporting your child's learning.</span></p>
@@ -19,231 +20,110 @@
   </section>
 
   {{/* ── Quick Nav ── */}}
-  <nav class="par-quicknav">
+  <nav class="par-quicknav" aria-label="On this page">
     <div class="par-quicknav-inner">
-      <a href="#curriculum" class="par-qn-item">🍁 What We Learn</a>
-      <a href="#assessment" class="par-qn-item">📊 How Assessment Works</a>
-      <a href="#grades" class="par-qn-item">📈 Understanding Grades</a>
-      <a href="#support" class="par-qn-item">🏠 Supporting at Home</a>
-      <a href="#resources" class="par-qn-item">📚 Resources on This Site</a>
-      <a href="#contact" class="par-qn-item">✉️ Contact Mr Zocchi</a>
+      <a href="#start" class="par-qn-item">🚀 Start here</a>
+      <a href="#daily" class="par-qn-item">⏱️ 10 minutes a day</a>
+      <a href="#progress" class="par-qn-item">⭐ Seeing progress</a>
+      <a href="#tests" class="par-qn-item">🗓️ Before a test</a>
+      <a href="#languages" class="par-qn-item">🌏 Languages & offline</a>
+      <a href="#privacy" class="par-qn-item">🔒 Privacy</a>
+      <a href="#questions" class="par-qn-item">💬 Questions</a>
     </div>
   </nav>
 
   <div class="par-body">
 
-    {{/* ── Section 0: Curriculum ── */}}
-    <section id="curriculum" class="par-section">
-      <div class="par-section-icon">🍁</div>
-      <h2>What Your Child Learns</h2>
-      <p>Science units follow the <strong>British Columbia (BC) curriculum</strong>, taught through the <strong>IB Middle Years Programme (MYP)</strong> approach. Each grade has four units, one for each BC <em>Big Idea</em>. Every unit also has an MYP key concept, a global context and a statement of inquiry, and it is assessed with MYP Criteria A–D.</p>
-      <div class="par-resource-grid">
-        <div class="par-res-card"><span class="par-res-emoji">🫀</span><strong>Grade 6 Science</strong><p>Body systems · Everyday mixtures · Newton's laws of motion · The Milky Way and extreme environments</p></div>
-        <div class="par-res-card"><span class="par-res-emoji">🦋</span><strong>Grade 7 Science</strong><p>Evolution by natural selection · Elements and compounds · Electricity and magnetism · Earth's changing climate</p></div>
-        <div class="par-res-card"><span class="par-res-emoji">⚛️</span><strong>Grade 8 Science</strong><p>Cells and micro-organisms · Atoms and the kinetic molecular theory · Light and waves · Plate tectonics</p></div>
-      </div>
-      <div class="par-info-box">
-        <div class="par-info-icon">🌏</div>
-        <div><strong>Support in home languages:</strong> use the flag buttons at the top of any page to read the whole site in Chinese, Korean, Japanese, German or Italian. The revision booklets include a translated glossary.</div>
+    {{/* ── Start here ── */}}
+    <section id="start" class="par-section">
+      <div class="par-section-icon">🚀</div>
+      <h2>Start here</h2>
+      <p>The site has <strong>six free courses</strong>: Grade 6, 7 and 8 Maths and Science. Every lesson follows the same five steps, so your child always knows what to do next.</p>
+      <ol class="pa-steps">
+        <li class="s1"><span class="pa-ico">📖</span><b>Learn</b><small>Read the key ideas, with diagrams.</small></li>
+        <li class="s2"><span class="pa-ico">🧩</span><b>Example</b><small>A worked example, step by step.</small></li>
+        <li class="s3"><span class="pa-ico">🎯</span><b>Practice</b><small>Fresh questions with instant feedback.</small></li>
+        <li class="s4"><span class="pa-ico">⭐</span><b>Check</b><small>Five questions. 4 or 5 correct means mastered.</small></li>
+        <li class="s5"><span class="pa-ico">🚀</span><b>Go further</b><small>Challenges, labs and games.</small></li>
+      </ol>
+      <div class="pa-go">
+        <a class="pa-btn pa-b1" href="/courses/">📚 Open the courses</a>
+        <span>Not sure where to begin? On the Courses page, press <strong>"What should I do next?"</strong>. It looks at your child's progress and suggests the next lesson, a test to retake or a review that is due.</span>
       </div>
     </section>
 
-    {{/* ── Section 1: How Assessment Works ── */}}
-    <section id="assessment" class="par-section">
-      <div class="par-section-icon">📊</div>
-      <h2>How Assessment Works in MYP</h2>
-      <p>The IB Middle Years Programme (MYP) uses <strong>criterion-referenced assessment</strong>. This means your child is assessed against a fixed set of criteria — not compared to other students. Every student can achieve the highest level if they demonstrate the required skills.</p>
-
-      <div class="par-card-grid">
-        <div class="par-card par-card-accent-teal">
-          <h3>Mathematics Criteria</h3>
-          <div class="par-criteria-list">
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter">A</span>
-              <div><strong>Knowing and Understanding</strong><br>Can you recall and apply mathematical knowledge?</div>
-            </div>
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter">B</span>
-              <div><strong>Investigating Patterns</strong><br>Can you explore, find patterns, and describe rules?</div>
-            </div>
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter">C</span>
-              <div><strong>Communicating</strong><br>Can you show your working clearly using correct notation?</div>
-            </div>
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter">D</span>
-              <div><strong>Applying Maths in Real Life</strong><br>Can you use maths to solve real-world problems?</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="par-card par-card-accent-red">
-          <h3>Science Criteria</h3>
-          <div class="par-criteria-list">
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter par-criteria-letter-red">A</span>
-              <div><strong>Knowing and Understanding</strong><br>Can you explain scientific concepts and use vocabulary?</div>
-            </div>
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter par-criteria-letter-red">B</span>
-              <div><strong>Inquiring and Designing</strong><br>Can you design a fair experiment with a hypothesis?</div>
-            </div>
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter par-criteria-letter-red">C</span>
-              <div><strong>Processing and Evaluating</strong><br>Can you collect data, create graphs, and evaluate results?</div>
-            </div>
-            <div class="par-criteria-item">
-              <span class="par-criteria-letter par-criteria-letter-red">D</span>
-              <div><strong>Reflecting on Science</strong><br>Can you explain how science connects to the real world?</div>
-            </div>
-          </div>
-        </div>
+    {{/* ── 10 minutes a day ── */}}
+    <section id="daily" class="par-section">
+      <div class="par-section-icon">⏱️</div>
+      <h2>10 minutes a day</h2>
+      <p>Short, regular practice helps memory far more than a long session the night before a test. These habits work well at home:</p>
+      <div class="par-tips-grid">
+        <div class="par-tip"><div class="par-tip-num">1</div><div><strong>Do the Daily 5</strong><p>Five quick questions from lessons your child has already done. It takes about five minutes and brings back things before they are forgotten.</p></div></div>
+        <div class="par-tip"><div class="par-tip-num">2</div><div><strong>Ask "Can you explain it to me?"</strong><p>Explaining is one of the best ways to learn. Each worked example has an "Explain it in your own words" box with sentence starters.</p></div></div>
+        <div class="par-tip"><div class="par-tip-num">3</div><div><strong>Once a week, Mix it up</strong><p>Mixed questions from different lessons. It feels harder than practising one topic, and that is why it works.</p></div></div>
+        <div class="par-tip"><div class="par-tip-num">4</div><div><strong>Praise effort and strategy, not speed</strong><p>Wrong answers are part of learning. The site shows the full solution after every question, so the most useful thing you can say is "What will you try next time?"</p></div></div>
       </div>
-
       <div class="par-info-box">
         <div class="par-info-icon">💡</div>
-        <div>
-          <strong>Key point for parents:</strong> Your child will not receive a single overall grade for "Maths" or "Science." Instead, they receive a separate score (1–8) for each of the four criteria. This gives a much more detailed picture of their strengths and areas for growth.
-        </div>
+        <div>Please don't do the questions for your child. If they are stuck, ask them to read the worked example again or try the <strong>Step ladder</strong>, which gives less help each time.</div>
       </div>
     </section>
 
-    {{/* ── Section 2: Understanding Grades ── */}}
-    <section id="grades" class="par-section">
-      <div class="par-section-icon">📈</div>
-      <h2>Understanding the 1–8 Scale</h2>
-      <p>Each criterion is scored from <strong>1 (lowest) to 8 (highest)</strong>. Here's what each band means in practice:</p>
-
-      <div class="par-grade-scale">
-        <div class="par-grade-band par-band-low">
-          <div class="par-band-nums">1–2</div>
-          <div class="par-band-label">Limited</div>
-          <div class="par-band-desc">The student shows minimal understanding. Needs significant support and more practice with the basics.</div>
-        </div>
-        <div class="par-grade-band par-band-developing">
-          <div class="par-band-nums">3–4</div>
-          <div class="par-band-label">Developing</div>
-          <div class="par-band-desc">The student understands some concepts but struggles with complex tasks. On the right track — more practice needed.</div>
-        </div>
-        <div class="par-grade-band par-band-good">
-          <div class="par-band-nums">5–6</div>
-          <div class="par-band-label">Proficient</div>
-          <div class="par-band-desc">A solid, confident performance. The student understands and applies concepts well in most situations.</div>
-        </div>
-        <div class="par-grade-band par-band-excellent">
-          <div class="par-band-nums">7–8</div>
-          <div class="par-band-label">Excellent</div>
-          <div class="par-band-desc">Outstanding work. The student demonstrates deep understanding, applies knowledge creatively, and communicates with precision.</div>
-        </div>
-      </div>
-
-      <div class="par-info-box">
-        <div class="par-info-icon">🎯</div>
-        <div>
-          <strong>What should my child aim for?</strong> A score of <strong>5–6 is a strong, successful performance</strong>. A 7–8 represents truly exceptional work. Scores of 3–4 are common while learning new content — they indicate growth is happening. Focus on progress over time, not a single score.
-        </div>
-      </div>
-
-      <div class="par-info-box par-info-warn">
-        <div class="par-info-icon">⚠️</div>
-        <div>
-          <strong>MYP grades are not percentages.</strong> A score of 6/8 does not mean 75%. The MYP scale measures the quality of understanding and skills demonstrated, not the number of correct answers. A student scoring 6 is showing strong, proficient work.
-        </div>
-      </div>
-    </section>
-
-    {{/* ── Section 3: Supporting at Home ── */}}
-    <section id="support" class="par-section">
-      <div class="par-section-icon">🏠</div>
-      <h2>How You Can Support at Home</h2>
-      <p>You don't need to be a maths or science expert. The most powerful things you can do are simple:</p>
-
-      <div class="par-tips-grid">
-        <div class="par-tip">
-          <div class="par-tip-num">1</div>
-          <div>
-            <strong>Ask "What are you learning?" — not "What grade did you get?"</strong>
-            <p>This shifts the focus from performance to understanding. Ask your child to explain a concept to you — teaching someone else is the best way to learn.</p>
-          </div>
-        </div>
-        <div class="par-tip">
-          <div class="par-tip-num">2</div>
-          <div>
-            <strong>Encourage short, regular revision over last-minute cramming</strong>
-            <p>10 minutes a day is more effective than 2 hours the night before. Use the worksheets and revision booklets on this site.</p>
-          </div>
-        </div>
-        <div class="par-tip">
-          <div class="par-tip-num">3</div>
-          <div>
-            <strong>Celebrate effort and improvement, not just results</strong>
-            <p>Moving from a 3 to a 5 is a bigger achievement than staying at 7. Recognise the work that goes into growth.</p>
-          </div>
-        </div>
-        <div class="par-tip">
-          <div class="par-tip-num">4</div>
-          <div>
-            <strong>Make it okay to be confused</strong>
-            <p>Learning happens in the struggle. If your child says "I don't get it," that's normal — it means they're thinking. Encourage them to try, ask questions, and use the resources here.</p>
-          </div>
-        </div>
-        <div class="par-tip">
-          <div class="par-tip-num">5</div>
-          <div>
-            <strong>For English as Additional Language (EAL) learners</strong>
-            <p>It's okay to discuss concepts in your home language first. Understanding the idea is more important than the English words. The vocabulary will follow with practice.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    {{/* ── Section 4: Resources ── */}}
-    <section id="resources" class="par-section">
-      <div class="par-section-icon">📚</div>
-      <h2>What's Available on This Site</h2>
-      <p>Your child can access all of these resources by clicking their grade on the <a href="/">homepage</a>:</p>
-
+    {{/* ── Progress ── */}}
+    <section id="progress" class="par-section">
+      <div class="par-section-icon">⭐</div>
+      <h2>Seeing progress</h2>
+      <p>Ask your child to open <a href="/me/"><strong>My strengths</strong></a>. It shows the lessons they have mastered, their strongest areas and what to work on next. The <a href="/stickers/"><strong>Sticker book</strong></a> shows what they have collected.</p>
       <div class="par-resource-grid">
-        <div class="par-res-card"><span class="par-res-emoji">📊</span><strong>Lesson Slides</strong><p>A colourful slide deck for every lesson, with key words, quick checks and an exit ticket.</p></div>
-        <div class="par-res-card"><span class="par-res-emoji">📝</span><strong>Fillable Worksheets</strong><p>One per lesson. Students click and type answers on screen, then save the PDF.</p></div>
-        <div class="par-res-card"><span class="par-res-emoji">📖</span><strong>Revision Booklets</strong><p>Printable booklets for each unit with key ideas, practice, a translated glossary and answers at the back.</p></div>
-        <div class="par-res-card"><span class="par-res-emoji">🧪</span><strong>Virtual Labs</strong><p>On-screen experiments (many from LearnLattice.org) to practise planning, collecting data and graphing.</p></div>
-        <div class="par-res-card"><span class="par-res-emoji">🎮</span><strong>Review Games &amp; Self-Quiz</strong><p>Shuffled quiz games and a 20-question self-quiz for every unit — the best way to revise.</p></div>
-        <div class="par-res-card"><span class="par-res-emoji">🤖</span><strong>AI Instant Feedback</strong><p>Students upload a completed worksheet and get feedback on every answer.</p></div>
+        <div class="par-res-card"><span class="par-res-emoji">📱</span><strong>Progress lives on the device</strong><p>Stars and progress are saved in the browser on the device your child uses. Using another device starts fresh.</p></div>
+        <div class="par-res-card"><span class="par-res-emoji">🍎</span><strong>On an iPad or iPhone</strong><p>Add the site to the Home Screen (Share → Add to Home Screen). Safari can clear saved progress from websites that are not opened for a while; the Home Screen app keeps it.</p></div>
+        <div class="par-res-card"><span class="par-res-emoji">💾</span><strong>Changing devices</strong><p>On My strengths, your child can make a backup code and restore it on the new device.</p></div>
       </div>
     </section>
 
-    {{/* ── Section 5: Contact ── */}}
-    <section id="contact" class="par-section par-section-last">
-      <div class="par-section-icon">✉️</div>
-      <h2>Contact Mr Zocchi</h2>
-      <p>I welcome communication from parents. Please don't hesitate to reach out:</p>
-
-      <div class="par-contact-card">
-        <div class="par-contact-row">
-          <span class="par-contact-label">Email</span>
-          <a href="mailto:coreyzocchi@nanjing-school.com" class="par-contact-value">coreyzocchi@nanjing-school.com</a>
-        </div>
-        <div class="par-contact-row">
-          <span class="par-contact-label">Best for</span>
-          <span class="par-contact-value">Questions about progress, assessment, concerns, or scheduling a meeting</span>
-        </div>
-        <div class="par-contact-row">
-          <span class="par-contact-label">Response time</span>
-          <span class="par-contact-value">Within 48 hours during the school week</span>
-        </div>
-        <div class="par-contact-row">
-          <span class="par-contact-label">ManageBac</span>
-          <span class="par-contact-value">Unit outlines, assessment dates, and grades are posted on ManageBac — please check there first for day-to-day updates</span>
-        </div>
+    {{/* ── Tests ── */}}
+    <section id="tests" class="par-section">
+      <div class="par-section-icon">🗓️</div>
+      <h2>Before a test</h2>
+      <div class="par-resource-grid">
+        <a class="par-res-card" href="/plan/"><span class="par-res-emoji">🗓️</span><strong>Revision planner</strong><p>Your child enters the test date. The planner makes a day-by-day plan that gives more time to the hardest lessons and spaces them out.</p></a>
+        <a class="par-res-card" href="/courses/"><span class="par-res-emoji">🏁</span><strong>Unit review tests</strong><p>Each unit ends with a mixed test. The site suggests retaking it after 3 and 6 weeks, which helps it stay in long-term memory.</p></a>
+        <a class="par-res-card" href="/revise/"><span class="par-res-emoji">🧠</span><strong>How to revise</strong><p>A short guide for students: self-quizzing, spacing, and why re-reading notes is not enough.</p></a>
       </div>
+    </section>
 
+    {{/* ── Languages ── */}}
+    <section id="languages" class="par-section">
+      <div class="par-section-icon">🌏</div>
+      <h2>Languages and offline use</h2>
+      <div class="par-card-grid">
+        <div class="par-card par-card-accent-teal"><h3>🗣️ Six languages</h3><p>Use the flag buttons at the top of any page to read the site in Chinese, Korean, Japanese, German or Italian. Translations are automatic, so if something reads strangely, switch back to English for that sentence. Key science and maths words stay in English, because that is the language of the classroom and of tests.</p></div>
+        <div class="par-card par-card-accent-red"><h3>📥 Without internet</h3><p>On any course page, press <strong>Save this course for offline</strong> while connected. The lessons then open without internet, which helps on trips or with a weak connection. Each lesson also has a <strong>Print sheet</strong> button for practice on paper.</p></div>
+      </div>
+    </section>
+
+    {{/* ── Privacy ── */}}
+    <section id="privacy" class="par-section">
+      <div class="par-section-icon">🔒</div>
+      <h2>Privacy</h2>
+      <ul class="pa-checks">
+        <li>✅ No accounts, no sign-up and no email addresses.</li>
+        <li>✅ No advertising, no tracking cookies and no analytics.</li>
+        <li>✅ Progress is stored only on your child's device. Nothing is uploaded.</li>
+        <li>✅ Students can choose to send a progress code to their own teacher. It contains only the name they type, their class and their lesson progress.</li>
+      </ul>
+    </section>
+
+    {{/* ── Questions ── */}}
+    <section id="questions" class="par-section">
+      <div class="par-section-icon">💬</div>
+      <h2>Questions</h2>
+      <p>This site is a free extra for practice. It does not count towards grades, and each school decides how work is assessed.</p>
       <div class="par-info-box">
-        <div class="par-info-icon">🤝</div>
-        <div>
-          <strong>Three-way conferences</strong> are scheduled each semester through the school. These are the best opportunity for an in-depth conversation about your child's progress. If you have urgent concerns before then, please email me directly.
-        </div>
+        <div class="par-info-icon">✉️</div>
+        <div>If I teach your child, please contact me through your school's usual channels. For questions about marks, homework or reports, your child's own teacher is the best person to ask.</div>
       </div>
+      <p class="pa-small">This is an independent site made by Corey Zocchi. It is not run or endorsed by any school.</p>
     </section>
 
   </div>

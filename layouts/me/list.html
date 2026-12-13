@@ -16,11 +16,30 @@
   <section class="me-move" aria-labelledby="me-move-h">
     <div class="me-move-ico" aria-hidden="true">🎒</div>
     <div class="me-move-body">
-      <h2 id="me-move-h" class="me-move-title">Move my progress to another device</h2>
-      <p class="cx-muted">Your progress is saved in this browser only. Download it as a file, then load that file on your other computer or tablet.</p>
-      <div class="me-move-btns">
-        <button type="button" class="pq-btn me-dl" id="me-download">⬇️ Download my progress</button>
-        <label class="pq-btn me-ul" for="me-file">⬆️ Load progress<input type="file" id="me-file" accept=".json,application/json" class="mv-sr-file"></label>
+      <h2 id="me-move-h" class="me-move-title">Back up or move my progress</h2>
+      <p class="cx-muted">Your progress is saved in this browser only. Make a backup before you change device, and every few weeks just in case.</p>
+      <div class="me-move-grid">
+        <div class="me-move-col">
+          <h3>📋 With a backup code</h3>
+          <p class="me-move-tip">Best for phones and iPads. Copy the code into a message to yourself, or scan the QR code with your other device.</p>
+          <button type="button" class="pq-btn me-dl" id="me-code-make">🔐 Make a backup code</button>
+          <div class="me-code-out" id="me-code-out" hidden>
+            <label class="mv-sr" for="me-code">Your backup code</label>
+            <textarea id="me-code" class="sh-code" rows="3" readonly></textarea>
+            <button type="button" class="pq-btn" id="me-code-copy">📋 Copy code</button>
+            <div class="me-qr" id="me-qr"></div>
+          </div>
+          <label class="me-rlab" for="me-restore">Restore from a code</label>
+          <div class="me-restore-row"><textarea id="me-restore" class="sh-code" rows="2" placeholder="MZB1.…"></textarea><button type="button" class="pq-btn" id="me-restore-go">⬆️ Restore</button></div>
+        </div>
+        <div class="me-move-col">
+          <h3>💾 With a file</h3>
+          <p class="me-move-tip">Best for computers. Download a file, then load it on your other computer.</p>
+          <div class="me-move-btns">
+            <button type="button" class="pq-btn me-dl" id="me-download">⬇️ Download my progress</button>
+            <label class="pq-btn me-ul" for="me-file">⬆️ Load progress<input type="file" id="me-file" accept=".json,application/json" class="mv-sr-file"></label>
+          </div>
+        </div>
       </div>
       <p class="me-move-msg" id="me-move-msg" role="status" aria-live="polite"></p>
     </div>
@@ -46,7 +65,8 @@
   <dialog class="me-dialog" id="me-dialog" aria-labelledby="me-dialog-h"></dialog>
 </div>
 <script type="application/json" id="mv-meta">{{ $L := dict }}{{ range where site.RegularPages "Params.ckind" "lesson" }}{{ $p := . }}{{ with .Params.lesson }}{{ $L = merge $L (dict (index . "id") $p.Params.goal) }}{{ end }}{{ end }}{{ $U := dict }}{{ range where site.Pages "Params.ckind" "unit" }}{{ $U = merge $U (dict .Params.rid (dict "c" .Params.ucolor "b" .Params.big)) }}{{ end }}{{ dict "l" $L "u" $U | jsonify | safeJS }}</script>
-<script src="/js/strengths.js?v=1" defer></script>
+<script src="/js/vendor/qrcode-generator-2.0.4.js" defer></script>
+<script src="/js/strengths.js?v=2" defer></script>
 <link rel="stylesheet" href="/css/teacher.css?v=1">
 <script src="/js/report.js?v=1" defer></script>
 {{ end }}

@@ -1,5 +1,5 @@
 ---
-title: "Information for Parents & Guardians"
+title: "For Parents & Guardians"
 layout: "parents"
-description: "Everything parents and guardians need to know about MYP Mathematics and Science at NIS — how assessment works, how to support your child, and how to get in touch."
+description: "How parents and guardians can help at home with Grades 6–8 maths and science using this free site: 10 minutes a day, seeing progress, revising before tests, languages, offline use and privacy."
 ---

@@ -1,28 +1,33 @@
 /* ==========================================================================
-   School theme layer — warm orange + gold brand palette, loaded after main.css.
-   Brand: orange #ED7100 · gold #FFC55E · bronze #90610C (swap here to retheme).
+   Zo theme — fox orange + honey gold palette, loaded after main.css.
+   Brand: fox orange #EF6C1A · honey #FFCB52 · bronze #8B5418 (swap here to retheme).
    Supporting hues kept so categories stay colourful: jade, deep blue, vermilion,
    bamboo, peach, sky. Ink is a warm espresso instead of navy.
    ========================================================================== */
 :root{
   --ink:#2A1A0D;
-  --brand:#ED7100; --brand-gold:#FFC55E; --brand-bronze:#90610C; --brand-deep:#B85500;
-  --sun:#FFC55E; --tangerine:#ED7100; --coral:#E4512F; --grape:#2C6E91; --sky:#55B6E8; --mint:#19A887; --lime:#B6CF4C; --pink:#F7A88E;
+  --brand:#EF6C1A; --brand-gold:#FFCB52; --brand-bronze:#8B5418; --brand-deep:#B5470F;
+  --sun:#FFCB52; --tangerine:#EF6C1A; --coral:#E4512F; --grape:#2C6E91; --sky:#55B6E8; --mint:#19A887; --lime:#B6CF4C; --pink:#F7A88E;
   --on-bright:#2A1A0D;
   --g6:var(--tangerine); --g7:var(--mint); --g8:var(--grape);
+  /* text-safe deep versions (4.5:1 or better on white) for coloured text and white-on-colour buttons */
+  --brand-text:#B5470F; --mint-text:#0E7A62; --coral-text:#B8361A; --grape-text:#2C6E91;
+  /* dark fills that carry white text, the same in light and dark mode */
+  --brand-fill:#B5470F; --mint-fill:#0E7A62; --coral-fill:#B8361A;
 }
 :root,[data-theme=light]{
   --paper:#FFF7EA; --paper-2:#FFEFD6; --card:#FFFFFF; --text:#2A1A0D; --muted:#6E5A48; --line:#2A1A0D;
   --sun-soft:#FFF0CF; --coral-soft:#FFE0D6; --grape-soft:#DCEBF3; --sky-soft:#DDF1FB; --mint-soft:#D5F3EA; --tangerine-soft:#FFE5CC; --lime-soft:#EEF5D2;
-  --dot:rgba(144,97,12,.13);
+  --dot:rgba(139,84,24,.13);
   --shadow:5px 5px 0 var(--line); --shadow-sm:3px 3px 0 var(--line); --shadow-lg:8px 8px 0 var(--line);
   --navy:#2A1A0D; --navy-light:#4A3220; --navy-dark:#1A0F06;
   --gray-50:#FFF8EE; --gray-100:#FBF0DF; --gray-200:#F0E2CB; --gray-300:#DECBAE; --gray-400:#A8927A; --gray-600:#6E5A48; --gray-800:#2A1A0D;
 }
 [data-theme=dark]{
+  --brand-text:#FF9C5C; --mint-text:#5AD8B8; --coral-text:#FF8E70; --grape-text:#8CCBEE;
   --paper:#1C130C; --paper-2:#241910; --card:#2E2016; --text:#FFF3E2; --muted:#D7C1A6; --line:#C98A3A;
-  --sun-soft:rgba(255,197,94,.16); --coral-soft:rgba(228,81,47,.2); --grape-soft:rgba(44,110,145,.3); --sky-soft:rgba(85,182,232,.18); --mint-soft:rgba(25,168,135,.2); --tangerine-soft:rgba(237,113,0,.22); --lime-soft:rgba(182,207,76,.16);
-  --dot:rgba(255,197,94,.07);
+  --sun-soft:rgba(255,203,82,.16); --coral-soft:rgba(228,81,47,.2); --grape-soft:rgba(44,110,145,.3); --sky-soft:rgba(85,182,232,.18); --mint-soft:rgba(25,168,135,.2); --tangerine-soft:rgba(239,108,26,.22); --lime-soft:rgba(182,207,76,.16);
+  --dot:rgba(255,203,82,.07);
   --navy:#FFF3E2;
   --gray-50:#231811; --gray-100:#2B1E14; --gray-200:#3A2919; --gray-300:#4F3922; --gray-400:#9C8466; --gray-600:#D7C1A6; --gray-800:#FFF3E2;
 }
@@ -116,5 +121,33 @@
 .nav-ml-menu a b{font:800 .95rem var(--font-display)}
 .nav-ml-menu a small{color:var(--muted);font-size:.78rem}
 .nav-ml-menu a:hover,.nav-ml-menu a:focus-visible{background:var(--sun-soft)}
-.nav-ml-menu a:nth-child(1) span{background:#FFC55E}.nav-ml-menu a:nth-child(2) span{background:#55B6E8}.nav-ml-menu a:nth-child(3) span{background:#F7A88E}
+.nav-ml-menu a:nth-child(1) span{background:#FFCB52}.nav-ml-menu a:nth-child(2) span{background:#55B6E8}.nav-ml-menu a:nth-child(3) span{background:#F7A88E}
 .nav-ml-menu a:nth-child(4) span{background:#B6CF4C}.nav-ml-menu a:nth-child(5) span{background:#19A887}.nav-ml-menu a:nth-child(6) span{background:#A8DDF5}
+
+/* ---- accessibility: contrast fixes (axe audit, Dec 2026) ---- */
+[data-theme=dark] .par-body a:not(.pa-btn):not(.par-res-card),[data-theme=dark] .abt-section p a,[data-theme=dark] .abt-approach-body a{color:var(--grape-text)}
+.par-body a.pa-btn{color:var(--ink)}
+.cx-course-card.c-grape,.cx-course-card.c-grape :is(.cc-title,.cc-blurb,.cc-meta,.cc-meta b,.ring-count){color:#fff!important}
+.rev-map-card:nth-child(4) .rev-map-strat{background:var(--coral-fill);color:#fff}
+[data-theme=dark] .abt-stat-num,[data-theme=dark] .abt-stat-label{color:var(--ink)}
+
+/* keep-your-progress-safe banner (keep.js) */
+.kp-bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:300;width:min(640px,calc(100% - 24px));display:flex;align-items:center;gap:.7rem;padding:.7rem .9rem;
+  background:var(--card);color:var(--text);border:3px solid var(--line);border-radius:18px;box-shadow:5px 5px 0 var(--line);animation:kpIn .4s ease-out}
+.kp-ios{background:linear-gradient(120deg,#FFF0CF,#DDF1FB)}.kp-backup{background:linear-gradient(120deg,#D5F3EA,#FFF0CF)}
+[data-theme=dark] .kp-ios,[data-theme=dark] .kp-backup{background:var(--card)}
+.kp-zo{flex:0 0 54px}
+.kp-t{flex:1;display:grid;gap:.15rem;font-size:.9rem;line-height:1.35}.kp-t b{font:800 1rem var(--font-display)}
+.kp-b{display:flex;flex-direction:column;gap:.35rem}
+.kp-btn{padding:.45rem .8rem;min-height:36px;border-radius:12px;border:2.5px solid var(--ink);background:var(--brand-gold);color:var(--ink);font:800 .85rem inherit;cursor:pointer;text-align:center;text-decoration:none;white-space:nowrap}
+.kp-alt{background:var(--card)}
+@keyframes kpIn{from{transform:translate(-50%,120%)}}
+@media (prefers-reduced-motion:reduce){.kp-bar{animation:none}}
+@media (max-width:520px){.kp-bar{flex-wrap:wrap}.kp-zo{display:none}.kp-b{flex-direction:row;width:100%}.kp-btn{flex:1}}
+@media print{.kp-bar{display:none}}
+
+/* calm mode (footer switch): stops animations even when the device setting is off */
+[data-motion=reduce] *,[data-motion=reduce] *::before,[data-motion=reduce] *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+.footer-motion{margin-top:.3rem;background:none;border:2px solid rgba(255,255,255,.35);color:inherit;border-radius:999px;padding:.3rem .8rem;font:700 .85rem inherit;cursor:pointer;min-height:36px;text-align:left;width:max-content}
+.footer-motion[aria-pressed=true]{background:#FFCB52;color:#2A1A0D;border-color:#FFCB52}
+.footer-indep{font-size:.78rem;opacity:.85;margin-top:.3rem}

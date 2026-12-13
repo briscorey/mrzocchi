@@ -43,7 +43,7 @@ css('m8-kit','.m8x{color:#2A1A0D}.m8x .m8-main{display:flex;flex-wrap:wrap;gap:1
 '.m8x .m8-seg{display:flex;flex-wrap:wrap;gap:.35rem}.m8x .m8-seg button,.m8x .m8-sb{font:800 .85rem var(--font-body,system-ui);border:2px solid #2A1A0D;border-radius:10px;padding:.32rem .6rem;background:#fff;color:#2A1A0D;cursor:pointer;box-shadow:2px 2px 0 #2A1A0D}.m8x .m8-seg button[aria-pressed=true]{background:#2A1A0D;color:#FFF7EA}.m8x .m8-seg button:active,.m8x .m8-sb:active{transform:translate(2px,2px);box-shadow:none}'+
 '.m8x button:focus-visible,.m8x input:focus-visible,.m8x summary:focus-visible{outline:3px solid #2C6E91;outline-offset:2px}'+
 '.m8x .m8-trow{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.45rem}.m8x .m8-fb{font-weight:800}.m8x .m8-ok{color:#0E6B55}.m8x .m8-no{color:#9B2D14}'+
-'.m8x .m8-notice{margin-top:.6rem;border:2px dashed #90610C;border-radius:12px;padding:.35rem .7rem;background:#fff}.m8x .m8-notice summary{cursor:pointer;font-weight:800}.m8x .m8-notice p{margin:.35rem 0 .15rem}'+
+'.m8x .m8-notice{margin-top:.6rem;border:2px dashed #8B5418;border-radius:12px;padding:.35rem .7rem;background:#fff}.m8x .m8-notice summary{cursor:pointer;font-weight:800}.m8x .m8-notice p{margin:.35rem 0 .15rem}'+
 '.m8x .mzx-ctrl{min-width:0}.m8x .m8-mono{font-variant-numeric:tabular-nums}');
 el.classList.add('m8x');
 return{t:t,S:S,H:H,css:css,N:N,gcd:gcd,F:F,clamp:clamp,txt:txt,plane:plane,pt:pt,drag:drag,task:task,seg:seg,slider:slider,C:C,RM:RM};

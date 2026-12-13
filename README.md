@@ -14,3 +14,7 @@ New translations go in an append-only script like `_build/courses/i18n_phase_d.p
 
 - `layouts/index.sw.js` builds `/sw.js` (offline support, "Save this course for offline").
 - `/teacher/` reads progress codes students make on `/me/`; nothing is uploaded. `/mission/` links are made there.
+
+## Each August
+
+- In `hugo.toml`, set `classYear` (e.g. "2027–28"). Set `showClassPages = false` to hide the grade class pages from the homepage; the self-study courses stay.

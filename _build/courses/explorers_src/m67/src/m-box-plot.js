@@ -26,6 +26,6 @@ S(bx,'line',{x1:X(mn),y1:y,x2:X(q1),y2:y,stroke:INK,'stroke-width':3});S(bx,'lin
 S(bx,'rect',{x:X(q1),y:y-20,width:Math.max(0,X(q3)-X(q1)),height:40,rx:4,fill:C.gold,stroke:INK,'stroke-width':3});
 S(bx,'line',{x1:X(m),y1:y-20,x2:X(m),y2:y+20,stroke:C.red,'stroke-width':4});
 function c(l,v,col){return'<span><i>'+l+'</i><b style="color:'+(col||'#2A1A0D')+'">'+fmt(v)+'</b></span>'}
-ch.innerHTML=c(T('Min'),mn)+c('Q1',q1,'#2C6E91')+c(T('Median'),m,'#C23A1A')+c('Q3',q3,'#2C6E91')+c(T('Max'),mx)+c(T('Range'),mx-mn)+c('IQR',q3-q1,'#90610C')+c('n',n);
+ch.innerHTML=c(T('Min'),mn)+c('Q1',q1,'#2C6E91')+c(T('Median'),m,'#C23A1A')+c('Q3',q3,'#2C6E91')+c(T('Max'),mx)+c(T('Range'),mx-mn)+c('IQR',q3-q1,'#8B5418')+c('n',n);
 if(m===10&&q3-q1===4)tk.win(T('Median 10 and IQR 4: the middle half of your data is squeezed into a box 4 wide.'))}
 mk();draw()};

@@ -21,7 +21,7 @@
 .bd-hl{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .bd-bars{display:flex;gap:4px;align-items:flex-end;height:58px}
 .bd-bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;width:28px;height:100%}
-.bd-bar i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:linear-gradient(#E4512F,#ED7100);border:2px solid var(--ink)}
+.bd-bar i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:linear-gradient(#E4512F,#EF6C1A);border:2px solid var(--ink)}
 .bd-bar small{font-size:.62rem;font-weight:800}
 .bd-run{display:flex;gap:1.2rem;align-items:flex-start;flex-wrap:wrap}
 .bd-clock{--p:100;display:grid;place-items:center;flex:0 0 112px;width:112px;height:112px;border-radius:50%;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);
@@ -37,7 +37,7 @@
 .bd-done{margin-top:.6rem}
 .bd-result{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem}
 .bd-score{--p:0;display:grid;place-items:center;align-content:center;flex:0 0 120px;width:120px;height:120px;border-radius:50%;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);
-  background:radial-gradient(closest-side,var(--card) 74%,transparent 75%),conic-gradient(#ED7100 calc(var(--p)*1%),var(--tangerine-soft) 0)}
+  background:radial-gradient(closest-side,var(--card) 74%,transparent 75%),conic-gradient(#EF6C1A calc(var(--p)*1%),var(--tangerine-soft) 0)}
 .bd-score b{font:800 2.2rem/1 var(--font-display)}.bd-score small{font-weight:700;color:var(--muted);font-size:.75rem;text-align:center}
 .bd-msg{flex:1 1 260px;font-weight:600;font-size:1.05rem;margin:0}
 .bd-cols{display:grid;grid-template-columns:1fr 1.3fr;gap:1rem}
@@ -52,6 +52,6 @@
 .bd-foot{color:var(--muted);font-size:.9rem}
 
 .rv-retake{margin:.2rem 0 .8rem;padding:.5rem .8rem;border-radius:12px;background:var(--grape-soft);font-weight:600}
-.rv-retake.is-due{background:#FFC55E;color:#2A1A0D;border:2.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
-.rv-due{background:#FFC55E!important;color:#2A1A0D!important;animation:bdPulse 1.6s ease-in-out infinite}
+.rv-retake.is-due{background:#FFCB52;color:#2A1A0D;border:2.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.rv-due{background:#FFCB52!important;color:#2A1A0D!important;animation:bdPulse 1.6s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.rv-due{animation:none}}

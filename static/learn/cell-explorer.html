@@ -51,7 +51,7 @@ const organelles={
     analogy:'Think of it as the school principal\'s office — all instructions come from here.',plant:true,animal:true},
   membrane:{x:230,y:170,r:140,color:'#f472b640',name:'Cell Membrane',
     func:'Controls what enters and leaves the cell. Semi-permeable — only lets certain molecules through.',
-    analogy:'Like the security gate at NIS — checks who comes in and out.',plant:true,animal:true,isOutline:true},
+    analogy:'Like the security gate at a school — it checks who comes in and out.',plant:true,animal:true,isOutline:true},
   cytoplasm:{x:170,y:240,r:20,color:'#CDB49730',name:'Cytoplasm',
     func:'Jelly-like substance filling the cell. Where most chemical reactions take place.',
     analogy:'Like the hallways and rooms of a school — where all the work happens.',plant:true,animal:true,isFill:true},
@@ -143,7 +143,7 @@ function draw(){
   
   // Quiz highlight
   if(quizMode&&quizTarget){
-    ctx.strokeStyle='#FFC55E';ctx.lineWidth=3;ctx.setLineDash([6,4]);
+    ctx.strokeStyle='#FFCB52';ctx.lineWidth=3;ctx.setLineDash([6,4]);
     const o=organelles[quizTarget];
     ctx.beginPath();ctx.arc(o.x,o.y,o.r+8,0,Math.PI*2);ctx.stroke();
     ctx.setLineDash([]);

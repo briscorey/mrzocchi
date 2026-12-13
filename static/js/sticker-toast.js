@@ -8,7 +8,7 @@
 function tr(s){return (window.T&&typeof T==='function')?T(s):s}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
-var COLORS={mint:'#19A887',coral:'#E4512F',grape:'#2C6E91',sky:'#55B6E8',sun:'#FFC55E',tangerine:'#ED7100',lime:'#B6CF4C',pink:'#F7A88E'};
+var COLORS={mint:'#19A887',coral:'#E4512F',grape:'#2C6E91',sky:'#55B6E8',sun:'#FFCB52',tangerine:'#EF6C1A',lime:'#B6CF4C',pink:'#F7A88E'};
 var CYCLE=['sky','sun','mint','coral','grape','tangerine','lime','pink'];
 var SHAPES=['star','circle','hexagon','shield'];
 var INK='#2A1A0D';

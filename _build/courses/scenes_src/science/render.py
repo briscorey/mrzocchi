@@ -10,7 +10,7 @@ with sync_playwright() as p:
     for n in names:
         src = 'file://' + OUT + '/' + n + '.svg'
         html = f'''<html><body style="margin:0;display:flex;gap:6px;background:#ddd;align-items:flex-start">
-<div style="background:#ED7100;padding:10px"><img src="{src}" width="480"></div>
+<div style="background:#EF6C1A;padding:10px"><img src="{src}" width="480"></div>
 <div style="background:#19A887;padding:10px"><img src="{src}" width="480"></div>
 <div style="background:#2C6E91;padding:10px"><img src="{src}" width="240"></div></body></html>'''
         open('/tmp/scenes-science/v.html', 'w').write(html)

@@ -6,7 +6,7 @@ var api={
   T:function(s){return (window.T&&typeof T==='function')?T(s):s},
   reduced:function(){return window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches},
   dark:function(){return document.documentElement.getAttribute('data-theme')==='dark'},
-  colors:{ink:'#2A1A0D',orange:'#ED7100',gold:'#FFC55E',bronze:'#90610C',jade:'#19A887',blue:'#2C6E91',red:'#E4512F',sky:'#55B6E8',bamboo:'#B6CF4C',peach:'#F7A88E',cream:'#FFF7EA'},
+  colors:{ink:'#2A1A0D',orange:'#EF6C1A',gold:'#FFCB52',bronze:'#8B5418',jade:'#19A887',blue:'#2C6E91',red:'#E4512F',sky:'#55B6E8',bamboo:'#B6CF4C',peach:'#F7A88E',cream:'#FFF7EA'},
   done:function(el,msg){try{document.dispatchEvent(new CustomEvent('mz:explore',{detail:{name:el.dataset.explorer,msg:msg}}))}catch(e){}}
 };
 function boot(el){var n=el.dataset.explorer;if(!n||el.dataset.booted)return;el.dataset.booted=1;

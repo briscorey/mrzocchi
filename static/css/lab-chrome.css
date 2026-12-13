@@ -2,7 +2,7 @@
    lab-chrome.css — shared "sticker" frame for the standalone labs (/learn/)
    and tools (/tools/). Loaded by every standalone page together with
    /js/lab-chrome.js, which builds the top bar, footer and "How to use" panel.
-   Tokens follow nis-theme.css (brand orange, gold, bronze, jade, deep blue…)
+   Tokens follow zo-theme.css (brand orange, gold, bronze, jade, deep blue…)
    and switch with html[data-theme=dark] (same key as the main site).
    ========================================================================== */
 @font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
@@ -10,7 +10,7 @@
 @font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
 
 :root{
-  --lc-orange:#ED7100;--lc-gold:#FFC55E;--lc-bronze:#90610C;--lc-jade:#19A887;--lc-blue:#2C6E91;
+  --lc-orange:#EF6C1A;--lc-gold:#FFCB52;--lc-bronze:#8B5418;--lc-jade:#19A887;--lc-blue:#2C6E91;
   --lc-red:#E4512F;--lc-sky:#55B6E8;--lc-bamboo:#B6CF4C;--lc-peach:#F7A88E;--lc-ink:#2A1A0D;
   --lc-fd:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
   --lc-fb:"Atkinson Hyperlegible","Segoe UI",system-ui,-apple-system,sans-serif;
@@ -21,7 +21,7 @@
 :root,[data-theme=light]{
   color-scheme:light;
   --lc-paper:#FFF7EA;--lc-paper2:#FFEFD6;--lc-card:#FFFFFF;--lc-card2:#FFF8EE;--lc-text:#2A1A0D;--lc-muted:#6E5A48;--lc-line:#2A1A0D;
-  --lc-dot:rgba(144,97,12,.13);
+  --lc-dot:rgba(139,84,24,.13);
   --lc-gold-soft:#FFF0CF;--lc-red-soft:#FFE0D6;--lc-blue-soft:#DCEBF3;--lc-sky-soft:#DDF1FB;--lc-jade-soft:#D5F3EA;--lc-orange-soft:#FFE5CC;--lc-bamboo-soft:#EEF5D2;
   --lc-shadow:5px 5px 0 var(--lc-line);--lc-shadow-sm:3px 3px 0 var(--lc-line);--lc-shadow-xs:2px 2px 0 var(--lc-line);
   --lc-board:#2B1D12;--lc-board-line:#5C4128;
@@ -30,8 +30,8 @@
 [data-theme=dark]{
   color-scheme:dark;
   --lc-paper:#1C130C;--lc-paper2:#241910;--lc-card:#2E2016;--lc-card2:#251A11;--lc-text:#FFF3E2;--lc-muted:#D7C1A6;--lc-line:#C98A3A;
-  --lc-dot:rgba(255,197,94,.07);
-  --lc-gold-soft:rgba(255,197,94,.16);--lc-red-soft:rgba(228,81,47,.2);--lc-blue-soft:rgba(44,110,145,.3);--lc-sky-soft:rgba(85,182,232,.18);--lc-jade-soft:rgba(25,168,135,.2);--lc-orange-soft:rgba(237,113,0,.22);--lc-bamboo-soft:rgba(182,207,76,.16);
+  --lc-dot:rgba(255,203,82,.07);
+  --lc-gold-soft:rgba(255,203,82,.16);--lc-red-soft:rgba(228,81,47,.2);--lc-blue-soft:rgba(44,110,145,.3);--lc-sky-soft:rgba(85,182,232,.18);--lc-jade-soft:rgba(25,168,135,.2);--lc-orange-soft:rgba(239,108,26,.22);--lc-bamboo-soft:rgba(182,207,76,.16);
   --lc-board:#20150C;--lc-board-line:#5C4128;
   --lc-bar:#2E2016;
 }
@@ -101,11 +101,11 @@ body.lc :focus-visible{outline:3px dashed var(--lc-orange);outline-offset:3px}
 /* ---------- Footer band ---------- */
 .lc-foot{margin-top:auto;padding-top:2.2rem}
 .lc-ridge{height:64px;background:var(--lc-ridge) bottom/100% 100% no-repeat;position:relative}
-.lc-foot-in{background:var(--lc-orange);border-top:0;color:#fff;display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap;padding:.4rem 1rem .9rem;font-weight:700;font-size:.9rem;text-align:center}
+.lc-foot-in{background:#B5470F;border-top:0;color:#fff;display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap;padding:.4rem 1rem .9rem;font-weight:700;font-size:.9rem;text-align:center}
 .lc-foot-in a{color:#fff;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.55)}
 .lc-foot-in a:hover{border-bottom-color:#fff}
 .lc-foot-in img{width:44px;height:44px;margin-top:-30px;filter:drop-shadow(2px 2px 0 rgba(42,26,13,.3))}
-[data-theme=dark] .lc-foot-in{background:#B85500}
+[data-theme=dark] .lc-foot-in{background:#B5470F}
 
 /* ---------- "How to use" with Zo ---------- */
 .lc-howto{width:100%;max-width:var(--lc-howto-w,100%);margin:0 auto 1.1rem;background:var(--lc-card);border:3px solid var(--lc-line);border-radius:18px;box-shadow:var(--lc-shadow-sm);color:var(--lc-text);text-align:left}
@@ -149,3 +149,8 @@ body.lc :focus-visible{outline:3px dashed var(--lc-orange);outline-offset:3px}
 .lc-classic .lc-label{font-weight:700;color:var(--lc-muted)}
 
 @media (prefers-reduced-motion:reduce){.lc-classic .lc-btn,.lc-back,.lc-theme,.lc-brand img{transition:none}}
+
+/* readable text on accent buttons (WCAG AA): dark text on light accents, white on dark ones */
+.lc{--lc-on-accent:#2A1A0D}
+.lc[style*="--lc-accent:var(--lc-blue)"],.lc[style*="--lc-accent:var(--lc-bronze)"]{--lc-on-accent:#fff}
+.lc[style*="--lc-accent:var(--lc-red)"]{--lc-accent:#B8361A;--lc-on-accent:#fff}

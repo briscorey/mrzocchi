@@ -43,7 +43,7 @@
   }
 
   /* ---------- Confetti ---------- */
-  var COLORS = ["#ED7100", "#FFC55E", "#19A887", "#55B6E8", "#E4512F", "#B6CF4C", "#F7A88E", "#2C6E91"];
+  var COLORS = ["#EF6C1A", "#FFCB52", "#19A887", "#55B6E8", "#E4512F", "#B6CF4C", "#F7A88E", "#2C6E91"];
   function confetti(n) {
     if (reduce) return;
     var box = document.createElement("div"); box.className = "ga-confetti"; box.setAttribute("aria-hidden", "true");

@@ -16,7 +16,7 @@ import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.normpath(os.path.join(HERE, '..', '..', 'static', 'img', 'mascot'))
 
-INK, OR, GOLD, BRZ = '#2A1A0D', '#ED7100', '#FFC55E', '#90610C'
+INK, OR, GOLD, BRZ = '#2A1A0D', '#EF6C1A', '#FFCB52', '#8B5418'
 JADE, BLUE, VERM, SKY, PEACH, CREAM = '#19A887', '#2C6E91', '#E4512F', '#55B6E8', '#F7A88E', '#FFF7EA'
 W = '#fff'
 

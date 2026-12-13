@@ -1,11 +1,11 @@
 /* ===== Course journey trail map (layouts/partials/courses/journey.html + /js/journey.js) ===== */
 .jt{
   --jt-ink:#2A1A0D; --jt-sky-a:#BFE6F8; --jt-sky-b:#FFF3DC;
-  --jt-far:#8FCBEA; --jt-snow:#FFFFFF; --jt-mid:#FFC55E; --jt-front:#B6CF4C; --jt-meadow:#D3E487; --jt-summit:#6DB4DC;
-  --jt-pine:#19A887; --jt-pine2:#2C8C6E; --jt-round:#B6CF4C; --jt-trunk:#90610C;
-  --jt-bed:#FFF7EA; --jt-dash:#90610C; --jt-walk:#ED7100;
-  --jt-cloud:#FFFFFF; --jt-sun:#FFC55E;
-  margin:0 0 2rem;background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:1.1rem 1.1rem 1.2rem;border-top:12px solid var(--brand-gold,#FFC55E)
+  --jt-far:#8FCBEA; --jt-snow:#FFFFFF; --jt-mid:#FFCB52; --jt-front:#B6CF4C; --jt-meadow:#D3E487; --jt-summit:#6DB4DC;
+  --jt-pine:#19A887; --jt-pine2:#2C8C6E; --jt-round:#B6CF4C; --jt-trunk:#8B5418;
+  --jt-bed:#FFF7EA; --jt-dash:#8B5418; --jt-walk:#EF6C1A;
+  --jt-cloud:#FFFFFF; --jt-sun:#FFCB52;
+  margin:0 0 2rem;background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:1.1rem 1.1rem 1.2rem;border-top:12px solid var(--brand-gold,#FFCB52)
 }
 [data-theme=dark] .jt{
   --jt-ink:#0E0904; --jt-sky-a:#16263A; --jt-sky-b:#2A2030;
@@ -22,7 +22,7 @@
 .jt-legend{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
 .jt-legend li{display:flex;align-items:center;gap:.3rem;font-weight:700;font-size:.8rem;background:var(--paper-2);border:2px solid var(--line);border-radius:99px;padding:.1rem .6rem .1rem .2rem}
 .jt-key{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--card);border:2px solid var(--line);font-size:.75rem}
-.jt-key-here{background:var(--brand-gold,#FFC55E)}
+.jt-key-here{background:var(--brand-gold,#FFCB52)}
 
 /* ---- map ---- */
 .jt-map{position:relative;border:var(--bw) solid var(--line);border-radius:var(--radius-sm);background:linear-gradient(var(--jt-sky-a),var(--jt-sky-b));min-height:220px}
@@ -40,7 +40,7 @@
 .jt-cloud{fill:var(--jt-cloud);stroke-width:2.5}
 .jt-bird{fill:none;stroke-width:2.5}
 .jt-sun circle{fill:var(--jt-sun);stroke-width:3}
-.jt-rays path{stroke:var(--brand,#ED7100);stroke-width:4}
+.jt-rays path{stroke:var(--brand,#EF6C1A);stroke-width:4}
 .jt-moon,.jt-stars{display:none}
 .jt-moon path{fill:var(--jt-sun);stroke-width:2.5}
 .jt-stars circle{fill:#FFE6A8;stroke:none!important}
@@ -64,14 +64,14 @@
 .is-v .jt-bed-edge{stroke-width:18}.is-v .jt-bed{stroke-width:12}
 /* signpost + camp */
 .jt-post{fill:var(--jt-trunk);stroke-width:2.5}
-.jt-board{fill:var(--brand-gold,#FFC55E);stroke:var(--jt-ink);stroke-width:2.5}
+.jt-board{fill:var(--brand-gold,#FFCB52);stroke:var(--jt-ink);stroke-width:2.5}
 .jt-sign text{font:800 12px var(--font-display);fill:#2A1A0D;letter-spacing:.04em;text-transform:uppercase}
 .jt-tent{fill:var(--coral,#E4512F);stroke-width:3}
 .jt-tent-door{fill:#2A1A0D;stroke-width:2}
 .jt-banner{fill:var(--paper-2);stroke-width:2.5;transition:fill .3s}
-.jt-camp.is-done .jt-banner{fill:var(--brand-gold,#FFC55E)}
+.jt-camp.is-done .jt-banner{fill:var(--brand-gold,#FFCB52)}
 .jt-ground{fill:none;stroke-width:3}
-.jt-knob{fill:var(--brand-gold,#FFC55E);stroke-width:2}
+.jt-knob{fill:var(--brand-gold,#FFCB52);stroke-width:2}
 .is-h .jt-label small{display:none}
 .jt-end.lab-above .jt-end-label{top:-136px}
 
@@ -91,10 +91,10 @@
 .jt-emoji{font-size:calc(var(--b)*.4);line-height:1;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.18))}
 .jt-num{position:absolute;left:-6px;top:-6px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--card);color:var(--text);border:var(--bw) solid var(--jt-ink);font:800 .95rem var(--font-display);box-shadow:2px 2px 0 var(--jt-ink)}
 .jt-star,.jt-pennant{position:absolute;display:none;place-items:center;width:32px;height:32px;border-radius:50%;border:var(--bw) solid var(--jt-ink);font-size:1.05rem;line-height:1;box-shadow:2px 2px 0 var(--jt-ink)}
-.jt-star{right:-8px;top:-8px;background:var(--brand-gold,#FFC55E);transform:rotate(12deg)}
+.jt-star{right:-8px;top:-8px;background:var(--brand-gold,#FFCB52);transform:rotate(12deg)}
 .jt-pennant{right:-10px;bottom:-4px;background:var(--card)}
 .is-done .jt-star,.is-passed .jt-pennant{display:grid}
-.is-done .jt-ring{background:conic-gradient(var(--brand-gold,#FFC55E) 0 100%)}
+.is-done .jt-ring{background:conic-gradient(var(--brand-gold,#FFCB52) 0 100%)}
 .jt-badge:hover,.jt-badge:focus-visible{transform:translateY(-5px) rotate(-3deg)}
 .jt-badge:hover .jt-ring,.jt-badge:focus-visible .jt-ring{box-shadow:6px 8px 0 var(--jt-ink)}
 .jt-badge:focus-visible{outline:none}
@@ -121,7 +121,7 @@
 .jt-map:not(.is-ready) .jt-label{position:static;margin-top:.5rem;text-align:center;align-items:center}
 /* end camp label */
 .jt-end-label{left:calc(var(--lw,150px)/-2);width:var(--lw,150px);top:26px;text-align:center;align-items:center;background:var(--paper-2)}
-.jt-end.is-done .jt-end-label{background:var(--brand-gold,#FFC55E);color:#2A1A0D}
+.jt-end.is-done .jt-end-label{background:var(--brand-gold,#FFCB52);color:#2A1A0D}
 
 /* tooltip card */
 .jt-tip{position:absolute;left:-150px;bottom:calc(var(--b)/2 + 16px);width:300px;display:grid;grid-template-columns:auto 1fr;gap:.35rem .7rem;align-items:start;background:var(--card);color:var(--text);border:var(--bw) solid var(--jt-ink);border-radius:var(--radius-sm);box-shadow:5px 5px 0 var(--jt-ink);padding:.7rem .75rem .75rem;opacity:0;visibility:hidden;transform:translateY(8px) scale(.96);transition:opacity .18s,transform .22s var(--ease),visibility 0s .2s;z-index:10}
@@ -140,7 +140,7 @@
 .jt-go:hover{transform:translate(-1px,-2px)}
 
 /* "you are here" hiker */
-.jt-here{position:absolute;z-index:4;display:flex;align-items:center;gap:.2rem;transform:translate(-50%,calc(-100% - 50px));background:var(--brand-gold,#FFC55E);color:#2A1A0D;border:var(--bw) solid var(--jt-ink);border-radius:99px;padding:.1rem .7rem .1rem .3rem;box-shadow:3px 3px 0 var(--jt-ink);font:800 .82rem var(--font-display);white-space:nowrap;pointer-events:none;animation:jt-bob 2.4s ease-in-out infinite}
+.jt-here{position:absolute;z-index:4;display:flex;align-items:center;gap:.2rem;transform:translate(-50%,calc(-100% - 50px));background:var(--brand-gold,#FFCB52);color:#2A1A0D;border:var(--bw) solid var(--jt-ink);border-radius:99px;padding:.1rem .7rem .1rem .3rem;box-shadow:3px 3px 0 var(--jt-ink);font:800 .82rem var(--font-display);white-space:nowrap;pointer-events:none;animation:jt-bob 2.4s ease-in-out infinite}
 .jt-here::after{content:"";position:absolute;left:50%;bottom:-11px;margin-left:-8px;border:8px solid transparent;border-top-color:var(--jt-ink);border-bottom:0}
 .jt-here[hidden]{display:none}
 .is-v .jt-here{transform:translate(-50%,calc(-100% - 44px))}

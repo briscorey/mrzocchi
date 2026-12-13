@@ -143,7 +143,7 @@ function scene(L,seed,done){
     trees.push({x:tx,y:ty,s:.6+R()*.45+(ty/H)*.25,k:R()});
   }
   /* grass tufts + flowers: tiny, only kept off the trail */
-  var tufts='',fl='',nt=Math.round(W*H/9000),cols=['#E4512F','#FFFFFF','#F7A88E','#FFC55E'];
+  var tufts='',fl='',nt=Math.round(W*H/9000),cols=['#E4512F','#FFFFFF','#F7A88E','#FFCB52'];
   for(var g=0,tt=0;g<nt&&tt<nt*6;tt++){
     var gx=8+R()*(W-16),gy=L.groundY+40+R()*(H-L.groundY-50);
     if(samples.some(function(q){return Math.hypot(q.x-gx,q.y-gy)<24}))continue;g++;

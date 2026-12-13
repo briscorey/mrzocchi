@@ -26,7 +26,7 @@ var mh=S('g',{},svg);S('circle',{r:14,'class':'m8-ring'},mh);S('rect',{x:-7,y:-7
 var hP=handle('P',C.peach),hQ=handle('Q',C.peach);
 var cm=H('div',{'class':'m8-card'},side);H('div',{'class':'m8-lab'},cm,t('Slope'));var mEl=H('div',{'class':'m8-m'},cm),dEl=H('div',{},cm);
 var cf=H('div',{'class':'m8-card'},side);H('div',{'class':'m8-lab',style:'text-transform:none'},cf,'m = (y₂ − y₁) ÷ (x₂ − x₁)');var fEl=H('div',{'class':'m8-mono'},cf);
-var cc=H('div',{'class':'m8-card m8-cmp'},side);H('span',{'class':'m8-sw',style:'background:#FFC55E'},cc);var c1=H('span',{},cc);H('span',{'class':'m8-sw',style:'background:#B6CF4C'},cc);var c2=H('span',{},cc);
+var cc=H('div',{'class':'m8-card m8-cmp'},side);H('span',{'class':'m8-sw',style:'background:#FFCB52'},cc);var c1=H('span',{},cc);H('span',{'class':'m8-sw',style:'background:#B6CF4C'},cc);var c2=H('span',{},cc);
 H('p',{style:'margin:0;font-size:.88rem;font-weight:700;color:#6E5A48'},side,t('Drag P and Q. Slide the small green square along the line.'));
 function frac(n,d){return'<span class="m8-fr"><span>'+N(n,0)+'</span><span>'+N(d,0)+'</span></span>'}
 function P2(q){return'('+N(q[0],0)+', '+N(q[1],0)+')'}

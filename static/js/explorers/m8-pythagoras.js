@@ -5,7 +5,7 @@ s.addEventListener('load',function(){go(window.MZ8K(el,api))});s.addEventListene
 var t=K.t,S=K.S,H=K.H,css=K.css,N=K.N,gcd=K.gcd,F=K.F,clamp=K.clamp,txt=K.txt,plane=K.plane,pt=K.pt,drag=K.drag,task=K.task,seg=K.seg,slider=K.slider,C=K.C,INK=C.ink,RM=K.RM;
 css('m8-pythagoras','.mzx-m8-pythagoras .m8-fig{flex:1.5 1 330px}.mzx-m8-pythagoras .m8-eqs{font:800 1.3rem var(--font-display,system-ui);line-height:1.5}.mzx-m8-pythagoras .m8-a{color:#1E4F69}.mzx-m8-pythagoras .m8-b{color:#0E6B55}.mzx-m8-pythagoras .m8-c{color:#B04F00}.mzx-m8-pythagoras .m8-top{margin-bottom:.6rem}');
 el.classList.add('mzx-m8-pythagoras');
-var a=3,b=4,view='sq',pr=0,anim=0,U=18,CA='#55B6E8',CB='#19A887',CC='#ED7100';
+var a=3,b=4,view='sq',pr=0,anim=0,U=18,CA='#55B6E8',CB='#19A887',CC='#EF6C1A';
 var tp=H('div',{'class':'m8-top'},el);seg(tp,[['sq',t('Squares on the sides')],['pf',t('Proof by rearranging')]],view,function(v){view=v;render()});
 var wrap=H('div',{'class':'m8-main'},el),fig=H('div',{'class':'m8-fig'},wrap),side=H('div',{'class':'m8-side'},wrap);
 var svg=S('svg',{viewBox:'0 0 470 470',role:'img','aria-label':t('Right triangle with squares on each side')},fig);

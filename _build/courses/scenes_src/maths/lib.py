@@ -1,5 +1,5 @@
 import math, os
-INK='#2A1A0D'; OR='#ED7100'; GOLD='#FFC55E'; BRZ='#90610C'; JADE='#19A887'; BLUE='#2C6E91'
+INK='#2A1A0D'; OR='#EF6C1A'; GOLD='#FFCB52'; BRZ='#8B5418'; JADE='#19A887'; BLUE='#2C6E91'
 VER='#E4512F'; SKY='#55B6E8'; BAM='#B6CF4C'; PEACH='#F7A88E'; CREAM='#FFF7EA'; W='#FFFFFF'
 OUT='/home/claude/mrzocchi/static/img/scenes'
 FONT="'Bricolage Grotesque','Trebuchet MS','Arial Rounded MT Bold',Arial,sans-serif"

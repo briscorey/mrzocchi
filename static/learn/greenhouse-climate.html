@@ -5,10 +5,10 @@
 <link rel="stylesheet" href="/css/lab-chrome.css">
 <script src="/js/lab-chrome.js"></script>
 <style>
-:root{--ink:#2A1A0D;--paper:#FFF7EA;--card:#fff;--sun:#FFC55E;--coral:#E4512F;--grape:#2C6E91;--sky:#55B6E8;--mint:#19A887;--tang:#ED7100;--muted:#6E5A48;--c:#19A887;--c-on:#fff;
+:root{--ink:#2A1A0D;--paper:#FFF7EA;--card:#fff;--sun:#FFCB52;--coral:#E4512F;--grape:#2C6E91;--sky:#55B6E8;--mint:#19A887;--tang:#EF6C1A;--muted:#6E5A48;--c:#19A887;--c-on:#fff;
 --fd:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;--fb:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
 --line:#2A1A0D;--text:#2A1A0D;--s1:#FFF0CF;--s2:#D5F3EA;--s3:#DDF1FB;--s4:#FFE0D6;--s5:#DCEBF3;--row:#FFF8EE;--dash:#E6D6BF}
-[data-theme=dark]{--card:#2E2016;--paper:#1C130C;--line:#C98A3A;--text:#FFF3E2;--muted:#D7C1A6;--s1:rgba(255,197,94,.16);--s2:rgba(25,168,135,.2);--s3:rgba(85,182,232,.18);--s4:rgba(228,81,47,.2);--s5:rgba(44,110,145,.3);--row:#251A11;--dash:#4F3922}
+[data-theme=dark]{--card:#2E2016;--paper:#1C130C;--line:#C98A3A;--text:#FFF3E2;--muted:#D7C1A6;--s1:rgba(255,203,82,.16);--s2:rgba(25,168,135,.2);--s3:rgba(85,182,232,.18);--s4:rgba(228,81,47,.2);--s5:rgba(44,110,145,.3);--row:#251A11;--dash:#4F3922}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--fb);color:var(--text)}
 h1,h2,h3{font-family:var(--fd);font-weight:800;letter-spacing:-.01em}
@@ -110,7 +110,7 @@ const COLS = ["CO₂ (ppm)", "Ice cover (%)", "Feedbacks", "Temperature change (
 
 const $ = s => document.querySelector(s);
 if (!window.T) window.T = s => s;
-const PAL = ['#FFC55E','#E4512F','#19A887','#55B6E8','#2C6E91','#ED7100'];
+const PAL = ['#FFCB52','#E4512F','#19A887','#55B6E8','#2C6E91','#EF6C1A'];
 const INK = '#2A1A0D';
 let ROWS = [];
 function fmt(v){ return (typeof v === 'number') ? Number.isInteger(v) ? String(v) : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toFixed(1) : v.toFixed(2)) : v; }
@@ -180,7 +180,7 @@ function draw(){
   g.clearRect(0, 0, W, H);
   const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#0b0820'); sky.addColorStop(0.55, '#2a1f5c'); sky.addColorStop(1, '#2a1f5c'); g.fillStyle = sky; g.fillRect(0, 0, W, H);
   // sun
-  g.fillStyle = '#FFC55E'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.arc(70, 70, 42, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = '#FFCB52'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.arc(70, 70, 42, 0, 7); g.fill(); g.stroke();
   // atmosphere layer thickness by co2
   const thick = 30 + (co2 - 180) / 820 * 70;
   g.fillStyle = 'rgba(255,138,61,' + (0.12 + (co2 - 180) / 820 * 0.35) + ')'; g.fillRect(0, 300 - thick - 60, W, thick);
@@ -193,8 +193,8 @@ function draw(){
   g.fillStyle = INK; g.font = 'bold 12px system-ui'; g.textAlign = 'center'; if (iw > 40) g.fillText(T('ice'), W - iw / 2, groundY + 18);
   // sunlight rays in
   for (let i = 0; i < 6; i++){ const x = 160 + i * 95, p = (t * 0.6 + i * 0.17) % 1; const y = 40 + p * (groundY - 40);
-    g.strokeStyle = '#FFC55E'; g.lineWidth = 4; g.beginPath(); g.moveTo(x - 40 * p, y - 40); g.lineTo(x - 40 * p - 0, y); g.stroke();
-    g.fillStyle = '#FFC55E'; g.beginPath(); g.arc(x - 40 * p, y, 5, 0, 7); g.fill(); }
+    g.strokeStyle = '#FFCB52'; g.lineWidth = 4; g.beginPath(); g.moveTo(x - 40 * p, y - 40); g.lineTo(x - 40 * p - 0, y); g.stroke();
+    g.fillStyle = '#FFCB52'; g.beginPath(); g.arc(x - 40 * p, y, 5, 0, 7); g.fill(); }
   // infrared out, fraction trapped
   const trapped = 0.25 + (co2 - 180) / 820 * 0.6;
   for (let i = 0; i < 8; i++){ const x = 120 + i * 80, p = (t * 0.5 + i * 0.13) % 1; const back = (i / 8) < trapped; const topY = 300 - thick - 60;

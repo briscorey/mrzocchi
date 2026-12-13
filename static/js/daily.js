@@ -219,7 +219,7 @@ function boxesView(){
   h+='</div><p class="dl-shelf-note">'+esc(tr('Lessons climb a box each time you get them right. Box 5 means it is in your long-term memory.'))+'</p>';
   return h;
 }
-function confetti(host){var c=['#FFC55E','#ED7100','#19A887','#55B6E8','#E4512F','#2C6E91','#F7A88E'];for(var i=0;i<46;i++){var s=el('span','dl-confetto');s.style.left=(4+Math.random()*92)+'%';s.style.background=c[i%c.length];s.style.setProperty('--dx',(Math.random()*160-80)+'px');s.style.setProperty('--r',(Math.random()*900-450)+'deg');s.style.animationDelay=(Math.random()*.35)+'s';if(i%3===0)s.style.borderRadius='50%';host.appendChild(s);setTimeout(function(x){return function(){x.remove()}}(s),2600)}}
+function confetti(host){var c=['#FFCB52','#EF6C1A','#19A887','#55B6E8','#E4512F','#2C6E91','#F7A88E'];for(var i=0;i<46;i++){var s=el('span','dl-confetto');s.style.left=(4+Math.random()*92)+'%';s.style.background=c[i%c.length];s.style.setProperty('--dx',(Math.random()*160-80)+'px');s.style.setProperty('--r',(Math.random()*900-450)+'deg');s.style.animationDelay=(Math.random()*.35)+'s';if(i%3===0)s.style.borderRadius='50%';host.appendChild(s);setTimeout(function(x){return function(){x.remove()}}(s),2600)}}
 
 function start(){
   D=loadD();pr=P();TODAY=ymd();heroStreak();

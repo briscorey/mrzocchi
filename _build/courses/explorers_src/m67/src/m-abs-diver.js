@@ -24,7 +24,7 @@ note(el,T('Opposite numbers, like 7 and −7, are the same distance from 0, so t
 function bar(v,x,col){if(!v)return;S(dl,'rect',{x:x-5,y:Math.min(Y(0),Y(v)),width:10,height:Math.abs(v)*17.5,rx:4,fill:col,stroke:INK,'stroke-width':2})}
 function draw(){dl.innerHTML='';bar(A,cx-52,C.gold);bar(B,cx+26,C.red);
 [[TA,A],[TB,B]].forEach(function(o){o[0].g.setAttribute('transform','translate('+o[0].x+','+Y(o[1])+')');o[0].t.textContent=fmt(o[1],0)+' m';o[0].g.setAttribute('aria-valuenow',o[1])});
-oA.innerHTML=T('Balloon')+': |'+fmt(A,0)+'| = <b style="color:#90610C">'+Math.abs(A)+'</b> m';oB.innerHTML=T('Diver')+': |'+fmt(B,0)+'| = <b style="color:#C23A1A">'+Math.abs(B)+'</b> m';
+oA.innerHTML=T('Balloon')+': |'+fmt(A,0)+'| = <b style="color:#8B5418">'+Math.abs(A)+'</b> m';oB.innerHTML=T('Diver')+': |'+fmt(B,0)+'| = <b style="color:#C23A1A">'+Math.abs(B)+'</b> m';
 var s1=A<B?'<':A>B?'>':'=',s2=Math.abs(A)<Math.abs(B)?'<':Math.abs(A)>Math.abs(B)?'>':'=';
 cmp.innerHTML=fmt(A,0)+' '+s1+' '+fmt(B,0)+' &nbsp;·&nbsp; |'+fmt(A,0)+'| '+s2+' |'+fmt(B,0)+'|'+(Math.abs(A)>Math.abs(B)?' → '+T('the balloon is further from sea level'):Math.abs(A)<Math.abs(B)?' → '+T('the diver is further from sea level'):' → '+T('same distance'));
 if(A!==0&&A===-B)tk.win(T('Opposites!')+' |'+fmt(A,0)+'| = |'+fmt(B,0)+'| = '+Math.abs(A))}

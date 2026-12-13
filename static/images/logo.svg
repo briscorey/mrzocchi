@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <rect x="10" y="10" width="180" height="180" rx="46" fill="#FFC55E" stroke="#2A1A0D" stroke-width="10"/>
+  <rect x="10" y="10" width="180" height="180" rx="46" fill="#FFCB52" stroke="#2A1A0D" stroke-width="10"/>
   <g fill="none" stroke-width="9" stroke-linecap="round">
     <ellipse cx="100" cy="100" rx="70" ry="28" stroke="#E4512F" transform="rotate(-30 100 100)"/>
     <ellipse cx="100" cy="100" rx="70" ry="28" stroke="#2C6E91" transform="rotate(30 100 100)"/>

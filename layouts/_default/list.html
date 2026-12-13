@@ -2,7 +2,7 @@
 {{ $tone := "sun" }}{{ with .Section }}{{ if hasPrefix . "grade-" }}{{ $tone = printf "g%s" (strings.TrimPrefix "grade-" .) }}{{ end }}{{ end }}
 <div class="pg-generic">
   <section class="pg-hero pg-hero-generic pg-tone-{{ $tone }}">
-    {{ partial "hero-art.html" (dict "pagoda" true) }}
+    {{ partial "hero-art.html" (dict) }}
     <div class="pg-hero-inner">
       <div class="pg-hero-copy">
         <nav class="breadcrumb pg-crumbs" aria-label="Breadcrumb">

@@ -1,5 +1,5 @@
 /* ===== Mr Zocchi courses — printable practice sheet (MZPrint) ===== */
-.mzp-root{--mzp-c:#19A887;--mzp-s:#D3F6EC;--mzp-c2:#FFC55E;--mzp-s2:#FFF0C2;--ink:#2A1A0D;--soft-ink:#5A5570;
+.mzp-root{--mzp-c:#19A887;--mzp-s:#D3F6EC;--mzp-c2:#FFCB52;--mzp-s2:#FFF0C2;--ink:#2A1A0D;--soft-ink:#5A5570;
   --line:#2A1A0D;--card:#fff;--text:#2A1A0D;--sky:#55B6E8;--sky-soft:#DAF0FF;--grape:#2C6E91;
   position:fixed;inset:0;z-index:10000;display:flex;flex-direction:column;background:#ECE8F6;color:var(--ink);
   font:400 11pt/1.45 "Atkinson Hyperlegible","Segoe UI",system-ui,-apple-system,sans-serif;text-align:left}
@@ -11,7 +11,7 @@ html.mzp-open,html.mzp-open body{overflow:hidden}
 .mzp-bar-t{font:800 1.05rem "Bricolage Grotesque","Avenir Next",system-ui,sans-serif;margin-right:auto}
 .mzp-keytoggle{display:flex;align-items:center;gap:.35rem;font-weight:700;font-size:.92rem;cursor:pointer}
 .mzp-keytoggle input{width:18px;height:18px;accent-color:var(--mzp-c)}
-.mzp-btn{font:800 .95rem "Atkinson Hyperlegible",system-ui,sans-serif;border:3px solid var(--ink);border-radius:12px;padding:.4rem .9rem;background:#FFC55E;color:var(--ink);cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .12s}
+.mzp-btn{font:800 .95rem "Atkinson Hyperlegible",system-ui,sans-serif;border:3px solid var(--ink);border-radius:12px;padding:.4rem .9rem;background:#FFCB52;color:var(--ink);cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .12s}
 .mzp-btn:hover{transform:translate(-1px,-1px)}.mzp-btn:active{transform:translate(2px,2px);box-shadow:none}
 .mzp-btn:focus-visible{outline:4px solid #55B6E8;outline-offset:2px}
 .mzp-new{background:#DAF0FF}.mzp-print{background:#19A887}.mzp-close{background:#fff;padding:.4rem .7rem}

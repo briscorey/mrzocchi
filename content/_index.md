@@ -1,4 +1,4 @@
 ---
-description: "Mr Zocchi's MYP Mathematics and Science class website — Grade 6, 7, and 8 resources, worksheets, revision games, and interactive tools at Nanjing International School."
+description: "Free Grades 6–8 maths and science: self-study courses, practice with instant feedback, interactive explorers, virtual labs, revision games and study tools. Made by teacher Corey Zocchi."
 title: "Mr Zocchi | Maths & Science"
 ---

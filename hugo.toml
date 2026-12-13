@@ -3,9 +3,14 @@ languageCode = "en"
 title = "Mr Zocchi | Maths & Science"
 
 [params]
-  description = "Mr Zocchi's MYP Mathematics and Science class website — PowerPoints, worksheets, revision games, vocabulary glossary, interactive simulations, and self-quiz for Grade 6, 7, and 8 at Nanjing International School."
+  description = "Free Grades 6–8 maths and science: self-study courses, practice with instant feedback, interactive explorers, virtual labs, revision games and study tools. Made by teacher Corey Zocchi."
   author = "Corey Zocchi"
   ogImage = "images/og-image.png"
+  # Class pages (the grade pages with this year's unit plans, slides and worksheets).
+  # Change classYear each August. Set showClassPages = false to hide them from the homepage;
+  # the self-study courses stay either way.
+  classYear = "2026–27"
+  showClassPages = true
 
 [sitemap]
   changefreq = "weekly"

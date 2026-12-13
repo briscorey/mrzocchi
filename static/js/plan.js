@@ -14,7 +14,7 @@ function parse(s){var a=s.split('-');return new Date(+a[0],a[1]-1,+a[2])}
 function add(s,n){var d=parse(s);d.setDate(d.getDate()+n);return ymd(d)}
 function load(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}}
 function save(p){try{localStorage.setItem(KEY,JSON.stringify(p))}catch(e){}}
-var COL={tangerine:'#ED7100',mint:'#19A887',grape:'#2C6E91'};
+var COL={tangerine:'#EF6C1A',mint:'#19A887',grape:'#2C6E91'};
 var MAP=[],BY={},FL=[],root,stage;
 var WEEK={3:[1,3,5],4:[1,2,4,5],5:[1,2,3,4,5],6:[1,2,3,4,5,6],7:[0,1,2,3,4,5,6]};
 var SLOTS={15:2,25:3,40:4};
@@ -79,7 +79,7 @@ function info(t){
     return {ico:t.t==='review'?'🏁':'🧠',label:t.t==='review'?tr('Unit review test'):tr('Brain dump'),sub:tr('Unit')+' '+x.u.num+': '+tr(x.u.title),url:x.u.url+(t.t==='review'?'#unit-review':'#brain-dump'),col:COL[x.c.color]||'#2C6E91'}}
   var y=BY[t.id];if(!y)return null;
   var m={learn:['📖',tr('Learn + Step ladder'),'#learn'],practise:['🎯',tr('Practise'),'#practice'],check:['⭐',tr('Lesson check'),'#check']}[t.t];
-  return {ico:m[0],label:m[1],sub:y.l.num+' '+tr(y.l.title),url:y.l.url+m[2],col:COL[y.c.color]||'#ED7100'};
+  return {ico:m[0],label:m[1],sub:y.l.num+' '+tr(y.l.title),url:y.l.url+m[2],col:COL[y.c.color]||'#EF6C1A'};
 }
 
 /* ---------- views ---------- */
@@ -92,14 +92,14 @@ function setup(prev){
   stage.innerHTML='';
   var card=document.createElement('div');card.className='pl-card pl-setup';
   card.innerHTML='<h2 class="pl-title">'+tr('Make my revision plan')+'</h2><p class="pl-sub">'+tr('Tell me when your exam is. The plan gives more time to the lessons you find hardest and spaces them out so they stick.')+'</p>'+
-    '<div class="pl-grid"><div class="pl-f"><span class="pl-l"><span class="pl-n">1</span> '+tr('Exam date')+'</span><input type="date" class="pl-exam" min="'+add(ymd(new Date()),2)+'" value="'+esc(cfg.exam)+'"><span class="pl-days"></span></div>'+
+    '<div class="pl-grid"><div class="pl-f"><span class="pl-l"><span class="pl-n">1</span> '+tr('Exam date')+'</span><input type="date" class="pl-exam" aria-label="'+esc(tr('Exam date'))+'" min="'+add(ymd(new Date()),2)+'" value="'+esc(cfg.exam)+'"><span class="pl-days"></span></div>'+
     '<div class="pl-f"><span class="pl-l"><span class="pl-n">2</span> '+tr('Study days per week')+'</span><div class="pl-chips pl-per">'+[3,4,5,6,7].map(function(n){return '<button type="button" data-v="'+n+'" class="'+(cfg.per===n?'on':'')+'">'+n+'</button>'}).join('')+'</div></div>'+
     '<div class="pl-f"><span class="pl-l"><span class="pl-n">3</span> '+tr('Minutes per day')+'</span><div class="pl-chips pl-mins">'+[15,25,40].map(function(n){return '<button type="button" data-v="'+n+'" class="'+(cfg.mins===n?'on':'')+'">'+n+'</button>'}).join('')+'</div></div></div>'+
     '<div class="pl-f"><span class="pl-l"><span class="pl-n">4</span> '+tr('What is in the exam?')+'</span><div class="pl-courses"></div></div>'+
     '<div class="pl-go-row"><p class="pl-info" aria-live="polite"></p><button type="button" class="pq-btn pq-big pl-go">'+tr('Build my plan')+' 🗓️</button></div>';
   stage.appendChild(card);
   function courses(){var box=card.querySelector('.pl-courses');
-    box.innerHTML=MAP.map(function(c){var on=cfg.courses.indexOf(c.slug)>=0,cc=COL[c.color]||'#ED7100';
+    box.innerHTML=MAP.map(function(c){var on=cfg.courses.indexOf(c.slug)>=0,cc=COL[c.color]||'#EF6C1A';
       return '<div class="pl-course'+(on?' on':'')+'" style="--cc:'+cc+'"><button type="button" class="pl-ct" data-c="'+c.slug+'" aria-pressed="'+on+'">'+c.emoji+' '+esc(tr(c.title))+'</button>'+
         (on?'<div class="pl-units">'+c.units.map(function(u){var uo=cfg.units.indexOf(u.rid)>=0;return '<button type="button" class="pl-u'+(uo?' on':'')+'" data-u="'+u.rid+'" aria-pressed="'+uo+'" title="'+esc(u.title)+'"><b>'+u.num+'</b> '+esc(tr(u.title))+'</button>'}).join('')+'</div>':'')+'</div>'}).join('');
     box.querySelectorAll('.pl-ct').forEach(function(b){b.onclick=function(){var s=b.dataset.c,i=cfg.courses.indexOf(s);if(i>=0){cfg.courses.splice(i,1);cfg.units=cfg.units.filter(function(r){return r.indexOf(s+'/')!==0})}else cfg.courses.push(s);courses();inf()}});
@@ -139,7 +139,7 @@ function show(P){
     if(d>end&&d.getDay()===0)break;
   }
   html+='<div class="pl-cal"><div class="pl-calg">'+heads+cells+'</div></div>';
-  html+='<div class="pl-legend"><span><i style="background:#ED7100"></i>📖 '+tr('Learn + Step ladder')+'</span><span><i style="background:#FFC55E"></i>🎯 '+tr('Practise')+'</span><span><i style="background:#19A887"></i>⭐ '+tr('Lesson check')+'</span><span><i style="background:#E4512F"></i>🔀 '+tr('Mix it up')+'</span><span><i style="background:#2C6E91"></i>🏁 '+tr('Unit review test')+'</span></div>';
+  html+='<div class="pl-legend"><span><i style="background:#EF6C1A"></i>📖 '+tr('Learn + Step ladder')+'</span><span><i style="background:#FFCB52"></i>🎯 '+tr('Practise')+'</span><span><i style="background:#19A887"></i>⭐ '+tr('Lesson check')+'</span><span><i style="background:#E4512F"></i>🔀 '+tr('Mix it up')+'</span><span><i style="background:#2C6E91"></i>🏁 '+tr('Unit review test')+'</span></div>';
   stage.innerHTML=html;
   stage.querySelectorAll('.pl-tick').forEach(function(c){c.onchange=function(){var k=c.dataset.k;if(c.checked)P.done[k]=Date.now();else delete P.done[k];save(P);show(P)}});
   stage.querySelector('.pl-edit').onclick=function(){setup({exam:P.exam,per:P.per,mins:P.mins,units:P.units.slice(),courses:(P.courses||[]).slice()})};

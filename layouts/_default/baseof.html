@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   {{/* ── Title ── */}}
-  <title>{{ if .IsHome }}Mr Zocchi | MYP Maths &amp; Science — NIS{{ else }}{{ .Title }} | Mr Zocchi{{ end }}</title>
+  <title>{{ if .IsHome }}Mr Zocchi | Grades 6–8 Maths &amp; Science{{ else }}{{ .Title }} | Mr Zocchi{{ end }}</title>
 
   {{/* ── Meta Description ── */}}
   <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
@@ -45,11 +45,12 @@
 
   {{/* ── Styles ── */}}
   <link rel="stylesheet" href="/css/main.css?v=6">
-  <link rel="stylesheet" href="/css/nis-theme.css?v=12">
-  <link rel="stylesheet" href="/css/pages.css?v=1">
-  <meta name="theme-color" content="#ED7100">
+  <link rel="stylesheet" href="/css/zo-theme.css?v=1">
+  <link rel="stylesheet" href="/css/pages.css?v=2">
+  <meta name="theme-color" content="#EF6C1A">
 
   {{/* ── Theme (load early to prevent flash) ── */}}
+  <script>!function(){try{if(localStorage.getItem("mz-motion")==="reduce"){document.documentElement.setAttribute("data-motion","reduce");var m=window.matchMedia.bind(window);window.matchMedia=function(q){return /prefers-reduced-motion:\s*reduce/.test(q)?{matches:!0,media:q,onchange:null,addListener:function(){},removeListener:function(){},addEventListener:function(){},removeEventListener:function(){},dispatchEvent:function(){return!1}}:m(q)}}}catch(e){}}();</script>
   <script>!function(){var e="mrzocchi-theme";function t(t){document.documentElement.setAttribute("data-theme",t),localStorage.setItem(e,t);var a=document.querySelector(".theme-toggle");a&&(a.querySelector(".theme-icon").textContent="dark"===t?"☀️":"🌙",a.setAttribute("aria-label","dark"===t?"Switch to light mode":"Switch to dark mode"))}function a(){t("dark"===(document.documentElement.getAttribute("data-theme")||"light")?"light":"dark")}function n(){var e=document.querySelector(".site-header");if(e){var t=document.createElement("button");t.className="theme-toggle",t.setAttribute("aria-label","Toggle dark mode"),t.innerHTML='<span class="theme-icon"></span>',t.addEventListener("click",a);var n=e.querySelector(".header-nav");n?n.appendChild(t):e.appendChild(t);var r=document.documentElement.getAttribute("data-theme")||"light";t.querySelector(".theme-icon").textContent="dark"===r?"☀️":"🌙"}}t(localStorage.getItem(e)||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",n):n(),window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",function(a){localStorage.getItem(e)||t(a.matches?"dark":"light")})}();</script>
 
   {{/* ── JSON-LD Structured Data ── */}}
@@ -58,17 +59,13 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Mr Zocchi — MYP Mathematics & Science",
+    "name": "Mr Zocchi — Grades 6–8 Maths & Science",
     "description": "{{ .Site.Params.description }}",
     "url": "{{ .Site.BaseURL }}",
     "author": {
       "@type": "Person",
       "name": "{{ .Site.Params.author }}",
-      "jobTitle": "MYP Mathematics and Science Teacher",
-      "worksFor": {
-        "@type": "EducationalOrganization",
-        "name": "Nanjing International School"
-      }
+      "jobTitle": "Middle School Mathematics and Science Teacher"
     }
   }
   </script>
@@ -104,5 +101,6 @@
   </main>
   {{ partial "footer.html" . }}
   <script src="/js/i18n.js" defer></script>
+  <script src="/js/keep.js?v=1" defer></script>
 </body>
 </html>

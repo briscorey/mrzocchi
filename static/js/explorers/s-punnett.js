@@ -28,7 +28,7 @@ var BASE='.mzx-s{font-family:var(--font-body,system-ui,sans-serif);line-height:1
 '.mzx-s-seg{display:flex;flex-wrap:wrap;gap:.35rem}'+
 '.mzx-s-seg button{font:800 .86rem var(--font-body,system-ui);border:2px solid #2A1A0D;border-radius:10px;background:#fff;color:#2A1A0D;padding:.36rem .7rem;cursor:pointer;min-height:36px}'+
 
-'.mzx-s-seg button[aria-checked=true]{background:#FFC55E;box-shadow:2px 2px 0 #2A1A0D}'+
+'.mzx-s-seg button[aria-checked=true]{background:#FFCB52;box-shadow:2px 2px 0 #2A1A0D}'+
 '.mzx-s-btns{display:flex;flex-wrap:wrap;gap:.5rem}'+
 '.mzx-s .mzx-btn{min-height:38px}'+
 '.mzx-s .mzx-btn.mzx-s-alt{background:#fff}'+
@@ -37,8 +37,8 @@ var BASE='.mzx-s{font-family:var(--font-body,system-ui,sans-serif);line-height:1
 '.mzx-s .mzx-task{margin-top:.8rem;font-size:.95rem}'+
 '.mzx-s-tk{font-weight:800}'+
 '.mzx-s .mzx-task.mzx-s-done{background:#B6CF4C}'+
-'.mzx-s-notice{margin-top:.55rem;border:2px dashed #90610C;border-radius:12px;padding:.35rem .7rem;background:#FFFDF8}'+
-'.mzx-s-notice summary{cursor:pointer;font-weight:800;color:#90610C}'+
+'.mzx-s-notice{margin-top:.55rem;border:2px dashed #8B5418;border-radius:12px;padding:.35rem .7rem;background:#FFFDF8}'+
+'.mzx-s-notice summary{cursor:pointer;font-weight:800;color:#8B5418}'+
 '.mzx-s-notice p{margin:.35rem 0 .1rem!important;font-size:.93rem}'+
 '.mzx-s select{font:700 .9rem var(--font-body,system-ui);border:2px solid #2A1A0D;border-radius:10px;padding:.3rem .5rem;background:#fff;color:#2A1A0D;min-height:36px}'+
 '@media (max-width:480px){.mzx-s-seg button{font-size:.8rem;padding:.35rem .5rem}.mzx-s .mzx-out{min-width:calc(50% - .5rem)}.mzx-s .mzx-ctrl{min-width:100%}}';
@@ -82,7 +82,7 @@ lead:T('Click a parent\'s letters to change its alleles. The Punnett square show
 alt:T('A Punnett square with pea plant offspring and a tally of random offspring.'),
 task:T('Choose parents that give a 50% chance of the recessive look (white flowers or wrinkled seeds).'),
 notice:T('Each box in the square is one equally likely combination, so the square gives probabilities. With only a few offspring the real counts wobbled away from the expected ratio, but with 100 offspring they came close.'),
-css:'.mzx-s-punnett .pu-l{font-size:16px}.mzx-s-punnett .pu-s{font-size:13px;fill:#6E5A48}.mzx-s-punnett .pu-big{font-size:22px}.mzx-s-punnett .pu-al{display:flex;align-items:center;gap:.35rem;font-weight:800}.mzx-s-punnett .pu-al button{font:800 1.15rem var(--font-display,system-ui);width:44px;height:44px;border:2.5px solid #2A1A0D;border-radius:12px;background:#fff;cursor:pointer;box-shadow:2px 2px 0 #2A1A0D}.mzx-s-punnett .pu-al button.dom{background:#FFC55E}@media (max-width:560px){.mzx-s-punnett .pu-s{font-size:15px}.mzx-s-punnett .pu-l{font-size:18px}}'});
+css:'.mzx-s-punnett .pu-l{font-size:16px}.mzx-s-punnett .pu-s{font-size:13px;fill:#6E5A48}.mzx-s-punnett .pu-big{font-size:22px}.mzx-s-punnett .pu-al{display:flex;align-items:center;gap:.35rem;font-weight:800}.mzx-s-punnett .pu-al button{font:800 1.15rem var(--font-display,system-ui);width:44px;height:44px;border:2.5px solid #2A1A0D;border-radius:12px;background:#fff;cursor:pointer;box-shadow:2px 2px 0 #2A1A0D}.mzx-s-punnett .pu-al button.dom{background:#FFCB52}@media (max-width:560px){.mzx-s-punnett .pu-s{font-size:15px}.mzx-s-punnett .pu-l{font-size:18px}}'});
 var svg=K.svg,C=K.C,ink=C.ink,i;
 var TR={fl:{D:'P',r:'p',dom:T('purple flowers'),rec:T('white flowers'),c:['#8E5BB5','#FFFFFF']},sd:{D:'R',r:'r',dom:T('round seeds'),rec:T('wrinkled seeds'),c:[C.bamboo,C.bamboo]}};
 var st={tr:'fl',p1:[1,0],p2:[1,0]},kids=[];

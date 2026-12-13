@@ -1,11 +1,11 @@
 /* Mix it up — interleaved practice */
-.mx-hero{background:conic-gradient(from 200deg at 78% 40%,#ED7100,#FFC55E,#19A887,#2C6E91,#E4512F,#ED7100)!important;overflow:hidden}
+.mx-hero{background:conic-gradient(from 200deg at 78% 40%,#EF6C1A,#FFCB52,#19A887,#2C6E91,#E4512F,#EF6C1A)!important;overflow:hidden}
 .mx-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(42,26,13,.55) 0%,rgba(42,26,13,.25) 45%,transparent 70%);z-index:0}
 .mx-hero>*{position:relative;z-index:1}
 .cx-hero>.mx-cards{position:absolute;inset:0;z-index:0;pointer-events:none}
 .mx-cards i{position:absolute;display:grid;place-items:center;width:58px;height:76px;border-radius:12px;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);
   font:800 1.5rem var(--font-display);font-style:normal;color:var(--ink);animation:mxFloat 7s ease-in-out infinite}
-.mx-cards .c1{right:30%;top:12%;background:#FFC55E;--r:-12deg}
+.mx-cards .c1{right:30%;top:12%;background:#FFCB52;--r:-12deg}
 .mx-cards .c2{right:18%;top:8%;background:#fff;--r:9deg;animation-delay:-1s}
 .mx-cards .c3{right:7%;top:20%;background:#55B6E8;--r:-6deg;animation-delay:-2s}
 .mx-cards .c4{right:25%;top:52%;background:#19A887;color:#fff;--r:14deg;animation-delay:-3s}
@@ -33,7 +33,7 @@
   font:700 .95rem var(--font-body,inherit);cursor:pointer;box-shadow:3px 3px 0 var(--line);transition:transform .12s,box-shadow .12s,background .12s}
 .mx-course:hover{transform:translate(-1px,-2px);box-shadow:4px 5px 0 var(--line)}
 .mx-course .mx-ce{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border-radius:10px;background:var(--cc);font-size:1.15rem;border:2px solid var(--line)}
-.mx-course.on{background:var(--cc);color:#fff;box-shadow:3px 3px 0 var(--ink);border-color:var(--ink)}
+.mx-course.on{background:color-mix(in srgb,var(--cc) 74%,#000);color:#fff;box-shadow:3px 3px 0 var(--ink);border-color:var(--ink)}
 .mx-course.on .mx-ce{background:#fff}
 .mx-mine.on{color:var(--ink)}
 .mx-units{display:flex;flex-wrap:wrap;gap:.45rem}
@@ -101,7 +101,7 @@
 .mx-row.has-miss{background:var(--coral-soft)}
 .mx-rn{font:800 .9rem var(--font-display)}.mx-rt{flex:1 1 180px;font-weight:600}
 .mx-chips{display:flex;gap:2px}
-.mx-revise{font-weight:800;color:var(--brand-deep,#B85500)}
+.mx-revise{font-weight:800;color:var(--brand-deep,#B5470F)}
 .mx-end-btns{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.3rem}
 .mx-done .confetto{top:20%}
 @media (max-width:560px){.mx-pair{grid-template-columns:1fr}.mx-vs{justify-self:center;transform:rotate(90deg)}.mx-card{padding:1.1rem 1rem 1.3rem}.mx-ring-in{width:110px;height:110px}}
@@ -115,13 +115,13 @@
 .w1{background:var(--sun-soft)}.w2{background:var(--mint-soft)}.w3{background:var(--grape-soft)}.w4{background:var(--coral-soft)}
 .mx-strip{display:flex;gap:3px}
 .mx-strip i{flex:1;height:18px;border-radius:4px;border:2px solid var(--ink)}
-.mx-strip .a{background:#ED7100}.mx-strip .b{background:#55B6E8}.mx-strip .c{background:#B6CF4C}
+.mx-strip .a{background:#EF6C1A}.mx-strip .b{background:#55B6E8}.mx-strip .c{background:#B6CF4C}
 
 /* link cards on course + unit pages */
 .mx-cta{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem;padding:1rem 1.2rem;border:var(--bw) solid var(--line);border-radius:var(--radius);
   background:linear-gradient(100deg,var(--sun-soft),var(--mint-soft) 55%,var(--grape-soft));box-shadow:4px 4px 0 var(--line);text-decoration:none;color:var(--text)}
 .mx-cta:hover{transform:translate(-1px,-2px)}
-.mx-cta-ico{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:conic-gradient(#ED7100,#FFC55E,#19A887,#2C6E91,#E4512F,#ED7100);font-size:1.5rem;border:2.5px solid var(--ink)}
+.mx-cta-ico{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:conic-gradient(#EF6C1A,#FFCB52,#19A887,#2C6E91,#E4512F,#EF6C1A);font-size:1.5rem;border:2.5px solid var(--ink)}
 .mx-cta b{display:block;font:800 1.15rem var(--font-display)}
 .mx-cta small{color:var(--muted);font-size:.9rem}
 .mx-cta-txt{flex:1 1 240px}

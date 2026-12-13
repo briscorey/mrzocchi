@@ -9,8 +9,8 @@ function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null
 function load(){var s;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}s=s&&typeof s==='object'?s:{};s.students=s.students||{};s.missions=s.missions||[];return s}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 var S=load(),MAP=[],F=[],HASH='',course=null,cls='all',sort='name',sel={};
-var COL={tangerine:'#ED7100',mint:'#19A887',grape:'#2C6E91'};
-var ST=[{c:'var(--t-none)',n:'Not started'},{c:'#A8DDF5',n:'Opened'},{c:'#FFC55E',n:'Practised'},{c:'#F7A88E',n:'Checked, not mastered'},{c:'#19A887',n:'Mastered'}];
+var COL={tangerine:'#EF6C1A',mint:'#19A887',grape:'#2C6E91'};
+var ST=[{c:'var(--t-none)',n:'Not started'},{c:'#A8DDF5',n:'Opened'},{c:'#FFCB52',n:'Practised'},{c:'#F7A88E',n:'Checked, not mastered'},{c:'#19A887',n:'Mastered'}];
 function stuKey(o){return (o.n||'?').toLowerCase().replace(/\s+/g,' ')+'|'+(o.k||'').toLowerCase()}
 function ago(t){var d=Math.round((Date.now()-t)/86400000);return d<1?tr('today'):d===1?tr('yesterday'):d+' '+tr('days ago')}
 function list(){return Object.keys(S.students).map(function(k){return S.students[k]}).filter(function(o){return cls==='all'||(o.k||'')===cls})}
@@ -32,11 +32,11 @@ function render(){
   $('.tv-classes').innerHTML=['all'].concat(Object.keys(classes).sort()).map(function(k){return '<button type="button" class="tv-chip'+(cls===k?' on':'')+'" data-k="'+esc(k)+'">'+(k==='all'?tr('All classes'):esc(k))+'</button>'}).join('');
   $('.tv-classes').querySelectorAll('button').forEach(function(b){b.onclick=function(){cls=b.dataset.k;render()}});
   /* course tabs */
-  var tabs=$('.tv-tabs');tabs.innerHTML=MAP.map(function(c){var n=studs.filter(function(o){return (o.s||{})[c.slug]}).length;return '<button type="button" role="tab" aria-selected="'+(course===c)+'" class="tv-tab'+(course===c?' on':'')+'" style="--cc:'+(COL[c.color]||'#ED7100')+'" data-c="'+c.slug+'">'+c.emoji+' '+esc(tr(c.title))+(n?' <span class="tv-n">'+n+'</span>':'')+'</button>'}).join('');
+  var tabs=$('.tv-tabs');tabs.innerHTML=MAP.map(function(c){var n=studs.filter(function(o){return (o.s||{})[c.slug]}).length;return '<button type="button" role="tab" aria-selected="'+(course===c)+'" class="tv-tab'+(course===c?' on':'')+'" style="--cc:'+(COL[c.color]||'#EF6C1A')+'" data-c="'+c.slug+'">'+c.emoji+' '+esc(tr(c.title))+(n?' <span class="tv-n">'+n+'</span>':'')+'</button>'}).join('');
   tabs.querySelectorAll('button').forEach(function(b){b.onclick=function(){course=MAP.filter(function(c){return c.slug===b.dataset.c})[0];sel={};render()}});
   var body=$('.tv-body');
   if(!studs.length){body.innerHTML='<div class="tv-empty"><div class="tv-empty-art" aria-hidden="true">📭</div><p><b>'+tr('No students yet.')+'</b> '+tr('Ask students to open My strengths, make a progress code and send it to you. Paste the codes above.')+'</p></div>';return}
-  var c=course,L=lessonsOf(c),cc=COL[c.color]||'#ED7100';
+  var c=course,L=lessonsOf(c),cc=COL[c.color]||'#EF6C1A';
   var rows=studs.map(function(o){var st=L.map(function(_,i){return statusOf(o,c,i)});var m=st.filter(function(v){return v===4}).length;return {o:o,st:st,m:m}});
   rows.sort(sort==='name'?function(a,b){return (a.o.n||'').localeCompare(b.o.n||'')}:sort==='low'?function(a,b){return a.m-b.m}:function(a,b){return b.m-a.m});
   /* tiles */
@@ -48,7 +48,7 @@ function render(){
   var html='<div class="tv-tiles">'+
     tile('👥',active.length+' / '+rows.length,tr('working in this course'),'#55B6E8')+
     tile('⭐',avgM+'%',tr('of lessons mastered (average)'),'#19A887')+
-    tile('🏁',revAvg==null?'–':revAvg+'%',tr('unit review average'),'#ED7100')+
+    tile('🏁',revAvg==null?'–':revAvg+'%',tr('unit review average'),'#EF6C1A')+
     tile('🔥',streaks,tr('students on a Daily 5 streak'),'#E4512F')+'</div>';
   /* heat map */
   html+='<div class="tv-panel"><div class="tv-ph"><h2>🗺️ '+tr('Class map')+'</h2><div class="tv-sort">'+tr('Sort:')+' '+[['name','A–Z'],['high','Most mastered'],['low','Needs a nudge']].map(function(s){return '<button type="button" class="tv-chip'+(sort===s[0]?' on':'')+'" data-s="'+s[0]+'">'+tr(s[1])+'</button>'}).join('')+'</div></div>';
@@ -63,7 +63,7 @@ function render(){
   /* attention: lessons with most "checked, not mastered" + lowest best */
   var att=L.map(function(x,i){var tried=0,stuck=0,sum=0,nb=0;rows.forEach(function(r){var v=r.st[i];if(v>=3)tried++;if(v===3)stuck++;var b=bestOf(r.o,c,i);if(b!=null){sum+=b;nb++}});return {x:x,tried:tried,stuck:stuck,avg:nb?sum/nb:null}}).filter(function(a){return a.stuck>0}).sort(function(a,b){return b.stuck-a.stuck||(a.avg-b.avg)}).slice(0,6);
   html+='<div class="tv-two"><div class="tv-panel"><h2>🚩 '+tr('Lessons to reteach')+'</h2>'+(att.length?'<ol class="tv-att">'+att.map(function(a){return '<li><a href="'+esc(a.x.l.url)+'" target="_blank" rel="noopener"><b>'+esc(a.x.l.num)+'</b> '+esc(tr(a.x.l.title))+'</a><span class="tv-bar"><i style="width:'+Math.round(a.stuck/rows.length*100)+'%"></i></span><small>'+a.stuck+' '+tr('stuck')+(a.avg!=null?' · '+tr('avg best')+' '+a.avg.toFixed(1)+'/5':'')+'</small></li>'}).join('')+'</ol>':'<p class="cx-muted">'+tr('Nobody is stuck on a lesson check yet.')+'</p>')+'</div>';
-  html+='<div class="tv-panel"><h2>🏁 '+tr('Unit review tests')+'</h2><div class="tv-revs">'+rev.map(function(x){return '<div class="tv-rev"><span class="tv-ru">'+x.u.num+'</span><span class="tv-rt">'+esc(tr(x.u.title))+'</span><span class="tv-bar tv-bar-r"><i style="width:'+(x.avg||0)+'%;background:'+(x.avg==null?'transparent':x.avg>=80?'#19A887':x.avg>=60?'#FFC55E':'#E4512F')+'"></i></span><b>'+(x.avg==null?'–':x.avg+'%')+'</b><small>'+(x.n?x.n+' '+tr('taken'):'')+'</small></div>'}).join('')+'</div></div></div>';
+  html+='<div class="tv-panel"><h2>🏁 '+tr('Unit review tests')+'</h2><div class="tv-revs">'+rev.map(function(x){return '<div class="tv-rev"><span class="tv-ru">'+x.u.num+'</span><span class="tv-rt">'+esc(tr(x.u.title))+'</span><span class="tv-bar tv-bar-r"><i style="width:'+(x.avg||0)+'%;background:'+(x.avg==null?'transparent':x.avg>=80?'#19A887':x.avg>=60?'#FFCB52':'#E4512F')+'"></i></span><b>'+(x.avg==null?'–':x.avg+'%')+'</b><small>'+(x.n?x.n+' '+tr('taken'):'')+'</small></div>'}).join('')+'</div></div></div>';
   /* mix-ups */
   var pairs={};studs.forEach(function(o){(o.x||[]).forEach(function(p){var a=F[p[0]],b=F[p[1]];if(!a||!b||a.c!==c)return;var k=p[0]+'>'+p[1];pairs[k]=pairs[k]||{a:a,b:b,n:0,who:0};pairs[k].n+=p[2];pairs[k].who++})});
   var pl=Object.keys(pairs).map(function(k){return pairs[k]}).sort(function(a,b){return b.who-a.who||b.n-a.n}).slice(0,6);

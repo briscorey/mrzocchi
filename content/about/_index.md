@@ -1,5 +1,5 @@
 ---
 title: "About Mr Zocchi"
 layout: "about"
-description: "Corey Zocchi — MYP Mathematics and Science teacher at Nanjing International School. 13 years of teaching experience across Australia and Asia."
+description: "Corey Zocchi — middle school maths and science teacher with 13 years of experience in Australia and Asia, and the maker of this site."
 ---

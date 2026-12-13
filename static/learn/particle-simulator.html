@@ -43,8 +43,8 @@ input[type=range]{flex:1;min-width:0}
   <button class="preset active" onclick="setT(25)">🏠 Room (25°C)</button>
   <button class="preset" onclick="setT(100)">♨️ Boiling (100°C)</button>
   <button class="preset" onclick="setT(200)">🔥 Steam (200°C)</button>
-  <button class="preset" onclick="setT(-5)">❄️ Nanjing Winter</button>
-  <button class="preset" onclick="setT(38)">☀️ Nanjing Summer</button>
+  <button class="preset" onclick="setT(-5)">❄️ Cold Winter</button>
+  <button class="preset" onclick="setT(38)">☀️ Hot Summer</button>
 </div>
 <div class="info" id="info"></div>
 </div>
@@ -138,8 +138,8 @@ function update(){
   
   // Info
   const infos={
-    'SOLID':'<b>SOLID:</b> Particles vibrate in fixed positions. Strong forces hold them in a regular arrangement. Fixed shape and volume. Like ice, or frozen ground in a Nanjing winter.',
-    'LIQUID':'<b>LIQUID:</b> Particles slide over each other. Weaker forces than solids. No fixed shape but fixed volume. Like water in Xuanwu Lake, or green tea in your cup.',
+    'SOLID':'<b>SOLID:</b> Particles vibrate in fixed positions. Strong forces hold them in a regular arrangement. Fixed shape and volume. Like ice, or frozen ground in a cold winter.',
+    'LIQUID':'<b>LIQUID:</b> Particles slide over each other. Weaker forces than solids. No fixed shape but fixed volume. Like water in a lake, or green tea in your cup.',
     'GAS':'<b>GAS:</b> Particles move freely in all directions. Very weak forces. No fixed shape or volume — fills the container. Like steam from a hot pot (火锅) or air.'
   };
   info.innerHTML=infos[state];

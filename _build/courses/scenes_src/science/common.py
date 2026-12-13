@@ -4,7 +4,7 @@ import xml.dom.minidom
 
 OUT = '/home/claude/mrzocchi/static/img/scenes'
 INK = '#2A1A0D'
-OR, GO, BR, JA, BL, VE, SK, BA, PE, CR, WH = ('#ED7100', '#FFC55E', '#90610C', '#19A887', '#2C6E91',
+OR, GO, BR, JA, BL, VE, SK, BA, PE, CR, WH = ('#EF6C1A', '#FFCB52', '#8B5418', '#19A887', '#2C6E91',
                                               '#E4512F', '#55B6E8', '#B6CF4C', '#F7A88E', '#FFF7EA', '#FFFFFF')
 FONT = "font-family=\"Nunito,'Arial Rounded MT Bold',system-ui,sans-serif\" font-weight=\"900\""
 

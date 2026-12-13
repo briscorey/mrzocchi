@@ -22,12 +22,12 @@
 
   <div class="hm-hero-inner">
     <div class="hm-hero-copy">
-      <div class="hm-badge">📚 BC Curriculum + IB MYP · Grades 6–8</div>
+      <div class="hm-badge">📚 Grades 6–8 · Maths &amp; Science · Free self-study courses</div>
       <h1 id="hm-title" class="hm-title">Welcome to <span class="hm-title-name">Mr Zocchi's</span> <span class="hm-title-class">Classroom</span></h1>
       <p class="hm-lead">Lessons, worksheets, revision games, interactive simulations and AI study tools — all in one bright place, built for curious minds and EAL learners.</p>
       <div class="hm-ctas">
         <a href="/courses/" class="hm-btn hm-btn-main"><span class="hm-btn-ico" aria-hidden="true">📚</span> <span>Self-study courses</span></a>
-        <a href="#grades" class="hm-btn hm-btn-soft">Choose your grade ↓</a>
+        {{ if site.Params.showClassPages }}<a href="#grades" class="hm-btn hm-btn-soft">My class pages ↓</a>{{ end }}
       </div>
     </div>
 

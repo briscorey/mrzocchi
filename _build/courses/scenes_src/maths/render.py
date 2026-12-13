@@ -5,7 +5,7 @@ pat = sys.argv[1] if len(sys.argv)>1 else 'math-*'
 T=int(sys.argv[2]) if len(sys.argv)>2 else 2300
 RM=len(sys.argv)>3
 SUF=('-rm' if RM else '')+('' if T==2300 else f'-t{T}')
-bgs=['#ED7100','#19A887','#2C6E91']
+bgs=['#EF6C1A','#19A887','#2C6E91']
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={'width':1000,'height':340}, reduced_motion='reduce' if RM else 'no-preference')

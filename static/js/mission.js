@@ -4,7 +4,7 @@
 'use strict';
 function tr(s){return (window.T&&typeof T==='function')?T(s):s}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var COL={tangerine:'#ED7100',mint:'#19A887',grape:'#2C6E91'};
+var COL={tangerine:'#EF6C1A',mint:'#19A887',grape:'#2C6E91'};
 document.addEventListener('DOMContentLoaded',function(){
   var root=document.getElementById('mission');if(!root)return;
   var q=new URLSearchParams(location.search),title=q.get('t'),due=q.get('d'),ls=(q.get('l')||'').split('.').filter(Boolean).map(function(x){return parseInt(x,36)});
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded',function(){
     if(!items.length){body.innerHTML='<p class="cx-muted">'+tr('This mission link is incomplete. Ask your teacher for the link again.')+'</p>';return}
     var pr=window.MZP?MZP.all():{},done=0;
     var html='<ol class="ms-list">'+items.map(function(x,k){var p=pr[x.l.id]||{},st=p.mastered?'done':p.best!=null||p.practised?'going':'todo';if(st==='done')done++;
-      return '<li class="ms-item ms-'+st+'" style="--cc:'+(COL[x.c.color]||'#ED7100')+'"><a href="'+esc(x.l.url)+'"><span class="ms-n">'+(k+1)+'</span><span class="ms-t"><small>'+esc(tr(x.c.title))+' · '+tr('Unit')+' '+x.u.num+'</small><b>'+esc(x.l.num)+' '+esc(tr(x.l.title))+'</b></span><span class="ms-s">'+(st==='done'?'⭐ '+tr('Mastered'):st==='going'?'✏️ '+tr('Started')+(p.best!=null?' · '+p.best+'/5':''):'▶️ '+tr('Start'))+'</span></a></li>'}).join('')+'</ol>';
+      return '<li class="ms-item ms-'+st+'" style="--cc:'+(COL[x.c.color]||'#EF6C1A')+'"><a href="'+esc(x.l.url)+'"><span class="ms-n">'+(k+1)+'</span><span class="ms-t"><small>'+esc(tr(x.c.title))+' · '+tr('Unit')+' '+x.u.num+'</small><b>'+esc(x.l.num)+' '+esc(tr(x.l.title))+'</b></span><span class="ms-s">'+(st==='done'?'⭐ '+tr('Mastered'):st==='going'?'✏️ '+tr('Started')+(p.best!=null?' · '+p.best+'/5':''):'▶️ '+tr('Start'))+'</span></a></li>'}).join('')+'</ol>';
     var pct=Math.round(done/items.length*100);
     html='<div class="ms-prog"><div class="ms-ring" style="--p:'+pct+'"><b>'+done+'</b><small>/ '+items.length+'</small></div><div><b class="ms-pt">'+(done===items.length?'🏆 '+tr('Mission complete!'):tr('Master each lesson to complete the mission.'))+'</b><p class="cx-muted">'+tr('Each lesson: read Learn, try the Step ladder, then get 4 or 5 on the Lesson check.')+'</p></div></div>'+html;
     var ids=ls.map(function(i){return i.toString(36)}).join('.');

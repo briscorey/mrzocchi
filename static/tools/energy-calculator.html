@@ -48,12 +48,12 @@
 <div class="card">
   <h3 style="font-size:1em;margin-bottom:8px">Efficiency Calculator</h3>
   <div style="text-align:center;font-family:'Courier New',monospace;color:#B8860B;font-size:1.1em;margin-bottom:8px">Efficiency = (Useful ÷ Total) × 100%</div>
-  <div class="row"><label>Total Input</label><input id="total" type="number" value="100" oninput="calcEff()"><span class="unit">J</span></div>
-  <div class="row"><label>Useful Output</label><input id="useful" type="number" value="25" oninput="calcEff()"><span class="unit">J</span></div>
+  <div class="row"><label for="total">Total Input</label><input id="total" type="number" value="100" oninput="calcEff()"><span class="unit">J</span></div>
+  <div class="row"><label for="useful">Useful Output</label><input id="useful" type="number" value="25" oninput="calcEff()"><span class="unit">J</span></div>
   <div class="eff" id="efficiency" style="color:#B8860B">25%</div>
   <div class="eff-label">Wasted: <span id="wasted">75 J</span></div>
   <div class="sankey">
-    <div class="sankey-useful" id="sUseful" style="width:25%">Useful 25J</div>
+    <div class="sankey-useful" id="sUseful" style="width:25%;color:#2A1A0D">Useful 25J</div>
     <div class="sankey-wasted" id="sWasted" style="width:75%">Wasted 75J</div>
   </div>
   <div class="examples"><strong style="font-size:.85em">Real-world examples:</strong>
@@ -61,14 +61,14 @@
     <div class="ex" onclick="setEff(100,80)">💡 Korean LED bulb: ~80% efficient</div>
     <div class="ex" onclick="setEff(1000,250)">🚗 German car engine: ~25%</div>
     <div class="ex" onclick="setEff(1000,900)">⚡ Electric motor: ~90%</div>
-    <div class="ex" onclick="setEff(100,22)">☀️ Solar panel in Nanjing: ~22%</div>
+    <div class="ex" onclick="setEff(100,22)">☀️ Solar panel: ~22%</div>
     <div class="ex" onclick="setEff(100,46)">🌊 Three Gorges Dam: ~46%</div>
   </div>
 </div>
 
 <div class="card">
   <h3 style="font-size:1em;margin-bottom:8px">🌿 10% Rule — Food Chain Energy</h3>
-  <div class="row"><label>Producer Energy</label><input id="producer" type="number" value="50000" oninput="calcTrophic()"><span class="unit">kJ</span></div>
+  <div class="row"><label for="producer">Producer Energy</label><input id="producer" type="number" value="50000" oninput="calcTrophic()"><span class="unit">kJ</span></div>
   <div class="trophic" id="trophic"></div>
 </div>
 

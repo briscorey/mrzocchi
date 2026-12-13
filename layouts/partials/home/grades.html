@@ -3,12 +3,13 @@
   (dict "n" "7" "label" "Grade Seven" "key" "home.grade7" "scene" "science-7-u4" "topics" (slice "Evolution" "Elements" "Electricity" "Climate" "Algebra") "maths" true)
   (dict "n" "8" "label" "Grade Eight" "key" "home.grade8" "scene" "science-8-u5" "topics" (slice "Cells" "Atoms" "Light" "Plate Tectonics") "maths" false)
 -}}
+{{ if site.Params.showClassPages }}
 <section id="grades" class="hm-sec hm-grades-sec" aria-labelledby="hm-grades-title">
   <div class="hm-wrap">
     <div class="hm-head" data-reveal>
-      <span class="hm-kicker">Your classes</span>
-      <h2 id="hm-grades-title" class="hm-h2">Pick your <span class="hm-mark hm-mark-sky">grade</span></h2>
-      <p class="hm-sub">Unit plans, worksheets, slides and games for your class this year.</p>
+      <span class="hm-kicker">Class pages · {{ site.Params.classYear }}</span>
+      <h2 id="hm-grades-title" class="hm-h2">In Mr Zocchi's <span class="hm-mark hm-mark-sky">class</span> this year?</h2>
+      <p class="hm-sub">Unit plans, slides, worksheets and games for my {{ site.Params.classYear }} classes. Everyone else: the <a href="/courses/">self-study courses</a> cover all of Grades 6–8.</p>
     </div>
     <div class="hm-grades">
       {{- range $i, $g := $grades }}
@@ -30,3 +31,4 @@
     </div>
   </div>
 </section>
+{{ end }}
